@@ -1,0 +1,21 @@
+{
+ "_doc": "Inputs for scripts/timing_map.py. Song time = the take's timeline (audio/song/sitting-on-it-suno.wav, 220.76 s; the stems share it).",
+ "master": "audio/song/sitting-on-it-suno.wav",
+ "stems": {
+  "lead": "audio/stems/suno/0 Lead Vocals.wav",
+  "backing": "audio/stems/suno/1 Backing Vocals.wav"
+ },
+ "transcript": "timing/whisper_lead.json",
+ "beats": {
+  "_doc": "No fixed grid: librosa's beat tracker on the strings, percussion, drums and bass stems (scripts/m0_audio_checks.py, production log 3). Meter and downbeats are not settled.",
+  "from": "timing/m0_audio_checks.json"
+ },
+ "fps": 30,
+ "line_window_overrides": {
+  "_doc": "Alignment windows (s) for lines the lead transcript can't anchor: the take's cut-off repeat of the spoken line.",
+  "Outro|1": [
+   219.8,
+   220.76
+  ]
+ }
+}

@@ -1,0 +1,5381 @@
+{
+ "_doc": "Song time = the take's timeline (audio/song/sitting-on-it-suno.wav). Seconds and frames at 30 fps. Made by scripts/timing_map.py from lyrics/as_sung.txt (a draft until the human's listen) and config/timing.json and config/shots.json. Shot spans are anchors; the cuts are chosen at M4.",
+ "master": {
+  "path": "audio/song/sitting-on-it-suno.wav",
+  "sha256": "7476d9ff190bf2f3ce92e756265d37abf81ca0497d99053ac418993a60ae6a23",
+  "duration": 220.76
+ },
+ "fps": 30,
+ "beats": {
+  "n": 494,
+  "median_bpm": 136.1,
+  "times_s": [
+   0.441,
+   0.859,
+   1.277,
+   1.695,
+   2.113,
+   2.531,
+   2.949,
+   3.39,
+   3.831,
+   4.272,
+   4.714,
+   5.132,
+   5.573,
+   5.991,
+   6.432,
+   6.873,
+   7.314,
+   7.755,
+   8.197,
+   8.615,
+   9.033,
+   9.451,
+   9.868,
+   10.286,
+   10.728,
+   11.169,
+   11.61,
+   12.051,
+   12.492,
+   12.934,
+   13.375,
+   13.816,
+   14.257,
+   14.698,
+   15.139,
+   15.581,
+   16.022,
+   16.463,
+   16.904,
+   17.345,
+   17.786,
+   18.251,
+   18.715,
+   19.156,
+   19.598,
+   20.039,
+   20.48,
+   20.921,
+   21.362,
+   21.804,
+   22.245,
+   22.686,
+   23.197,
+   23.708,
+   24.195,
+   24.636,
+   25.078,
+   25.542,
+   25.96,
+   26.401,
+   26.842,
+   27.283,
+   27.725,
+   28.166,
+   28.607,
+   29.071,
+   29.513,
+   29.954,
+   30.395,
+   30.836,
+   31.277,
+   31.742,
+   32.183,
+   32.624,
+   33.088,
+   33.553,
+   34.017,
+   34.482,
+   34.923,
+   35.364,
+   35.782,
+   36.2,
+   36.618,
+   37.013,
+   37.477,
+   37.965,
+   38.429,
+   38.87,
+   39.311,
+   39.753,
+   40.194,
+   40.635,
+   41.053,
+   41.494,
+   41.912,
+   42.353,
+   42.771,
+   43.189,
+   43.63,
+   44.071,
+   44.489,
+   44.931,
+   45.372,
+   45.79,
+   46.231,
+   46.649,
+   47.09,
+   47.531,
+   47.949,
+   48.39,
+   48.832,
+   49.273,
+   49.714,
+   50.155,
+   50.573,
+   51.014,
+   51.455,
+   51.873,
+   52.315,
+   52.756,
+   53.197,
+   53.638,
+   54.079,
+   54.497,
+   54.938,
+   55.38,
+   55.821,
+   56.239,
+   56.68,
+   57.121,
+   57.562,
+   58.003,
+   58.445,
+   58.886,
+   59.327,
+   59.768,
+   60.209,
+   60.674,
+   61.138,
+   61.579,
+   62.044,
+   62.485,
+   62.926,
+   63.367,
+   63.808,
+   64.25,
+   64.714,
+   65.155,
+   65.596,
+   66.038,
+   66.479,
+   66.943,
+   67.384,
+   67.825,
+   68.267,
+   68.731,
+   69.172,
+   69.613,
+   70.055,
+   70.473,
+   70.914,
+   71.355,
+   71.796,
+   72.237,
+   72.678,
+   73.12,
+   73.538,
+   73.956,
+   74.374,
+   74.838,
+   75.302,
+   75.743,
+   76.185,
+   76.626,
+   77.067,
+   77.531,
+   77.996,
+   78.437,
+   78.878,
+   79.343,
+   79.807,
+   80.248,
+   80.713,
+   81.177,
+   81.641,
+   82.106,
+   82.547,
+   82.988,
+   83.429,
+   83.894,
+   84.335,
+   84.776,
+   85.217,
+   85.658,
+   86.1,
+   86.564,
+   87.005,
+   87.446,
+   87.888,
+   88.329,
+   88.77,
+   89.211,
+   89.652,
+   90.117,
+   90.558,
+   90.999,
+   91.44,
+   91.905,
+   92.346,
+   92.81,
+   93.228,
+   93.693,
+   94.157,
+   94.621,
+   95.086,
+   95.55,
+   95.991,
+   96.432,
+   96.874,
+   97.338,
+   97.779,
+   98.22,
+   98.662,
+   99.126,
+   99.544,
+   99.985,
+   100.426,
+   100.867,
+   101.332,
+   101.773,
+   102.214,
+   102.655,
+   103.12,
+   103.561,
+   104.002,
+   104.443,
+   104.908,
+   105.349,
+   105.813,
+   106.255,
+   106.696,
+   107.137,
+   107.578,
+   108.042,
+   108.507,
+   108.948,
+   109.389,
+   109.83,
+   110.295,
+   110.736,
+   111.177,
+   111.642,
+   112.106,
+   112.547,
+   112.988,
+   113.429,
+   113.894,
+   114.335,
+   114.776,
+   115.241,
+   115.705,
+   116.146,
+   116.587,
+   117.052,
+   117.493,
+   117.934,
+   118.375,
+   118.84,
+   119.281,
+   119.745,
+   120.21,
+   120.651,
+   121.115,
+   121.556,
+   121.998,
+   122.439,
+   122.903,
+   123.344,
+   123.809,
+   124.273,
+   124.714,
+   125.156,
+   125.597,
+   126.061,
+   126.502,
+   126.967,
+   127.408,
+   127.872,
+   128.337,
+   128.778,
+   129.242,
+   129.707,
+   130.171,
+   130.635,
+   131.1,
+   131.587,
+   132.029,
+   132.493,
+   132.934,
+   133.399,
+   133.863,
+   134.327,
+   134.792,
+   135.256,
+   135.721,
+   136.185,
+   136.649,
+   137.114,
+   137.601,
+   138.066,
+   138.553,
+   139.018,
+   139.482,
+   139.947,
+   140.434,
+   140.899,
+   141.363,
+   141.827,
+   142.292,
+   142.756,
+   143.221,
+   143.685,
+   144.149,
+   144.591,
+   145.055,
+   145.519,
+   145.961,
+   146.402,
+   146.866,
+   147.331,
+   147.795,
+   148.283,
+   148.747,
+   149.211,
+   149.676,
+   150.117,
+   150.605,
+   151.092,
+   151.58,
+   152.044,
+   152.509,
+   152.95,
+   153.368,
+   153.786,
+   154.204,
+   154.622,
+   155.04,
+   155.504,
+   155.945,
+   156.386,
+   156.828,
+   157.269,
+   157.71,
+   158.151,
+   158.592,
+   159.033,
+   159.475,
+   159.916,
+   160.357,
+   160.798,
+   161.239,
+   161.681,
+   162.122,
+   162.563,
+   163.004,
+   163.445,
+   163.886,
+   164.328,
+   164.769,
+   165.21,
+   165.651,
+   166.092,
+   166.534,
+   166.975,
+   167.439,
+   167.903,
+   168.391,
+   168.879,
+   169.366,
+   169.761,
+   170.156,
+   170.551,
+   170.992,
+   171.456,
+   171.921,
+   172.362,
+   172.826,
+   173.291,
+   173.732,
+   174.219,
+   174.684,
+   175.148,
+   175.613,
+   176.077,
+   176.541,
+   177.006,
+   177.47,
+   177.958,
+   178.422,
+   178.91,
+   179.397,
+   179.885,
+   180.373,
+   180.883,
+   181.348,
+   181.812,
+   182.277,
+   182.741,
+   183.205,
+   183.67,
+   184.134,
+   184.599,
+   185.063,
+   185.504,
+   185.945,
+   186.387,
+   186.828,
+   187.292,
+   187.733,
+   188.175,
+   188.592,
+   189.034,
+   189.475,
+   189.916,
+   190.357,
+   190.798,
+   191.24,
+   191.658,
+   192.099,
+   192.54,
+   192.981,
+   193.422,
+   193.887,
+   194.328,
+   194.769,
+   195.187,
+   195.558,
+   195.93,
+   196.325,
+   196.766,
+   197.207,
+   197.648,
+   198.113,
+   198.554,
+   198.995,
+   199.436,
+   199.901,
+   200.342,
+   200.806,
+   201.294,
+   201.781,
+   202.246,
+   202.687,
+   203.105,
+   203.523,
+   203.941,
+   204.359,
+   204.8,
+   205.218,
+   205.659,
+   206.147,
+   206.611,
+   207.099,
+   207.517,
+   207.935,
+   208.376,
+   208.771,
+   209.189,
+   209.607,
+   210.024,
+   210.489,
+   210.93,
+   211.371,
+   211.812,
+   212.254,
+   212.672,
+   213.09,
+   213.531,
+   213.995,
+   214.436,
+   214.877,
+   215.319,
+   215.76,
+   216.201,
+   216.642,
+   217.083,
+   217.571,
+   218.035,
+   218.546,
+   219.011,
+   219.452,
+   219.893,
+   220.311,
+   220.729
+  ],
+  "_doc": "No fixed grid: librosa's beat tracker on the strings, percussion, drums and bass stems (scripts/m0_audio_checks.py, production log 3). Meter and downbeats are not settled."
+ },
+ "level_thresholds_db": {
+  "lead": -37.6
+ },
+ "sections": [
+  {
+   "name": "Intro",
+   "start": 0.0,
+   "end": 7.04,
+   "start_frame": 0,
+   "lines": [],
+   "_doc": "overture only",
+   "end_frame": 211
+  },
+  {
+   "name": "Verse 1",
+   "start": 7.04,
+   "start_frame": 211,
+   "beat": {
+    "beat": 15,
+    "beat_s": 6.873,
+    "off_beat_ms": 167.0
+   },
+   "lines": [
+    "Verse 1|0",
+    "Verse 1|1",
+    "Verse 1|2",
+    "Verse 1|3",
+    "Verse 1|4",
+    "Verse 1|5",
+    "Verse 1|6",
+    "Verse 1|7"
+   ],
+   "last_word_end": 38.24,
+   "end": 39.048,
+   "end_frame": 1171
+  },
+  {
+   "name": "Act 1 chorus",
+   "start": 39.048,
+   "start_frame": 1171,
+   "beat": {
+    "beat": 87,
+    "beat_s": 38.87,
+    "off_beat_ms": 178.0
+   },
+   "lines": [
+    "Act 1 chorus|0",
+    "Act 1 chorus|1",
+    "Act 1 chorus|2",
+    "Act 1 chorus|3",
+    "Act 1 chorus|4",
+    "Act 1 chorus|5"
+   ],
+   "last_word_end": 67.28,
+   "end": 68.442,
+   "end_frame": 2053
+  },
+  {
+   "name": "Verse 2",
+   "start": 68.442,
+   "start_frame": 2053,
+   "beat": {
+    "beat": 154,
+    "beat_s": 68.267,
+    "off_beat_ms": 175.0
+   },
+   "lines": [
+    "Verse 2|0",
+    "Verse 2|1",
+    "Verse 2|2",
+    "Verse 2|3",
+    "Verse 2|4",
+    "Verse 2|5",
+    "Verse 2|6",
+    "Verse 2|7"
+   ],
+   "last_word_end": 97.606,
+   "end": 97.727,
+   "end_frame": 2932
+  },
+  {
+   "name": "Act 2 chorus",
+   "start": 97.727,
+   "start_frame": 2932,
+   "beat": {
+    "beat": 220,
+    "beat_s": 97.779,
+    "off_beat_ms": -52.0
+   },
+   "lines": [
+    "Act 2 chorus|0",
+    "Act 2 chorus|1",
+    "Act 2 chorus|2",
+    "Act 2 chorus|3",
+    "Act 2 chorus|4",
+    "Act 2 chorus|5"
+   ],
+   "last_word_end": 123.84,
+   "end": 126.66,
+   "end_frame": 3800
+  },
+  {
+   "name": "Verse 3",
+   "start": 126.66,
+   "start_frame": 3800,
+   "beat": {
+    "beat": 284,
+    "beat_s": 126.502,
+    "off_beat_ms": 158.0
+   },
+   "lines": [
+    "Verse 3|0",
+    "Verse 3|1",
+    "Verse 3|2",
+    "Verse 3|3",
+    "Verse 3|4",
+    "Verse 3|5"
+   ],
+   "last_word_end": 151.22,
+   "end": 152.728,
+   "end_frame": 4582
+  },
+  {
+   "name": "Bridge",
+   "start": 152.728,
+   "start_frame": 4582,
+   "beat": {
+    "beat": 340,
+    "beat_s": 152.509,
+    "off_beat_ms": 219.0
+   },
+   "lines": [
+    "Bridge|0",
+    "Bridge|1",
+    "Bridge|2",
+    "Bridge|3",
+    "Bridge|4",
+    "Bridge|5",
+    "Bridge|6",
+    "Bridge|7"
+   ],
+   "last_word_end": 187.355,
+   "end": 187.355,
+   "end_frame": 5621
+  },
+  {
+   "name": "Final chorus",
+   "start": 187.355,
+   "start_frame": 5621,
+   "beat": {
+    "beat": 417,
+    "beat_s": 187.292,
+    "off_beat_ms": 63.0
+   },
+   "lines": [
+    "Final chorus|0",
+    "Final chorus|1",
+    "Final chorus|2",
+    "Final chorus|3"
+   ],
+   "last_word_end": 210.16,
+   "end": 211.003,
+   "end_frame": 6330
+  },
+  {
+   "name": "Outro",
+   "start": 211.003,
+   "start_frame": 6330,
+   "beat": {
+    "beat": 471,
+    "beat_s": 210.93,
+    "off_beat_ms": 73.0
+   },
+   "lines": [
+    "Outro|0",
+    "Outro|1"
+   ],
+   "last_word_end": 220.617,
+   "end": 220.76,
+   "end_frame": 6623
+  }
+ ],
+ "shots": {
+  "ST01": {
+   "section": "Intro",
+   "action": "House lights dim; closed, sagging curtain; an easel sign stage left with the society's name and the show title; over the PA, the Stage Manager's pre-show announcement",
+   "start": null,
+   "end": 0.0,
+   "_doc": "before the song: the house lights dim and the pre-show announcement (about 30 s, brief) play before the overture; the take's overture is only 6.9 s"
+  },
+  "ST02": {
+   "section": "Intro",
+   "action": "The curtain opens in jerks on the Rumour Mill",
+   "start": 0.0,
+   "end": 7.04,
+   "dur": 7.04,
+   "start_frame": 0,
+   "end_frame": 211,
+   "start_beat": {
+    "beat": 0,
+    "beat_s": 0.441,
+    "off_beat_ms": -441.0
+   }
+  },
+  "ST03": {
+   "section": "Verse 1",
+   "action": "The Herald downstage; the Rumour Chorus around the windmill; a stagehand cranks the sails",
+   "start": 7.04,
+   "end": 18.76,
+   "dur": 11.72,
+   "start_frame": 211,
+   "end_frame": 563,
+   "start_beat": {
+    "beat": 15,
+    "beat_s": 6.873,
+    "off_beat_ms": 167.0
+   }
+  },
+  "ST04": {
+   "section": "Verse 1",
+   "action": "Push to the cardboard planet lowered on fishing line, then to the NOT INCLUDED box",
+   "start": 18.76,
+   "end": 39.048,
+   "dur": 20.288,
+   "start_frame": 563,
+   "end_frame": 1171,
+   "start_beat": {
+    "beat": 42,
+    "beat_s": 18.715,
+    "off_beat_ms": 45.0
+   }
+  },
+  "ST05": {
+   "section": "Act 1 chorus",
+   "action": "The Telephone: the note passes down the line, growing from slip to banner; the sails spin faster",
+   "start": 39.048,
+   "end": 67.28,
+   "dur": 28.232,
+   "start_frame": 1171,
+   "end_frame": 2018,
+   "start_beat": {
+    "beat": 87,
+    "beat_s": 38.87,
+    "off_beat_ms": 178.0
+   }
+  },
+  "ST06": {
+   "section": "Blackout",
+   "action": "Stagehands swap flats by torchlight",
+   "start": 67.28,
+   "end": 68.442,
+   "dur": 1.162,
+   "start_frame": 2018,
+   "end_frame": 2053,
+   "start_beat": {
+    "beat": 152,
+    "beat_s": 67.384,
+    "off_beat_ms": -104.0
+   }
+  },
+  "ST07": {
+   "section": "Verse 2",
+   "action": "The Officials file in before the Ministry; the Herald patters",
+   "start": 68.442,
+   "end": 75.517,
+   "dur": 7.075,
+   "start_frame": 2053,
+   "end_frame": 2266,
+   "start_beat": {
+    "beat": 154,
+    "beat_s": 68.267,
+    "off_beat_ms": 175.0
+   }
+  },
+  "ST08": {
+   "section": "Verse 2",
+   "action": "Push to the door: a stagehand swaps the padlock for a bigger one; another dusts off the RSA-3072 lock from the trunk",
+   "start": 75.517,
+   "end": 83.18,
+   "dur": 7.663,
+   "start_frame": 2266,
+   "end_frame": 2495,
+   "start_beat": {
+    "beat": 170,
+    "beat_s": 75.302,
+    "off_beat_ms": 215.0
+   }
+  },
+  "ST09": {
+   "section": "Verse 2",
+   "action": "Two messengers cross with plain-text placards (FT, NYT)",
+   "start": 83.18,
+   "end": 90.044,
+   "dur": 6.864,
+   "start_frame": 2495,
+   "end_frame": 2701,
+   "start_beat": {
+    "beat": 187,
+    "beat_s": 82.988,
+    "off_beat_ms": 192.0
+   }
+  },
+  "ST10": {
+   "section": "Verse 2",
+   "action": "The orchestra stops dead; a messenger hands the Herald a card, and he delivers the UK line flat",
+   "start": 90.044,
+   "end": 97.727,
+   "dur": 7.683,
+   "start_frame": 2701,
+   "end_frame": 2932,
+   "start_beat": {
+    "beat": 203,
+    "beat_s": 90.117,
+    "off_beat_ms": -73.0
+   }
+  },
+  "ST11": {
+   "section": "Act 2 chorus",
+   "action": "The Officials sing deadpan, motionless; behind them the stagehands keep working on the door",
+   "start": 97.727,
+   "end": 123.84,
+   "dur": 26.113,
+   "start_frame": 2932,
+   "end_frame": 3715,
+   "start_beat": {
+    "beat": 220,
+    "beat_s": 97.779,
+    "off_beat_ms": -52.0
+   }
+  },
+  "ST12": {
+   "section": "Blackout",
+   "action": "Flat change",
+   "start": 123.84,
+   "end": 126.66,
+   "dur": 2.82,
+   "start_frame": 3715,
+   "end_frame": 3800,
+   "start_beat": {
+    "beat": 278,
+    "beat_s": 123.809,
+    "off_beat_ms": 31.0
+   }
+  },
+  "ST13": {
+   "section": "Verse 3",
+   "action": "The Exchange: the board reads 50 GRAND; a stagehand hurriedly rubs out GRAND and chalks K, then erases prices and lowers the rope chart by hand",
+   "start": 126.66,
+   "end": 134.092,
+   "dur": 7.432,
+   "start_frame": 3800,
+   "end_frame": 4023,
+   "start_beat": {
+    "beat": 284,
+    "beat_s": 126.502,
+    "off_beat_ms": 158.0
+   }
+  },
+  "ST14": {
+   "section": "Verse 3",
+   "action": "A messenger runs in with a scroll (P=BQP); a second runs in with a DENIED placard; then the two price tags",
+   "start": 134.092,
+   "end": 151.22,
+   "dur": 17.128,
+   "start_frame": 4023,
+   "end_frame": 4537,
+   "start_beat": {
+    "beat": 300,
+    "beat_s": 133.863,
+    "off_beat_ms": 229.0
+   }
+  },
+  "ST15": {
+   "section": "Bridge",
+   "action": "The Laboratory: both doors open in unison; two identical Spokespeople read identical scrolls",
+   "start": 152.728,
+   "end": 177.672,
+   "dur": 24.944,
+   "start_frame": 4582,
+   "end_frame": 5330,
+   "start_beat": {
+    "beat": 340,
+    "beat_s": 152.509,
+    "off_beat_ms": 219.0
+   }
+  },
+  "ST16": {
+   "section": "Bridge",
+   "action": "Stagehands unroll the checklist scroll across the stage",
+   "start": 177.672,
+   "end": 187.355,
+   "dur": 9.683,
+   "start_frame": 5330,
+   "end_frame": 5621,
+   "start_beat": {
+    "beat": 396,
+    "beat_s": 177.47,
+    "off_beat_ms": 202.0
+   }
+  },
+  "ST17": {
+   "section": "Final chorus",
+   "action": "The full company on stage, accelerating; on the halt, the work light snaps on and the Stage Manager steps out: \"so kindly migrate\"",
+   "start": 187.355,
+   "end": 212.42,
+   "dur": 25.065,
+   "start_frame": 5621,
+   "end_frame": 6373,
+   "start_beat": {
+    "beat": 417,
+    "beat_s": 187.292,
+    "off_beat_ms": 63.0
+   }
+  },
+  "ST18": {
+   "section": "Ending",
+   "action": "The final chord; the curtain jams halfway and stays there; fade",
+   "start": 212.42,
+   "end": 220.0,
+   "dur": 7.58,
+   "start_frame": 6373,
+   "end_frame": 6600,
+   "start_beat": {
+    "beat": 474,
+    "beat_s": 212.254,
+    "off_beat_ms": 166.0
+   },
+   "_doc": "the final chord; the take's cut-off repeat of the spoken line starts at the to_line (AI changes 1)"
+  }
+ },
+ "lines": [
+  {
+   "key": "Verse 1|0",
+   "text": "It started late November with a quiet comment on a blog",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 7.04,
+   "end": 10.14,
+   "start_frame": 211,
+   "end_frame": 304,
+   "beat": {
+    "beat": 15,
+    "beat_s": 6.873,
+    "off_beat_ms": 167.0
+   },
+   "window": [
+    4.979,
+    10.702
+   ],
+   "words": [
+    {
+     "w": "It",
+     "start": 7.04,
+     "end": 7.108,
+     "score": 0.895,
+     "start_aligner": 6.987,
+     "frame": 211
+    },
+    {
+     "w": "started",
+     "start": 7.26,
+     "end": 7.65,
+     "score": 0.848,
+     "start_aligner": 7.188,
+     "frame": 218
+    },
+    {
+     "w": "late",
+     "start": 7.69,
+     "end": 7.891,
+     "score": 0.874,
+     "frame": 231
+    },
+    {
+     "w": "November",
+     "start": 7.951,
+     "end": 8.493,
+     "score": 0.958,
+     "frame": 239
+    },
+    {
+     "w": "with",
+     "start": 8.533,
+     "end": 8.654,
+     "score": 0.83,
+     "frame": 256
+    },
+    {
+     "w": "a",
+     "start": 8.7,
+     "end": 8.714,
+     "score": 0.478,
+     "start_aligner": 8.674,
+     "frame": 261
+    },
+    {
+     "w": "quiet",
+     "start": 8.82,
+     "end": 9.096,
+     "score": 0.941,
+     "start_aligner": 8.774,
+     "frame": 265
+    },
+    {
+     "w": "comment",
+     "start": 9.24,
+     "end": 9.577,
+     "score": 0.992,
+     "start_aligner": 9.176,
+     "frame": 277
+    },
+    {
+     "w": "on",
+     "start": 9.658,
+     "end": 9.718,
+     "score": 0.766,
+     "frame": 290
+    },
+    {
+     "w": "a",
+     "start": 9.758,
+     "end": 9.778,
+     "score": 0.992,
+     "frame": 293
+    },
+    {
+     "w": "blog",
+     "start": 9.818,
+     "end": 10.14,
+     "score": 0.662,
+     "end_aligner": 10.12,
+     "frame": 295
+    }
+   ]
+  },
+  {
+   "key": "Verse 1|1",
+   "text": "That hedged on Factoring in P and sent the web into a fog;",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 10.74,
+   "end": 14.1,
+   "start_frame": 322,
+   "end_frame": 423,
+   "beat": {
+    "beat": 24,
+    "beat_s": 10.728,
+    "off_beat_ms": 12.0
+   },
+   "window": [
+    10.202,
+    14.726
+   ],
+   "words": [
+    {
+     "w": "That",
+     "start": 10.74,
+     "end": 10.866,
+     "score": 0.854,
+     "start_aligner": 10.725,
+     "frame": 322
+    },
+    {
+     "w": "hedged",
+     "start": 10.906,
+     "end": 11.167,
+     "score": 0.942,
+     "frame": 327
+    },
+    {
+     "w": "on",
+     "start": 11.227,
+     "end": 11.328,
+     "score": 0.889,
+     "frame": 337
+    },
+    {
+     "w": "Factoring",
+     "start": 11.469,
+     "end": 11.951,
+     "score": 0.971,
+     "frame": 344
+    },
+    {
+     "w": "in",
+     "start": 11.991,
+     "end": 12.072,
+     "score": 0.869,
+     "frame": 360
+    },
+    {
+     "w": "P",
+     "start": 12.2,
+     "end": 12.454,
+     "score": 0.816,
+     "start_aligner": 12.132,
+     "frame": 366
+    },
+    {
+     "w": "and",
+     "start": 12.514,
+     "end": 12.615,
+     "score": 0.719,
+     "frame": 375
+    },
+    {
+     "w": "sent",
+     "start": 12.695,
+     "end": 12.896,
+     "score": 0.842,
+     "frame": 381
+    },
+    {
+     "w": "the",
+     "start": 12.937,
+     "end": 13.037,
+     "score": 0.919,
+     "frame": 388
+    },
+    {
+     "w": "web",
+     "start": 13.097,
+     "end": 13.258,
+     "score": 0.989,
+     "frame": 393
+    },
+    {
+     "w": "into",
+     "start": 13.319,
+     "end": 13.64,
+     "score": 0.731,
+     "frame": 400
+    },
+    {
+     "w": "a",
+     "start": 13.701,
+     "end": 13.741,
+     "score": 0.496,
+     "frame": 411
+    },
+    {
+     "w": "fog;",
+     "start": 13.9,
+     "end": 14.1,
+     "score": 0.948,
+     "start_aligner": 13.861,
+     "end_aligner": 14.203,
+     "frame": 417
+    }
+   ]
+  },
+  {
+   "key": "Verse 1|2",
+   "text": "While factoring on GPUs set records with old practices,",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 14.76,
+   "end": 17.8,
+   "start_frame": 443,
+   "end_frame": 534,
+   "beat": {
+    "beat": 33,
+    "beat_s": 14.698,
+    "off_beat_ms": 62.0
+   },
+   "window": [
+    14.226,
+    19.49
+   ],
+   "words": [
+    {
+     "w": "While",
+     "start": 14.76,
+     "end": 14.949,
+     "score": 0.841,
+     "start_aligner": 14.748,
+     "frame": 443
+    },
+    {
+     "w": "factoring",
+     "start": 15.13,
+     "end": 15.653,
+     "score": 0.846,
+     "frame": 454
+    },
+    {
+     "w": "on",
+     "start": 15.733,
+     "end": 15.813,
+     "score": 0.988,
+     "frame": 472
+    },
+    {
+     "w": "GPUs",
+     "start": 15.914,
+     "end": 16.557,
+     "score": 0.749,
+     "frame": 477
+    },
+    {
+     "w": "set",
+     "start": 16.637,
+     "end": 16.818,
+     "score": 0.91,
+     "frame": 499
+    },
+    {
+     "w": "records",
+     "start": 16.918,
+     "end": 17.179,
+     "score": 0.788,
+     "frame": 508
+    },
+    {
+     "w": "with",
+     "start": 17.2,
+     "end": 17.34,
+     "score": 0.81,
+     "frame": 516
+    },
+    {
+     "w": "old",
+     "start": 17.4,
+     "end": 17.541,
+     "score": 0.97,
+     "frame": 522
+    },
+    {
+     "w": "practices,",
+     "start": 17.7,
+     "end": 17.8,
+     "score": 0.942,
+     "start_aligner": 17.662,
+     "end_aligner": 18.244,
+     "frame": 531
+    }
+   ]
+  },
+  {
+   "key": "Verse 1|3",
+   "text": "Five-four-one pages dropped a quantum hit on structured lattices!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 18.76,
+   "end": 22.72,
+   "start_frame": 563,
+   "end_frame": 682,
+   "beat": {
+    "beat": 42,
+    "beat_s": 18.715,
+    "off_beat_ms": 45.0
+   },
+   "window": [
+    18.249,
+    23.274
+   ],
+   "words": [
+    {
+     "w": "Five-four-one",
+     "start": 18.76,
+     "end": 19.41,
+     "score": 0.841,
+     "start_aligner": 18.729,
+     "frame": 563
+    },
+    {
+     "w": "pages",
+     "start": 19.54,
+     "end": 19.931,
+     "score": 0.845,
+     "start_aligner": 19.49,
+     "frame": 586
+    },
+    {
+     "w": "dropped",
+     "start": 20.02,
+     "end": 20.231,
+     "score": 0.907,
+     "start_aligner": 19.971,
+     "frame": 601
+    },
+    {
+     "w": "a",
+     "start": 20.291,
+     "end": 20.331,
+     "score": 0.728,
+     "frame": 609
+    },
+    {
+     "w": "quantum",
+     "start": 20.46,
+     "end": 20.832,
+     "score": 0.902,
+     "start_aligner": 20.411,
+     "frame": 614
+    },
+    {
+     "w": "hit",
+     "start": 20.9,
+     "end": 21.052,
+     "score": 0.991,
+     "start_aligner": 20.872,
+     "frame": 627
+    },
+    {
+     "w": "on",
+     "start": 21.192,
+     "end": 21.272,
+     "score": 0.998,
+     "frame": 636
+    },
+    {
+     "w": "structured",
+     "start": 21.46,
+     "end": 21.893,
+     "score": 0.844,
+     "start_aligner": 21.372,
+     "frame": 644
+    },
+    {
+     "w": "lattices!",
+     "start": 22.013,
+     "end": 22.72,
+     "score": 0.921,
+     "end_aligner": 22.533,
+     "frame": 660
+    }
+   ]
+  },
+  {
+   "key": "Verse 1|4",
+   "text": "Anthropic held the drafts two weeks—the lead word now \"Galactic\",",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 23.297,
+   "end": 26.38,
+   "start_frame": 699,
+   "end_frame": 791,
+   "beat": {
+    "beat": 52,
+    "beat_s": 23.197,
+    "off_beat_ms": 100.0
+   },
+   "window": [
+    22.593,
+    26.777
+   ],
+   "words": [
+    {
+     "w": "Anthropic",
+     "start": 23.297,
+     "end": 23.86,
+     "score": 0.802,
+     "frame": 699
+    },
+    {
+     "w": "held",
+     "start": 23.92,
+     "end": 24.162,
+     "score": 0.827,
+     "start_aligner": 23.901,
+     "frame": 718
+    },
+    {
+     "w": "the",
+     "start": 24.202,
+     "end": 24.263,
+     "score": 0.969,
+     "frame": 726
+    },
+    {
+     "w": "drafts",
+     "start": 24.303,
+     "end": 24.625,
+     "score": 0.746,
+     "frame": 729
+    },
+    {
+     "w": "two",
+     "start": 24.685,
+     "end": 24.806,
+     "score": 0.774,
+     "frame": 741
+    },
+    {
+     "w": "weeks",
+     "start": 24.826,
+     "end": 25.107,
+     "score": 0.904,
+     "frame": 745
+    },
+    {
+     "w": "the",
+     "start": 25.168,
+     "end": 25.268,
+     "score": 0.899,
+     "frame": 755
+    },
+    {
+     "w": "lead",
+     "start": 25.288,
+     "end": 25.449,
+     "score": 0.966,
+     "frame": 759
+    },
+    {
+     "w": "word",
+     "start": 25.49,
+     "end": 25.671,
+     "score": 0.64,
+     "frame": 765
+    },
+    {
+     "w": "now",
+     "start": 25.731,
+     "end": 25.912,
+     "score": 0.885,
+     "frame": 772
+    },
+    {
+     "w": "Galactic,",
+     "start": 25.992,
+     "end": 26.38,
+     "score": 0.678,
+     "end_aligner": 26.395,
+     "frame": 780
+    }
+   ]
+  },
+  {
+   "key": "Verse 1|5",
+   "text": "Not R-S-A, not factoring—a quantum lattice tactic;",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 26.799,
+   "end": 29.74,
+   "start_frame": 804,
+   "end_frame": 892,
+   "beat": {
+    "beat": 60,
+    "beat_s": 26.842,
+    "off_beat_ms": -43.0
+   },
+   "window": [
+    26.457,
+    31.161
+   ],
+   "words": [
+    {
+     "w": "Not",
+     "start": 26.799,
+     "end": 27.2,
+     "score": 0.986,
+     "end_aligner": 26.939,
+     "frame": 804
+    },
+    {
+     "w": "R-S-A,",
+     "start": 27.201,
+     "end": 27.583,
+     "score": 0.892,
+     "frame": 816
+    },
+    {
+     "w": "not",
+     "start": 27.643,
+     "end": 27.784,
+     "score": 0.955,
+     "frame": 829
+    },
+    {
+     "w": "factoring",
+     "start": 27.904,
+     "end": 28.447,
+     "score": 0.916,
+     "frame": 837
+    },
+    {
+     "w": "a",
+     "start": 28.668,
+     "end": 28.688,
+     "score": 0.92,
+     "frame": 860
+    },
+    {
+     "w": "quantum",
+     "start": 28.8,
+     "end": 29.191,
+     "score": 0.96,
+     "start_aligner": 28.749,
+     "frame": 864
+    },
+    {
+     "w": "lattice",
+     "start": 29.231,
+     "end": 29.533,
+     "score": 0.759,
+     "frame": 877
+    },
+    {
+     "w": "tactic;",
+     "start": 29.64,
+     "end": 29.74,
+     "score": 0.759,
+     "start_aligner": 29.613,
+     "end_aligner": 30.015,
+     "frame": 889
+    }
+   ]
+  },
+  {
+   "key": "Verse 1|6",
+   "text": "\"Dramatic'lly slower than the methods that already exist!\"",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 30.342,
+   "end": 33.54,
+   "start_frame": 910,
+   "end_frame": 1006,
+   "beat": {
+    "beat": 68,
+    "beat_s": 30.395,
+    "off_beat_ms": -53.0
+   },
+   "window": [
+    29.98,
+    33.943
+   ],
+   "words": [
+    {
+     "w": "Dramatic'lly",
+     "start": 30.342,
+     "end": 31.006,
+     "score": 0.81,
+     "frame": 910
+    },
+    {
+     "w": "slower",
+     "start": 31.187,
+     "end": 31.65,
+     "score": 0.917,
+     "frame": 936
+    },
+    {
+     "w": "than",
+     "start": 31.69,
+     "end": 31.791,
+     "score": 0.873,
+     "frame": 951
+    },
+    {
+     "w": "the",
+     "start": 31.811,
+     "end": 31.891,
+     "score": 0.826,
+     "frame": 954
+    },
+    {
+     "w": "methods",
+     "start": 31.931,
+     "end": 32.253,
+     "score": 0.904,
+     "frame": 958
+    },
+    {
+     "w": "that",
+     "start": 32.293,
+     "end": 32.434,
+     "score": 0.912,
+     "frame": 969
+    },
+    {
+     "w": "already",
+     "start": 32.515,
+     "end": 32.937,
+     "score": 0.906,
+     "frame": 975
+    },
+    {
+     "w": "exist!",
+     "start": 33.038,
+     "end": 33.54,
+     "score": 0.994,
+     "end_aligner": 33.42,
+     "frame": 991
+    }
+   ]
+  },
+  {
+   "key": "Verse 1|7",
+   "text": "The press still merged the two into a scare that old keys won't persist!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 33.964,
+   "end": 38.24,
+   "start_frame": 1019,
+   "end_frame": 1147,
+   "beat": {
+    "beat": 76,
+    "beat_s": 34.017,
+    "off_beat_ms": -53.0
+   },
+   "window": [
+    33.503,
+    39.052
+   ],
+   "words": [
+    {
+     "w": "The",
+     "start": 33.964,
+     "end": 34.044,
+     "score": 0.986,
+     "frame": 1019
+    },
+    {
+     "w": "press",
+     "start": 34.164,
+     "end": 34.445,
+     "score": 0.873,
+     "frame": 1025
+    },
+    {
+     "w": "still",
+     "start": 34.54,
+     "end": 34.685,
+     "score": 0.755,
+     "start_aligner": 34.465,
+     "frame": 1036
+    },
+    {
+     "w": "merged",
+     "start": 34.725,
+     "end": 35.005,
+     "score": 0.835,
+     "frame": 1042
+    },
+    {
+     "w": "the",
+     "start": 35.046,
+     "end": 35.126,
+     "score": 0.833,
+     "frame": 1051
+    },
+    {
+     "w": "two",
+     "start": 35.146,
+     "end": 35.486,
+     "score": 0.84,
+     "frame": 1054
+    },
+    {
+     "w": "into",
+     "start": 35.56,
+     "end": 35.687,
+     "score": 0.56,
+     "start_aligner": 35.506,
+     "frame": 1067
+    },
+    {
+     "w": "a",
+     "start": 35.727,
+     "end": 35.767,
+     "score": 0.504,
+     "frame": 1072
+    },
+    {
+     "w": "scare",
+     "start": 35.887,
+     "end": 36.328,
+     "score": 0.957,
+     "frame": 1077
+    },
+    {
+     "w": "that",
+     "start": 36.44,
+     "end": 36.488,
+     "score": 0.908,
+     "start_aligner": 36.368,
+     "frame": 1093
+    },
+    {
+     "w": "old",
+     "start": 36.548,
+     "end": 36.708,
+     "score": 0.754,
+     "frame": 1096
+    },
+    {
+     "w": "keys",
+     "start": 36.88,
+     "end": 37.249,
+     "score": 0.868,
+     "start_aligner": 36.828,
+     "frame": 1106
+    },
+    {
+     "w": "won't",
+     "start": 37.309,
+     "end": 37.53,
+     "score": 0.85,
+     "frame": 1119
+    },
+    {
+     "w": "persist!",
+     "start": 37.67,
+     "end": 38.24,
+     "score": 0.972,
+     "end_aligner": 38.09,
+     "frame": 1130
+    }
+   ]
+  },
+  {
+   "key": "Act 1 chorus|0",
+   "text": "They might be close! It's in P now! The labs are sitting on it all!",
+   "part": "ensemble",
+   "stem": "lead",
+   "start": 39.048,
+   "end": 46.214,
+   "start_frame": 1171,
+   "end_frame": 1386,
+   "beat": {
+    "beat": 87,
+    "beat_s": 38.87,
+    "off_beat_ms": 178.0
+   },
+   "window": [
+    38.087,
+    46.194
+   ],
+   "words": [
+    {
+     "w": "They",
+     "start": 39.048,
+     "end": 39.208,
+     "score": 0.963,
+     "frame": 1171
+    },
+    {
+     "w": "might",
+     "start": 39.248,
+     "end": 39.428,
+     "score": 0.811,
+     "frame": 1177
+    },
+    {
+     "w": "be",
+     "start": 39.468,
+     "end": 39.568,
+     "score": 0.98,
+     "frame": 1184
+    },
+    {
+     "w": "close!",
+     "start": 39.62,
+     "end": 40.12,
+     "score": 0.773,
+     "start_aligner": 39.608,
+     "end_aligner": 40.029,
+     "frame": 1189
+    },
+    {
+     "w": "It's",
+     "start": 40.9,
+     "end": 40.949,
+     "score": 0.798,
+     "start_aligner": 40.849,
+     "frame": 1227
+    },
+    {
+     "w": "in",
+     "start": 41.05,
+     "end": 41.33,
+     "score": 0.833,
+     "frame": 1232
+    },
+    {
+     "w": "P",
+     "start": 41.35,
+     "end": 41.37,
+     "score": 0.0,
+     "frame": 1240
+    },
+    {
+     "w": "now!",
+     "start": 41.43,
+     "end": 42.32,
+     "score": 0.896,
+     "end_aligner": 41.79,
+     "frame": 1243
+    },
+    {
+     "w": "The",
+     "start": 42.511,
+     "end": 42.591,
+     "score": 0.993,
+     "frame": 1275
+    },
+    {
+     "w": "labs",
+     "start": 42.631,
+     "end": 42.931,
+     "score": 0.854,
+     "frame": 1279
+    },
+    {
+     "w": "are",
+     "start": 43.031,
+     "end": 43.151,
+     "score": 0.772,
+     "frame": 1291
+    },
+    {
+     "w": "sitting",
+     "start": 43.352,
+     "end": 44.533,
+     "score": 0.875,
+     "end_aligner": 43.992,
+     "frame": 1301
+    },
+    {
+     "w": "on",
+     "start": 44.533,
+     "end": 44.673,
+     "score": 0.787,
+     "frame": 1336
+    },
+    {
+     "w": "it",
+     "start": 44.733,
+     "end": 45.654,
+     "score": 0.984,
+     "end_aligner": 44.813,
+     "frame": 1342
+    },
+    {
+     "w": "all!",
+     "start": 45.654,
+     "end": 46.214,
+     "score": 0.858,
+     "end_aligner": 45.814,
+     "frame": 1370
+    }
+   ]
+  },
+  {
+   "key": "Act 1 chorus|1",
+   "text": "It would crack R-S-A! It can break R-S-A! The keys will fall!",
+   "part": "ensemble",
+   "stem": "lead",
+   "start": 46.214,
+   "end": 53.337,
+   "start_frame": 1386,
+   "end_frame": 1600,
+   "beat": {
+    "beat": 104,
+    "beat_s": 46.231,
+    "off_beat_ms": -17.0
+   },
+   "window": [
+    45.853,
+    53.315
+   ],
+   "words": [
+    {
+     "w": "It",
+     "start": 46.214,
+     "end": 46.294,
+     "score": 0.838,
+     "frame": 1386
+    },
+    {
+     "w": "would",
+     "start": 46.334,
+     "end": 46.495,
+     "score": 0.834,
+     "frame": 1390
+    },
+    {
+     "w": "crack",
+     "start": 46.555,
+     "end": 47.217,
+     "score": 0.892,
+     "end_aligner": 46.856,
+     "frame": 1397
+    },
+    {
+     "w": "R-S-A!",
+     "start": 47.217,
+     "end": 47.899,
+     "score": 0.75,
+     "frame": 1417
+    },
+    {
+     "w": "It",
+     "start": 47.939,
+     "end": 48.06,
+     "score": 0.488,
+     "frame": 1438
+    },
+    {
+     "w": "can",
+     "start": 48.12,
+     "end": 48.28,
+     "score": 0.882,
+     "frame": 1444
+    },
+    {
+     "w": "break",
+     "start": 48.32,
+     "end": 48.96,
+     "score": 0.952,
+     "end_aligner": 48.601,
+     "frame": 1450
+    },
+    {
+     "w": "R-S-A!",
+     "start": 48.962,
+     "end": 49.845,
+     "score": 0.907,
+     "frame": 1469
+    },
+    {
+     "w": "The",
+     "start": 49.885,
+     "end": 49.985,
+     "score": 0.984,
+     "frame": 1497
+    },
+    {
+     "w": "keys",
+     "start": 50.065,
+     "end": 50.888,
+     "score": 0.835,
+     "frame": 1502
+    },
+    {
+     "w": "will",
+     "start": 50.988,
+     "end": 51.67,
+     "score": 0.91,
+     "frame": 1530
+    },
+    {
+     "w": "fall!",
+     "start": 51.811,
+     "end": 53.337,
+     "score": 0.798,
+     "end_aligner": 53.014,
+     "frame": 1554
+    }
+   ]
+  },
+  {
+   "key": "Act 1 chorus|2",
+   "text": "The hedge falls off at ev'ry step, the web feeds lose composure,",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 53.337,
+   "end": 56.66,
+   "start_frame": 1600,
+   "end_frame": 1700,
+   "beat": {
+    "beat": 120,
+    "beat_s": 53.197,
+    "off_beat_ms": 140.0
+   },
+   "window": [
+    53.035,
+    56.976
+   ],
+   "words": [
+    {
+     "w": "The",
+     "start": 53.337,
+     "end": 53.437,
+     "score": 0.979,
+     "frame": 1600
+    },
+    {
+     "w": "hedge",
+     "start": 53.54,
+     "end": 53.739,
+     "score": 0.891,
+     "start_aligner": 53.518,
+     "frame": 1606
+    },
+    {
+     "w": "falls",
+     "start": 53.8,
+     "end": 54.04,
+     "score": 0.906,
+     "start_aligner": 53.779,
+     "frame": 1614
+    },
+    {
+     "w": "off",
+     "start": 54.101,
+     "end": 54.221,
+     "score": 0.887,
+     "frame": 1623
+    },
+    {
+     "w": "at",
+     "start": 54.241,
+     "end": 54.302,
+     "score": 0.744,
+     "frame": 1627
+    },
+    {
+     "w": "ev'ry",
+     "start": 54.422,
+     "end": 54.704,
+     "score": 0.686,
+     "frame": 1633
+    },
+    {
+     "w": "step,",
+     "start": 54.88,
+     "end": 55.066,
+     "score": 0.972,
+     "start_aligner": 54.804,
+     "frame": 1646
+    },
+    {
+     "w": "the",
+     "start": 55.106,
+     "end": 55.186,
+     "score": 0.996,
+     "frame": 1653
+    },
+    {
+     "w": "web",
+     "start": 55.227,
+     "end": 55.428,
+     "score": 0.965,
+     "frame": 1657
+    },
+    {
+     "w": "feeds",
+     "start": 55.488,
+     "end": 55.749,
+     "score": 0.931,
+     "frame": 1665
+    },
+    {
+     "w": "lose",
+     "start": 55.79,
+     "end": 55.991,
+     "score": 0.886,
+     "frame": 1674
+    },
+    {
+     "w": "composure,",
+     "start": 56.031,
+     "end": 56.66,
+     "score": 0.94,
+     "end_aligner": 56.614,
+     "frame": 1681
+    }
+   ]
+  },
+  {
+   "key": "Act 1 chorus|3",
+   "text": "A whisper turns to certain doom before a real disclosure!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 56.978,
+   "end": 60.498,
+   "start_frame": 1709,
+   "end_frame": 1815,
+   "beat": {
+    "beat": 129,
+    "beat_s": 57.121,
+    "off_beat_ms": -143.0
+   },
+   "window": [
+    56.636,
+    60.477
+   ],
+   "words": [
+    {
+     "w": "A",
+     "start": 56.978,
+     "end": 57.038,
+     "score": 0.783,
+     "frame": 1709
+    },
+    {
+     "w": "whisper",
+     "start": 57.078,
+     "end": 57.42,
+     "score": 0.96,
+     "frame": 1712
+    },
+    {
+     "w": "turns",
+     "start": 57.48,
+     "end": 57.782,
+     "score": 0.811,
+     "start_aligner": 57.461,
+     "frame": 1724
+    },
+    {
+     "w": "to",
+     "start": 57.843,
+     "end": 57.943,
+     "score": 0.832,
+     "frame": 1735
+    },
+    {
+     "w": "certain",
+     "start": 57.983,
+     "end": 58.305,
+     "score": 0.96,
+     "frame": 1739
+    },
+    {
+     "w": "doom",
+     "start": 58.325,
+     "end": 58.687,
+     "score": 0.761,
+     "frame": 1750
+    },
+    {
+     "w": "before",
+     "start": 58.727,
+     "end": 59.069,
+     "score": 0.891,
+     "frame": 1762
+    },
+    {
+     "w": "a",
+     "start": 59.11,
+     "end": 59.15,
+     "score": 0.498,
+     "frame": 1773
+    },
+    {
+     "w": "real",
+     "start": 59.21,
+     "end": 59.472,
+     "score": 0.662,
+     "frame": 1776
+    },
+    {
+     "w": "disclosure!",
+     "start": 59.512,
+     "end": 60.498,
+     "score": 0.919,
+     "end_aligner": 60.195,
+     "frame": 1785
+    }
+   ]
+  },
+  {
+   "key": "Act 1 chorus|4",
+   "text": "Oh, what a lovely, logical, and frenzied bit of news:",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 60.498,
+   "end": 63.978,
+   "start_frame": 1815,
+   "end_frame": 1919,
+   "beat": {
+    "beat": 137,
+    "beat_s": 60.674,
+    "off_beat_ms": -176.0
+   },
+   "window": [
+    60.216,
+    63.957
+   ],
+   "words": [
+    {
+     "w": "Oh,",
+     "start": 60.498,
+     "end": 60.618,
+     "score": 0.919,
+     "frame": 1815
+    },
+    {
+     "w": "what",
+     "start": 60.699,
+     "end": 60.86,
+     "score": 0.884,
+     "frame": 1821
+    },
+    {
+     "w": "a",
+     "start": 60.9,
+     "end": 60.94,
+     "score": 0.499,
+     "frame": 1827
+    },
+    {
+     "w": "lovely,",
+     "start": 61.101,
+     "end": 61.463,
+     "score": 0.892,
+     "frame": 1833
+    },
+    {
+     "w": "logical,",
+     "start": 61.584,
+     "end": 62.046,
+     "score": 0.93,
+     "frame": 1848
+    },
+    {
+     "w": "and",
+     "start": 62.107,
+     "end": 62.187,
+     "score": 0.821,
+     "frame": 1863
+    },
+    {
+     "w": "frenzied",
+     "start": 62.348,
+     "end": 62.831,
+     "score": 0.882,
+     "frame": 1870
+    },
+    {
+     "w": "bit",
+     "start": 62.871,
+     "end": 63.032,
+     "score": 0.865,
+     "frame": 1886
+    },
+    {
+     "w": "of",
+     "start": 63.072,
+     "end": 63.132,
+     "score": 0.75,
+     "frame": 1892
+    },
+    {
+     "w": "news:",
+     "start": 63.253,
+     "end": 63.978,
+     "score": 0.899,
+     "end_aligner": 63.675,
+     "frame": 1898
+    }
+   ]
+  },
+  {
+   "key": "Act 1 chorus|5",
+   "text": "The rumor mill has doomed the math we all still have to use!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 63.978,
+   "end": 67.28,
+   "start_frame": 1919,
+   "end_frame": 2018,
+   "beat": {
+    "beat": 144,
+    "beat_s": 63.808,
+    "off_beat_ms": 170.0
+   },
+   "window": [
+    63.677,
+    68.432
+   ],
+   "words": [
+    {
+     "w": "The",
+     "start": 63.978,
+     "end": 64.098,
+     "score": 0.89,
+     "frame": 1919
+    },
+    {
+     "w": "rumor",
+     "start": 64.179,
+     "end": 64.52,
+     "score": 0.644,
+     "frame": 1925
+    },
+    {
+     "w": "mill",
+     "start": 64.54,
+     "end": 64.78,
+     "score": 0.906,
+     "frame": 1936
+    },
+    {
+     "w": "has",
+     "start": 64.821,
+     "end": 64.981,
+     "score": 0.886,
+     "frame": 1945
+    },
+    {
+     "w": "doomed",
+     "start": 65.08,
+     "end": 65.362,
+     "score": 0.829,
+     "start_aligner": 65.061,
+     "frame": 1952
+    },
+    {
+     "w": "the",
+     "start": 65.402,
+     "end": 65.483,
+     "score": 0.958,
+     "frame": 1962
+    },
+    {
+     "w": "math",
+     "start": 65.503,
+     "end": 65.723,
+     "score": 0.695,
+     "frame": 1965
+    },
+    {
+     "w": "we",
+     "start": 65.764,
+     "end": 65.864,
+     "score": 0.998,
+     "frame": 1973
+    },
+    {
+     "w": "all",
+     "start": 65.924,
+     "end": 66.085,
+     "score": 0.829,
+     "frame": 1978
+    },
+    {
+     "w": "still",
+     "start": 66.2,
+     "end": 66.365,
+     "score": 0.985,
+     "start_aligner": 66.145,
+     "frame": 1986
+    },
+    {
+     "w": "have",
+     "start": 66.406,
+     "end": 66.626,
+     "score": 0.955,
+     "frame": 1992
+    },
+    {
+     "w": "to",
+     "start": 66.666,
+     "end": 66.767,
+     "score": 0.833,
+     "frame": 2000
+    },
+    {
+     "w": "use!",
+     "start": 66.967,
+     "end": 67.28,
+     "score": 0.85,
+     "end_aligner": 67.168,
+     "frame": 2009
+    }
+   ]
+  },
+  {
+   "key": "Verse 2|0",
+   "text": "December second: N-S-A calls this \"a significant threat\",",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 68.442,
+   "end": 71.82,
+   "start_frame": 2053,
+   "end_frame": 2155,
+   "beat": {
+    "beat": 154,
+    "beat_s": 68.267,
+    "off_beat_ms": 175.0
+   },
+   "window": [
+    67.158,
+    71.954
+   ],
+   "words": [
+    {
+     "w": "December",
+     "start": 68.442,
+     "end": 69.044,
+     "score": 0.922,
+     "frame": 2053
+    },
+    {
+     "w": "second:",
+     "start": 69.084,
+     "end": 69.426,
+     "score": 0.951,
+     "frame": 2073
+    },
+    {
+     "w": "N-S-A",
+     "start": 69.646,
+     "end": 70.068,
+     "score": 0.868,
+     "frame": 2089
+    },
+    {
+     "w": "calls",
+     "start": 70.128,
+     "end": 70.389,
+     "score": 0.888,
+     "frame": 2104
+    },
+    {
+     "w": "this",
+     "start": 70.409,
+     "end": 70.549,
+     "score": 0.802,
+     "frame": 2112
+    },
+    {
+     "w": "a",
+     "start": 70.589,
+     "end": 70.61,
+     "score": 0.751,
+     "frame": 2118
+    },
+    {
+     "w": "significant",
+     "start": 70.65,
+     "end": 71.151,
+     "score": 0.906,
+     "frame": 2120
+    },
+    {
+     "w": "threat,",
+     "start": 71.232,
+     "end": 71.82,
+     "score": 0.937,
+     "end_aligner": 71.573,
+     "frame": 2137
+    }
+   ]
+  },
+  {
+   "key": "Verse 2|1",
+   "text": "Eight giant firms back up the push, no details given out as yet!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 71.976,
+   "end": 75.12,
+   "start_frame": 2159,
+   "end_frame": 2254,
+   "beat": {
+    "beat": 162,
+    "beat_s": 71.796,
+    "off_beat_ms": 180.0
+   },
+   "window": [
+    71.574,
+    75.496
+   ],
+   "words": [
+    {
+     "w": "Eight",
+     "start": 71.976,
+     "end": 72.077,
+     "score": 0.063,
+     "frame": 2159
+    },
+    {
+     "w": "giant",
+     "start": 72.177,
+     "end": 72.459,
+     "score": 0.968,
+     "frame": 2165
+    },
+    {
+     "w": "firms",
+     "start": 72.499,
+     "end": 72.821,
+     "score": 0.885,
+     "frame": 2175
+    },
+    {
+     "w": "back",
+     "start": 72.881,
+     "end": 73.042,
+     "score": 0.917,
+     "frame": 2186
+    },
+    {
+     "w": "up",
+     "start": 73.082,
+     "end": 73.183,
+     "score": 0.994,
+     "frame": 2192
+    },
+    {
+     "w": "the",
+     "start": 73.223,
+     "end": 73.304,
+     "score": 0.92,
+     "frame": 2197
+    },
+    {
+     "w": "push,",
+     "start": 73.344,
+     "end": 73.626,
+     "score": 0.855,
+     "frame": 2200
+    },
+    {
+     "w": "no",
+     "start": 73.706,
+     "end": 73.887,
+     "score": 0.908,
+     "frame": 2211
+    },
+    {
+     "w": "details",
+     "start": 73.967,
+     "end": 74.39,
+     "score": 0.889,
+     "frame": 2219
+    },
+    {
+     "w": "given",
+     "start": 74.43,
+     "end": 74.591,
+     "score": 0.936,
+     "frame": 2233
+    },
+    {
+     "w": "out",
+     "start": 74.72,
+     "end": 74.752,
+     "score": 0.842,
+     "start_aligner": 74.651,
+     "frame": 2242
+    },
+    {
+     "w": "as",
+     "start": 74.792,
+     "end": 74.852,
+     "score": 0.776,
+     "frame": 2244
+    },
+    {
+     "w": "yet!",
+     "start": 74.873,
+     "end": 75.12,
+     "score": 0.976,
+     "end_aligner": 75.054,
+     "frame": 2246
+    }
+   ]
+  },
+  {
+   "key": "Verse 2|2",
+   "text": "The rumor said that R-S-A was dead, yet R-S-A's proposed—",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 75.517,
+   "end": 79.058,
+   "start_frame": 2266,
+   "end_frame": 2372,
+   "beat": {
+    "beat": 170,
+    "beat_s": 75.302,
+    "off_beat_ms": 215.0
+   },
+   "window": [
+    75.095,
+    79.037
+   ],
+   "words": [
+    {
+     "w": "The",
+     "start": 75.517,
+     "end": 75.618,
+     "score": 0.887,
+     "frame": 2266
+    },
+    {
+     "w": "rumor",
+     "start": 75.658,
+     "end": 75.98,
+     "score": 0.881,
+     "frame": 2270
+    },
+    {
+     "w": "said",
+     "start": 76.02,
+     "end": 76.181,
+     "score": 0.85,
+     "frame": 2281
+    },
+    {
+     "w": "that",
+     "start": 76.201,
+     "end": 76.322,
+     "score": 0.971,
+     "frame": 2286
+    },
+    {
+     "w": "R-S-A",
+     "start": 76.523,
+     "end": 76.805,
+     "score": 0.861,
+     "frame": 2296
+    },
+    {
+     "w": "was",
+     "start": 76.845,
+     "end": 76.965,
+     "score": 0.854,
+     "frame": 2305
+    },
+    {
+     "w": "dead,",
+     "start": 77.08,
+     "end": 77.307,
+     "score": 0.843,
+     "start_aligner": 77.066,
+     "frame": 2312
+    },
+    {
+     "w": "yet",
+     "start": 77.388,
+     "end": 77.569,
+     "score": 0.893,
+     "frame": 2322
+    },
+    {
+     "w": "R-S-A's",
+     "start": 77.81,
+     "end": 78.233,
+     "score": 0.693,
+     "frame": 2334
+    },
+    {
+     "w": "proposed",
+     "start": 78.36,
+     "end": 79.058,
+     "score": 0.935,
+     "start_aligner": 78.273,
+     "end_aligner": 78.755,
+     "frame": 2351
+    }
+   ]
+  },
+  {
+   "key": "Verse 2|3",
+   "text": "And Chrome drops P-two-fifty-six C-A's, the reason undisclosed!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 79.058,
+   "end": 83.16,
+   "start_frame": 2372,
+   "end_frame": 2495,
+   "beat": {
+    "beat": 178,
+    "beat_s": 78.878,
+    "off_beat_ms": 180.0
+   },
+   "window": [
+    78.797,
+    83.16
+   ],
+   "words": [
+    {
+     "w": "And",
+     "start": 79.058,
+     "end": 79.139,
+     "score": 0.866,
+     "frame": 2372
+    },
+    {
+     "w": "Chrome",
+     "start": 79.239,
+     "end": 79.521,
+     "score": 0.734,
+     "frame": 2377
+    },
+    {
+     "w": "drops",
+     "start": 79.541,
+     "end": 79.722,
+     "score": 0.416,
+     "frame": 2386
+    },
+    {
+     "w": "P-two-fifty-six",
+     "start": 79.762,
+     "end": 81.009,
+     "score": 0.814,
+     "frame": 2393
+    },
+    {
+     "w": "C-A's,",
+     "start": 81.029,
+     "end": 81.451,
+     "score": 0.602,
+     "frame": 2431
+    },
+    {
+     "w": "the",
+     "start": 81.491,
+     "end": 81.572,
+     "score": 0.834,
+     "frame": 2445
+    },
+    {
+     "w": "reason",
+     "start": 81.612,
+     "end": 81.934,
+     "score": 0.821,
+     "frame": 2448
+    },
+    {
+     "w": "undisclosed!",
+     "start": 82.074,
+     "end": 83.16,
+     "score": 0.94,
+     "end_aligner": 82.879,
+     "frame": 2462
+    }
+   ]
+  },
+  {
+   "key": "Verse 2|4",
+   "text": "The F-T named two labs, and spared R-S-A twenty-forty-eight;",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 83.18,
+   "end": 86.041,
+   "start_frame": 2495,
+   "end_frame": 2581,
+   "beat": {
+    "beat": 187,
+    "beat_s": 82.988,
+    "off_beat_ms": 192.0
+   },
+   "window": [
+    82.859,
+    86.041
+   ],
+   "words": [
+    {
+     "w": "The",
+     "start": 83.18,
+     "end": 83.282,
+     "score": 0.789,
+     "start_aligner": 83.161,
+     "frame": 2495
+    },
+    {
+     "w": "F-T",
+     "start": 83.403,
+     "end": 83.826,
+     "score": 0.883,
+     "frame": 2502
+    },
+    {
+     "w": "named",
+     "start": 83.846,
+     "end": 84.007,
+     "score": 0.385,
+     "frame": 2515
+    },
+    {
+     "w": "two",
+     "start": 84.047,
+     "end": 84.188,
+     "score": 0.854,
+     "frame": 2521
+    },
+    {
+     "w": "labs,",
+     "start": 84.249,
+     "end": 84.51,
+     "score": 0.945,
+     "frame": 2527
+    },
+    {
+     "w": "and",
+     "start": 84.571,
+     "end": 84.651,
+     "score": 0.774,
+     "frame": 2537
+    },
+    {
+     "w": "spared",
+     "start": 84.74,
+     "end": 84.933,
+     "score": 0.483,
+     "start_aligner": 84.672,
+     "frame": 2542
+    },
+    {
+     "w": "R-S-A",
+     "start": 85.074,
+     "end": 85.336,
+     "score": 0.844,
+     "frame": 2552
+    },
+    {
+     "w": "twenty-forty-eight;",
+     "start": 85.376,
+     "end": 86.041,
+     "score": 0.625,
+     "frame": 2561
+    }
+   ]
+  },
+  {
+   "key": "Verse 2|5",
+   "text": "The N-Y-T heard N-S-A said pause the work and sit and wait!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 85.803,
+   "end": 90.04,
+   "start_frame": 2574,
+   "end_frame": 2701,
+   "beat": {
+    "beat": 193,
+    "beat_s": 85.658,
+    "off_beat_ms": 145.0
+   },
+   "window": [
+    85.361,
+    90.043
+   ],
+   "words": [
+    {
+     "w": "The",
+     "start": 85.803,
+     "end": 86.808,
+     "score": 0.609,
+     "frame": 2574
+    },
+    {
+     "w": "N-Y-T",
+     "start": 86.928,
+     "end": 87.571,
+     "score": 0.781,
+     "frame": 2608
+    },
+    {
+     "w": "heard",
+     "start": 87.612,
+     "end": 87.792,
+     "score": 0.841,
+     "frame": 2628
+    },
+    {
+     "w": "N-S-A",
+     "start": 87.913,
+     "end": 88.154,
+     "score": 0.83,
+     "frame": 2637
+    },
+    {
+     "w": "said",
+     "start": 88.214,
+     "end": 88.415,
+     "score": 0.235,
+     "frame": 2646
+    },
+    {
+     "w": "pause",
+     "start": 88.496,
+     "end": 88.837,
+     "score": 0.778,
+     "frame": 2655
+    },
+    {
+     "w": "the",
+     "start": 88.857,
+     "end": 88.938,
+     "score": 0.83,
+     "frame": 2666
+    },
+    {
+     "w": "work",
+     "start": 88.978,
+     "end": 89.119,
+     "score": 0.962,
+     "frame": 2669
+    },
+    {
+     "w": "and",
+     "start": 89.159,
+     "end": 89.239,
+     "score": 0.831,
+     "frame": 2675
+    },
+    {
+     "w": "sit",
+     "start": 89.279,
+     "end": 89.42,
+     "score": 0.933,
+     "frame": 2678
+    },
+    {
+     "w": "and",
+     "start": 89.46,
+     "end": 89.541,
+     "score": 0.667,
+     "frame": 2684
+    },
+    {
+     "w": "wait!",
+     "start": 89.581,
+     "end": 90.04,
+     "score": 0.932,
+     "end_aligner": 89.782,
+     "frame": 2687
+    }
+   ]
+  },
+  {
+   "key": "Verse 2|6",
+   "text": "Britain's N-C-S-C weighed in, no math named, plain and solid:",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 90.044,
+   "end": 93.56,
+   "start_frame": 2701,
+   "end_frame": 2807,
+   "beat": {
+    "beat": 203,
+    "beat_s": 90.117,
+    "off_beat_ms": -73.0
+   },
+   "window": [
+    89.803,
+    94.065
+   ],
+   "words": [
+    {
+     "w": "Britain's",
+     "start": 90.044,
+     "end": 90.386,
+     "score": 0.724,
+     "frame": 2701
+    },
+    {
+     "w": "N-C-S-C",
+     "start": 90.527,
+     "end": 91.311,
+     "score": 0.65,
+     "frame": 2716
+    },
+    {
+     "w": "weighed",
+     "start": 91.351,
+     "end": 91.592,
+     "score": 0.422,
+     "frame": 2741
+    },
+    {
+     "w": "in,",
+     "start": 91.653,
+     "end": 91.753,
+     "score": 0.847,
+     "frame": 2750
+    },
+    {
+     "w": "no",
+     "start": 91.833,
+     "end": 91.994,
+     "score": 0.992,
+     "frame": 2755
+    },
+    {
+     "w": "math",
+     "start": 92.055,
+     "end": 92.316,
+     "score": 0.752,
+     "frame": 2762
+    },
+    {
+     "w": "named,",
+     "start": 92.356,
+     "end": 92.597,
+     "score": 0.95,
+     "frame": 2771
+    },
+    {
+     "w": "plain",
+     "start": 92.698,
+     "end": 92.939,
+     "score": 0.978,
+     "frame": 2781
+    },
+    {
+     "w": "and",
+     "start": 92.979,
+     "end": 93.08,
+     "score": 0.9,
+     "frame": 2789
+    },
+    {
+     "w": "solid:",
+     "start": 93.16,
+     "end": 93.56,
+     "score": 0.961,
+     "end_aligner": 93.542,
+     "frame": 2795
+    }
+   ]
+  },
+  {
+   "key": "Verse 2|7",
+   "text": "\"That discovery is new, and that discovery is valid!\"",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 94.088,
+   "end": 97.606,
+   "start_frame": 2823,
+   "end_frame": 2928,
+   "beat": {
+    "beat": 212,
+    "beat_s": 94.157,
+    "off_beat_ms": -69.0
+   },
+   "window": [
+    93.545,
+    97.686
+   ],
+   "words": [
+    {
+     "w": "That",
+     "start": 94.088,
+     "end": 94.249,
+     "score": 0.912,
+     "frame": 2823
+    },
+    {
+     "w": "discovery",
+     "start": 94.309,
+     "end": 94.972,
+     "score": 0.839,
+     "frame": 2829
+    },
+    {
+     "w": "is",
+     "start": 95.173,
+     "end": 95.254,
+     "score": 0.804,
+     "frame": 2855
+    },
+    {
+     "w": "new,",
+     "start": 95.354,
+     "end": 95.595,
+     "score": 0.897,
+     "frame": 2861
+    },
+    {
+     "w": "and",
+     "start": 95.817,
+     "end": 95.897,
+     "score": 0.878,
+     "frame": 2875
+    },
+    {
+     "w": "that",
+     "start": 95.937,
+     "end": 96.078,
+     "score": 0.846,
+     "frame": 2878
+    },
+    {
+     "w": "discovery",
+     "start": 96.118,
+     "end": 96.842,
+     "score": 0.844,
+     "frame": 2884
+    },
+    {
+     "w": "is",
+     "start": 96.982,
+     "end": 97.103,
+     "score": 0.784,
+     "frame": 2909
+    },
+    {
+     "w": "valid!",
+     "start": 97.244,
+     "end": 97.606,
+     "score": 0.891,
+     "frame": 2917
+    }
+   ]
+  },
+  {
+   "key": "Act 2 chorus|0",
+   "text": "\"That discovery is new, and that discovery is valid!\"",
+   "part": "ensemble",
+   "stem": "lead",
+   "start": 97.727,
+   "end": 101.206,
+   "start_frame": 2932,
+   "end_frame": 3036,
+   "beat": {
+    "beat": 220,
+    "beat_s": 97.779,
+    "off_beat_ms": -52.0
+   },
+   "window": [
+    97.626,
+    101.427
+   ],
+   "words": [
+    {
+     "w": "That",
+     "start": 97.727,
+     "end": 97.887,
+     "score": 0.872,
+     "frame": 2932
+    },
+    {
+     "w": "discovery",
+     "start": 97.928,
+     "end": 98.893,
+     "score": 0.771,
+     "end_aligner": 98.632,
+     "frame": 2938
+    },
+    {
+     "w": "is",
+     "start": 98.893,
+     "end": 98.994,
+     "score": 0.513,
+     "frame": 2967
+    },
+    {
+     "w": "new,",
+     "start": 99.054,
+     "end": 99.235,
+     "score": 0.856,
+     "frame": 2972
+    },
+    {
+     "w": "and",
+     "start": 99.335,
+     "end": 99.456,
+     "score": 0.473,
+     "frame": 2980
+    },
+    {
+     "w": "that",
+     "start": 99.496,
+     "end": 99.657,
+     "score": 0.888,
+     "frame": 2985
+    },
+    {
+     "w": "discovery",
+     "start": 99.697,
+     "end": 100.421,
+     "score": 0.764,
+     "frame": 2991
+    },
+    {
+     "w": "is",
+     "start": 100.643,
+     "end": 100.743,
+     "score": 0.835,
+     "frame": 3019
+    },
+    {
+     "w": "valid!",
+     "start": 100.804,
+     "end": 101.206,
+     "score": 0.875,
+     "frame": 3024
+    }
+   ]
+  },
+  {
+   "key": "Act 2 chorus|1",
+   "text": "They \"do not present an immediate and widespread threat\"!",
+   "part": "ensemble",
+   "stem": "lead",
+   "start": 101.448,
+   "end": 105.9,
+   "start_frame": 3043,
+   "end_frame": 3177,
+   "beat": {
+    "beat": 228,
+    "beat_s": 101.332,
+    "off_beat_ms": 116.0
+   },
+   "window": [
+    101.187,
+    108.769
+   ],
+   "words": [
+    {
+     "w": "They",
+     "start": 101.448,
+     "end": 101.608,
+     "score": 0.725,
+     "frame": 3043
+    },
+    {
+     "w": "do",
+     "start": 101.709,
+     "end": 101.949,
+     "score": 0.954,
+     "frame": 3051
+    },
+    {
+     "w": "not",
+     "start": 102.009,
+     "end": 102.19,
+     "score": 0.93,
+     "frame": 3060
+    },
+    {
+     "w": "present",
+     "start": 102.33,
+     "end": 102.88,
+     "score": 0.96,
+     "end_aligner": 102.812,
+     "frame": 3070
+    },
+    {
+     "w": "an",
+     "start": 103.173,
+     "end": 103.233,
+     "score": 0.896,
+     "frame": 3095
+    },
+    {
+     "w": "immediate",
+     "start": 103.293,
+     "end": 104.136,
+     "score": 0.917,
+     "end_aligner": 103.855,
+     "frame": 3099
+    },
+    {
+     "w": "and",
+     "start": 104.136,
+     "end": 104.216,
+     "score": 0.954,
+     "frame": 3124
+    },
+    {
+     "w": "widespread",
+     "start": 104.296,
+     "end": 105.078,
+     "score": 0.909,
+     "frame": 3129
+    },
+    {
+     "w": "threat!",
+     "start": 105.199,
+     "end": 105.9,
+     "score": 0.895,
+     "end_aligner": 105.62,
+     "frame": 3156
+    }
+   ]
+  },
+  {
+   "key": "Act 2 chorus|2",
+   "text": "Oh, what a lovely, logical, opaque new bit of news:",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 108.678,
+   "end": 112.14,
+   "start_frame": 3260,
+   "end_frame": 3364,
+   "beat": {
+    "beat": 244,
+    "beat_s": 108.507,
+    "off_beat_ms": 171.0
+   },
+   "window": [
+    105.608,
+    112.23
+   ],
+   "words": [
+    {
+     "w": "Oh,",
+     "start": 108.678,
+     "end": 108.959,
+     "score": 0.613,
+     "frame": 3260
+    },
+    {
+     "w": "what",
+     "start": 109.039,
+     "end": 109.24,
+     "score": 0.857,
+     "frame": 3271
+    },
+    {
+     "w": "a",
+     "start": 109.28,
+     "end": 109.3,
+     "score": 0.997,
+     "frame": 3278
+    },
+    {
+     "w": "lovely,",
+     "start": 109.381,
+     "end": 109.742,
+     "score": 0.965,
+     "frame": 3281
+    },
+    {
+     "w": "logical,",
+     "start": 109.802,
+     "end": 110.344,
+     "score": 0.928,
+     "frame": 3294
+    },
+    {
+     "w": "opaque",
+     "start": 110.484,
+     "end": 110.906,
+     "score": 0.701,
+     "frame": 3315
+    },
+    {
+     "w": "new",
+     "start": 110.946,
+     "end": 111.106,
+     "score": 0.885,
+     "frame": 3328
+    },
+    {
+     "w": "bit",
+     "start": 111.146,
+     "end": 111.287,
+     "score": 0.863,
+     "frame": 3334
+    },
+    {
+     "w": "of",
+     "start": 111.327,
+     "end": 111.387,
+     "score": 0.75,
+     "frame": 3340
+    },
+    {
+     "w": "news:",
+     "start": 111.447,
+     "end": 112.14,
+     "score": 0.973,
+     "end_aligner": 111.789,
+     "frame": 3343
+    }
+   ]
+  },
+  {
+   "key": "Act 2 chorus|3",
+   "text": "They warn of something undisclosed in math we still must use!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 112.251,
+   "end": 115.74,
+   "start_frame": 3368,
+   "end_frame": 3472,
+   "beat": {
+    "beat": 252,
+    "beat_s": 112.106,
+    "off_beat_ms": 145.0
+   },
+   "window": [
+    111.849,
+    115.85
+   ],
+   "words": [
+    {
+     "w": "They",
+     "start": 112.251,
+     "end": 112.412,
+     "score": 0.674,
+     "frame": 3368
+    },
+    {
+     "w": "warn",
+     "start": 112.452,
+     "end": 112.754,
+     "score": 0.854,
+     "frame": 3374
+    },
+    {
+     "w": "of",
+     "start": 112.794,
+     "end": 112.854,
+     "score": 0.749,
+     "frame": 3384
+    },
+    {
+     "w": "something",
+     "start": 112.915,
+     "end": 113.256,
+     "score": 0.922,
+     "frame": 3387
+    },
+    {
+     "w": "undisclosed",
+     "start": 113.357,
+     "end": 114.121,
+     "score": 0.83,
+     "frame": 3401
+    },
+    {
+     "w": "in",
+     "start": 114.161,
+     "end": 114.242,
+     "score": 0.744,
+     "frame": 3425
+    },
+    {
+     "w": "math",
+     "start": 114.282,
+     "end": 114.503,
+     "score": 0.794,
+     "frame": 3428
+    },
+    {
+     "w": "we",
+     "start": 114.523,
+     "end": 114.664,
+     "score": 0.906,
+     "frame": 3436
+    },
+    {
+     "w": "still",
+     "start": 114.704,
+     "end": 114.925,
+     "score": 0.911,
+     "frame": 3441
+    },
+    {
+     "w": "must",
+     "start": 114.965,
+     "end": 115.146,
+     "score": 0.886,
+     "frame": 3449
+    },
+    {
+     "w": "use!",
+     "start": 115.307,
+     "end": 115.74,
+     "score": 0.978,
+     "end_aligner": 115.548,
+     "frame": 3459
+    }
+   ]
+  },
+  {
+   "key": "Act 2 chorus|4",
+   "text": "The N-S-A says act right now—\"a significant threat\",",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 115.872,
+   "end": 119.452,
+   "start_frame": 3476,
+   "end_frame": 3584,
+   "beat": {
+    "beat": 260,
+    "beat_s": 115.705,
+    "off_beat_ms": 167.0
+   },
+   "window": [
+    115.55,
+    119.431
+   ],
+   "words": [
+    {
+     "w": "The",
+     "start": 115.872,
+     "end": 116.013,
+     "score": 0.904,
+     "frame": 3476
+    },
+    {
+     "w": "N-S-A",
+     "start": 116.133,
+     "end": 116.696,
+     "score": 0.893,
+     "frame": 3484
+    },
+    {
+     "w": "says",
+     "start": 116.757,
+     "end": 116.897,
+     "score": 0.584,
+     "frame": 3503
+    },
+    {
+     "w": "act",
+     "start": 116.917,
+     "end": 117.199,
+     "score": 0.74,
+     "frame": 3508
+    },
+    {
+     "w": "right",
+     "start": 117.219,
+     "end": 117.4,
+     "score": 0.423,
+     "frame": 3517
+    },
+    {
+     "w": "now",
+     "start": 117.44,
+     "end": 117.702,
+     "score": 0.849,
+     "frame": 3523
+    },
+    {
+     "w": "a",
+     "start": 117.742,
+     "end": 117.762,
+     "score": 0.986,
+     "frame": 3532
+    },
+    {
+     "w": "significant",
+     "start": 117.883,
+     "end": 118.506,
+     "score": 0.935,
+     "frame": 3536
+    },
+    {
+     "w": "threat,",
+     "start": 118.667,
+     "end": 119.452,
+     "score": 0.94,
+     "end_aligner": 119.029,
+     "frame": 3560
+    }
+   ]
+  },
+  {
+   "key": "Act 2 chorus|5",
+   "text": "They \"do not present an immediate and widespread threat\"!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 119.452,
+   "end": 123.84,
+   "start_frame": 3584,
+   "end_frame": 3715,
+   "beat": {
+    "beat": 268,
+    "beat_s": 119.281,
+    "off_beat_ms": 171.0
+   },
+   "window": [
+    119.031,
+    126.647
+   ],
+   "words": [
+    {
+     "w": "They",
+     "start": 119.452,
+     "end": 119.592,
+     "score": 0.99,
+     "frame": 3584
+    },
+    {
+     "w": "do",
+     "start": 119.672,
+     "end": 119.893,
+     "score": 0.996,
+     "frame": 3590
+    },
+    {
+     "w": "not",
+     "start": 119.953,
+     "end": 120.133,
+     "score": 0.778,
+     "frame": 3599
+    },
+    {
+     "w": "present",
+     "start": 120.314,
+     "end": 121.135,
+     "score": 0.844,
+     "end_aligner": 120.795,
+     "frame": 3609
+    },
+    {
+     "w": "an",
+     "start": 121.135,
+     "end": 121.216,
+     "score": 0.849,
+     "frame": 3634
+    },
+    {
+     "w": "immediate",
+     "start": 121.276,
+     "end": 122.218,
+     "score": 0.924,
+     "end_aligner": 121.857,
+     "frame": 3638
+    },
+    {
+     "w": "and",
+     "start": 122.218,
+     "end": 122.298,
+     "score": 0.848,
+     "frame": 3667
+    },
+    {
+     "w": "widespread",
+     "start": 122.358,
+     "end": 123.14,
+     "score": 0.743,
+     "frame": 3671
+    },
+    {
+     "w": "threat!",
+     "start": 123.22,
+     "end": 123.84,
+     "score": 0.665,
+     "end_aligner": 123.601,
+     "frame": 3697
+    }
+   ]
+  },
+  {
+   "key": "Verse 3|0",
+   "text": "December fourth, the Bitcoin price dropped under fifty K,",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 126.66,
+   "end": 130.14,
+   "start_frame": 3800,
+   "end_frame": 3904,
+   "beat": {
+    "beat": 284,
+    "beat_s": 126.502,
+    "off_beat_ms": 158.0
+   },
+   "window": [
+    123.592,
+    130.128
+   ],
+   "words": [
+    {
+     "w": "December",
+     "start": 126.66,
+     "end": 127.221,
+     "score": 0.92,
+     "frame": 3800
+    },
+    {
+     "w": "fourth,",
+     "start": 127.241,
+     "end": 127.602,
+     "score": 0.934,
+     "frame": 3817
+    },
+    {
+     "w": "the",
+     "start": 127.622,
+     "end": 127.682,
+     "score": 0.928,
+     "frame": 3829
+    },
+    {
+     "w": "Bitcoin",
+     "start": 127.722,
+     "end": 128.203,
+     "score": 0.923,
+     "frame": 3832
+    },
+    {
+     "w": "price",
+     "start": 128.223,
+     "end": 128.484,
+     "score": 0.583,
+     "frame": 3847
+    },
+    {
+     "w": "dropped",
+     "start": 128.504,
+     "end": 128.765,
+     "score": 0.915,
+     "frame": 3855
+    },
+    {
+     "w": "under",
+     "start": 128.825,
+     "end": 129.085,
+     "score": 0.925,
+     "frame": 3865
+    },
+    {
+     "w": "fifty",
+     "start": 129.146,
+     "end": 129.506,
+     "score": 0.743,
+     "frame": 3874
+    },
+    {
+     "w": "K,",
+     "start": 129.547,
+     "end": 130.14,
+     "score": 0.94,
+     "end_aligner": 129.747,
+     "frame": 3886
+    }
+   ]
+  },
+  {
+   "key": "Verse 3|1",
+   "text": "Nine billion bucks, all realized, as outflows joined the fray!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 130.149,
+   "end": 134.092,
+   "start_frame": 3904,
+   "end_frame": 4023,
+   "beat": {
+    "beat": 292,
+    "beat_s": 130.171,
+    "off_beat_ms": -22.0
+   },
+   "window": [
+    129.908,
+    134.07
+   ],
+   "words": [
+    {
+     "w": "Nine",
+     "start": 130.149,
+     "end": 130.531,
+     "score": 0.899,
+     "frame": 3904
+    },
+    {
+     "w": "billion",
+     "start": 130.612,
+     "end": 130.994,
+     "score": 0.96,
+     "frame": 3918
+    },
+    {
+     "w": "bucks,",
+     "start": 131.054,
+     "end": 131.336,
+     "score": 0.935,
+     "frame": 3932
+    },
+    {
+     "w": "all",
+     "start": 131.396,
+     "end": 131.537,
+     "score": 0.904,
+     "frame": 3942
+    },
+    {
+     "w": "realized,",
+     "start": 131.597,
+     "end": 132.18,
+     "score": 0.918,
+     "frame": 3948
+    },
+    {
+     "w": "as",
+     "start": 132.24,
+     "end": 132.301,
+     "score": 0.764,
+     "frame": 3967
+    },
+    {
+     "w": "outflows",
+     "start": 132.361,
+     "end": 132.884,
+     "score": 0.944,
+     "frame": 3971
+    },
+    {
+     "w": "joined",
+     "start": 132.924,
+     "end": 133.205,
+     "score": 0.656,
+     "frame": 3988
+    },
+    {
+     "w": "the",
+     "start": 133.226,
+     "end": 133.306,
+     "score": 0.996,
+     "frame": 3997
+    },
+    {
+     "w": "fray!",
+     "start": 133.346,
+     "end": 134.092,
+     "score": 0.945,
+     "end_aligner": 133.648,
+     "frame": 4000
+    }
+   ]
+  },
+  {
+   "key": "Verse 3|2",
+   "text": "A claim said Open-A-I proved P equals B-Q-P,",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 134.092,
+   "end": 137.793,
+   "start_frame": 4023,
+   "end_frame": 4134,
+   "beat": {
+    "beat": 300,
+    "beat_s": 133.863,
+    "off_beat_ms": 229.0
+   },
+   "window": [
+    133.69,
+    137.771
+   ],
+   "words": [
+    {
+     "w": "A",
+     "start": 134.092,
+     "end": 134.112,
+     "score": 0.993,
+     "frame": 4023
+    },
+    {
+     "w": "claim",
+     "start": 134.152,
+     "end": 134.494,
+     "score": 0.863,
+     "frame": 4025
+    },
+    {
+     "w": "said",
+     "start": 134.534,
+     "end": 134.695,
+     "score": 0.949,
+     "frame": 4036
+    },
+    {
+     "w": "Open-A-I",
+     "start": 134.776,
+     "end": 135.318,
+     "score": 0.834,
+     "frame": 4043
+    },
+    {
+     "w": "proved",
+     "start": 135.379,
+     "end": 135.6,
+     "score": 0.389,
+     "frame": 4061
+    },
+    {
+     "w": "P",
+     "start": 135.7,
+     "end": 136.022,
+     "score": 0.877,
+     "frame": 4071
+    },
+    {
+     "w": "equals",
+     "start": 136.123,
+     "end": 136.484,
+     "score": 0.5,
+     "frame": 4084
+    },
+    {
+     "w": "B-Q-P,",
+     "start": 136.585,
+     "end": 137.793,
+     "score": 0.605,
+     "end_aligner": 136.806,
+     "frame": 4098
+    }
+   ]
+  },
+  {
+   "key": "Verse 3|3",
+   "text": "A billion wiped off quantum—they denied it publicly!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 137.793,
+   "end": 140.6,
+   "start_frame": 4134,
+   "end_frame": 4218,
+   "beat": {
+    "beat": 308,
+    "beat_s": 137.601,
+    "off_beat_ms": 192.0
+   },
+   "window": [
+    137.451,
+    141.513
+   ],
+   "words": [
+    {
+     "w": "A",
+     "start": 137.793,
+     "end": 137.833,
+     "score": 0.997,
+     "frame": 4134
+    },
+    {
+     "w": "billion",
+     "start": 138.014,
+     "end": 138.416,
+     "score": 0.863,
+     "frame": 4140
+    },
+    {
+     "w": "wiped",
+     "start": 138.436,
+     "end": 138.718,
+     "score": 0.949,
+     "frame": 4153
+    },
+    {
+     "w": "off",
+     "start": 138.778,
+     "end": 138.899,
+     "score": 1.0,
+     "frame": 4163
+    },
+    {
+     "w": "quantum",
+     "start": 139.0,
+     "end": 139.381,
+     "score": 0.937,
+     "start_aligner": 138.959,
+     "frame": 4170
+    },
+    {
+     "w": "they",
+     "start": 139.62,
+     "end": 139.723,
+     "score": 0.896,
+     "start_aligner": 139.603,
+     "frame": 4189
+    },
+    {
+     "w": "denied",
+     "start": 139.743,
+     "end": 140.146,
+     "score": 0.917,
+     "frame": 4192
+    },
+    {
+     "w": "it",
+     "start": 140.206,
+     "end": 140.266,
+     "score": 0.75,
+     "frame": 4206
+    },
+    {
+     "w": "publicly!",
+     "start": 140.387,
+     "end": 140.6,
+     "score": 0.924,
+     "end_aligner": 140.95,
+     "frame": 4212
+    }
+   ]
+  },
+  {
+   "key": "Verse 3|4",
+   "text": "For rumored curve attacks, the guess ran twelve million a key,",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 141.535,
+   "end": 145.034,
+   "start_frame": 4246,
+   "end_frame": 4351,
+   "beat": {
+    "beat": 316,
+    "beat_s": 141.363,
+    "off_beat_ms": 172.0
+   },
+   "window": [
+    140.992,
+    145.034
+   ],
+   "words": [
+    {
+     "w": "For",
+     "start": 141.535,
+     "end": 141.716,
+     "score": 0.75,
+     "frame": 4246
+    },
+    {
+     "w": "rumored",
+     "start": 141.796,
+     "end": 142.158,
+     "score": 0.882,
+     "frame": 4254
+    },
+    {
+     "w": "curve",
+     "start": 142.239,
+     "end": 142.52,
+     "score": 0.901,
+     "frame": 4267
+    },
+    {
+     "w": "attacks,",
+     "start": 142.56,
+     "end": 142.943,
+     "score": 0.765,
+     "start_aligner": 142.54,
+     "frame": 4277
+    },
+    {
+     "w": "the",
+     "start": 143.003,
+     "end": 143.083,
+     "score": 0.835,
+     "frame": 4290
+    },
+    {
+     "w": "guess",
+     "start": 143.103,
+     "end": 143.325,
+     "score": 0.737,
+     "frame": 4293
+    },
+    {
+     "w": "ran",
+     "start": 143.365,
+     "end": 143.566,
+     "score": 0.828,
+     "frame": 4301
+    },
+    {
+     "w": "twelve",
+     "start": 143.626,
+     "end": 143.928,
+     "score": 0.852,
+     "frame": 4309
+    },
+    {
+     "w": "million",
+     "start": 143.968,
+     "end": 144.27,
+     "score": 0.904,
+     "frame": 4319
+    },
+    {
+     "w": "a",
+     "start": 144.31,
+     "end": 144.33,
+     "score": 0.983,
+     "frame": 4329
+    },
+    {
+     "w": "key,",
+     "start": 144.39,
+     "end": 145.034,
+     "score": 0.906,
+     "end_aligner": 144.692,
+     "frame": 4332
+    }
+   ]
+  },
+  {
+   "key": "Verse 3|5",
+   "text": "Up to eight-sixty billion bucks—no two folks could agree!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 145.034,
+   "end": 151.22,
+   "start_frame": 4351,
+   "end_frame": 4537,
+   "beat": {
+    "beat": 324,
+    "beat_s": 145.055,
+    "off_beat_ms": -21.0
+   },
+   "window": [
+    144.734,
+    152.703
+   ],
+   "words": [
+    {
+     "w": "Up",
+     "start": 145.034,
+     "end": 145.114,
+     "score": 0.9,
+     "frame": 4351
+    },
+    {
+     "w": "to",
+     "start": 145.154,
+     "end": 145.295,
+     "score": 0.853,
+     "frame": 4355
+    },
+    {
+     "w": "eight-sixty",
+     "start": 145.355,
+     "end": 146.296,
+     "score": 0.554,
+     "frame": 4361
+    },
+    {
+     "w": "billion",
+     "start": 146.38,
+     "end": 146.736,
+     "score": 0.893,
+     "start_aligner": 146.356,
+     "frame": 4391
+    },
+    {
+     "w": "bucks",
+     "start": 146.816,
+     "end": 147.38,
+     "score": 0.766,
+     "end_aligner": 147.137,
+     "frame": 4404
+    },
+    {
+     "w": "no",
+     "start": 148.779,
+     "end": 148.979,
+     "score": 0.999,
+     "frame": 4463
+    },
+    {
+     "w": "two",
+     "start": 149.119,
+     "end": 149.319,
+     "score": 0.997,
+     "frame": 4474
+    },
+    {
+     "w": "folks",
+     "start": 149.439,
+     "end": 149.62,
+     "score": 0.969,
+     "end_aligner": 149.8,
+     "frame": 4483
+    },
+    {
+     "w": "could",
+     "start": 150.34,
+     "end": 150.501,
+     "score": 0.91,
+     "start_aligner": 150.28,
+     "frame": 4510
+    },
+    {
+     "w": "agree!",
+     "start": 150.84,
+     "end": 151.22,
+     "score": 0.939,
+     "start_aligner": 150.741,
+     "end_aligner": 151.101,
+     "frame": 4525
+    }
+   ]
+  },
+  {
+   "key": "Bridge|0",
+   "text": "December fifth, both Open-A-I and Anthropic stepped in view:",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 152.728,
+   "end": 156.84,
+   "start_frame": 4582,
+   "end_frame": 4705,
+   "beat": {
+    "beat": 340,
+    "beat_s": 152.509,
+    "off_beat_ms": 219.0
+   },
+   "window": [
+    151.222,
+    156.845
+   ],
+   "words": [
+    {
+     "w": "December",
+     "start": 152.728,
+     "end": 153.391,
+     "score": 0.965,
+     "frame": 4582
+    },
+    {
+     "w": "fifth,",
+     "start": 153.431,
+     "end": 153.692,
+     "score": 0.91,
+     "frame": 4603
+    },
+    {
+     "w": "both",
+     "start": 153.752,
+     "end": 153.993,
+     "score": 0.896,
+     "frame": 4613
+    },
+    {
+     "w": "Open-A-I",
+     "start": 154.074,
+     "end": 154.716,
+     "score": 0.722,
+     "frame": 4622
+    },
+    {
+     "w": "and",
+     "start": 154.756,
+     "end": 154.837,
+     "score": 0.608,
+     "frame": 4643
+    },
+    {
+     "w": "Anthropic",
+     "start": 154.897,
+     "end": 155.52,
+     "score": 0.952,
+     "frame": 4647
+    },
+    {
+     "w": "stepped",
+     "start": 155.58,
+     "end": 155.861,
+     "score": 0.645,
+     "frame": 4667
+    },
+    {
+     "w": "in",
+     "start": 155.921,
+     "end": 156.002,
+     "score": 0.896,
+     "frame": 4678
+    },
+    {
+     "w": "view:",
+     "start": 156.042,
+     "end": 156.84,
+     "score": 0.888,
+     "end_aligner": 156.243,
+     "frame": 4681
+    }
+   ]
+  },
+  {
+   "key": "Bridge|1",
+   "text": "Our own researchers testing unreleased new models found it true!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 156.847,
+   "end": 160.84,
+   "start_frame": 4705,
+   "end_frame": 4825,
+   "beat": {
+    "beat": 350,
+    "beat_s": 156.828,
+    "off_beat_ms": 19.0
+   },
+   "window": [
+    156.325,
+    161.248
+   ],
+   "words": [
+    {
+     "w": "Our",
+     "start": 156.847,
+     "end": 156.968,
+     "score": 0.911,
+     "frame": 4705
+    },
+    {
+     "w": "own",
+     "start": 157.109,
+     "end": 157.229,
+     "score": 0.908,
+     "frame": 4713
+    },
+    {
+     "w": "researchers",
+     "start": 157.29,
+     "end": 157.933,
+     "score": 0.822,
+     "frame": 4719
+    },
+    {
+     "w": "testing",
+     "start": 158.033,
+     "end": 158.475,
+     "score": 0.858,
+     "frame": 4741
+    },
+    {
+     "w": "unreleased",
+     "start": 158.555,
+     "end": 159.038,
+     "score": 0.845,
+     "frame": 4757
+    },
+    {
+     "w": "new",
+     "start": 159.098,
+     "end": 159.259,
+     "score": 0.942,
+     "frame": 4773
+    },
+    {
+     "w": "models",
+     "start": 159.339,
+     "end": 159.721,
+     "score": 0.892,
+     "frame": 4780
+    },
+    {
+     "w": "found",
+     "start": 159.801,
+     "end": 160.103,
+     "score": 0.92,
+     "frame": 4794
+    },
+    {
+     "w": "it",
+     "start": 160.163,
+     "end": 160.243,
+     "score": 0.77,
+     "frame": 4805
+    },
+    {
+     "w": "true!",
+     "start": 160.344,
+     "end": 160.84,
+     "score": 0.884,
+     "end_aligner": 160.645,
+     "frame": 4810
+    }
+   ]
+  },
+  {
+   "key": "Bridge|2",
+   "text": "The weakness always lived in math; post-quantum standards stay intact,",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 161.271,
+   "end": 165.671,
+   "start_frame": 4838,
+   "end_frame": 4970,
+   "beat": {
+    "beat": 360,
+    "beat_s": 161.239,
+    "off_beat_ms": 32.0
+   },
+   "window": [
+    160.708,
+    165.671
+   ],
+   "words": [
+    {
+     "w": "The",
+     "start": 161.271,
+     "end": 161.371,
+     "score": 0.984,
+     "frame": 4838
+    },
+    {
+     "w": "weakness",
+     "start": 161.431,
+     "end": 161.934,
+     "score": 0.854,
+     "frame": 4843
+    },
+    {
+     "w": "always",
+     "start": 162.014,
+     "end": 162.356,
+     "score": 0.848,
+     "frame": 4860
+    },
+    {
+     "w": "lived",
+     "start": 162.436,
+     "end": 162.657,
+     "score": 0.884,
+     "frame": 4873
+    },
+    {
+     "w": "in",
+     "start": 162.697,
+     "end": 162.778,
+     "score": 0.82,
+     "frame": 4881
+    },
+    {
+     "w": "math;",
+     "start": 162.838,
+     "end": 163.139,
+     "score": 0.726,
+     "frame": 4885
+    },
+    {
+     "w": "post-quantum",
+     "start": 163.26,
+     "end": 164.043,
+     "score": 0.926,
+     "frame": 4898
+    },
+    {
+     "w": "standards",
+     "start": 164.104,
+     "end": 164.606,
+     "score": 0.888,
+     "frame": 4923
+    },
+    {
+     "w": "stay",
+     "start": 164.646,
+     "end": 164.847,
+     "score": 0.944,
+     "frame": 4939
+    },
+    {
+     "w": "intact,",
+     "start": 164.907,
+     "end": 165.671,
+     "score": 0.942,
+     "end_aligner": 165.35,
+     "frame": 4947
+    }
+   ]
+  },
+  {
+   "key": "Bridge|3",
+   "text": "Not linked to those four lattice papers—no connection, that's a fact!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 165.671,
+   "end": 169.16,
+   "start_frame": 4970,
+   "end_frame": 5075,
+   "beat": {
+    "beat": 370,
+    "beat_s": 165.651,
+    "off_beat_ms": 20.0
+   },
+   "window": [
+    165.41,
+    170.188
+   ],
+   "words": [
+    {
+     "w": "Not",
+     "start": 165.671,
+     "end": 165.832,
+     "score": 0.767,
+     "frame": 4970
+    },
+    {
+     "w": "linked",
+     "start": 165.992,
+     "end": 166.213,
+     "score": 0.689,
+     "frame": 4980
+    },
+    {
+     "w": "to",
+     "start": 166.253,
+     "end": 166.333,
+     "score": 0.866,
+     "frame": 4988
+    },
+    {
+     "w": "those",
+     "start": 166.374,
+     "end": 166.615,
+     "score": 0.802,
+     "frame": 4991
+    },
+    {
+     "w": "four",
+     "start": 166.675,
+     "end": 166.896,
+     "score": 0.975,
+     "frame": 5000
+    },
+    {
+     "w": "lattice",
+     "start": 166.936,
+     "end": 167.277,
+     "score": 0.919,
+     "frame": 5008
+    },
+    {
+     "w": "papers",
+     "start": 167.317,
+     "end": 167.699,
+     "score": 0.81,
+     "frame": 5020
+    },
+    {
+     "w": "no",
+     "start": 167.799,
+     "end": 168.0,
+     "score": 0.883,
+     "frame": 5034
+    },
+    {
+     "w": "connection,",
+     "start": 168.06,
+     "end": 168.582,
+     "score": 0.89,
+     "frame": 5042
+    },
+    {
+     "w": "that's",
+     "start": 168.74,
+     "end": 168.923,
+     "score": 0.828,
+     "start_aligner": 168.722,
+     "frame": 5062
+    },
+    {
+     "w": "a",
+     "start": 168.963,
+     "end": 169.004,
+     "score": 0.5,
+     "frame": 5069
+    },
+    {
+     "w": "fact!",
+     "start": 169.064,
+     "end": 169.16,
+     "score": 0.926,
+     "end_aligner": 169.285,
+     "frame": 5072
+    }
+   ]
+  },
+  {
+   "key": "Bridge|4",
+   "text": "\"Not publishing our methods or exact discovery timelines\"—",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 170.196,
+   "end": 173.83,
+   "start_frame": 5106,
+   "end_frame": 5215,
+   "beat": {
+    "beat": 380,
+    "beat_s": 170.156,
+    "off_beat_ms": 40.0
+   },
+   "window": [
+    169.293,
+    173.809
+   ],
+   "words": [
+    {
+     "w": "Not",
+     "start": 170.196,
+     "end": 170.357,
+     "score": 0.978,
+     "frame": 5106
+    },
+    {
+     "w": "publishing",
+     "start": 170.477,
+     "end": 170.979,
+     "score": 0.857,
+     "frame": 5114
+    },
+    {
+     "w": "our",
+     "start": 171.099,
+     "end": 171.22,
+     "score": 0.832,
+     "frame": 5133
+    },
+    {
+     "w": "methods",
+     "start": 171.32,
+     "end": 171.681,
+     "score": 0.89,
+     "frame": 5140
+    },
+    {
+     "w": "or",
+     "start": 171.802,
+     "end": 171.882,
+     "score": 0.726,
+     "frame": 5154
+    },
+    {
+     "w": "exact",
+     "start": 172.0,
+     "end": 172.364,
+     "score": 0.935,
+     "start_aligner": 171.962,
+     "frame": 5160
+    },
+    {
+     "w": "discovery",
+     "start": 172.404,
+     "end": 172.926,
+     "score": 0.942,
+     "frame": 5172
+    },
+    {
+     "w": "timelines",
+     "start": 172.98,
+     "end": 173.83,
+     "score": 0.953,
+     "start_aligner": 172.966,
+     "end_aligner": 173.568,
+     "frame": 5189
+    }
+   ]
+  },
+  {
+   "key": "Bridge|5",
+   "text": "They'll migrate half-one twenty-seven, adding safeguard guidelines!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 173.83,
+   "end": 177.45,
+   "start_frame": 5215,
+   "end_frame": 5324,
+   "beat": {
+    "beat": 388,
+    "beat_s": 173.732,
+    "off_beat_ms": 98.0
+   },
+   "window": [
+    173.609,
+    177.651
+   ],
+   "words": [
+    {
+     "w": "They'll",
+     "start": 173.83,
+     "end": 174.051,
+     "score": 0.389,
+     "frame": 5215
+    },
+    {
+     "w": "migrate",
+     "start": 174.152,
+     "end": 174.614,
+     "score": 0.716,
+     "frame": 5225
+    },
+    {
+     "w": "half-one",
+     "start": 174.675,
+     "end": 175.137,
+     "score": 0.75,
+     "frame": 5240
+    },
+    {
+     "w": "twenty-seven,",
+     "start": 175.198,
+     "end": 175.741,
+     "score": 0.934,
+     "frame": 5256
+    },
+    {
+     "w": "adding",
+     "start": 175.982,
+     "end": 176.223,
+     "score": 0.856,
+     "frame": 5279
+    },
+    {
+     "w": "safeguard",
+     "start": 176.284,
+     "end": 176.827,
+     "score": 0.878,
+     "frame": 5289
+    },
+    {
+     "w": "guidelines!",
+     "start": 176.867,
+     "end": 177.45,
+     "score": 0.903,
+     "frame": 5306
+    }
+   ]
+  },
+  {
+   "key": "Bridge|6",
+   "text": "With E-O fourteen-four-twelve still in place, and T-L-S one-three,",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 177.672,
+   "end": 181.693,
+   "start_frame": 5330,
+   "end_frame": 5451,
+   "beat": {
+    "beat": 396,
+    "beat_s": 177.47,
+    "off_beat_ms": 202.0
+   },
+   "window": [
+    177.451,
+    182.273
+   ],
+   "words": [
+    {
+     "w": "With",
+     "start": 177.672,
+     "end": 177.793,
+     "score": 0.946,
+     "frame": 5330
+    },
+    {
+     "w": "E-O",
+     "start": 177.873,
+     "end": 178.114,
+     "score": 0.734,
+     "frame": 5336
+    },
+    {
+     "w": "fourteen-four-twelve",
+     "start": 178.154,
+     "end": 179.078,
+     "score": 0.808,
+     "frame": 5345
+    },
+    {
+     "w": "still",
+     "start": 179.099,
+     "end": 179.279,
+     "score": 0.453,
+     "frame": 5373
+    },
+    {
+     "w": "in",
+     "start": 179.299,
+     "end": 179.38,
+     "score": 0.857,
+     "frame": 5379
+    },
+    {
+     "w": "place,",
+     "start": 179.42,
+     "end": 179.701,
+     "score": 0.989,
+     "frame": 5383
+    },
+    {
+     "w": "and",
+     "start": 179.741,
+     "end": 179.822,
+     "score": 0.839,
+     "frame": 5392
+    },
+    {
+     "w": "T-L-S",
+     "start": 179.922,
+     "end": 180.485,
+     "score": 0.766,
+     "frame": 5398
+    },
+    {
+     "w": "one-three,",
+     "start": 180.605,
+     "end": 181.693,
+     "score": 0.808,
+     "end_aligner": 181.168,
+     "frame": 5418
+    }
+   ]
+  },
+  {
+   "key": "Bridge|7",
+   "text": "Proposed new rules this month for federal contractors—P-Q-C!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 181.693,
+   "end": 187.355,
+   "start_frame": 5451,
+   "end_frame": 5621,
+   "beat": {
+    "beat": 405,
+    "beat_s": 181.812,
+    "off_beat_ms": -119.0
+   },
+   "window": [
+    181.232,
+    189.45
+   ],
+   "words": [
+    {
+     "w": "Proposed",
+     "start": 181.693,
+     "end": 182.214,
+     "score": 0.809,
+     "frame": 5451
+    },
+    {
+     "w": "new",
+     "start": 182.294,
+     "end": 182.475,
+     "score": 0.892,
+     "frame": 5469
+    },
+    {
+     "w": "rules",
+     "start": 182.575,
+     "end": 183.056,
+     "score": 0.805,
+     "frame": 5477
+    },
+    {
+     "w": "this",
+     "start": 183.116,
+     "end": 183.297,
+     "score": 0.916,
+     "frame": 5493
+    },
+    {
+     "w": "month",
+     "start": 183.397,
+     "end": 183.697,
+     "score": 0.922,
+     "frame": 5502
+    },
+    {
+     "w": "for",
+     "start": 183.8,
+     "end": 183.918,
+     "score": 0.877,
+     "start_aligner": 183.778,
+     "frame": 5514
+    },
+    {
+     "w": "federal",
+     "start": 184.04,
+     "end": 184.419,
+     "score": 0.894,
+     "start_aligner": 184.018,
+     "frame": 5521
+    },
+    {
+     "w": "contractors",
+     "start": 184.5,
+     "end": 185.32,
+     "score": 0.925,
+     "start_aligner": 184.479,
+     "end_aligner": 185.221,
+     "frame": 5535
+    },
+    {
+     "w": "P-Q-C!",
+     "start": 185.962,
+     "end": 187.355,
+     "score": 0.564,
+     "end_aligner": 186.804,
+     "frame": 5579
+    }
+   ]
+  },
+  {
+   "key": "Final chorus|0",
+   "text": "Oh, what a lovely, logical, opaque, uncanny bit of news:",
+   "part": "ensemble",
+   "stem": "lead",
+   "start": 187.355,
+   "end": 194.1,
+   "start_frame": 5621,
+   "end_frame": 5823,
+   "beat": {
+    "beat": 417,
+    "beat_s": 187.292,
+    "off_beat_ms": 63.0
+   },
+   "window": [
+    186.814,
+    194.192
+   ],
+   "words": [
+    {
+     "w": "Oh,",
+     "start": 187.355,
+     "end": 187.636,
+     "score": 0.562,
+     "frame": 5621
+    },
+    {
+     "w": "what",
+     "start": 187.656,
+     "end": 188.02,
+     "score": 0.0,
+     "end_aligner": 187.736,
+     "frame": 5630
+    },
+    {
+     "w": "a",
+     "start": 190.403,
+     "end": 190.92,
+     "score": 0.812,
+     "end_aligner": 190.563,
+     "frame": 5712
+    },
+    {
+     "w": "lovely,",
+     "start": 190.924,
+     "end": 191.345,
+     "score": 0.863,
+     "frame": 5728
+    },
+    {
+     "w": "logical,",
+     "start": 191.385,
+     "end": 192.007,
+     "score": 0.631,
+     "frame": 5742
+    },
+    {
+     "w": "opaque,",
+     "start": 192.107,
+     "end": 192.428,
+     "score": 0.467,
+     "frame": 5763
+    },
+    {
+     "w": "uncanny",
+     "start": 192.528,
+     "end": 193.069,
+     "score": 0.705,
+     "frame": 5776
+    },
+    {
+     "w": "bit",
+     "start": 193.149,
+     "end": 193.33,
+     "score": 0.878,
+     "frame": 5794
+    },
+    {
+     "w": "of",
+     "start": 193.37,
+     "end": 193.41,
+     "score": 0.995,
+     "frame": 5801
+    },
+    {
+     "w": "news:",
+     "start": 193.47,
+     "end": 194.1,
+     "score": 0.994,
+     "end_aligner": 193.811,
+     "frame": 5804
+    }
+   ]
+  },
+  {
+   "key": "Final chorus|1",
+   "text": "The N-S-A says act right now, on some math that we still must use!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 194.214,
+   "end": 197.815,
+   "start_frame": 5826,
+   "end_frame": 5934,
+   "beat": {
+    "beat": 433,
+    "beat_s": 194.328,
+    "off_beat_ms": -114.0
+   },
+   "window": [
+    193.852,
+    197.794
+   ],
+   "words": [
+    {
+     "w": "The",
+     "start": 194.214,
+     "end": 194.355,
+     "score": 0.737,
+     "frame": 5826
+    },
+    {
+     "w": "N-S-A",
+     "start": 194.435,
+     "end": 195.059,
+     "score": 0.821,
+     "frame": 5833
+    },
+    {
+     "w": "says",
+     "start": 195.119,
+     "end": 195.26,
+     "score": 0.646,
+     "frame": 5854
+    },
+    {
+     "w": "act",
+     "start": 195.34,
+     "end": 195.501,
+     "score": 0.92,
+     "frame": 5860
+    },
+    {
+     "w": "right",
+     "start": 195.541,
+     "end": 195.722,
+     "score": 0.952,
+     "frame": 5866
+    },
+    {
+     "w": "now,",
+     "start": 195.763,
+     "end": 195.924,
+     "score": 0.998,
+     "frame": 5873
+    },
+    {
+     "w": "on",
+     "start": 195.984,
+     "end": 196.064,
+     "score": 0.834,
+     "frame": 5880
+    },
+    {
+     "w": "some",
+     "start": 196.105,
+     "end": 196.245,
+     "score": 0.934,
+     "frame": 5883
+    },
+    {
+     "w": "math",
+     "start": 196.265,
+     "end": 196.426,
+     "score": 0.708,
+     "frame": 5888
+    },
+    {
+     "w": "that",
+     "start": 196.467,
+     "end": 196.587,
+     "score": 0.777,
+     "frame": 5894
+    },
+    {
+     "w": "we",
+     "start": 196.607,
+     "end": 196.688,
+     "score": 0.834,
+     "frame": 5898
+    },
+    {
+     "w": "still",
+     "start": 196.708,
+     "end": 196.909,
+     "score": 0.896,
+     "frame": 5901
+    },
+    {
+     "w": "must",
+     "start": 196.949,
+     "end": 197.11,
+     "score": 0.635,
+     "frame": 5908
+    },
+    {
+     "w": "use!",
+     "start": 197.251,
+     "end": 197.815,
+     "score": 0.795,
+     "end_aligner": 197.472,
+     "frame": 5918
+    }
+   ]
+  },
+  {
+   "key": "Final chorus|2",
+   "text": "The U-K keeps its thirty-one, the U-S deadlines still the same,",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 197.815,
+   "end": 202.257,
+   "start_frame": 5934,
+   "end_frame": 6068,
+   "beat": {
+    "beat": 441,
+    "beat_s": 197.648,
+    "off_beat_ms": 167.0
+   },
+   "window": [
+    197.514,
+    202.237
+   ],
+   "words": [
+    {
+     "w": "The",
+     "start": 197.815,
+     "end": 197.916,
+     "score": 0.893,
+     "frame": 5934
+    },
+    {
+     "w": "U-K",
+     "start": 198.037,
+     "end": 198.439,
+     "score": 0.918,
+     "frame": 5941
+    },
+    {
+     "w": "keeps",
+     "start": 198.499,
+     "end": 198.74,
+     "score": 0.923,
+     "frame": 5955
+    },
+    {
+     "w": "its",
+     "start": 198.84,
+     "end": 198.901,
+     "score": 0.633,
+     "start_aligner": 198.8,
+     "frame": 5965
+    },
+    {
+     "w": "thirty-one,",
+     "start": 198.961,
+     "end": 199.504,
+     "score": 0.735,
+     "frame": 5969
+    },
+    {
+     "w": "the",
+     "start": 199.524,
+     "end": 199.604,
+     "score": 0.141,
+     "frame": 5986
+    },
+    {
+     "w": "U-S",
+     "start": 199.685,
+     "end": 199.886,
+     "score": 0.595,
+     "frame": 5991
+    },
+    {
+     "w": "deadlines",
+     "start": 199.986,
+     "end": 200.488,
+     "score": 0.842,
+     "frame": 6000
+    },
+    {
+     "w": "still",
+     "start": 200.549,
+     "end": 200.73,
+     "score": 0.787,
+     "frame": 6016
+    },
+    {
+     "w": "the",
+     "start": 200.75,
+     "end": 200.85,
+     "score": 0.871,
+     "frame": 6022
+    },
+    {
+     "w": "same,",
+     "start": 200.89,
+     "end": 202.257,
+     "score": 0.836,
+     "end_aligner": 201.735,
+     "frame": 6027
+    }
+   ]
+  },
+  {
+   "key": "Final chorus|3",
+   "text": "They \"do not present an immediate and widespread threat\"—no name!",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 202.257,
+   "end": 210.16,
+   "start_frame": 6068,
+   "end_frame": 6305,
+   "beat": {
+    "beat": 451,
+    "beat_s": 202.246,
+    "off_beat_ms": 11.0
+   },
+   "window": [
+    201.836,
+    211.001
+   ],
+   "words": [
+    {
+     "w": "They",
+     "start": 202.257,
+     "end": 202.438,
+     "score": 0.968,
+     "frame": 6068
+    },
+    {
+     "w": "do",
+     "start": 202.618,
+     "end": 202.899,
+     "score": 0.76,
+     "frame": 6079
+    },
+    {
+     "w": "not",
+     "start": 202.919,
+     "end": 203.2,
+     "score": 0.723,
+     "frame": 6088
+    },
+    {
+     "w": "present",
+     "start": 203.36,
+     "end": 204.36,
+     "score": 0.894,
+     "end_aligner": 203.942,
+     "frame": 6101
+    },
+    {
+     "w": "an",
+     "start": 204.363,
+     "end": 204.463,
+     "score": 0.84,
+     "frame": 6131
+    },
+    {
+     "w": "immediate",
+     "start": 204.523,
+     "end": 205.76,
+     "score": 0.904,
+     "end_aligner": 205.305,
+     "frame": 6136
+    },
+    {
+     "w": "and",
+     "start": 206.328,
+     "end": 206.449,
+     "score": 0.808,
+     "frame": 6190
+    },
+    {
+     "w": "widespread",
+     "start": 206.549,
+     "end": 208.294,
+     "score": 0.764,
+     "frame": 6196
+    },
+    {
+     "w": "threat",
+     "start": 208.42,
+     "end": 208.795,
+     "score": 0.595,
+     "start_aligner": 208.374,
+     "frame": 6253
+    },
+    {
+     "w": "no",
+     "start": 208.935,
+     "end": 209.357,
+     "score": 0.852,
+     "frame": 6268
+    },
+    {
+     "w": "name!",
+     "start": 209.377,
+     "end": 210.16,
+     "score": 0.91,
+     "end_aligner": 209.998,
+     "frame": 6281
+    }
+   ]
+  },
+  {
+   "key": "Outro|0",
+   "text": "...so kindly migrate.",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 211.003,
+   "end": 212.42,
+   "start_frame": 6330,
+   "end_frame": 6373,
+   "beat": {
+    "beat": 471,
+    "beat_s": 210.93,
+    "off_beat_ms": 73.0
+   },
+   "window": [
+    210.021,
+    219.78
+   ],
+   "words": [
+    {
+     "w": "so",
+     "start": 211.003,
+     "end": 211.303,
+     "score": 0.839,
+     "frame": 6330
+    },
+    {
+     "w": "kindly",
+     "start": 211.444,
+     "end": 212.005,
+     "score": 0.906,
+     "frame": 6343
+    },
+    {
+     "w": "migrate.",
+     "start": 212.105,
+     "end": 212.42,
+     "score": 0.814,
+     "end_aligner": 212.746,
+     "frame": 6363
+    }
+   ]
+  },
+  {
+   "key": "Outro|1",
+   "text": "So kindly mi—",
+   "part": "soloist",
+   "stem": "lead",
+   "start": 220.0,
+   "end": 220.617,
+   "start_frame": 6600,
+   "end_frame": 6619,
+   "beat": {
+    "beat": 491,
+    "beat_s": 219.893,
+    "off_beat_ms": 107.0
+   },
+   "window": [
+    219.8,
+    220.76
+   ],
+   "words": [
+    {
+     "w": "So",
+     "start": 220.0,
+     "end": 220.086,
+     "score": 0.932,
+     "start_aligner": 219.943,
+     "frame": 6600
+    },
+    {
+     "w": "kindly",
+     "start": 220.147,
+     "end": 220.474,
+     "score": 0.89,
+     "frame": 6604
+    },
+    {
+     "w": "mi",
+     "start": 220.535,
+     "end": 220.617,
+     "score": 0.57,
+     "frame": 6616
+    }
+   ]
+  }
+ ]
+}

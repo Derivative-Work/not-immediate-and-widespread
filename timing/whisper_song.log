@@ -1,0 +1,77 @@
+/home/antiai-aiclub/Projects/sitting-on-it/.venv/lib/python3.12/site-packages/pyannote/audio/core/io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6 and 7.
+          2. The PyTorch version (2.8.0+cu128) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 7: libavutil.so.59: cannot open shared object file: No such file or directory
+FFmpeg version 6: libavutil.so.58: cannot open shared object file: No such file or directory
+FFmpeg version 5: libavutil.so.57: cannot open shared object file: No such file or directory
+FFmpeg version 4: libavutil.so.56: cannot open shared object file: No such file or directory
+[end of libtorchcodec loading traceback].
+  warnings.warn(
+2026-12-07 01:14:16 - whisperx.vads.pyannote - INFO - Performing voice activity detection using Pyannote...
+Lightning automatically upgraded your loaded checkpoint from v1.5.4 to v2.6.6. To apply the upgrade to your files permanently, run `python -m lightning.pytorch.utilities.upgrade_checkpoint .venv/lib/python3.12/site-packages/whisperx/assets/pytorch_model.bin`
+/home/antiai-aiclub/Projects/sitting-on-it/.venv/lib/python3.12/site-packages/pyannote/audio/utils/reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+[   6.98 -   33.42] It started late November with a quiet comment on a blog That hedged on factoring in P and sent the web into a fog While factoring on GPUs set records with old practices 541 pages dropped a quantum hit on structured lattices Anthropic held the drafts two weeks, the lead word now galactic Not RSA, not factoring, a quantum lattice tactic Dramatically slower than the methods that already exist
+[  33.96 -   51.56] The press still merged the two into a scare That old keys won't persist They might be close It's simply now The labs are sitting on it all It would crack RSA It can break RSA The keys will
+[  53.34 -   67.15] The hedge falls off at every step, the web feeds lose composure A whisper turns to certain doom before a real disclosure Oh what a lovely logical and frenzied bit of news The rumour mill has doomed the math we all still have to use
+[  68.45 -   71.88] December 2nd, NSA calls this a significant threat.
+[  71.94 -   75.08] Eight giant firms back up the push, no details given out as yet.
+[  75.50 -   78.78] The rumor said that RSA was dead, yet RSA's proposed.
+[  79.06 -   82.84] And Chrome drops P256CAs, the reason undisclosed.
+[  83.18 -   85.62] The FT named two labs and spared at RSA 2048.
+[  85.80 -   89.78] The NYT heard NSA said pause the work and sit and wait.
+[  90.04 -   93.54] Britain's NCSC weighed in, no math named plain and solid.
+[  94.08 -   95.54] That discovery is new.
+[  95.80 -   97.62] And that discovery is valid.
+[  97.70 -  101.19] That discovery is new and that discovery is valid.
+[ 101.45 -  105.57] They do not present an immediate and widespread threat.
+[ 108.75 -  112.05] Oh, what a lovely logical opaque new bit of news.
+[ 112.27 -  115.83] They warn of something undisclosed in math we still must use.
+[ 115.89 -  119.02] The NSA says act right now a significant threat.
+[ 119.46 -  123.58] They do not present an immediate and widespread threat.
+[ 126.69 -  129.99] December 4th, the Bitcoin price dropped under 50K.
+[ 130.17 -  133.71] Nine billion bucks all realized as outflows joined the fray.
+[ 133.73 -  137.44] A claim said open AI proved P equals BQP.
+[ 137.82 -  139.36] A billion wiped off quantum.
+[ 139.60 -  140.88] They denied it publicly.
+[ 141.54 -  144.72] For rumored curve attacks, the guess ran 12 million a key.
+[ 145.06 -  147.19] Up to 860 billion bucks.
+[ 148.81 -  150.47] No two folks could
+[ 152.74 -  156.28] December 5th, both open AI and anthropic stepped in view.
+[ 156.87 -  160.65] Our own researchers testing unreleased new models found it true.
+[ 161.27 -  163.13] The weakness always lived in math.
+[ 163.27 -  165.39] Post-quantum standards stay intact.
+[ 165.67 -  167.71] Not linked to those four lattice papers.
+[ 167.79 -  168.55] No connection.
+[ 168.73 -  169.35] That's a fact.
+[ 170.20 -  173.60] Not publishing our methods or exact discovery timelines.
+[ 173.84 -  181.51] They'll migrate half-127, adding safeguard guidelines, with EO-14-412 still in place and TLS-13.
+[ 181.71 -  185.23] Propose new rules this month for federal contractors.
+[ 186.03 -  186.75] PQC!
+[ 190.87 -  193.83] A lovely, lovely, cool, opaque, uncanny bit of news.
+[ 194.21 -  197.49] The NSA says act right now on some math that we still must use.
+[ 197.81 -  199.33] The UK keeps its 31.
+[ 199.51 -  201.81] The US deadline's still the same.
+[ 202.25 -  208.74] They do not present an immediate and widespread threat.
+[ 208.96 -  210.84] No name.
+[ 211.02 -  212.42] So kindly migrate.
+elapsed 9.04 s, peak RSS 4597932 kB

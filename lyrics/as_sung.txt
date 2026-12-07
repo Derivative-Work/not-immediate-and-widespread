@@ -1,0 +1,82 @@
+# Sitting On It: lyrics as sung in Suno's take "The Rumor Mill" (clip 6205c5b5-…, 220.76 s), DRAFT until the human's
+# listen. Base: the lyrics as pasted into Suno (lyrics/as_pasted.txt = the brief's v5 but for "GPUs" and one comma).
+# Evidence: WhisperX on the lead and backing stems and the song (timing/whisper_{lead,backing,song}.json).
+# "# " lines are notes; "e| " lines are the ensemble chorus (the brief's [Ensemble Chorus] parts; they sound on both
+# the lead and backing stems and are aligned on the lead); other lines are the soloist (the Herald). Section names are
+# the map's. "# CHECK" marks what the human's ear decides.
+
+[Intro]
+# Overture only, 0 to about 6.9 s; no words.
+
+[Verse 1]
+It started late November with a quiet comment on a blog
+That hedged on Factoring in P and sent the web into a fog;
+While factoring on GPUs set records with old practices,
+Five-four-one pages dropped a quantum hit on structured lattices!
+Anthropic held the drafts two weeks—the lead word now "Galactic",
+Not R-S-A, not factoring—a quantum lattice tactic;
+"Dramatic'lly slower than the methods that already exist!"
+# CHECK: "merged the two into" (heard "merged the tune to" in the lead pass)
+The press still merged the two into a scare that old keys won't persist!
+
+[Act 1 chorus]
+# CHECK: "It's in P now!" (heard "It's impede now" on the lead, "it's empty now" on the backing)
+e| They might be close! It's in P now! The labs are sitting on it all!
+e| It would crack R-S-A! It can break R-S-A! The keys will fall!
+The hedge falls off at ev'ry step, the web feeds lose composure,
+A whisper turns to certain doom before a real disclosure!
+Oh, what a lovely, logical, and frenzied bit of news:
+The rumor mill has doomed the math we all still have to use!
+
+[Verse 2]
+December second: N-S-A calls this "a significant threat",
+Eight giant firms back up the push, no details given out as yet!
+The rumor said that R-S-A was dead, yet R-S-A's proposed—
+And Chrome drops P-two-fifty-six C-A's, the reason undisclosed!
+The F-T named two labs, and spared R-S-A twenty-forty-eight;
+The N-Y-T heard N-S-A said pause the work and sit and wait!
+Britain's N-C-S-C weighed in, no math named, plain and solid:
+# The orchestra drops out under this line (about 94.0-96.5 s), as the brief's ST10 asks.
+"That discovery is new, and that discovery is valid!"
+
+[Act 2 chorus]
+e| "That discovery is new, and that discovery is valid!"
+e| They "do not present an immediate and widespread threat"!
+Oh, what a lovely, logical, opaque new bit of news:
+They warn of something undisclosed in math we still must use!
+The N-S-A says act right now—"a significant threat",
+They "do not present an immediate and widespread threat"!
+
+[Verse 3]
+December fourth, the Bitcoin price dropped under fifty K,
+Nine billion bucks, all realized, as outflows joined the fray!
+A claim said Open-A-I proved P equals B-Q-P,
+A billion wiped off quantum—they denied it publicly!
+For rumored curve attacks, the guess ran twelve million a key,
+Up to eight-sixty billion bucks—no two folks could agree!
+
+[Bridge]
+December fifth, both Open-A-I and Anthropic stepped in view:
+Our own researchers testing unreleased new models found it true!
+The weakness always lived in math; post-quantum standards stay intact,
+Not linked to those four lattice papers—no connection, that's a fact!
+"Not publishing our methods or exact discovery timelines"—
+They'll migrate half-one twenty-seven, adding safeguard guidelines!
+With E-O fourteen-four-twelve still in place, and T-L-S one-three,
+Proposed new rules this month for federal contractors—P-Q-C!
+
+[Final chorus]
+# CHECK: the first line's words (the ensemble enters about 187 s; heard "Oh, what a lovely logical bouquet" on the
+# backing, "What a lousy, lousy cookbook. Uncanny bit of news" on the lead, "A lovely, lovely, cool, opaque, uncanny
+# bit of news" in the song).
+e| Oh, what a lovely, logical, opaque, uncanny bit of news:
+The N-S-A says act right now, on some math that we still must use!
+The U-K keeps its thirty-one, the U-S deadlines still the same,
+They "do not present an immediate and widespread threat"—no name!
+
+[Outro]
+# The orchestra halts after "no name" (about 209-210 s), one stab, then the spoken line over the decay.
+...so kindly migrate.
+# The orchestra plays on from about 212.8 s; then the take repeats the line and the file ends mid-word (AI changes 1).
+# CHECK: the repeat, heard "So kindly, my girl" from 219.95 s to the end of the file at 220.76 s.
+So kindly mi—

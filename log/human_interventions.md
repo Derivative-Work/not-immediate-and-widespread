@@ -1,0 +1,54 @@
+# Human interventions
+
+Append-only. Every human action: when, what, and why. Planning-chat message numbers follow
+`docs/planning_chat/planning_chat.md`.
+
+## 1. 2026-11-25 to 2026-12-07 UTC (logged retroactively) — Planning chat, lyrics and brief
+
+- **What:** The human asked Claude to investigate the rumours of a "Factoring in P" result and their fit for a song for
+  the channel (message 1), then to pull the news as it developed (3, 5: "by my read, the news is entirely overblowing
+  the actual story"; 7: the reporting "reading as extremely vague to me, which seem like it could itself be content").
+  They asked for genres (9), a style prompt "that would evoke CCR (a la 'I Heard It Through The Grapevine')" (11), spy
+  and detective genres (13) and songs that "intentionally fail to musically resolve" (15).
+- **Lyrics:** "I had Gemini write the lyrics for this one. I went with the Gilbert and Sullivan for this (none of the
+  *published* songs have used it yet). Audit it" (17, Gemini's v1). They passed on Gemini's sources (19; an attachment
+  the snapshot doesn't carry). They asked Claude for its own version (21); Claude's draft was stopped partway by an
+  automated safety system, and Claude declined to retry and offered a writing brief instead (22), which the human
+  accepted (23; the doc "Lyric Brief for v2", `docs/lyric_brief_v2.md`). They brought revisions back for audit (25, 27,
+  29 with the Chrome sources, 31), ending at v5, which Claude's audit cleared (32).
+- **Visual style and brief:** "a fake, visibly low-budget theatrical production", quick to make, "to catch the news
+  cycle" (33); option 2, the amateur operatic society on one locked camera, as a doc (35; the brief, 36). They listed
+  the AI refusals met so far and asked whether they could become content (37): Claude's recommendation that someone
+  else write the lyrics, the stopped draft, and Suno's refusal of "fifty grand" ("claiming to match an artist name"),
+  for which they rewrote Verse 3's first two lines ("fifty K", "joined the fray"). They chose the pre-show
+  announcement with the understudy slip and the chalkboard correction (39), and asked for the lyrics and an audit
+  prompt for other models in the brief (41).
+- **Evidence:** `docs/planning_chat/` (43 messages, snapshot taken 2026-12-07T06:05:56Z); the brief at rev 22
+  (`docs/brief.md`); the lyric brief at rev 14 (`docs/lyric_brief_v2.md`).
+
+## 2. 2026-12-07T05:55:32Z (Suno's created_at; logged retroactively) — Suno take
+
+- **What:** The human generated the song in Suno and chose this take.
+- **Take:** clip `6205c5b5-8fb7-45b4-b168-ca325f09292b`, shared as https://suno.com/s/QQx8ufzr75Gtdz4i, titled "The
+  Rumor Mill" under the series' Suno profile. Model v6 (`chirp-hawk`), 220.76 s, task `gen`, the second take of its
+  batch (`batch_index` 1), sliders `style_weight` 0.8 and `aug_creativity` 1, an exclude list, not public; ownership
+  "subscribed" (a paid plan). Other takes aren't visible from the share page.
+- **Style prompt, exclude list and lyrics:** `log/prompts/m0_suno.md`; the lyrics are v5 but for "GPUs" and a comma.
+- **Before it:** Suno refused lyrics containing "fifty grand" (message 37); the reason it gave and the change are the
+  brief's (pre-show announcement, Verse 3 surtitles, errata slip).
+- **Why:** The agent has no access to Suno.
+
+## 3. 2026-12-07 01:01–01:03 local (file times and Suno's export stamps 06:01:11Z and 06:02:44Z; logged retroactively) — Song and stems downloaded
+
+- **What:** The human exported the take as WAV (`~/Downloads/sitting-on-it.wav`) and its 11 stems from Suno Studio
+  (`~/Downloads/sitting-on-it-stems.zip`). No mix of their own: the song is Suno's take as generated.
+- **Imported by the agent:** production log 2.
+
+## 4. 2026-12-07 — Production started
+
+- **What:** "Let's get started with the brief at https://claude.ai/artifact/3hLGYUoZRXAYQy6wjFPpps#109b7137-6f9d. The
+  planning chat, which you'll also need to archive, is at
+  https://claude.ai/share/619d6772-0ad6-4479-a0fc-03e7dbd979b8. The song and stems are in ~/Downloads/sitting-on-it*,
+  which come from the Suno take at https://suno.com/s/QQx8ufzr75Gtdz4i (which you'll also need to archive). The
+  previous songs, which you may look but not touch, are in the parent directory for reference."
+- **Why:** Start of production (M0).

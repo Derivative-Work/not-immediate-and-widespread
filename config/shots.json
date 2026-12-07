@@ -1,0 +1,204 @@
+{
+ "_doc": "The brief's shot list (rev 22), verbatim but for the anchor, which says where each shot sits on the song (scripts/timing_map.py -> timing/map.json). IDs never change: inserts take a letter suffix, removals retire their ID.",
+ "shots": [
+  {
+   "id": "ST01",
+   "section": "Intro",
+   "action": "House lights dim; closed, sagging curtain; an easel sign stage left with the society's name and the show title; over the PA, the Stage Manager's pre-show announcement",
+   "surtitle": "None (an easel sign, text in code)",
+   "assets": "Hall plate, curtain still",
+   "anchor": {
+    "pre_roll": true,
+    "_doc": "before the song: the house lights dim and the pre-show announcement (about 30 s, brief) play before the overture; the take's overture is only 6.9 s"
+   }
+  },
+  {
+   "id": "ST02",
+   "section": "Intro",
+   "action": "The curtain opens in jerks on the Rumour Mill",
+   "surtitle": "None",
+   "assets": "img2vid from plate + flat 1",
+   "anchor": {
+    "from_s": 0.0,
+    "to_line": "Verse 1|0"
+   }
+  },
+  {
+   "id": "ST03",
+   "section": "Verse 1",
+   "action": "The Herald downstage; the Rumour Chorus around the windmill; a stagehand cranks the sails",
+   "surtitle": "Blog comment; GPU records",
+   "assets": "img2vid, section composite 1",
+   "anchor": {
+    "line": "Verse 1|0",
+    "to_line": "Verse 1|3"
+   }
+  },
+  {
+   "id": "ST04",
+   "section": "Verse 1",
+   "action": "Push to the cardboard planet lowered on fishing line, then to the NOT INCLUDED box",
+   "surtitle": "Papers, page count, drafts date, title word, \"dramatically slower\"",
+   "assets": "Planet and box props over ST03",
+   "anchor": {
+    "line": "Verse 1|3",
+    "to_line": "Act 1 chorus|0"
+   }
+  },
+  {
+   "id": "ST05",
+   "section": "Act 1 chorus",
+   "action": "The Telephone: the note passes down the line, growing from slip to banner; the sails spin faster",
+   "surtitle": "The chain, one post per card, tier stays RUMOUR",
+   "assets": "Banner prop, 4 sizes",
+   "anchor": {
+    "line": "Act 1 chorus|0",
+    "to_end_of": "Act 1 chorus|5"
+   }
+  },
+  {
+   "id": "ST06",
+   "section": "Blackout",
+   "action": "Stagehands swap flats by torchlight",
+   "surtitle": "None",
+   "assets": "Short dark clip",
+   "anchor": {
+    "after_end_of": "Act 1 chorus|5",
+    "to_line": "Verse 2|0"
+   }
+  },
+  {
+   "id": "ST07",
+   "section": "Verse 2",
+   "action": "The Officials file in before the Ministry; the Herald patters",
+   "surtitle": "NSA release and joint statement, side by side; eight firms",
+   "assets": "img2vid, section composite 2",
+   "anchor": {
+    "line": "Verse 2|0",
+    "to_line": "Verse 2|2"
+   }
+  },
+  {
+   "id": "ST08",
+   "section": "Verse 2",
+   "action": "Push to the door: a stagehand swaps the padlock for a bigger one; another dusts off the RSA-3072 lock from the trunk",
+   "surtitle": "Chrome's stated reason and its quantum admission",
+   "assets": "Padlock and trunk props",
+   "anchor": {
+    "line": "Verse 2|2",
+    "to_line": "Verse 2|4"
+   }
+  },
+  {
+   "id": "ST09",
+   "section": "Verse 2",
+   "action": "Two messengers cross with plain-text placards (FT, NYT)",
+   "surtitle": "FT (REPORTED); NYT (REPORTED, UNCONFIRMED)",
+   "assets": "Messenger loop, blank placards",
+   "anchor": {
+    "line": "Verse 2|4",
+    "to_line": "Verse 2|6"
+   }
+  },
+  {
+   "id": "ST10",
+   "section": "Verse 2",
+   "action": "The orchestra stops dead; a messenger hands the Herald a card, and he delivers the UK line flat",
+   "surtitle": "UK NCSC line",
+   "assets": "Reuse ST07 composite",
+   "anchor": {
+    "line": "Verse 2|6",
+    "to_line": "Act 2 chorus|0"
+   }
+  },
+  {
+   "id": "ST11",
+   "section": "Act 2 chorus",
+   "action": "The Officials sing deadpan, motionless; behind them the stagehands keep working on the door",
+   "surtitle": "Officials' sentences, everything blacked out but the hedges",
+   "assets": "Reuse ST07 + stagehand loop",
+   "anchor": {
+    "line": "Act 2 chorus|0",
+    "to_end_of": "Act 2 chorus|5"
+   }
+  },
+  {
+   "id": "ST12",
+   "section": "Blackout",
+   "action": "Flat change",
+   "surtitle": "None",
+   "assets": "Short dark clip",
+   "anchor": {
+    "after_end_of": "Act 2 chorus|5",
+    "to_line": "Verse 3|0"
+   }
+  },
+  {
+   "id": "ST13",
+   "section": "Verse 3",
+   "action": "The Exchange: the board reads 50 GRAND; a stagehand hurriedly rubs out GRAND and chalks K, then erases prices and lowers the rope chart by hand",
+   "surtitle": "Bitcoin, Dec 4; realized losses, Dec 3–4; the GRAND-to-K production note",
+   "assets": "img2vid, section composite 3",
+   "anchor": {
+    "line": "Verse 3|0",
+    "to_line": "Verse 3|2"
+   }
+  },
+  {
+   "id": "ST14",
+   "section": "Verse 3",
+   "action": "A messenger runs in with a scroll (P=BQP); a second runs in with a DENIED placard; then the two price tags",
+   "surtitle": "P=BQP claim, Roberts' denial, Aaronson's estimate; both cost estimates",
+   "assets": "Messenger loop, price tags",
+   "anchor": {
+    "line": "Verse 3|2",
+    "to_end_of": "Verse 3|5"
+   }
+  },
+  {
+   "id": "ST15",
+   "section": "Bridge",
+   "action": "The Laboratory: both doors open in unison; two identical Spokespeople read identical scrolls",
+   "surtitle": "Dec 5 joint statement",
+   "assets": "img2vid, section composite 4",
+   "anchor": {
+    "line": "Bridge|0",
+    "to_line": "Bridge|6"
+   }
+  },
+  {
+   "id": "ST16",
+   "section": "Bridge",
+   "action": "Stagehands unroll the checklist scroll across the stage",
+   "surtitle": "EO 14412, M-26-15, proposed contractor rule",
+   "assets": "Scroll prop",
+   "anchor": {
+    "line": "Bridge|6",
+    "to_end_of": "Bridge|7"
+   }
+  },
+  {
+   "id": "ST17",
+   "section": "Final chorus",
+   "action": "The full company on stage, accelerating; on the halt, the work light snaps on and the Stage Manager steps out: \"so kindly migrate\"",
+   "surtitle": "UK and US deadlines; then none",
+   "assets": "Reuse composite 4 + company loop",
+   "anchor": {
+    "line": "Final chorus|0",
+    "to_end_of": "Outro|0"
+   }
+  },
+  {
+   "id": "ST18",
+   "section": "Ending",
+   "action": "The final chord; the curtain jams halfway and stays there; fade",
+   "surtitle": "None",
+   "assets": "Curtain still",
+   "anchor": {
+    "after_end_of": "Outro|0",
+    "to_line": "Outro|1",
+    "_doc": "the final chord; the take's cut-off repeat of the spoken line starts at the to_line (AI changes 1)"
+   }
+  }
+ ]
+}

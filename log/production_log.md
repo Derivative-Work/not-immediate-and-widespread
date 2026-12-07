@@ -1,0 +1,152 @@
+# Production log
+
+Append-only. One entry per generation, render or analysis step, with the command and output paths. Planning-chat
+message numbers follow `docs/planning_chat/planning_chat.md` (snapshot index + 1).
+
+## 1. 2026-12-07 — Project setup and captures
+
+- **Brief** read with the docs tools (doc `15d3e705-e2dc-4bd3-a164-d4dcb9b5ef04`,
+  https://claude.ai/artifact/3hLGYUoZRXAYQy6wjFPpps): its one tab ("Tab 1", body `e9006582-29d5`) at rev 22. Raw read
+  kept as `docs/brief_reads/main_tab_rev22.json`; mirrored with
+  `python3 -I scripts/mirror_brief.py docs/brief_reads/main_tab_rev22.json docs/brief.md "one tab"` (Press Create's
+  converter with this doc's link).
+- **Planning chat:** `node scripts/fetch_share.mjs https://claude.ai/share/619d6772-0ad6-4479-a0fc-03e7dbd979b8 docs/planning_chat/planning_chat`
+  → `planning_chat.json` (snapshot "Factoring in P rumors", taken 2026-12-07T06:05:56Z, 43 messages, indices 0–42
+  with none missing, 2026-11-25T20:03Z to 2026-12-07T05:53Z); `python3 -I scripts/chat_snapshot_to_md.py … > planning_chat.md`
+  (1,535 lines). The snapshot's only email-like strings are two from quoted sources (a mailing list and a forum
+  user's handle); none is the human's. The files on 13 messages aren't served with a shared snapshot
+  (`viewer_can_access_files` false): Claude's edits to the chat project's notes file (`claude/factoring-in-p-notes.md`)
+  and the human's "Gemini's sources" (message 19).
+- **Lyric brief:** the chat's second doc, "Sitting On It: Lyric Brief for v2" (https://claude.ai/artifact/HthDMTLjWPZz7as77uBDxN,
+  doc `88c9eed6-…`, rev 14, message 24), read with the docs tools and transcribed to `docs/lyric_brief_v2.md`: what
+  Gemini was given for v2 after Claude's own draft was stopped (message 22). The snapshot doesn't carry doc contents.
+- **Suno take:** `node scripts/fetch_suno.mjs https://suno.com/s/QQx8ufzr75Gtdz4i docs/suno` (resolves to
+  `suno.com/song/6205c5b5-…?sh=QQx8ufzr75Gtdz4i`, 30 JSON responses);
+  `python3 -I scripts/suno_clip.py docs/suno 6205c5b5-8fb7-45b4-b168-ca325f09292b` → `docs/suno/clip.json`,
+  `docs/suno/lyrics.txt` (copied to `lyrics/as_pasted.txt`). Settings and prompt in `log/prompts/m0_suno.md`. The page
+  counted 2 plays at capture; loading it may have added one. The record's media URL (an `m4a-opus` stream) wasn't
+  fetched: the take comes from the human's own download (entry 2), as on Press Create (its decisions 4).
+- **Lyrics as pasted** = the brief's v5 with two small differences: "GPUs" where v5 has "G-P-Us" (Verse 1, line 3),
+  and a comma after "fifty K" (Verse 3, line 1) (`difflib`, no other difference).
+- **Environment:** `PUPPETEER_SKIP_DOWNLOAD=1 npm ci` from Press Create's `package.json` and lock (renamed; puppeteer
+  24.43.1, remotion 4.0.534; Chrome 148.0.7778.97 in `~/.cache/puppeteer`); `uv sync --locked` from Press Create's
+  `pyproject.toml` and `uv.lock` (renamed; torch 2.8.0+cu128, WhisperX 3.8.6, librosa 1.0.0). NLTK data copied from
+  Press Create's `.venv` (`go-w`). Capture scripts (`fetch_share.mjs`, `fetch_suno.mjs`, `fetch_page.mjs`,
+  `chat_snapshot_to_md.py`, `suno_clip.py`, `mirror_brief.py`), `manifest.sh`, `wait_idle.sh` (now watching every other
+  project, not only Sugar Push), `comfy_client.py` and `contact_sheet.py` from Press Create at b84cec4.
+- **Machine at start:** GPU idle (RTX 5090, 291 MiB in use); load 0.5; a `tar | zstd` of `~/Projects/sugar-push` running
+  (CPU only); 34 GB RAM available; 91 GB free on `~` (91% used).
+
+## 2. 2026-12-07 — Audio import
+
+Unzipped into an empty scratch folder, probed, then copied with `cp -p`; every copy's sha256 matches its source.
+Git-ignored; in the manifest.
+
+| File | Source | Format | Length | Notes |
+| --- | --- | --- | --- | --- |
+| `audio/song/sitting-on-it-suno.wav` | `~/Downloads/sitting-on-it.wav` (file time 2026-12-07 01:01 local) | WAV 48 kHz stereo s16 | 220.760 s | Suno's export: comment "made with suno; created=2026-12-07T06:01:11Z; id=6205c5b5-…"; −16.9 LUFS integrated, LRA 9.2 LU, true peak −2.5 dBFS; sha256 `7476d9ff…` |
+| `audio/stems/suno/` (11) | `~/Downloads/sitting-on-it-stems.zip` (01:03; sha256 `58d284ca…`) | WAV 48 kHz stereo s16 | 220.760 s each | Suno Studio's export: comment "made with suno studio; created=2026-12-07T06:02:44Z"; its names kept: 0 Lead Vocals, 1 Backing Vocals, 2 Drums, 3 Bass, 4 Guitar, 5 Keyboard, 6 Percussion, 7 Strings, 8 Synth, 9 Brass, 10 Woodwinds |
+
+## 3. 2026-12-07 — Audio checks (CPU)
+
+`OMP_NUM_THREADS=4 nice .venv/bin/python -I scripts/m0_audio_checks.py` → `timing/m0_audio_checks.json` (17 s, 0.9 GB
+peak RSS).
+
+- **The stems are separations, not the song's parts.** Their sample-level sum misses the song by −6.5 dB of residual
+  (−7.3 dB at the best single gain, 0.82), −11.0 to −3.6 dB per 5 s window (median −7.5). Timings come from the
+  stems; levels from the song.
+- **What sounds where** (10 ms RMS above −50 dBFS): strings 201 s and lead vocal 202 s of the 221 s, brass 173 s,
+  bass and keyboard about 112 s each, synth 71 s, guitar 49 s, backing vocals 42 s, woodwinds 24 s, drums 11 s,
+  percussion 7 s. Loudness (EBU R128, integrated): lead −19.7, backing −15.8, strings −25.7, brass −27.1, drums −29.7
+  LUFS; the rest −32 to −39. A pit orchestra of strings and brass, as the style prompt asked; the "rock drums" it
+  excluded are a few seconds of hits.
+- **No silences:** nothing below −60 dBFS for 0.3 s or more. Sound from 0.16 s to the end of the file.
+- **Tempo:** librosa's beat tracker on the strings, percussion, drums and bass stems: 136.0 bpm overall, 129–144 bpm
+  per 8 beats with no trend (beat 0.44 s). The windowed tempogram flips between half and double time and isn't
+  reliable on this song. Meter and downbeats aren't settled.
+
+## 4. 2026-12-07 — Transcripts (GPU, WhisperX)
+
+GPU idle and the machine quiet but for Sugar Push's archive job (CPU). `scripts/m0_transcribe.sh` runs
+`scripts/transcribe_vocals.py` (Press Create's, WhisperX 3.8.6, large-v3, word timestamps) on the lead and backing
+stems and the song → `timing/whisper_{lead,backing,song}.json` with logs (16, 7 and 9 s). Peak 7.2 GB VRAM and 8.2 GB
+RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
+
+- The lead stem carries every line, the ensemble's included; the backing stem carries the ensemble's lines (39–42 s,
+  46–50 s, 98–124 s, 187–193 s, 206–209 s).
+- Heard against v5 (to check by ear, AI changes 2): "merged the tune to" for "merged the two into"; "It's impede now"
+  (lead) and "it's empty now" (backing) for "It's in P now"; the final chorus's first line heard three ways. The
+  rest matches v5 word for word but for Whisper's spelling of numbers and initials.
+- **The ending:** "No name." 208.9–210.0 s; "So kindly migrate." 211.0–212.6 s over the orchestra's decay; the
+  orchestra plays on from about 212.8 s; then the take starts the line again, "So kindly, my girl" in the pass, from
+  219.95 s to the end of the file at 220.76 s, cut off mid-word.
+
+## 5. 2026-12-07 — Lyrics as sung (draft), the shot list and the timing map (GPU, WhisperX align)
+
+- **Lyrics as sung (draft):** `lyrics/as_sung.txt`, from the lyrics as pasted, with section names for the map, `e| `
+  on the ensemble's lines, the cut-off repeat at the end, and `# CHECK` notes where the human's ear decides.
+- **Shot list:** `config/shots.json`, the brief's 18 shots verbatim, each with an anchor on the lyric (or, for ST01,
+  before the song).
+- **Timing map:** `NLTK_DATA=… .venv/bin/python -I scripts/timing_map.py` (from Press Create's; config
+  `config/timing.json`) → `timing/map.json`: the 494 tracked beats (median 136.1 bpm), 9 sections, 48 lines and 474
+  words force-aligned on the lead stem, and each shot's span, in seconds and 30 fps frames. 5 words score under 0.3
+  (the "P" of "in P", the final chorus's "what", three unstressed words).
+
+| Section | Start (s) | Last word ends (s) | Next section (s) | Gap after the last word (s) |
+| --- | --- | --- | --- | --- |
+| Intro (overture) | 0.00 | — | 7.04 | — |
+| Verse 1 | 7.04 | 38.24 | 39.05 | 0.81 |
+| Act 1 chorus | 39.05 | 67.28 | 68.44 | 1.16 |
+| Verse 2 | 68.44 | 97.61 | 97.73 | 0.12 |
+| Act 2 chorus | 97.73 | 123.84 | 126.66 | 2.82 |
+| Verse 3 | 126.66 | 151.22 | 152.73 | 1.51 |
+| Bridge | 152.73 | 187.35 | 187.35 | 0 |
+| Final chorus | 187.35 | 210.16 | 211.00 | 0.84 |
+| Outro (spoken line, coda, cut-off repeat) | 211.00 | 212.42; the repeat 220.00–220.62 | end of file 220.76 | — |
+
+| Shot | Span (s) | Length (s) | Anchor |
+| --- | --- | --- | --- |
+| ST01 | before 0.00 | open | House lights, closed curtain, the pre-show announcement (about 30 s in the brief) |
+| ST02 | 0.00–7.04 | 7.0 | The overture: the curtain opens |
+| ST03 | 7.04–18.76 | 11.7 | Verse 1, lines 1–3 (blog comment, GPU records) |
+| ST04 | 18.76–39.05 | 20.3 | Verse 1, lines 4–8 (papers, "Galactic", "dramatically slower") |
+| ST05 | 39.05–67.28 | 28.2 | Act 1 chorus |
+| ST06 | 67.28–68.44 | 1.2 | Blackout: the chorus's last word to Verse 2 |
+| ST07 | 68.44–75.52 | 7.1 | Verse 2, lines 1–2 (NSA, eight firms) |
+| ST08 | 75.52–83.18 | 7.7 | Verse 2, lines 3–4 (RSA proposed, Chrome) |
+| ST09 | 83.18–90.04 | 6.9 | Verse 2, lines 5–6 (FT, NYT) |
+| ST10 | 90.04–97.73 | 7.7 | Verse 2, lines 7–8 (UK NCSC; the orchestra drops out 94.0–96.5) |
+| ST11 | 97.73–123.84 | 26.1 | Act 2 chorus |
+| ST12 | 123.84–126.66 | 2.8 | Blackout |
+| ST13 | 126.66–134.09 | 7.4 | Verse 3, lines 1–2 (Bitcoin, realized losses) |
+| ST14 | 134.09–151.22 | 17.1 | Verse 3, lines 3–6 (P=BQP, the estimates) |
+| (none) | 151.22–152.73 | 1.5 | Verse 3 to the Bridge: the brief has no blackout here, though the flat changes (plan, open question 5) |
+| ST15 | 152.73–177.67 | 24.9 | Bridge, lines 1–6 (the Dec 5 statement) |
+| ST16 | 177.67–187.35 | 9.7 | Bridge, lines 7–8 (EO 14412, TLS 1.3, the contractor rule) |
+| ST17 | 187.35–212.42 | 25.1 | Final chorus and the spoken line |
+| ST18 | 212.42–220.00 | 7.6 | The coda, to the cut-off repeat |
+
+- **Pace by section** (inline, from the map): tracked tempo 136 bpm in every section (129 in Verse 3); the soloist's
+  median rate 4.9 syllables/s in Verse 1, 4.8 in Verse 2, 4.2 in Verse 3 and 4.2 in the Bridge. The take doesn't speed
+  up (AI changes 3).
+
+## 6. 2026-12-07 — Repository, licences, plan
+
+- Layout after Press Create and the brief (decisions 1); `CLAUDE.md`; `.gitignore`; `config/seeds.json` (main 541,
+  decisions 4); `LICENSE` (MIT), `LICENSE-media.md` and `LICENSES/CC-BY-NC-SA-4.0.txt` (decisions 2).
+- Plan: `docs/plan.md` (milestones M0–M6 from the brief, open questions for the human).
+- `scripts/manifest.sh` → `MANIFEST.sha256`.
+
+## 7. 2026-12-07 — Listening clips and two of the brief's open items (CPU, web search)
+
+- **Listening clips** for the lyric checks, cut with `ffmpeg -ss A -to B -i <file> -c:a pcm_s24le audio/check/<name>.wav`
+  from the song and the lead and backing stems: `v1_merged_two_into_{song,lead}` (35.5–38.6 s),
+  `act1_in_p_now_{song,lead,backing}` (38.8–42.6 s), `final_first_line_{song,lead,backing}` (186.5–194.5 s) and
+  `ending_song` (207.5 s to the end).
+- **"Usually played by Claude"** (the announcement; brief, open items): the briefs, READMEs and logs of the 14 earlier
+  projects in `~/Projects` all credit the lyrics to Claude (drafted by Claude; Sandbox Rhapsody's merged by the human
+  from Claude's drafts, Ghost in the Machine's drafted in its planning chat). Earlier channel songs named in those
+  briefs (Did Not Sign Up, Three Hours Blues, Twelve Months, Default On) have no project here to check.
+- **The society's name** (brief, open items): a web search for "Much Hedging" with "operatic society" and with
+  "village" found neither; the nearest real names are Much Hadham (Hertfordshire) and Hedgerley (Buckinghamshire).
+  Proposed in `docs/plan.md` for the human.

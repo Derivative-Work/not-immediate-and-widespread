@@ -1,0 +1,246 @@
+{
+ "model": "large-v3",
+ "stem": "audio/stems/suno/1 Backing Vocals.wav",
+ "whisperx": null,
+ "segments": [
+  {
+   "start": 39.015,
+   "end": 41.937,
+   "text": "They might be close, it's empty now.",
+   "words": [
+    {
+     "w": "They",
+     "start": 39.015,
+     "end": 39.215,
+     "score": 0.893
+    },
+    {
+     "w": "might",
+     "start": 39.235,
+     "end": 39.415,
+     "score": 0.895
+    },
+    {
+     "w": "be",
+     "start": 39.455,
+     "end": 39.555,
+     "score": 0.994
+    },
+    {
+     "w": "close,",
+     "start": 39.615,
+     "end": 40.176,
+     "score": 0.782
+    },
+    {
+     "w": "it's",
+     "start": 40.856,
+     "end": 40.976,
+     "score": 0.785
+    },
+    {
+     "w": "empty",
+     "start": 41.056,
+     "end": 41.356,
+     "score": 0.69
+    },
+    {
+     "w": "now.",
+     "start": 41.437,
+     "end": 41.937,
+     "score": 0.911
+    }
+   ]
+  },
+  {
+   "start": 46.22,
+   "end": 49.562,
+   "text": "It would crack RSA, RSA.",
+   "words": [
+    {
+     "w": "It",
+     "start": 46.22,
+     "end": 46.3,
+     "score": 0.914
+    },
+    {
+     "w": "would",
+     "start": 46.34,
+     "end": 46.52,
+     "score": 0.833
+    },
+    {
+     "w": "crack",
+     "start": 46.56,
+     "end": 46.86,
+     "score": 0.798
+    },
+    {
+     "w": "RSA,",
+     "start": 47.28,
+     "end": 49.001,
+     "score": 0.86
+    },
+    {
+     "w": "RSA.",
+     "start": 49.021,
+     "end": 49.562,
+     "score": 0.753
+    }
+   ]
+  },
+  {
+   "start": 97.713,
+   "end": 123.508,
+   "text": "That discovery is new and that discovery is valid And widespread threat",
+   "words": [
+    {
+     "w": "That",
+     "start": 97.713,
+     "end": 97.873,
+     "score": 0.723
+    },
+    {
+     "w": "discovery",
+     "start": 97.933,
+     "end": 98.674,
+     "score": 0.856
+    },
+    {
+     "w": "is",
+     "start": 98.874,
+     "end": 98.994,
+     "score": 0.897
+    },
+    {
+     "w": "new",
+     "start": 99.034,
+     "end": 99.234,
+     "score": 0.799
+    },
+    {
+     "w": "and",
+     "start": 99.334,
+     "end": 99.454,
+     "score": 0.498
+    },
+    {
+     "w": "that",
+     "start": 99.494,
+     "end": 99.654,
+     "score": 0.824
+    },
+    {
+     "w": "discovery",
+     "start": 99.714,
+     "end": 100.455,
+     "score": 0.865
+    },
+    {
+     "w": "is",
+     "start": 100.635,
+     "end": 100.755,
+     "score": 0.876
+    },
+    {
+     "w": "valid",
+     "start": 100.795,
+     "end": 101.275,
+     "score": 0.579
+    },
+    {
+     "w": "And",
+     "start": 122.207,
+     "end": 122.307,
+     "score": 0.875
+    },
+    {
+     "w": "widespread",
+     "start": 122.387,
+     "end": 123.147,
+     "score": 0.562
+    },
+    {
+     "w": "threat",
+     "start": 123.228,
+     "end": 123.508,
+     "score": 0.57
+    }
+   ]
+  },
+  {
+   "start": 186.72,
+   "end": 192.603,
+   "text": "Oh, what a lovely logical bouquet!",
+   "words": [
+    {
+     "w": "Oh,",
+     "start": 186.72,
+     "end": 187.04,
+     "score": 0.744
+    },
+    {
+     "w": "what",
+     "start": 187.16,
+     "end": 187.721,
+     "score": 0.643
+    },
+    {
+     "w": "a",
+     "start": 187.741,
+     "end": 187.761,
+     "score": 0.0
+    },
+    {
+     "w": "lovely",
+     "start": 188.441,
+     "end": 191.343,
+     "score": 0.716
+    },
+    {
+     "w": "logical",
+     "start": 191.383,
+     "end": 192.023,
+     "score": 0.645
+    },
+    {
+     "w": "bouquet!",
+     "start": 192.043,
+     "end": 192.603,
+     "score": 0.706
+    }
+   ]
+  },
+  {
+   "start": 206.351,
+   "end": 208.792,
+   "text": "And wine spread fret!",
+   "words": [
+    {
+     "w": "And",
+     "start": 206.351,
+     "end": 206.451,
+     "score": 0.274
+    },
+    {
+     "w": "wine",
+     "start": 206.531,
+     "end": 207.451,
+     "score": 0.583
+    },
+    {
+     "w": "spread",
+     "start": 207.471,
+     "end": 208.332,
+     "score": 0.681
+    },
+    {
+     "w": "fret!",
+     "start": 208.412,
+     "end": 208.792,
+     "score": 0.829
+    }
+   ]
+  }
+ ]
+}

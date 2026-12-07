@@ -1,0 +1,3105 @@
+{
+ "model": "large-v3",
+ "stem": "audio/song/sitting-on-it-suno.wav",
+ "whisperx": null,
+ "segments": [
+  {
+   "start": 6.982,
+   "end": 33.418,
+   "text": "It started late November with a quiet comment on a blog That hedged on factoring in P and sent the web into a fog While factoring on GPUs set records with old practices 541 pages dropped a quantum hit on structured lattices Anthropic held the drafts two weeks, the lead word now galactic Not RSA, not factoring, a quantum lattice tactic Dramatically slower than the methods that already exist",
+   "words": [
+    {
+     "w": "It",
+     "start": 6.982,
+     "end": 7.082,
+     "score": 0.987
+    },
+    {
+     "w": "started",
+     "start": 7.182,
+     "end": 7.642,
+     "score": 0.873
+    },
+    {
+     "w": "late",
+     "start": 7.682,
+     "end": 7.883,
+     "score": 0.875
+    },
+    {
+     "w": "November",
+     "start": 7.943,
+     "end": 8.483,
+     "score": 0.952
+    },
+    {
+     "w": "with",
+     "start": 8.523,
+     "end": 8.623,
+     "score": 0.895
+    },
+    {
+     "w": "a",
+     "start": 8.663,
+     "end": 8.683,
+     "score": 0.955
+    },
+    {
+     "w": "quiet",
+     "start": 8.763,
+     "end": 9.083,
+     "score": 0.885
+    },
+    {
+     "w": "comment",
+     "start": 9.163,
+     "end": 9.564,
+     "score": 0.958
+    },
+    {
+     "w": "on",
+     "start": 9.624,
+     "end": 9.704,
+     "score": 0.84
+    },
+    {
+     "w": "a",
+     "start": 9.744,
+     "end": 9.764,
+     "score": 0.996
+    },
+    {
+     "w": "blog",
+     "start": 9.804,
+     "end": 10.164,
+     "score": 0.882
+    },
+    {
+     "w": "That",
+     "start": 10.724,
+     "end": 10.864,
+     "score": 0.916
+    },
+    {
+     "w": "hedged",
+     "start": 10.904,
+     "end": 11.165,
+     "score": 0.974
+    },
+    {
+     "w": "on",
+     "start": 11.225,
+     "end": 11.325,
+     "score": 0.928
+    },
+    {
+     "w": "factoring",
+     "start": 11.465,
+     "end": 11.945,
+     "score": 0.933
+    },
+    {
+     "w": "in",
+     "start": 11.985,
+     "end": 12.045,
+     "score": 0.992
+    },
+    {
+     "w": "P",
+     "start": 12.125,
+     "end": 12.445,
+     "score": 0.763
+    },
+    {
+     "w": "and",
+     "start": 12.505,
+     "end": 12.605,
+     "score": 0.753
+    },
+    {
+     "w": "sent",
+     "start": 12.685,
+     "end": 12.886,
+     "score": 0.852
+    },
+    {
+     "w": "the",
+     "start": 12.926,
+     "end": 13.026,
+     "score": 0.886
+    },
+    {
+     "w": "web",
+     "start": 13.086,
+     "end": 13.246,
+     "score": 0.997
+    },
+    {
+     "w": "into",
+     "start": 13.306,
+     "end": 13.626,
+     "score": 0.796
+    },
+    {
+     "w": "a",
+     "start": 13.686,
+     "end": 13.706,
+     "score": 0.994
+    },
+    {
+     "w": "fog",
+     "start": 13.846,
+     "end": 14.186,
+     "score": 0.939
+    },
+    {
+     "w": "While",
+     "start": 14.747,
+     "end": 14.947,
+     "score": 0.832
+    },
+    {
+     "w": "factoring",
+     "start": 15.127,
+     "end": 15.647,
+     "score": 0.92
+    },
+    {
+     "w": "on",
+     "start": 15.727,
+     "end": 15.807,
+     "score": 0.988
+    },
+    {
+     "w": "GPUs",
+     "start": 15.927,
+     "end": 16.568,
+     "score": 0.732
+    },
+    {
+     "w": "set",
+     "start": 16.628,
+     "end": 16.808,
+     "score": 0.917
+    },
+    {
+     "w": "records",
+     "start": 16.908,
+     "end": 17.168,
+     "score": 0.939
+    },
+    {
+     "w": "with",
+     "start": 17.188,
+     "end": 17.328,
+     "score": 0.759
+    },
+    {
+     "w": "old",
+     "start": 17.408,
+     "end": 17.548,
+     "score": 0.907
+    },
+    {
+     "w": "practices",
+     "start": 17.668,
+     "end": 18.249,
+     "score": 0.882
+    },
+    {
+     "w": "541",
+     "start": 18.729,
+     "end": 19.409,
+     "score": 0.785
+    },
+    {
+     "w": "pages",
+     "start": 19.489,
+     "end": 19.93,
+     "score": 0.87
+    },
+    {
+     "w": "dropped",
+     "start": 19.99,
+     "end": 20.25,
+     "score": 0.88
+    },
+    {
+     "w": "a",
+     "start": 20.29,
+     "end": 20.33,
+     "score": 0.726
+    },
+    {
+     "w": "quantum",
+     "start": 20.41,
+     "end": 20.85,
+     "score": 0.838
+    },
+    {
+     "w": "hit",
+     "start": 20.87,
+     "end": 21.05,
+     "score": 0.993
+    },
+    {
+     "w": "on",
+     "start": 21.191,
+     "end": 21.271,
+     "score": 0.871
+    },
+    {
+     "w": "structured",
+     "start": 21.371,
+     "end": 21.891,
+     "score": 0.804
+    },
+    {
+     "w": "lattices",
+     "start": 22.011,
+     "end": 22.571,
+     "score": 0.897
+    },
+    {
+     "w": "Anthropic",
+     "start": 23.312,
+     "end": 23.852,
+     "score": 0.909
+    },
+    {
+     "w": "held",
+     "start": 23.912,
+     "end": 24.152,
+     "score": 0.857
+    },
+    {
+     "w": "the",
+     "start": 24.192,
+     "end": 24.272,
+     "score": 0.834
+    },
+    {
+     "w": "drafts",
+     "start": 24.292,
+     "end": 24.633,
+     "score": 0.65
+    },
+    {
+     "w": "two",
+     "start": 24.673,
+     "end": 24.793,
+     "score": 0.861
+    },
+    {
+     "w": "weeks,",
+     "start": 24.833,
+     "end": 25.113,
+     "score": 0.91
+    },
+    {
+     "w": "the",
+     "start": 25.173,
+     "end": 25.253,
+     "score": 0.966
+    },
+    {
+     "w": "lead",
+     "start": 25.293,
+     "end": 25.433,
+     "score": 0.99
+    },
+    {
+     "w": "word",
+     "start": 25.473,
+     "end": 25.673,
+     "score": 0.669
+    },
+    {
+     "w": "now",
+     "start": 25.713,
+     "end": 25.913,
+     "score": 0.851
+    },
+    {
+     "w": "galactic",
+     "start": 25.993,
+     "end": 26.374,
+     "score": 0.701
+    },
+    {
+     "w": "Not",
+     "start": 26.814,
+     "end": 26.954,
+     "score": 0.75
+    },
+    {
+     "w": "RSA,",
+     "start": 27.214,
+     "end": 27.614,
+     "score": 0.757
+    },
+    {
+     "w": "not",
+     "start": 27.654,
+     "end": 27.774,
+     "score": 0.859
+    },
+    {
+     "w": "factoring,",
+     "start": 27.915,
+     "end": 28.435,
+     "score": 0.963
+    },
+    {
+     "w": "a",
+     "start": 28.455,
+     "end": 28.475,
+     "score": 0.0
+    },
+    {
+     "w": "quantum",
+     "start": 28.755,
+     "end": 29.175,
+     "score": 0.901
+    },
+    {
+     "w": "lattice",
+     "start": 29.215,
+     "end": 29.535,
+     "score": 0.916
+    },
+    {
+     "w": "tactic",
+     "start": 29.596,
+     "end": 29.996,
+     "score": 0.805
+    },
+    {
+     "w": "Dramatically",
+     "start": 30.356,
+     "end": 31.016,
+     "score": 0.911
+    },
+    {
+     "w": "slower",
+     "start": 31.196,
+     "end": 31.657,
+     "score": 0.921
+    },
+    {
+     "w": "than",
+     "start": 31.697,
+     "end": 31.797,
+     "score": 0.857
+    },
+    {
+     "w": "the",
+     "start": 31.817,
+     "end": 31.897,
+     "score": 0.813
+    },
+    {
+     "w": "methods",
+     "start": 31.937,
+     "end": 32.257,
+     "score": 0.795
+    },
+    {
+     "w": "that",
+     "start": 32.297,
+     "end": 32.437,
+     "score": 0.897
+    },
+    {
+     "w": "already",
+     "start": 32.517,
+     "end": 32.937,
+     "score": 0.884
+    },
+    {
+     "w": "exist",
+     "start": 33.018,
+     "end": 33.418,
+     "score": 0.913
+    }
+   ]
+  },
+  {
+   "start": 33.958,
+   "end": 51.562,
+   "text": "The press still merged the two into a scare That old keys won't persist They might be close It's simply now The labs are sitting on it all It would crack RSA It can break RSA The keys will",
+   "words": [
+    {
+     "w": "The",
+     "start": 33.958,
+     "end": 34.058,
+     "score": 0.962
+    },
+    {
+     "w": "press",
+     "start": 34.158,
+     "end": 34.459,
+     "score": 0.89
+    },
+    {
+     "w": "still",
+     "start": 34.479,
+     "end": 34.679,
+     "score": 0.562
+    },
+    {
+     "w": "merged",
+     "start": 34.739,
+     "end": 35.02,
+     "score": 0.764
+    },
+    {
+     "w": "the",
+     "start": 35.04,
+     "end": 35.12,
+     "score": 0.843
+    },
+    {
+     "w": "two",
+     "start": 35.14,
+     "end": 35.38,
+     "score": 0.95
+    },
+    {
+     "w": "into",
+     "start": 35.46,
+     "end": 35.681,
+     "score": 0.924
+    },
+    {
+     "w": "a",
+     "start": 35.721,
+     "end": 35.761,
+     "score": 0.528
+    },
+    {
+     "w": "scare",
+     "start": 35.881,
+     "end": 36.321,
+     "score": 0.819
+    },
+    {
+     "w": "That",
+     "start": 36.361,
+     "end": 36.482,
+     "score": 0.875
+    },
+    {
+     "w": "old",
+     "start": 36.542,
+     "end": 36.702,
+     "score": 0.801
+    },
+    {
+     "w": "keys",
+     "start": 36.842,
+     "end": 37.243,
+     "score": 0.564
+    },
+    {
+     "w": "won't",
+     "start": 37.323,
+     "end": 37.543,
+     "score": 0.759
+    },
+    {
+     "w": "persist",
+     "start": 37.663,
+     "end": 38.184,
+     "score": 0.968
+    },
+    {
+     "w": "They",
+     "start": 39.065,
+     "end": 39.225,
+     "score": 0.883
+    },
+    {
+     "w": "might",
+     "start": 39.265,
+     "end": 39.426,
+     "score": 0.948
+    },
+    {
+     "w": "be",
+     "start": 39.466,
+     "end": 39.586,
+     "score": 0.983
+    },
+    {
+     "w": "close",
+     "start": 39.626,
+     "end": 40.006,
+     "score": 0.837
+    },
+    {
+     "w": "It's",
+     "start": 40.867,
+     "end": 40.948,
+     "score": 0.526
+    },
+    {
+     "w": "simply",
+     "start": 40.988,
+     "end": 41.388,
+     "score": 0.602
+    },
+    {
+     "w": "now",
+     "start": 41.448,
+     "end": 41.869,
+     "score": 0.829
+    },
+    {
+     "w": "The",
+     "start": 42.51,
+     "end": 42.61,
+     "score": 0.916
+    },
+    {
+     "w": "labs",
+     "start": 42.65,
+     "end": 42.95,
+     "score": 0.775
+    },
+    {
+     "w": "are",
+     "start": 43.03,
+     "end": 43.151,
+     "score": 0.728
+    },
+    {
+     "w": "sitting",
+     "start": 43.371,
+     "end": 43.992,
+     "score": 0.871
+    },
+    {
+     "w": "on",
+     "start": 44.633,
+     "end": 44.673,
+     "score": 0.098
+    },
+    {
+     "w": "it",
+     "start": 44.733,
+     "end": 44.833,
+     "score": 0.844
+    },
+    {
+     "w": "all",
+     "start": 45.654,
+     "end": 45.854,
+     "score": 0.439
+    },
+    {
+     "w": "It",
+     "start": 46.235,
+     "end": 46.315,
+     "score": 0.658
+    },
+    {
+     "w": "would",
+     "start": 46.355,
+     "end": 46.515,
+     "score": 0.843
+    },
+    {
+     "w": "crack",
+     "start": 46.575,
+     "end": 46.856,
+     "score": 0.929
+    },
+    {
+     "w": "RSA",
+     "start": 47.256,
+     "end": 47.917,
+     "score": 0.808
+    },
+    {
+     "w": "It",
+     "start": 47.977,
+     "end": 48.077,
+     "score": 0.778
+    },
+    {
+     "w": "can",
+     "start": 48.117,
+     "end": 48.297,
+     "score": 0.826
+    },
+    {
+     "w": "break",
+     "start": 48.358,
+     "end": 48.598,
+     "score": 0.859
+    },
+    {
+     "w": "RSA",
+     "start": 48.998,
+     "end": 49.819,
+     "score": 0.789
+    },
+    {
+     "w": "The",
+     "start": 49.9,
+     "end": 50.0,
+     "score": 0.975
+    },
+    {
+     "w": "keys",
+     "start": 50.08,
+     "end": 50.901,
+     "score": 0.898
+    },
+    {
+     "w": "will",
+     "start": 51.001,
+     "end": 51.562,
+     "score": 0.867
+    }
+   ]
+  },
+  {
+   "start": 53.343,
+   "end": 67.15,
+   "text": "The hedge falls off at every step, the web feeds lose composure A whisper turns to certain doom before a real disclosure Oh what a lovely logical and frenzied bit of news The rumour mill has doomed the math we all still have to use",
+   "words": [
+    {
+     "w": "The",
+     "start": 53.343,
+     "end": 53.443,
+     "score": 0.97
+    },
+    {
+     "w": "hedge",
+     "start": 53.523,
+     "end": 53.743,
+     "score": 0.941
+    },
+    {
+     "w": "falls",
+     "start": 53.783,
+     "end": 54.043,
+     "score": 0.893
+    },
+    {
+     "w": "off",
+     "start": 54.083,
+     "end": 54.203,
+     "score": 0.86
+    },
+    {
+     "w": "at",
+     "start": 54.223,
+     "end": 54.303,
+     "score": 0.512
+    },
+    {
+     "w": "every",
+     "start": 54.403,
+     "end": 54.683,
+     "score": 0.842
+    },
+    {
+     "w": "step,",
+     "start": 54.804,
+     "end": 55.064,
+     "score": 0.857
+    },
+    {
+     "w": "the",
+     "start": 55.084,
+     "end": 55.184,
+     "score": 0.803
+    },
+    {
+     "w": "web",
+     "start": 55.224,
+     "end": 55.404,
+     "score": 0.897
+    },
+    {
+     "w": "feeds",
+     "start": 55.484,
+     "end": 55.744,
+     "score": 0.911
+    },
+    {
+     "w": "lose",
+     "start": 55.764,
+     "end": 55.984,
+     "score": 0.78
+    },
+    {
+     "w": "composure",
+     "start": 56.024,
+     "end": 56.604,
+     "score": 0.882
+    },
+    {
+     "w": "A",
+     "start": 56.985,
+     "end": 57.045,
+     "score": 0.716
+    },
+    {
+     "w": "whisper",
+     "start": 57.065,
+     "end": 57.425,
+     "score": 0.871
+    },
+    {
+     "w": "turns",
+     "start": 57.465,
+     "end": 57.785,
+     "score": 0.779
+    },
+    {
+     "w": "to",
+     "start": 57.825,
+     "end": 57.925,
+     "score": 0.822
+    },
+    {
+     "w": "certain",
+     "start": 57.985,
+     "end": 58.305,
+     "score": 0.926
+    },
+    {
+     "w": "doom",
+     "start": 58.325,
+     "end": 58.665,
+     "score": 0.939
+    },
+    {
+     "w": "before",
+     "start": 58.705,
+     "end": 59.066,
+     "score": 0.838
+    },
+    {
+     "w": "a",
+     "start": 59.106,
+     "end": 59.146,
+     "score": 0.5
+    },
+    {
+     "w": "real",
+     "start": 59.206,
+     "end": 59.466,
+     "score": 0.929
+    },
+    {
+     "w": "disclosure",
+     "start": 59.506,
+     "end": 60.166,
+     "score": 0.799
+    },
+    {
+     "w": "Oh",
+     "start": 60.506,
+     "end": 60.606,
+     "score": 0.835
+    },
+    {
+     "w": "what",
+     "start": 60.686,
+     "end": 60.867,
+     "score": 0.808
+    },
+    {
+     "w": "a",
+     "start": 60.907,
+     "end": 60.927,
+     "score": 0.997
+    },
+    {
+     "w": "lovely",
+     "start": 61.107,
+     "end": 61.447,
+     "score": 0.956
+    },
+    {
+     "w": "logical",
+     "start": 61.567,
+     "end": 62.027,
+     "score": 0.882
+    },
+    {
+     "w": "and",
+     "start": 62.087,
+     "end": 62.187,
+     "score": 0.837
+    },
+    {
+     "w": "frenzied",
+     "start": 62.367,
+     "end": 62.828,
+     "score": 0.868
+    },
+    {
+     "w": "bit",
+     "start": 62.868,
+     "end": 63.008,
+     "score": 0.993
+    },
+    {
+     "w": "of",
+     "start": 63.068,
+     "end": 63.128,
+     "score": 0.75
+    },
+    {
+     "w": "news",
+     "start": 63.228,
+     "end": 63.668,
+     "score": 0.751
+    },
+    {
+     "w": "The",
+     "start": 63.988,
+     "end": 64.108,
+     "score": 0.962
+    },
+    {
+     "w": "rumour",
+     "start": 64.188,
+     "end": 64.528,
+     "score": 0.526
+    },
+    {
+     "w": "mill",
+     "start": 64.548,
+     "end": 64.789,
+     "score": 0.884
+    },
+    {
+     "w": "has",
+     "start": 64.829,
+     "end": 64.969,
+     "score": 0.927
+    },
+    {
+     "w": "doomed",
+     "start": 65.069,
+     "end": 65.369,
+     "score": 0.594
+    },
+    {
+     "w": "the",
+     "start": 65.409,
+     "end": 65.509,
+     "score": 0.797
+    },
+    {
+     "w": "math",
+     "start": 65.529,
+     "end": 65.729,
+     "score": 0.566
+    },
+    {
+     "w": "we",
+     "start": 65.769,
+     "end": 65.869,
+     "score": 0.994
+    },
+    {
+     "w": "all",
+     "start": 65.969,
+     "end": 66.109,
+     "score": 0.846
+    },
+    {
+     "w": "still",
+     "start": 66.149,
+     "end": 66.369,
+     "score": 0.939
+    },
+    {
+     "w": "have",
+     "start": 66.409,
+     "end": 66.629,
+     "score": 0.704
+    },
+    {
+     "w": "to",
+     "start": 66.669,
+     "end": 66.77,
+     "score": 0.807
+    },
+    {
+     "w": "use",
+     "start": 66.97,
+     "end": 67.15,
+     "score": 0.879
+    }
+   ]
+  },
+  {
+   "start": 68.455,
+   "end": 71.876,
+   "text": "December 2nd, NSA calls this a significant threat.",
+   "words": [
+    {
+     "w": "December",
+     "start": 68.455,
+     "end": 69.015,
+     "score": 0.908
+    },
+    {
+     "w": "2nd,",
+     "start": 69.095,
+     "end": 69.395,
+     "score": 0.862
+    },
+    {
+     "w": "NSA",
+     "start": 69.635,
+     "end": 70.075,
+     "score": 0.765
+    },
+    {
+     "w": "calls",
+     "start": 70.136,
+     "end": 70.376,
+     "score": 0.849
+    },
+    {
+     "w": "this",
+     "start": 70.416,
+     "end": 70.536,
+     "score": 0.912
+    },
+    {
+     "w": "a",
+     "start": 70.576,
+     "end": 70.596,
+     "score": 0.886
+    },
+    {
+     "w": "significant",
+     "start": 70.636,
+     "end": 71.136,
+     "score": 0.79
+    },
+    {
+     "w": "threat.",
+     "start": 71.216,
+     "end": 71.876,
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "start": 71.936,
+   "end": 75.077,
+   "text": "Eight giant firms back up the push, no details given out as yet.",
+   "words": [
+    {
+     "w": "Eight",
+     "start": 71.936,
+     "end": 72.116,
+     "score": 0.249
+    },
+    {
+     "w": "giant",
+     "start": 72.176,
+     "end": 72.456,
+     "score": 0.908
+    },
+    {
+     "w": "firms",
+     "start": 72.496,
+     "end": 72.816,
+     "score": 0.813
+    },
+    {
+     "w": "back",
+     "start": 72.876,
+     "end": 73.036,
+     "score": 0.965
+    },
+    {
+     "w": "up",
+     "start": 73.076,
+     "end": 73.176,
+     "score": 0.852
+    },
+    {
+     "w": "the",
+     "start": 73.216,
+     "end": 73.296,
+     "score": 0.85
+    },
+    {
+     "w": "push,",
+     "start": 73.336,
+     "end": 73.617,
+     "score": 0.923
+    },
+    {
+     "w": "no",
+     "start": 73.697,
+     "end": 73.877,
+     "score": 0.9
+    },
+    {
+     "w": "details",
+     "start": 73.957,
+     "end": 74.377,
+     "score": 0.818
+    },
+    {
+     "w": "given",
+     "start": 74.397,
+     "end": 74.577,
+     "score": 0.992
+    },
+    {
+     "w": "out",
+     "start": 74.637,
+     "end": 74.737,
+     "score": 0.836
+    },
+    {
+     "w": "as",
+     "start": 74.777,
+     "end": 74.837,
+     "score": 0.802
+    },
+    {
+     "w": "yet.",
+     "start": 74.877,
+     "end": 75.077,
+     "score": 0.894
+    }
+   ]
+  },
+  {
+   "start": 75.497,
+   "end": 78.778,
+   "text": "The rumor said that RSA was dead, yet RSA's proposed.",
+   "words": [
+    {
+     "w": "The",
+     "start": 75.497,
+     "end": 75.617,
+     "score": 0.764
+    },
+    {
+     "w": "rumor",
+     "start": 75.677,
+     "end": 75.977,
+     "score": 0.834
+    },
+    {
+     "w": "said",
+     "start": 76.017,
+     "end": 76.177,
+     "score": 0.947
+    },
+    {
+     "w": "that",
+     "start": 76.217,
+     "end": 76.317,
+     "score": 0.885
+    },
+    {
+     "w": "RSA",
+     "start": 76.497,
+     "end": 76.797,
+     "score": 0.767
+    },
+    {
+     "w": "was",
+     "start": 76.837,
+     "end": 76.958,
+     "score": 0.739
+    },
+    {
+     "w": "dead,",
+     "start": 77.058,
+     "end": 77.298,
+     "score": 0.967
+    },
+    {
+     "w": "yet",
+     "start": 77.378,
+     "end": 77.558,
+     "score": 0.814
+    },
+    {
+     "w": "RSA's",
+     "start": 77.778,
+     "end": 78.198,
+     "score": 0.613
+    },
+    {
+     "w": "proposed.",
+     "start": 78.258,
+     "end": 78.778,
+     "score": 0.809
+    }
+   ]
+  },
+  {
+   "start": 79.058,
+   "end": 82.839,
+   "text": "And Chrome drops P256CAs, the reason undisclosed.",
+   "words": [
+    {
+     "w": "And",
+     "start": 79.058,
+     "end": 79.158,
+     "score": 0.809
+    },
+    {
+     "w": "Chrome",
+     "start": 79.238,
+     "end": 79.498,
+     "score": 0.805
+    },
+    {
+     "w": "drops",
+     "start": 79.518,
+     "end": 79.738,
+     "score": 0.829
+    },
+    {
+     "w": "P256CAs,",
+     "start": 79.778,
+     "end": 81.439,
+     "score": 0.798
+    },
+    {
+     "w": "the",
+     "start": 81.479,
+     "end": 81.559,
+     "score": 0.848
+    },
+    {
+     "w": "reason",
+     "start": 81.599,
+     "end": 81.919,
+     "score": 0.868
+    },
+    {
+     "w": "undisclosed.",
+     "start": 82.059,
+     "end": 82.839,
+     "score": 0.818
+    }
+   ]
+  },
+  {
+   "start": 83.179,
+   "end": 85.62,
+   "text": "The FT named two labs and spared at RSA 2048.",
+   "words": [
+    {
+     "w": "The",
+     "start": 83.179,
+     "end": 83.319,
+     "score": 0.625
+    },
+    {
+     "w": "FT",
+     "start": 83.419,
+     "end": 83.739,
+     "score": 0.957
+    },
+    {
+     "w": "named",
+     "start": 83.779,
+     "end": 84.0,
+     "score": 0.785
+    },
+    {
+     "w": "two",
+     "start": 84.04,
+     "end": 84.2,
+     "score": 0.975
+    },
+    {
+     "w": "labs",
+     "start": 84.24,
+     "end": 84.5,
+     "score": 0.876
+    },
+    {
+     "w": "and",
+     "start": 84.58,
+     "end": 84.66,
+     "score": 0.738
+    },
+    {
+     "w": "spared",
+     "start": 84.68,
+     "end": 84.86,
+     "score": 0.442
+    },
+    {
+     "w": "at",
+     "start": 84.88,
+     "end": 84.94,
+     "score": 0.504
+    },
+    {
+     "w": "RSA",
+     "start": 85.04,
+     "end": 85.32,
+     "score": 0.685
+    },
+    {
+     "w": "2048.",
+     "start": 85.36,
+     "end": 85.62,
+     "score": 0.831
+    }
+   ]
+  },
+  {
+   "start": 85.8,
+   "end": 89.781,
+   "text": "The NYT heard NSA said pause the work and sit and wait.",
+   "words": [
+    {
+     "w": "The",
+     "start": 85.8,
+     "end": 86.82,
+     "score": 0.701
+    },
+    {
+     "w": "NYT",
+     "start": 86.94,
+     "end": 87.561,
+     "score": 0.833
+    },
+    {
+     "w": "heard",
+     "start": 87.621,
+     "end": 87.801,
+     "score": 0.767
+    },
+    {
+     "w": "NSA",
+     "start": 87.861,
+     "end": 88.241,
+     "score": 0.775
+    },
+    {
+     "w": "said",
+     "start": 88.281,
+     "end": 88.401,
+     "score": 0.792
+    },
+    {
+     "w": "pause",
+     "start": 88.481,
+     "end": 88.821,
+     "score": 0.874
+    },
+    {
+     "w": "the",
+     "start": 88.861,
+     "end": 88.921,
+     "score": 0.984
+    },
+    {
+     "w": "work",
+     "start": 88.961,
+     "end": 89.101,
+     "score": 0.994
+    },
+    {
+     "w": "and",
+     "start": 89.141,
+     "end": 89.221,
+     "score": 0.902
+    },
+    {
+     "w": "sit",
+     "start": 89.261,
+     "end": 89.421,
+     "score": 0.821
+    },
+    {
+     "w": "and",
+     "start": 89.441,
+     "end": 89.521,
+     "score": 0.794
+    },
+    {
+     "w": "wait.",
+     "start": 89.561,
+     "end": 89.781,
+     "score": 0.957
+    }
+   ]
+  },
+  {
+   "start": 90.041,
+   "end": 93.542,
+   "text": "Britain's NCSC weighed in, no math named plain and solid.",
+   "words": [
+    {
+     "w": "Britain's",
+     "start": 90.041,
+     "end": 90.401,
+     "score": 0.497
+    },
+    {
+     "w": "NCSC",
+     "start": 90.541,
+     "end": 91.302,
+     "score": 0.776
+    },
+    {
+     "w": "weighed",
+     "start": 91.342,
+     "end": 91.582,
+     "score": 0.405
+    },
+    {
+     "w": "in,",
+     "start": 91.642,
+     "end": 91.762,
+     "score": 0.873
+    },
+    {
+     "w": "no",
+     "start": 91.822,
+     "end": 92.002,
+     "score": 0.854
+    },
+    {
+     "w": "math",
+     "start": 92.042,
+     "end": 92.302,
+     "score": 0.853
+    },
+    {
+     "w": "named",
+     "start": 92.362,
+     "end": 92.582,
+     "score": 0.827
+    },
+    {
+     "w": "plain",
+     "start": 92.682,
+     "end": 92.942,
+     "score": 0.818
+    },
+    {
+     "w": "and",
+     "start": 92.962,
+     "end": 93.062,
+     "score": 0.774
+    },
+    {
+     "w": "solid.",
+     "start": 93.162,
+     "end": 93.542,
+     "score": 0.922
+    }
+   ]
+  },
+  {
+   "start": 94.083,
+   "end": 95.543,
+   "text": "That discovery is new.",
+   "words": [
+    {
+     "w": "That",
+     "start": 94.083,
+     "end": 94.263,
+     "score": 0.874
+    },
+    {
+     "w": "discovery",
+     "start": 94.323,
+     "end": 94.983,
+     "score": 0.892
+    },
+    {
+     "w": "is",
+     "start": 95.163,
+     "end": 95.263,
+     "score": 0.692
+    },
+    {
+     "w": "new.",
+     "start": 95.363,
+     "end": 95.543,
+     "score": 0.903
+    }
+   ]
+  },
+  {
+   "start": 95.803,
+   "end": 97.624,
+   "text": "And that discovery is valid.",
+   "words": [
+    {
+     "w": "And",
+     "start": 95.803,
+     "end": 95.883,
+     "score": 0.815
+    },
+    {
+     "w": "that",
+     "start": 95.903,
+     "end": 96.063,
+     "score": 0.758
+    },
+    {
+     "w": "discovery",
+     "start": 96.123,
+     "end": 96.844,
+     "score": 0.861
+    },
+    {
+     "w": "is",
+     "start": 96.964,
+     "end": 97.064,
+     "score": 0.768
+    },
+    {
+     "w": "valid.",
+     "start": 97.224,
+     "end": 97.624,
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "start": 97.704,
+   "end": 101.186,
+   "text": "That discovery is new and that discovery is valid.",
+   "words": [
+    {
+     "w": "That",
+     "start": 97.704,
+     "end": 97.904,
+     "score": 0.572
+    },
+    {
+     "w": "discovery",
+     "start": 97.924,
+     "end": 98.705,
+     "score": 0.832
+    },
+    {
+     "w": "is",
+     "start": 98.885,
+     "end": 98.985,
+     "score": 0.9
+    },
+    {
+     "w": "new",
+     "start": 99.045,
+     "end": 99.265,
+     "score": 0.779
+    },
+    {
+     "w": "and",
+     "start": 99.345,
+     "end": 99.445,
+     "score": 0.408
+    },
+    {
+     "w": "that",
+     "start": 99.485,
+     "end": 99.665,
+     "score": 0.745
+    },
+    {
+     "w": "discovery",
+     "start": 99.705,
+     "end": 100.466,
+     "score": 0.83
+    },
+    {
+     "w": "is",
+     "start": 100.646,
+     "end": 100.746,
+     "score": 0.799
+    },
+    {
+     "w": "valid.",
+     "start": 100.806,
+     "end": 101.186,
+     "score": 0.679
+    }
+   ]
+  },
+  {
+   "start": 101.446,
+   "end": 105.569,
+   "text": "They do not present an immediate and widespread threat.",
+   "words": [
+    {
+     "w": "They",
+     "start": 101.446,
+     "end": 101.627,
+     "score": 0.889
+    },
+    {
+     "w": "do",
+     "start": 101.707,
+     "end": 101.967,
+     "score": 0.951
+    },
+    {
+     "w": "not",
+     "start": 102.027,
+     "end": 102.187,
+     "score": 0.792
+    },
+    {
+     "w": "present",
+     "start": 102.347,
+     "end": 102.827,
+     "score": 0.92
+    },
+    {
+     "w": "an",
+     "start": 103.147,
+     "end": 103.228,
+     "score": 0.664
+    },
+    {
+     "w": "immediate",
+     "start": 103.268,
+     "end": 103.848,
+     "score": 0.829
+    },
+    {
+     "w": "and",
+     "start": 104.128,
+     "end": 104.208,
+     "score": 0.728
+    },
+    {
+     "w": "widespread",
+     "start": 104.288,
+     "end": 105.049,
+     "score": 0.824
+    },
+    {
+     "w": "threat.",
+     "start": 105.189,
+     "end": 105.569,
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "start": 108.751,
+   "end": 112.053,
+   "text": "Oh, what a lovely logical opaque new bit of news.",
+   "words": [
+    {
+     "w": "Oh,",
+     "start": 108.751,
+     "end": 108.951,
+     "score": 0.563
+    },
+    {
+     "w": "what",
+     "start": 109.031,
+     "end": 109.211,
+     "score": 0.826
+    },
+    {
+     "w": "a",
+     "start": 109.271,
+     "end": 109.311,
+     "score": 0.571
+    },
+    {
+     "w": "lovely",
+     "start": 109.371,
+     "end": 109.731,
+     "score": 0.912
+    },
+    {
+     "w": "logical",
+     "start": 109.791,
+     "end": 110.352,
+     "score": 0.932
+    },
+    {
+     "w": "opaque",
+     "start": 110.472,
+     "end": 110.872,
+     "score": 0.429
+    },
+    {
+     "w": "new",
+     "start": 110.932,
+     "end": 111.092,
+     "score": 0.614
+    },
+    {
+     "w": "bit",
+     "start": 111.112,
+     "end": 111.272,
+     "score": 0.89
+    },
+    {
+     "w": "of",
+     "start": 111.312,
+     "end": 111.372,
+     "score": 0.762
+    },
+    {
+     "w": "news.",
+     "start": 111.432,
+     "end": 112.053,
+     "score": 0.897
+    }
+   ]
+  },
+  {
+   "start": 112.273,
+   "end": 115.835,
+   "text": "They warn of something undisclosed in math we still must use.",
+   "words": [
+    {
+     "w": "They",
+     "start": 112.273,
+     "end": 112.413,
+     "score": 0.98
+    },
+    {
+     "w": "warn",
+     "start": 112.473,
+     "end": 112.753,
+     "score": 0.638
+    },
+    {
+     "w": "of",
+     "start": 112.793,
+     "end": 112.833,
+     "score": 0.978
+    },
+    {
+     "w": "something",
+     "start": 112.913,
+     "end": 113.274,
+     "score": 0.83
+    },
+    {
+     "w": "undisclosed",
+     "start": 113.354,
+     "end": 114.114,
+     "score": 0.906
+    },
+    {
+     "w": "in",
+     "start": 114.174,
+     "end": 114.234,
+     "score": 0.962
+    },
+    {
+     "w": "math",
+     "start": 114.274,
+     "end": 114.494,
+     "score": 0.909
+    },
+    {
+     "w": "we",
+     "start": 114.514,
+     "end": 114.674,
+     "score": 0.728
+    },
+    {
+     "w": "still",
+     "start": 114.694,
+     "end": 114.935,
+     "score": 0.922
+    },
+    {
+     "w": "must",
+     "start": 114.975,
+     "end": 115.135,
+     "score": 0.9
+    },
+    {
+     "w": "use.",
+     "start": 115.235,
+     "end": 115.835,
+     "score": 0.709
+    }
+   ]
+  },
+  {
+   "start": 115.895,
+   "end": 119.017,
+   "text": "The NSA says act right now a significant threat.",
+   "words": [
+    {
+     "w": "The",
+     "start": 115.895,
+     "end": 116.035,
+     "score": 0.465
+    },
+    {
+     "w": "NSA",
+     "start": 116.135,
+     "end": 116.716,
+     "score": 0.798
+    },
+    {
+     "w": "says",
+     "start": 116.756,
+     "end": 116.896,
+     "score": 0.745
+    },
+    {
+     "w": "act",
+     "start": 117.036,
+     "end": 117.156,
+     "score": 0.762
+    },
+    {
+     "w": "right",
+     "start": 117.216,
+     "end": 117.396,
+     "score": 0.786
+    },
+    {
+     "w": "now",
+     "start": 117.456,
+     "end": 117.676,
+     "score": 0.981
+    },
+    {
+     "w": "a",
+     "start": 117.756,
+     "end": 117.796,
+     "score": 0.761
+    },
+    {
+     "w": "significant",
+     "start": 117.876,
+     "end": 118.517,
+     "score": 0.934
+    },
+    {
+     "w": "threat.",
+     "start": 118.657,
+     "end": 119.017,
+     "score": 0.704
+    }
+   ]
+  },
+  {
+   "start": 119.457,
+   "end": 123.58,
+   "text": "They do not present an immediate and widespread threat.",
+   "words": [
+    {
+     "w": "They",
+     "start": 119.457,
+     "end": 119.617,
+     "score": 0.89
+    },
+    {
+     "w": "do",
+     "start": 119.697,
+     "end": 119.918,
+     "score": 0.995
+    },
+    {
+     "w": "not",
+     "start": 119.958,
+     "end": 120.138,
+     "score": 0.827
+    },
+    {
+     "w": "present",
+     "start": 120.338,
+     "end": 120.818,
+     "score": 0.86
+    },
+    {
+     "w": "an",
+     "start": 121.138,
+     "end": 121.218,
+     "score": 0.624
+    },
+    {
+     "w": "immediate",
+     "start": 121.258,
+     "end": 121.899,
+     "score": 0.81
+    },
+    {
+     "w": "and",
+     "start": 122.219,
+     "end": 122.319,
+     "score": 0.932
+    },
+    {
+     "w": "widespread",
+     "start": 122.379,
+     "end": 123.16,
+     "score": 0.649
+    },
+    {
+     "w": "threat.",
+     "start": 123.26,
+     "end": 123.58,
+     "score": 0.557
+    }
+   ]
+  },
+  {
+   "start": 126.687,
+   "end": 129.99,
+   "text": "December 4th, the Bitcoin price dropped under 50K.",
+   "words": [
+    {
+     "w": "December",
+     "start": 126.687,
+     "end": 127.208,
+     "score": 0.994
+    },
+    {
+     "w": "4th,",
+     "start": 127.248,
+     "end": 127.568,
+     "score": 0.814
+    },
+    {
+     "w": "the",
+     "start": 127.608,
+     "end": 127.688,
+     "score": 0.836
+    },
+    {
+     "w": "Bitcoin",
+     "start": 127.708,
+     "end": 128.188,
+     "score": 0.937
+    },
+    {
+     "w": "price",
+     "start": 128.228,
+     "end": 128.469,
+     "score": 0.819
+    },
+    {
+     "w": "dropped",
+     "start": 128.509,
+     "end": 128.729,
+     "score": 0.939
+    },
+    {
+     "w": "under",
+     "start": 128.789,
+     "end": 129.89,
+     "score": 0.675
+    },
+    {
+     "w": "50K.",
+     "start": 129.91,
+     "end": 129.99,
+     "score": 0.7
+    }
+   ]
+  },
+  {
+   "start": 130.17,
+   "end": 133.713,
+   "text": "Nine billion bucks all realized as outflows joined the fray.",
+   "words": [
+    {
+     "w": "Nine",
+     "start": 130.17,
+     "end": 130.51,
+     "score": 0.946
+    },
+    {
+     "w": "billion",
+     "start": 130.611,
+     "end": 130.971,
+     "score": 0.87
+    },
+    {
+     "w": "bucks",
+     "start": 131.071,
+     "end": 131.331,
+     "score": 0.874
+    },
+    {
+     "w": "all",
+     "start": 131.391,
+     "end": 131.551,
+     "score": 0.781
+    },
+    {
+     "w": "realized",
+     "start": 131.591,
+     "end": 132.172,
+     "score": 0.847
+    },
+    {
+     "w": "as",
+     "start": 132.232,
+     "end": 132.292,
+     "score": 0.737
+    },
+    {
+     "w": "outflows",
+     "start": 132.352,
+     "end": 132.893,
+     "score": 0.82
+    },
+    {
+     "w": "joined",
+     "start": 132.933,
+     "end": 133.193,
+     "score": 0.696
+    },
+    {
+     "w": "the",
+     "start": 133.213,
+     "end": 133.293,
+     "score": 0.83
+    },
+    {
+     "w": "fray.",
+     "start": 133.333,
+     "end": 133.713,
+     "score": 0.921
+    }
+   ]
+  },
+  {
+   "start": 133.733,
+   "end": 137.437,
+   "text": "A claim said open AI proved P equals BQP.",
+   "words": [
+    {
+     "w": "A",
+     "start": 133.733,
+     "end": 133.753,
+     "score": 0.002
+    },
+    {
+     "w": "claim",
+     "start": 134.174,
+     "end": 134.494,
+     "score": 0.93
+    },
+    {
+     "w": "said",
+     "start": 134.554,
+     "end": 134.694,
+     "score": 0.596
+    },
+    {
+     "w": "open",
+     "start": 134.754,
+     "end": 134.954,
+     "score": 0.82
+    },
+    {
+     "w": "AI",
+     "start": 134.994,
+     "end": 135.335,
+     "score": 0.761
+    },
+    {
+     "w": "proved",
+     "start": 135.375,
+     "end": 135.615,
+     "score": 0.503
+    },
+    {
+     "w": "P",
+     "start": 135.675,
+     "end": 136.055,
+     "score": 0.979
+    },
+    {
+     "w": "equals",
+     "start": 136.095,
+     "end": 136.476,
+     "score": 0.862
+    },
+    {
+     "w": "BQP.",
+     "start": 136.576,
+     "end": 137.437,
+     "score": 0.877
+    }
+   ]
+  },
+  {
+   "start": 137.817,
+   "end": 139.358,
+   "text": "A billion wiped off quantum.",
+   "words": [
+    {
+     "w": "A",
+     "start": 137.817,
+     "end": 137.857,
+     "score": 0.606
+    },
+    {
+     "w": "billion",
+     "start": 138.017,
+     "end": 138.417,
+     "score": 0.824
+    },
+    {
+     "w": "wiped",
+     "start": 138.457,
+     "end": 138.718,
+     "score": 0.821
+    },
+    {
+     "w": "off",
+     "start": 138.778,
+     "end": 138.898,
+     "score": 0.997
+    },
+    {
+     "w": "quantum.",
+     "start": 138.958,
+     "end": 139.358,
+     "score": 0.552
+    }
+   ]
+  },
+  {
+   "start": 139.598,
+   "end": 140.88,
+   "text": "They denied it publicly.",
+   "words": [
+    {
+     "w": "They",
+     "start": 139.598,
+     "end": 139.719,
+     "score": 0.884
+    },
+    {
+     "w": "denied",
+     "start": 139.739,
+     "end": 140.159,
+     "score": 0.862
+    },
+    {
+     "w": "it",
+     "start": 140.199,
+     "end": 140.259,
+     "score": 0.746
+    },
+    {
+     "w": "publicly.",
+     "start": 140.379,
+     "end": 140.88,
+     "score": 0.95
+    }
+   ]
+  },
+  {
+   "start": 141.54,
+   "end": 144.723,
+   "text": "For rumored curve attacks, the guess ran 12 million a key.",
+   "words": [
+    {
+     "w": "For",
+     "start": 141.54,
+     "end": 141.72,
+     "score": 0.772
+    },
+    {
+     "w": "rumored",
+     "start": 141.82,
+     "end": 142.181,
+     "score": 0.817
+    },
+    {
+     "w": "curve",
+     "start": 142.241,
+     "end": 142.521,
+     "score": 0.907
+    },
+    {
+     "w": "attacks,",
+     "start": 142.541,
+     "end": 142.961,
+     "score": 0.803
+    },
+    {
+     "w": "the",
+     "start": 143.001,
+     "end": 143.081,
+     "score": 0.974
+    },
+    {
+     "w": "guess",
+     "start": 143.122,
+     "end": 143.322,
+     "score": 0.759
+    },
+    {
+     "w": "ran",
+     "start": 143.382,
+     "end": 143.562,
+     "score": 0.899
+    },
+    {
+     "w": "12",
+     "start": 143.742,
+     "end": 143.922,
+     "score": 0.682
+    },
+    {
+     "w": "million",
+     "start": 143.982,
+     "end": 144.283,
+     "score": 0.878
+    },
+    {
+     "w": "a",
+     "start": 144.303,
+     "end": 144.323,
+     "score": 0.981
+    },
+    {
+     "w": "key.",
+     "start": 144.383,
+     "end": 144.723,
+     "score": 0.845
+    }
+   ]
+  },
+  {
+   "start": 145.063,
+   "end": 147.185,
+   "text": "Up to 860 billion bucks.",
+   "words": [
+    {
+     "w": "Up",
+     "start": 145.063,
+     "end": 145.143,
+     "score": 0.972
+    },
+    {
+     "w": "to",
+     "start": 145.163,
+     "end": 145.283,
+     "score": 0.594
+    },
+    {
+     "w": "860",
+     "start": 145.904,
+     "end": 146.304,
+     "score": 0.945
+    },
+    {
+     "w": "billion",
+     "start": 146.384,
+     "end": 146.765,
+     "score": 0.826
+    },
+    {
+     "w": "bucks.",
+     "start": 146.845,
+     "end": 147.185,
+     "score": 0.891
+    }
+   ]
+  },
+  {
+   "start": 148.807,
+   "end": 150.468,
+   "text": "No two folks could",
+   "words": [
+    {
+     "w": "No",
+     "start": 148.807,
+     "end": 149.027,
+     "score": 0.891
+    },
+    {
+     "w": "two",
+     "start": 149.127,
+     "end": 149.347,
+     "score": 0.938
+    },
+    {
+     "w": "folks",
+     "start": 149.467,
+     "end": 149.827,
+     "score": 0.913
+    },
+    {
+     "w": "could",
+     "start": 150.308,
+     "end": 150.468,
+     "score": 0.517
+    }
+   ]
+  },
+  {
+   "start": 152.742,
+   "end": 156.285,
+   "text": "December 5th, both open AI and anthropic stepped in view.",
+   "words": [
+    {
+     "w": "December",
+     "start": 152.742,
+     "end": 153.383,
+     "score": 0.972
+    },
+    {
+     "w": "5th,",
+     "start": 153.503,
+     "end": 153.683,
+     "score": 0.72
+    },
+    {
+     "w": "both",
+     "start": 153.763,
+     "end": 153.983,
+     "score": 0.817
+    },
+    {
+     "w": "open",
+     "start": 154.063,
+     "end": 154.283,
+     "score": 0.919
+    },
+    {
+     "w": "AI",
+     "start": 154.383,
+     "end": 154.704,
+     "score": 0.782
+    },
+    {
+     "w": "and",
+     "start": 154.724,
+     "end": 154.824,
+     "score": 0.573
+    },
+    {
+     "w": "anthropic",
+     "start": 154.884,
+     "end": 155.504,
+     "score": 0.754
+    },
+    {
+     "w": "stepped",
+     "start": 155.564,
+     "end": 155.844,
+     "score": 0.626
+    },
+    {
+     "w": "in",
+     "start": 155.904,
+     "end": 155.985,
+     "score": 0.925
+    },
+    {
+     "w": "view.",
+     "start": 156.045,
+     "end": 156.285,
+     "score": 0.955
+    }
+   ]
+  },
+  {
+   "start": 156.865,
+   "end": 160.648,
+   "text": "Our own researchers testing unreleased new models found it true.",
+   "words": [
+    {
+     "w": "Our",
+     "start": 156.865,
+     "end": 156.985,
+     "score": 0.721
+    },
+    {
+     "w": "own",
+     "start": 157.065,
+     "end": 157.225,
+     "score": 0.622
+    },
+    {
+     "w": "researchers",
+     "start": 157.286,
+     "end": 157.926,
+     "score": 0.763
+    },
+    {
+     "w": "testing",
+     "start": 158.026,
+     "end": 158.466,
+     "score": 0.982
+    },
+    {
+     "w": "unreleased",
+     "start": 158.546,
+     "end": 159.027,
+     "score": 0.792
+    },
+    {
+     "w": "new",
+     "start": 159.087,
+     "end": 159.247,
+     "score": 0.926
+    },
+    {
+     "w": "models",
+     "start": 159.327,
+     "end": 159.707,
+     "score": 0.886
+    },
+    {
+     "w": "found",
+     "start": 159.787,
+     "end": 160.088,
+     "score": 0.877
+    },
+    {
+     "w": "it",
+     "start": 160.148,
+     "end": 160.228,
+     "score": 0.724
+    },
+    {
+     "w": "true.",
+     "start": 160.308,
+     "end": 160.648,
+     "score": 0.845
+    }
+   ]
+  },
+  {
+   "start": 161.269,
+   "end": 163.13,
+   "text": "The weakness always lived in math.",
+   "words": [
+    {
+     "w": "The",
+     "start": 161.269,
+     "end": 161.389,
+     "score": 0.886
+    },
+    {
+     "w": "weakness",
+     "start": 161.429,
+     "end": 161.929,
+     "score": 0.91
+    },
+    {
+     "w": "always",
+     "start": 162.009,
+     "end": 162.389,
+     "score": 0.827
+    },
+    {
+     "w": "lived",
+     "start": 162.449,
+     "end": 162.65,
+     "score": 0.902
+    },
+    {
+     "w": "in",
+     "start": 162.71,
+     "end": 162.77,
+     "score": 0.997
+    },
+    {
+     "w": "math.",
+     "start": 162.83,
+     "end": 163.13,
+     "score": 0.874
+    }
+   ]
+  },
+  {
+   "start": 163.27,
+   "end": 165.392,
+   "text": "Post-quantum standards stay intact.",
+   "words": [
+    {
+     "w": "Post-quantum",
+     "start": 163.27,
+     "end": 164.031,
+     "score": 0.842
+    },
+    {
+     "w": "standards",
+     "start": 164.091,
+     "end": 164.571,
+     "score": 0.869
+    },
+    {
+     "w": "stay",
+     "start": 164.631,
+     "end": 164.851,
+     "score": 0.887
+    },
+    {
+     "w": "intact.",
+     "start": 164.891,
+     "end": 165.392,
+     "score": 0.918
+    }
+   ]
+  },
+  {
+   "start": 165.672,
+   "end": 167.713,
+   "text": "Not linked to those four lattice papers.",
+   "words": [
+    {
+     "w": "Not",
+     "start": 165.672,
+     "end": 165.912,
+     "score": 0.759
+    },
+    {
+     "w": "linked",
+     "start": 165.992,
+     "end": 166.232,
+     "score": 0.727
+    },
+    {
+     "w": "to",
+     "start": 166.252,
+     "end": 166.332,
+     "score": 0.896
+    },
+    {
+     "w": "those",
+     "start": 166.372,
+     "end": 166.613,
+     "score": 0.891
+    },
+    {
+     "w": "four",
+     "start": 166.693,
+     "end": 166.893,
+     "score": 0.897
+    },
+    {
+     "w": "lattice",
+     "start": 166.953,
+     "end": 167.273,
+     "score": 0.893
+    },
+    {
+     "w": "papers.",
+     "start": 167.313,
+     "end": 167.713,
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "start": 167.794,
+   "end": 168.554,
+   "text": "No connection.",
+   "words": [
+    {
+     "w": "No",
+     "start": 167.794,
+     "end": 167.994,
+     "score": 0.888
+    },
+    {
+     "w": "connection.",
+     "start": 168.074,
+     "end": 168.554,
+     "score": 0.852
+    }
+   ]
+  },
+  {
+   "start": 168.734,
+   "end": 169.355,
+   "text": "That's a fact.",
+   "words": [
+    {
+     "w": "That's",
+     "start": 168.734,
+     "end": 168.914,
+     "score": 0.7
+    },
+    {
+     "w": "a",
+     "start": 168.934,
+     "end": 168.954,
+     "score": 0.807
+    },
+    {
+     "w": "fact.",
+     "start": 169.035,
+     "end": 169.355,
+     "score": 0.969
+    }
+   ]
+  },
+  {
+   "start": 170.196,
+   "end": 173.599,
+   "text": "Not publishing our methods or exact discovery timelines.",
+   "words": [
+    {
+     "w": "Not",
+     "start": 170.196,
+     "end": 170.376,
+     "score": 0.858
+    },
+    {
+     "w": "publishing",
+     "start": 170.476,
+     "end": 170.976,
+     "score": 0.844
+    },
+    {
+     "w": "our",
+     "start": 171.097,
+     "end": 171.217,
+     "score": 0.887
+    },
+    {
+     "w": "methods",
+     "start": 171.317,
+     "end": 171.697,
+     "score": 0.849
+    },
+    {
+     "w": "or",
+     "start": 171.777,
+     "end": 171.877,
+     "score": 0.782
+    },
+    {
+     "w": "exact",
+     "start": 171.937,
+     "end": 172.338,
+     "score": 0.928
+    },
+    {
+     "w": "discovery",
+     "start": 172.418,
+     "end": 172.919,
+     "score": 0.912
+    },
+    {
+     "w": "timelines.",
+     "start": 172.959,
+     "end": 173.599,
+     "score": 0.873
+    }
+   ]
+  },
+  {
+   "start": 173.84,
+   "end": 181.508,
+   "text": "They'll migrate half-127, adding safeguard guidelines, with EO-14-412 still in place and TLS-13.",
+   "words": [
+    {
+     "w": "They'll",
+     "start": 173.84,
+     "end": 174.04,
+     "score": 0.378
+    },
+    {
+     "w": "migrate",
+     "start": 174.14,
+     "end": 174.62,
+     "score": 0.834
+    },
+    {
+     "w": "half-127,",
+     "start": 174.66,
+     "end": 175.742,
+     "score": 0.602
+    },
+    {
+     "w": "adding",
+     "start": 175.982,
+     "end": 176.202,
+     "score": 0.893
+    },
+    {
+     "w": "safeguard",
+     "start": 176.282,
+     "end": 176.823,
+     "score": 0.83
+    },
+    {
+     "w": "guidelines,",
+     "start": 176.863,
+     "end": 177.443,
+     "score": 0.771
+    },
+    {
+     "w": "with",
+     "start": 177.684,
+     "end": 177.784,
+     "score": 0.705
+    },
+    {
+     "w": "EO-14-412",
+     "start": 177.864,
+     "end": 179.085,
+     "score": 0.748
+    },
+    {
+     "w": "still",
+     "start": 179.105,
+     "end": 179.285,
+     "score": 0.774
+    },
+    {
+     "w": "in",
+     "start": 179.305,
+     "end": 179.386,
+     "score": 0.934
+    },
+    {
+     "w": "place",
+     "start": 179.426,
+     "end": 179.686,
+     "score": 0.904
+    },
+    {
+     "w": "and",
+     "start": 179.746,
+     "end": 179.826,
+     "score": 0.718
+    },
+    {
+     "w": "TLS-13.",
+     "start": 179.986,
+     "end": 181.508,
+     "score": 0.777
+    }
+   ]
+  },
+  {
+   "start": 181.708,
+   "end": 185.232,
+   "text": "Propose new rules this month for federal contractors.",
+   "words": [
+    {
+     "w": "Propose",
+     "start": 181.708,
+     "end": 182.189,
+     "score": 0.72
+    },
+    {
+     "w": "new",
+     "start": 182.289,
+     "end": 182.469,
+     "score": 0.759
+    },
+    {
+     "w": "rules",
+     "start": 182.609,
+     "end": 183.07,
+     "score": 0.848
+    },
+    {
+     "w": "this",
+     "start": 183.13,
+     "end": 183.31,
+     "score": 0.936
+    },
+    {
+     "w": "month",
+     "start": 183.39,
+     "end": 183.69,
+     "score": 0.875
+    },
+    {
+     "w": "for",
+     "start": 183.79,
+     "end": 183.931,
+     "score": 0.969
+    },
+    {
+     "w": "federal",
+     "start": 184.031,
+     "end": 184.431,
+     "score": 0.888
+    },
+    {
+     "w": "contractors.",
+     "start": 184.491,
+     "end": 185.232,
+     "score": 0.943
+    }
+   ]
+  },
+  {
+   "start": 186.033,
+   "end": 186.754,
+   "text": "PQC!",
+   "words": [
+    {
+     "w": "PQC!",
+     "start": 186.033,
+     "end": 186.754,
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "start": 190.87,
+   "end": 193.831,
+   "text": "A lovely, lovely, cool, opaque, uncanny bit of news.",
+   "words": [
+    {
+     "w": "A",
+     "start": 190.87,
+     "end": 190.91,
+     "score": 0.56
+    },
+    {
+     "w": "lovely,",
+     "start": 190.97,
+     "end": 191.33,
+     "score": 0.952
+    },
+    {
+     "w": "lovely,",
+     "start": 191.39,
+     "end": 191.75,
+     "score": 0.905
+    },
+    {
+     "w": "cool,",
+     "start": 191.81,
+     "end": 192.05,
+     "score": 0.543
+    },
+    {
+     "w": "opaque,",
+     "start": 192.11,
+     "end": 192.431,
+     "score": 0.518
+    },
+    {
+     "w": "uncanny",
+     "start": 192.531,
+     "end": 193.071,
+     "score": 0.731
+    },
+    {
+     "w": "bit",
+     "start": 193.151,
+     "end": 193.291,
+     "score": 0.941
+    },
+    {
+     "w": "of",
+     "start": 193.331,
+     "end": 193.391,
+     "score": 0.96
+    },
+    {
+     "w": "news.",
+     "start": 193.451,
+     "end": 193.831,
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "start": 194.211,
+   "end": 197.492,
+   "text": "The NSA says act right now on some math that we still must use.",
+   "words": [
+    {
+     "w": "The",
+     "start": 194.211,
+     "end": 194.331,
+     "score": 0.823
+    },
+    {
+     "w": "NSA",
+     "start": 194.431,
+     "end": 195.072,
+     "score": 0.748
+    },
+    {
+     "w": "says",
+     "start": 195.112,
+     "end": 195.252,
+     "score": 0.699
+    },
+    {
+     "w": "act",
+     "start": 195.312,
+     "end": 195.492,
+     "score": 0.637
+    },
+    {
+     "w": "right",
+     "start": 195.512,
+     "end": 195.732,
+     "score": 0.478
+    },
+    {
+     "w": "now",
+     "start": 195.752,
+     "end": 195.912,
+     "score": 0.922
+    },
+    {
+     "w": "on",
+     "start": 195.972,
+     "end": 196.052,
+     "score": 0.758
+    },
+    {
+     "w": "some",
+     "start": 196.092,
+     "end": 196.232,
+     "score": 0.786
+    },
+    {
+     "w": "math",
+     "start": 196.252,
+     "end": 196.432,
+     "score": 0.473
+    },
+    {
+     "w": "that",
+     "start": 196.452,
+     "end": 196.572,
+     "score": 0.692
+    },
+    {
+     "w": "we",
+     "start": 196.592,
+     "end": 196.672,
+     "score": 0.339
+    },
+    {
+     "w": "still",
+     "start": 196.692,
+     "end": 196.912,
+     "score": 0.944
+    },
+    {
+     "w": "must",
+     "start": 196.932,
+     "end": 197.072,
+     "score": 0.357
+    },
+    {
+     "w": "use.",
+     "start": 197.252,
+     "end": 197.492,
+     "score": 0.683
+    }
+   ]
+  },
+  {
+   "start": 197.813,
+   "end": 199.333,
+   "text": "The UK keeps its 31.",
+   "words": [
+    {
+     "w": "The",
+     "start": 197.813,
+     "end": 197.933,
+     "score": 0.758
+    },
+    {
+     "w": "UK",
+     "start": 198.033,
+     "end": 198.453,
+     "score": 0.811
+    },
+    {
+     "w": "keeps",
+     "start": 198.493,
+     "end": 198.693,
+     "score": 0.916
+    },
+    {
+     "w": "its",
+     "start": 198.773,
+     "end": 198.873,
+     "score": 0.42
+    },
+    {
+     "w": "31.",
+     "start": 199.073,
+     "end": 199.333,
+     "score": 0.832
+    }
+   ]
+  },
+  {
+   "start": 199.513,
+   "end": 201.814,
+   "text": "The US deadline's still the same.",
+   "words": [
+    {
+     "w": "The",
+     "start": 199.513,
+     "end": 199.593,
+     "score": 0.624
+    },
+    {
+     "w": "US",
+     "start": 199.673,
+     "end": 199.893,
+     "score": 0.472
+    },
+    {
+     "w": "deadline's",
+     "start": 199.973,
+     "end": 200.494,
+     "score": 0.702
+    },
+    {
+     "w": "still",
+     "start": 200.534,
+     "end": 200.734,
+     "score": 0.941
+    },
+    {
+     "w": "the",
+     "start": 200.754,
+     "end": 200.814,
+     "score": 0.089
+    },
+    {
+     "w": "same.",
+     "start": 200.874,
+     "end": 201.814,
+     "score": 0.543
+    }
+   ]
+  },
+  {
+   "start": 202.254,
+   "end": 208.737,
+   "text": "They do not present an immediate and widespread threat.",
+   "words": [
+    {
+     "w": "They",
+     "start": 202.254,
+     "end": 202.434,
+     "score": 0.928
+    },
+    {
+     "w": "do",
+     "start": 202.634,
+     "end": 202.934,
+     "score": 0.774
+    },
+    {
+     "w": "not",
+     "start": 202.954,
+     "end": 203.275,
+     "score": 0.74
+    },
+    {
+     "w": "present",
+     "start": 203.395,
+     "end": 203.975,
+     "score": 0.727
+    },
+    {
+     "w": "an",
+     "start": 204.335,
+     "end": 204.435,
+     "score": 0.651
+    },
+    {
+     "w": "immediate",
+     "start": 204.515,
+     "end": 205.275,
+     "score": 0.575
+    },
+    {
+     "w": "and",
+     "start": 206.356,
+     "end": 206.456,
+     "score": 0.37
+    },
+    {
+     "w": "widespread",
+     "start": 206.556,
+     "end": 208.336,
+     "score": 0.592
+    },
+    {
+     "w": "threat.",
+     "start": 208.436,
+     "end": 208.737,
+     "score": 0.385
+    }
+   ]
+  },
+  {
+   "start": 208.957,
+   "end": 210.837,
+   "text": "No name.",
+   "words": [
+    {
+     "w": "No",
+     "start": 208.957,
+     "end": 209.337,
+     "score": 0.791
+    },
+    {
+     "w": "name.",
+     "start": 209.357,
+     "end": 210.837,
+     "score": 0.803
+    }
+   ]
+  },
+  {
+   "start": 211.017,
+   "end": 212.418,
+   "text": "So kindly migrate.",
+   "words": [
+    {
+     "w": "So",
+     "start": 211.017,
+     "end": 211.318,
+     "score": 0.876
+    },
+    {
+     "w": "kindly",
+     "start": 211.458,
+     "end": 212.018,
+     "score": 0.87
+    },
+    {
+     "w": "migrate.",
+     "start": 212.098,
+     "end": 212.418,
+     "score": 0.25
+    }
+   ]
+  }
+ ]
+}

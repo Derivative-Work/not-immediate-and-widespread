@@ -1,0 +1,25 @@
+// Shared settings: the frame and the look (config/look.json), the seed, the timing map, the edit and the surtitles.
+import look from '../../config/look.json';
+import seeds from '../../config/seeds.json';
+import tmap from '../../timing/map.json';
+import edit from '../../config/edit.json';
+import surtitles from '../../config/surtitles.json';
+
+export const LOOK = look as any;
+export const MAP = tmap as any;
+export const EDIT = edit as any;
+export const CARDS = (surtitles as any).cards as any[];
+export const W = LOOK.frame.width as number;
+export const H = LOOK.frame.height as number;
+export const FPS = LOOK.frame.fps as number;
+export const SEED = (seeds as any).main as number;
+/** Plate pixels to frame pixels. */
+export const PS = W / LOOK.plate.width;
+export const sec = (s: number) => Math.round(s * FPS);
+/** Song time 0 sits after the pre-roll (the pre-show announcement's placeholder). */
+export const PRE_F = sec(LOOK.preroll_s);
+export const END_S = LOOK.trim.silent_by_s as number;
+export const TOTAL_F = PRE_F + sec(END_S) + sec(EDIT.tail_s);
+export const songS = (frame: number) => (frame - PRE_F) / FPS;
+export const LINES: Record<string, any> = Object.fromEntries(MAP.lines.map((l: any) => [l.key, l]));
+export const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;

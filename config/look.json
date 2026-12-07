@@ -1,0 +1,96 @@
+{
+ "_doc": "M4 look and layout (remotion/src). The frame is 16:9 (decisions 12). Plate pixels are the picked plate's (2560x1440), scaled to the frame. 'bedsheet' is the sheet's corners in plate pixels (TL, TR, BR, BL), measured by eye on the plate at 3x (production log 14); 'projection' insets the projected slide inside it. 'trim': the agent's fade (decisions 7): from the coda's last chord (219.0 s) plus 0.1 s to silence by 219.90 s. 'preroll_s': the placeholder's length before the song (decisions 6; the brief's announcement is about 30 s), replaced by the human's recording. 'easel': the easel board's white face in plate pixels (TL, TR, BR, BL; measured the same way) and the sign painted on it (ST01: the society's name and the show title; decisions 5 and 10), visible in every shot since the easel is the plate's.",
+ "frame": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30
+ },
+ "plate": {
+  "width": 2560,
+  "height": 1440
+ },
+ "preroll_s": 30,
+ "trim": {
+  "fade_from_s": 219.1,
+  "silent_by_s": 219.9
+ },
+ "bedsheet": [
+  [
+   826,
+   62
+  ],
+  [
+   1742,
+   55
+  ],
+  [
+   1750,
+   430
+  ],
+  [
+   824,
+   434
+  ]
+ ],
+ "projection": {
+  "inset_x": 0.035,
+  "inset_y": 0.07,
+  "slide": [
+   1600,
+   610
+  ],
+  "throw": 0.33,
+  "blur_px": 1.1,
+  "edge_blur_px": 2.6,
+  "ink": "#2a2622"
+ },
+ "surtitle": {
+  "font": "Old Standard TT",
+  "quote_px": 50,
+  "say_px": 42,
+  "credit_px": 34,
+  "tier_px": 30,
+  "line_height": 1.18
+ },
+ "camcorder": {
+  "grain": 0.07,
+  "soften_px": 0.7,
+  "saturate": 0.88,
+  "contrast": 1.06,
+  "brightness": 0.97,
+  "vignette": 0.32
+ },
+ "easel": {
+  "quad": [
+   [
+    361,
+    732
+   ],
+   [
+    686,
+    731
+   ],
+   [
+    721,
+    931
+   ],
+   [
+    380,
+    940
+   ]
+  ],
+  "board": [
+   1300,
+   800
+  ],
+  "ink": "#2b2118",
+  "lines": [
+   "The Much Hedging",
+   "Amateur Operatic Society",
+   "presents",
+   "(Not) Immediate",
+   "and Widespread",
+   "One Night Only"
+  ]
+ }
+}

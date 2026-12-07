@@ -1,5 +1,5 @@
 {
- "_doc": "M4 surtitles, drafted 2026-12-07 from docs/surtitle_sources.md (production log 13). Each card: the lyric lines it spans (timing/map.json keys), 'quotes' shown inside quotation marks (verbatim, each checked against its saved page in docs/sources/ by scripts/surtitles_check.py), 'say' (the production's own words, never in quotation marks), 'credit' (who, where, when) and 'tier' (RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · VERIFIED; never rounded up). 'gate' marks a card waiting on the human's answer (docs/plan.md, M1 and M2 gate, question 3.n); 'redact' keeps only the listed words of a quote visible (Act 2 chorus). 'release_day' marks cards to recheck at M6.",
+ "_doc": "M4 surtitles, drafted 2026-12-07 from docs/surtitle_sources.md (production log 13). Each card: the lyric lines it spans (timing/map.json keys), 'quotes' shown inside quotation marks (verbatim, each checked against its saved page in docs/sources/ by scripts/surtitles_check.py), 'say' (the production's own words, never in quotation marks), 'credit' (who, where, when) and 'tier' (RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · VERIFIED; never rounded up). 'gate' marks a card waiting on the human's answer (docs/plan.md, M1 and M2 gate, question 3.n); 'redact' keeps only the listed words of a quote visible (Act 2 chorus). 'release_day' marks cards to recheck at M6. 'say_after' puts the card's own words after its quotes; 'inline' runs them into the first quote.",
  "cards": [
   {
    "id": "V1a",
@@ -294,7 +294,8 @@
     }
    ],
    "credit": "The New York Times, Dec 3, 2026, via Bitcoin Magazine · not addressed by the NSA, OpenAI or Anthropic",
-   "tier": "REPORTED (UNCONFIRMED)"
+   "tier": "REPORTED (UNCONFIRMED)",
+   "inline": true
   },
   {
    "id": "V2g",
@@ -387,7 +388,8 @@
    "tier": "REPORTED",
    "also_in": [
     "docs/planning_chat/planning_chat.md"
-   ]
+   ],
+   "say_after": true
   },
   {
    "id": "V3b",
@@ -547,7 +549,8 @@
    ],
    "say": "Their own systems' migration brought forward to the",
    "credit": "Anthropic and OpenAI, joint statement · Dec 5, 2026",
-   "tier": "OFFICIAL STATEMENT"
+   "tier": "OFFICIAL STATEMENT",
+   "inline": true
   },
   {
    "id": "B6",
@@ -597,7 +600,8 @@
    ],
    "say": "UK: unchanged. US: EO 14412's dates unchanged (2030 and 2031).",
    "credit": "NCSC, Dec 2, 2026 · EO 14412",
-   "tier": "OFFICIAL STATEMENT"
+   "tier": "OFFICIAL STATEMENT",
+   "say_after": true
   },
   {
    "id": "F3",
@@ -613,7 +617,8 @@
    ],
    "say": "No finding named.",
    "credit": "ONCD, NSA and CISA joint statement · Dec 2, 2026",
-   "tier": "OFFICIAL STATEMENT"
+   "tier": "OFFICIAL STATEMENT",
+   "say_after": true
   }
  ]
 }

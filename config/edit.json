@@ -1,0 +1,75 @@
+{
+ "_doc": "M4 edit, first pass (production log 14): what each shot shows until the M3 clips exist. 'still' is a locked composite (assets/gen/comps/<item>/<pick>_locked.png, staged into remotion/public/gen/ by scripts/stage_public.py) or the plate; 'push' is a digital push-in as [cx, cy, zoom] in plate pixels, eased in over 'push_s'; pushes keep the bedsheet in frame, since the surtitles are projected on it. Blackouts snap (decisions 9). 'tail_s': black after the trim.",
+ "tail_s": 1.0,
+ "shots": {
+  "ST01": {
+   "still": "plate_closed"
+  },
+  "ST02": {
+   "still": "plate_open"
+  },
+  "ST03": {
+   "still": "comp_mill"
+  },
+  "ST04": {
+   "still": "comp_mill",
+   "push": [
+    1288,
+    566,
+    1.38
+   ],
+   "push_s": 1.2
+  },
+  "ST05": {
+   "still": "comp_mill"
+  },
+  "ST06": {
+   "blackout": true
+  },
+  "ST07": {
+   "still": "comp_ministry"
+  },
+  "ST08": {
+   "still": "comp_ministry",
+   "push": [
+    1288,
+    566,
+    1.38
+   ],
+   "push_s": 1.2
+  },
+  "ST09": {
+   "still": "comp_ministry"
+  },
+  "ST10": {
+   "still": "comp_ministry"
+  },
+  "ST11": {
+   "still": "comp_ministry"
+  },
+  "ST12": {
+   "blackout": true
+  },
+  "ST13": {
+   "still": "comp_exchange"
+  },
+  "ST14": {
+   "still": "comp_exchange"
+  },
+  "ST14a": {
+   "blackout": true
+  },
+  "ST15": {
+   "still": "comp_lab"
+  },
+  "ST16": {
+   "still": "comp_lab"
+  },
+  "ST17": {
+   "still": "comp_company"
+  },
+  "ST18": {
+   "still": "comp_company"
+  }
+ }
+}

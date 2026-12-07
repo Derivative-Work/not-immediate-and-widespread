@@ -303,3 +303,19 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
     cut by the mask at both sides.
 - **Also redone:** the Mill as version 2, for the stagehand at the crank that s541 lacks (production log 16).
 
+## 15. 2026-12-07 — M4 first pass: the edit in Remotion (CPU)
+
+- `config/look.json` (the frame, the bedsheet's and the easel board's corners in plate pixels, measured by eye at 3x;
+  the projection, surtitle type, camcorder look, pre-roll and trim), `config/edit.json` (what each shot shows until
+  M3's clips: the locked stills, two pushes that keep the bedsheet in frame, the three blackouts),
+  `scripts/stage_public.py` (hard-links the picks and the song into `remotion/public/gen/`), and `remotion/src/`:
+  `Edit.tsx`, `components/Stage.tsx` (shots, pushes, blackouts, ST02's stepped curtain as a placeholder),
+  `components/Surtitles.tsx` (cards timed on their lines, corner-pinned into the bedsheet; the slide brightens the
+  sheet and the type is where the light isn't), `components/EaselSign.tsx` (the society's name and the title on the
+  plate's board, so it stays up in every shot), `look/Camcorder.tsx` (soft, flat, per-frame grain, vignette; no
+  timestamp), `look/pin.ts` (Effective Immediately's corner pin), the song with the trim's fade (219.1 to 219.90 s,
+  from the coda's last chord at 219.0 s). Font: Old Standard TT (OFL), copied from Press Create.
+- **Test frames:** `npx remotion still Edit scratch/m4test/e<t>.png --frame=<900 + 30 t>` for song times 9, 24, 43
+  and 160 s → `review/m4/first_pass_frames.jpg`. The cards read on the sheet; the ST04 push keeps it in frame. A
+  first attempt through a `Freeze` composition rendered the pre-roll for every time; removed. Then the credit line
+  was enlarged and short cards set larger.

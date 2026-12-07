@@ -91,14 +91,27 @@
   "ST13": {
    "still": "comp_exchange",
    "clips": [
-    "ex_b2_s543"
+    "ex_b2_s543",
+    {
+     "take": "ex_c2_s541",
+     "at": 133.0,
+     "rate": 1.25
+    }
    ]
   },
   "ST14": {
    "still": "comp_exchange",
    "clips": [
-    "ex_c2_s541",
-    "ex_d2_s541",
+    {
+     "take": "ex_c2_s541",
+     "at": 133.0,
+     "rate": 1.25
+    },
+    {
+     "take": "ex_d2_s541",
+     "at": 137.9,
+     "rate": 0.8
+    },
     "ex_e2_s541"
    ]
   },

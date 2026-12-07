@@ -311,3 +311,64 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - **Open:** in the push-ins (ST04, ST08) the page covers the bottom-left corner of the stage. A programme held up
   in front of a camera would do that. Its size, place and tilt are in look.json.
 - **Updated:** CLAUDE.md (the concept line, the guardrails, the notes' rules, on-screen text).
+
+## 25. 2026-12-07 — The remaining props set in code, on cue; the Exchange re-timed (agent)
+
+- **What:** the brief's props that no clip carries are now set in code over the takes, as the RSA-3072 padlock was
+  (decisions 23). `scripts/props.py` now places each prop in song time: it works out each take's place in the edit
+  as `Clips.tsx` does, so a prop is cued to the lyric, not to a take's frames.
+- **The planet** (ST04, Verse 1): a cardboard planet on a visible fishing line. It is lowered from behind the valance
+  in three tugs on "the lead word now 'Galactic'" (25.45–26.75 s), swings a little, and is hauled up before the Act 1
+  chorus (38.25–39.15 s). It hangs above the heads, upstage-left of the Herald, in front of the windmill flat.
+- **The quantum computer** (ST04–ST05): the empty cardboard box labelled NOT INCLUDED. It is shoved on from the
+  stage-right wing on "a quantum lattice tactic" (28.3–29.0 s) and stays downstage right until the blackout, clear of
+  the programme at the bottom left. Its label is the brief's two words only.
+- **The chalkboard** (ST13–ST14): it reads 50 ~~GRAND~~ K from the start, GRAND struck through and K chalked after it.
+  - **Deviation:** the brief has a stagehand rub out GRAND and chalk K. None of the three ex_b2 takes has a rub:
+    the stagehand holds the rope chart's peak throughout. A word wiping itself with nobody at the board would read
+    as magic, so the correction is already on the board.
+  - **Kept for the programme:** the GRAND-to-K production note is unchanged.
+- **The price tags** (ST14): one tiny ($12m+), one enormous ($860bn).
+  - **Deviation:** they are lowered from the flies on their lines ("twelve million a key", 143.45 s; "Up to
+    eight-sixty billion", 145.15 s) rather than held up: no take has anyone holding them.
+  - **Placing:** the tiny one hangs just above the Herald's left hand, which holds a rag, and the enormous one on
+    his other side. He weighs the two, which is ex_e2's action.
+- **The scrolls:**
+  - **P=BQP** (ex_c2, ST14) stays blank: the scroll is rolled, blurred and joined to the messenger's white
+    sleeve, and it is in view for about half a second. The surtitle sings the claim and the programme's note
+    carries it. **Deviation** from the brief's "a scroll (P=BQP)".
+  - **The checklist scroll** (ST15–ST16) lies unrolled on the floor in every Lab take, so its lettering is there
+    from the Lab's start. Its painted depth holds three items: EO 14412 · TLS 1.3 · PQC. The programme's notes
+    carry M-26-15 and the proposed contractor rule.
+- **DENIED** (ex_d2, ST14) is painted on the second messenger's placard, both ways across (placards.py, with its
+  reference frame set by hand: production log 25).
+- **The Exchange re-timed** (config/edit.json). ST14's three takes had filled the shot at 1.10×, which put DENIED at
+  142.4–144.1 s, after its line. Now:
+  - **ex_c2:** anchored at 133.0 s at 1.25×, so it starts in ST13 and its scroll crosses on "proved P equals B-Q-P".
+  - **ex_d2:** anchored at 137.9 s at 0.8×, so DENIED crosses on "they denied it publicly" (139.6–141.9 s) and comes
+    back on "eight-sixty billion".
+  - **ex_e2:** fills the rest at 0.92×.
+  - **ex_b2:** fills ST13 at 1.23×. Nothing happens in it but the held rope chart.
+- **Guardrails:** every word is set in code, in the company's type. No word says anything is broken. The planet and
+  the box carry no words but the label; the tags carry only the two published estimates, as the brief has them.
+
+## 26. 2026-12-07 — The Telephone: the hedge falls off the note (agent; open to the human)
+
+- **The brief** (ST05, Act 1 chorus): "a note passed down the Rumour Chorus grows each time it changes hands, from a
+  slip to a sheet to a poster to a banner". None of the four ST05 takes passes anything: the chorus stands in a line,
+  whispering behind their hands.
+- **What is set in code** (`config/props.json`, `note_might`, `note_would`, `note_can`, `banner_will`): the four M1
+  cut-outs, lowered from the flies over the chorus line, one chorus member further along each time, each on its word.
+  - the slip, on "They **might** be close!" (39.2 s), reads "might?";
+  - the sheet, on "It **would** crack RSA!" (46.25 s), "would";
+  - the poster, on "It **can** break RSA!" (48.0 s), "CAN";
+  - the banner, on "The keys will **fall**!", is let go rather than lowered: it falls on its two lines in front of
+    the chorus (51.55–51.85 s), over the three hedged notes, and hangs there to the blackout. It reads "WILL!".
+- **Why these words:** the chorus's next line is "The hedge falls off at ev'ry step". The note grows as the hedge
+  word does, from "might?" to "WILL!", which is the Telephone's joke. The words name no algorithm, curve or key size,
+  so no prop says anything is broken. The lyric carries "RSA", on the bedsheet, as it is sung.
+- **Open to the human:** the words are the agent's. The alternatives are blank notes (one config line each:
+  drop the `tag`), or other words.
+- **Where:** the notes hang in the 80–90 px of curtain between the valance and the chorus's heads (plate y about
+  640–730). They hang above the chorus, so nothing passes in front of them. The banner covers three chorus members
+  from the head down for the chorus's last 15 s: the rumour mill behind its own banner.

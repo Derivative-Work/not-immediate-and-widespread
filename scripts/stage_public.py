@@ -4,7 +4,7 @@
 underneath it), and the locked M3 clips config/edit.json names (clips/<take>.mp4) with their frame counts and hall
 light (clips_meta.json, from scripts/lock_clips.py). A take with placards (config/placards.json "takes"; scripts/placards.py) is
 staged painted, <take>_placards.mp4, frame for frame the locked take. A take with props on cue (config/props.json;
-scripts/props.py) has each prop's transparent video staged (props/<take>_<prop>.webm) and listed, with its box in plate
+scripts/props.py; the takes it is drawn on, by its shots and times) has each prop's transparent video staged (props/<take>_<prop>.webm) and listed, with its box in plate
 pixels, under the take's "overlays" in clips_meta.json. Hard links where possible, so nothing is copied twice. Items not
 picked or locked yet are listed and skipped.
 Usage: .venv/bin/python -I scripts/stage_public.py
@@ -20,6 +20,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
 from lock_plate import CFG as PLATE, stage_mask  # noqa: E402
+from props import placements, prop_takes  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 PICKS = json.load(open(ROOT / "config/picks.json"))["stills"]
@@ -56,6 +57,8 @@ print("plate_hall.png <- the plate, the stage mask cut out")
 EDIT = json.load(open(ROOT / "config/edit.json"))
 PAINTED = set(json.load(open(ROOT / "config/placards.json"))["takes"])
 PROPS = json.load(open(ROOT / "config/props.json"))["props"]
+WHERE = placements()
+PROP_TAKES = {name: set(prop_takes(prop, WHERE)) for name, prop in PROPS.items()}
 (OUT / "clips").mkdir(exist_ok=True)
 (OUT / "props").mkdir(exist_ok=True)
 meta = {}
@@ -75,12 +78,18 @@ for shot in EDIT["shots"].values():
         meta[take] = {"frames": m["frames"], "crop": m.get("crop", json.load(open(ROOT / "config/clips.json"))["crop"]),
                       "gain": [round(sum(g) / 3, 3) for g in m["hall_gain_rgb"]]}
         for name, prop in PROPS.items():
-            if take not in prop["takes"]:
+            if take not in PROP_TAKES[name]:
                 continue
             ov = src.with_name(f"{take}_{name}.webm")
+            if ov.with_suffix(".json").exists() and json.load(open(ov.with_suffix(".json"))).get("shown") == 0:
+                continue                                  # the prop is never seen in this take
             if not ov.exists():
                 print(f"{take}: prop {name} not rendered yet (scripts/props.py); skipped")
                 continue
+            placed = json.load(open(ov.with_suffix(".json"))).get("placed")
+            if placed and (abs(placed[0] - WHERE[take][0]) > 1e-3 or abs(placed[1] - WHERE[take][1]) > 1e-4):
+                raise SystemExit(f"{take}: prop {name} was rendered for the take at {placed}, but the edit now places it at "
+                                 f"{WHERE[take][:2]}: rerun scripts/props.py {name}")
             put(ov, f"props/{take}_{name}.webm")
             meta[take].setdefault("overlays", []).append(
                 {"src": f"props/{take}_{name}.webm", "box": json.load(open(ov.with_suffix(".json")))["box"]})

@@ -1,5 +1,5 @@
 {
- "_doc": "M4: props on cue, set in code over the clips (decisions 14, 23; scripts/props.py). Per prop: 'cutout', an M1 cut-out (assets/gen/cutouts/<name>.png), 'flip' to mirror it; 'base', plate pixels of the middle of its bottom edge, and 'width', its width in plate pixels; 'grade', the stage light on it: a gain per BGR channel times 'brightness'; 'shadow', a soft contact shadow under it [width, height, opacity] in plate pixels; 'tag', the words set on its tag ('lines', in the company's type, 'margin' a fraction of each side, 'ink' BGR, 'top' the fraction of the tag above the words, the hole and its ring), the tag found in the cut-out by its colour; 'occlude', what counts as in front of it: a pixel of the take that differs from the take's own median over all its frames by more than 'diff' (0-255, after a 3x3 blur), opened by 'open' px and grown by 'grow' px, and connected to the 'front' band [x0, y0, x1, y1] (plate pixels: the trunk's front panel and the floor before it) by at least 'front_min_px' clip pixels, so that someone behind the trunk never hides it ('all_front' on a take: every one counts); 'takes', the takes it is in, each optionally with 'from' (the frame it appears on) and 'fade' (frames). Each take gets assets/gen/clips/<id>/<take>_<prop>.webm (VP9 with alpha, frame for frame the take, the prop's box at plate scale), which scripts/stage_public.py stages and remotion/src/components/Clips.tsx plays over the take.",
+ "_doc": "M4: props on cue, set in code over the clips (decisions 14, 23, 25; scripts/props.py, whose docstring explains each key). Each prop is rendered per take as a transparent video at plate scale (assets/gen/clips/<id>/<take>_<prop>.webm), which scripts/stage_public.py stages and remotion/src/components/Clips.tsx plays over its take. Cut-out props: 'cutout' (assets/gen/cutouts/<name>.png), 'flip', 'base' (plate pixels of the middle of its bottom edge at rest) and 'width'; 'grade' (a gain per BGR channel times 'brightness'); 'shadow' [width, height, opacity]; 'tag' (words set on its paper tag or label, found by colour: 'lines', 'sizes', 'margin', 'top', 'ink' BGR, 'lmin'/'bmin' the Lab thresholds, or 'quad' given as fractions of the cut-out); 'hang' (the point its line holds, a fraction of the cut-out) and 'line' (the fishing line up to 'top_y'); 'motion' in song seconds ('lower' from 'from_dy' over 'dur' in 'steps' tugs, 'raise' to 'to_dy', 'slide' from 'from_dx', 'swing' with 'amp_deg', 'period_s', 'decay_s', 'floor'). Chalk props: 'kind' 'chalk', 'rect', 'color_bgr', 'smudge', 'grain', 'squash', 'words' (text at 'x', 'y' baseline, 'size'; or a 'stroke' polyline of 'width'; with 'from'/'draw_s', 'until'/'wipe_s'). Timing: 'shots' (the props are drawn on those shots' takes) and 'show' [from, to] in song seconds; or 'takes' with take frames ('from', 'fade', 'all_front'). 'occlude': what hides it ('mode' 'band', movers touching 'front', or 'all' movers; 'diff', 'open', 'grow', 'front_min_px'), or null for nothing. 'front_static': shapes always in front ('shapes': the valance, in plate pixels, the same in every composite).",
  "font": "remotion/public/fonts/OldStandard-Bold.ttf",
  "props": {
   "rsa3072": {
@@ -62,6 +62,767 @@
     "min_g2p_s543": {}
    },
    "_note": "The brief's prop trunk gag: the old padlock labelled RSA-3072, the interim RSA option (human interventions 12, decisions 23). It stands on the trunk's contents at its left end. In ST08 it appears as the stagehand's arm comes up out of the trunk (min_swap_s544 frame 64, about 77.5 s, under the Chrome card quoting 'RSA with a modulus of at least 3072 bits'), and it stays through ST11."
+  },
+  "planet": {
+   "cutout": "planet",
+   "base": [
+    1185,
+    735
+   ],
+   "width": 125,
+   "hang": [
+    0.398,
+    0.0
+   ],
+   "grade": {
+    "gain_bgr": [
+     0.86,
+     0.94,
+     1.04
+    ],
+    "brightness": 0.95
+   },
+   "line": {
+    "top_y": 470,
+    "width": 1.0,
+    "opacity": 0.55,
+    "color_bgr": [
+     205,
+     208,
+     210
+    ]
+   },
+   "front_static": [
+    "valance"
+   ],
+   "occlude": null,
+   "shots": [
+    "ST04"
+   ],
+   "show": [
+    25.0,
+    39.4
+   ],
+   "motion": {
+    "lower": {
+     "at": 25.45,
+     "dur": 1.3,
+     "steps": 3,
+     "from_dy": -240
+    },
+    "swing": {
+     "amp_deg": 3.0,
+     "period_s": 2.2,
+     "decay_s": 3.0,
+     "floor": 0.3
+    },
+    "raise": {
+     "at": 38.25,
+     "dur": 0.9,
+     "steps": 2,
+     "to_dy": -270
+    }
+   },
+   "_note": "Brief, Verse 1: 'Galactic', a cardboard planet lowered on visible fishing line, wobbling. Lowered in three tugs onto 'the lead word now Galactic' (25.99 s), hauled back up before the Act 1 chorus. It hangs above the heads, under the valance, so nothing passes in front of it."
+  },
+  "box": {
+   "cutout": "box",
+   "base": [
+    1690,
+    1112
+   ],
+   "width": 200,
+   "grade": {
+    "gain_bgr": [
+     0.86,
+     0.94,
+     1.04
+    ],
+    "brightness": 0.92
+   },
+   "shadow": [
+    190,
+    14,
+    0.4
+   ],
+   "tag": {
+    "lines": [
+     "NOT",
+     "INCLUDED"
+    ],
+    "margin": 0.1,
+    "top": 0.0,
+    "ink": [
+     34,
+     30,
+     28
+    ],
+    "lmin": 200,
+    "bmin": 0
+   },
+   "occlude": null,
+   "shots": [
+    "ST04",
+    "ST05"
+   ],
+   "show": [
+    28.0,
+    67.28
+   ],
+   "motion": {
+    "slide": {
+     "at": 28.3,
+     "dur": 0.7,
+     "from_dx": 330
+    }
+   },
+   "_note": "Brief, Verse 1: the quantum computer, an empty cardboard box labelled NOT INCLUDED. Shoved on from the stage-right wing onto 'a quantum lattice tactic' (28.8 s), downstage right (not left, where the programme is held up), and it stays to the blackout."
+  },
+  "chalk_exchange": {
+   "kind": "chalk",
+   "rect": [
+    1056,
+    735,
+    1380,
+    806
+   ],
+   "color_bgr": [
+    222,
+    226,
+    228
+   ],
+   "smudge": 0.18,
+   "words": [
+    {
+     "text": "50",
+     "x": 1068,
+     "y": 788,
+     "size": 44
+    },
+    {
+     "text": "GRAND",
+     "x": 1141,
+     "y": 788,
+     "size": 44
+    },
+    {
+     "stroke": [
+      [
+       1137,
+       773
+      ],
+      [
+       1224,
+       769
+      ],
+      [
+       1310,
+       772
+      ]
+     ],
+     "width": 4
+    },
+    {
+     "text": "K",
+     "x": 1328,
+     "y": 788,
+     "size": 44
+    }
+   ],
+   "occlude": {
+    "mode": "all",
+    "diff": 30,
+    "open": 1,
+    "grow": 1
+   },
+   "shots": [
+    "ST13",
+    "ST14"
+   ],
+   "_note": "Brief, Verse 3: the board reads 50 GRAND, corrected to K (the lyric's Suno change). None of the three rub takes has a rub, so the correction is on the board from the start: GRAND struck through, K chalked after it (decisions 25). Upper left, above the rope chart's peak; behind everyone."
+  },
+  "tag_12m": {
+   "cutout": "tag_small",
+   "base": [
+    1414,
+    802
+   ],
+   "width": 64,
+   "hang": [
+    0.5,
+    0.0
+   ],
+   "grade": {
+    "gain_bgr": [
+     0.84,
+     0.92,
+     1.0
+    ],
+    "brightness": 0.92
+   },
+   "tag": {
+    "lines": [
+     "$12m+"
+    ],
+    "margin": 0.08,
+    "top": 0.6,
+    "ink": [
+     34,
+     30,
+     28
+    ],
+    "lmin": 150,
+    "bmin": 0
+   },
+   "line": {
+    "top_y": 470,
+    "width": 1.0,
+    "opacity": 0.55,
+    "color_bgr": [
+     205,
+     208,
+     210
+    ]
+   },
+   "front_static": [
+    "valance"
+   ],
+   "occlude": {
+    "mode": "band",
+    "front": [
+     900,
+     1040,
+     1760,
+     1110
+    ],
+    "front_min_px": 6,
+    "diff": 30,
+    "open": 1,
+    "grow": 1
+   },
+   "shots": [
+    "ST14"
+   ],
+   "show": [
+    143.0,
+    151.3
+   ],
+   "motion": {
+    "lower": {
+     "at": 143.45,
+     "dur": 0.8,
+     "steps": 2,
+     "from_dy": -280
+    },
+    "swing": {
+     "amp_deg": 2.5,
+     "period_s": 1.8,
+     "decay_s": 2.5,
+     "floor": 0.3
+    }
+   },
+   "_note": "Brief, Verse 3: two price tags side by side, one tiny ($12m+), one enormous ($860bn), the two cost estimates. Lowered from the flies on 'twelve million a key' (143.63 s), just above the Herald's head, right of the chalked K; he weighs a rag and a paper below the two."
+  },
+  "tag_860bn": {
+   "cutout": "tag_large",
+   "base": [
+    1602,
+    936
+   ],
+   "width": 168,
+   "hang": [
+    0.5,
+    0.0
+   ],
+   "grade": {
+    "gain_bgr": [
+     0.84,
+     0.92,
+     1.0
+    ],
+    "brightness": 0.92
+   },
+   "tag": {
+    "lines": [
+     "$860bn"
+    ],
+    "margin": 0.1,
+    "top": 0.22,
+    "ink": [
+     34,
+     30,
+     28
+    ],
+    "lmin": 150,
+    "bmin": 0
+   },
+   "line": {
+    "top_y": 470,
+    "width": 1.2,
+    "opacity": 0.55,
+    "color_bgr": [
+     205,
+     208,
+     210
+    ]
+   },
+   "front_static": [
+    "valance"
+   ],
+   "occlude": {
+    "mode": "band",
+    "front": [
+     900,
+     1040,
+     1760,
+     1110
+    ],
+    "front_min_px": 6,
+    "diff": 30,
+    "open": 1,
+    "grow": 1
+   },
+   "shots": [
+    "ST14"
+   ],
+   "show": [
+    144.8,
+    151.3
+   ],
+   "motion": {
+    "lower": {
+     "at": 145.15,
+     "dur": 1.4,
+     "steps": 3,
+     "from_dy": -420
+    },
+    "swing": {
+     "amp_deg": 1.6,
+     "period_s": 2.6,
+     "decay_s": 2.5,
+     "floor": 0.3
+    }
+   },
+   "_note": "The enormous tag, lowered in three heavy tugs on 'Up to eight-sixty billion' (145.35 s), on the Herald's other side, over the board's right edge; he and the messenger pass in front of it."
+  },
+  "scroll_lab": {
+   "kind": "chalk",
+   "rect": [
+    1110,
+    1108,
+    1560,
+    1148
+   ],
+   "color_bgr": [
+    44,
+    38,
+    34
+   ],
+   "grain": 0.15,
+   "squash": 0.62,
+   "words": [
+    {
+     "text": "EO 14412 · TLS 1.3 · PQC",
+     "x": 1155,
+     "y": 1138,
+     "size": 30
+    }
+   ],
+   "occlude": {
+    "mode": "all",
+    "diff": 30,
+    "open": 1,
+    "grow": 1
+   },
+   "shots": [
+    "ST15",
+    "ST16"
+   ],
+   "_note": "Brief: the checklist scroll, unrolled across the stage for EO 14412, TLS 1.3 and the proposed contractor rule (ST16). In every Lab take it already lies unrolled on the floor, downstage of the Herald, so its lettering is there from the Lab's start: painted large, as a stage scroll would be to read from the back, and foreshortened on the floor. Three items fit its depth; the programme's notes carry the rest (decisions 25)."
+  },
+  "note_might": {
+   "cutout": "note_1",
+   "base": [
+    1398,
+    716
+   ],
+   "width": 44,
+   "hang": [
+    0.5,
+    0.0
+   ],
+   "grade": {
+    "gain_bgr": [
+     0.8,
+     0.88,
+     0.98
+    ],
+    "brightness": 0.86
+   },
+   "tag": {
+    "lines": [
+     "might?"
+    ],
+    "margin": 0.12,
+    "top": 0.12,
+    "ink": [
+     34,
+     30,
+     28
+    ],
+    "lmin": 150,
+    "bmin": 0
+   },
+   "line": {
+    "top_y": 470,
+    "width": 1.0,
+    "opacity": 0.55,
+    "color_bgr": [
+     205,
+     208,
+     210
+    ]
+   },
+   "front_static": [
+    "valance"
+   ],
+   "occlude": null,
+   "shots": [
+    "ST05"
+   ],
+   "show": [
+    39.0,
+    67.3
+   ],
+   "motion": {
+    "lower": {
+     "at": 39.2,
+     "dur": 0.5,
+     "steps": 1,
+     "from_dy": -120
+    },
+    "swing": {
+     "amp_deg": 3.0,
+     "period_s": 1.6,
+     "decay_s": 2.0,
+     "floor": 0.25
+    }
+   },
+   "_note": "Brief, Act 1 chorus: the Telephone, a note passed down the Rumour Chorus that grows each time it changes hands, slip to sheet to poster to banner. No take passes anything, so the four sizes are lowered over the chorus line in turn, each on its word, as the hedge falls off (decisions 26): the slip reads 'might?' on 'They might be close!' (39.25 s)."
+  },
+  "note_would": {
+   "cutout": "note_2",
+   "base": [
+    1486,
+    718
+   ],
+   "width": 62,
+   "hang": [
+    0.5,
+    0.0
+   ],
+   "grade": {
+    "gain_bgr": [
+     0.8,
+     0.88,
+     0.98
+    ],
+    "brightness": 0.86
+   },
+   "tag": {
+    "lines": [
+     "would"
+    ],
+    "margin": 0.12,
+    "top": 0.12,
+    "ink": [
+     34,
+     30,
+     28
+    ],
+    "lmin": 150,
+    "bmin": 0
+   },
+   "line": {
+    "top_y": 470,
+    "width": 1.0,
+    "opacity": 0.55,
+    "color_bgr": [
+     205,
+     208,
+     210
+    ]
+   },
+   "front_static": [
+    "valance"
+   ],
+   "occlude": null,
+   "shots": [
+    "ST05"
+   ],
+   "show": [
+    46.05,
+    67.3
+   ],
+   "motion": {
+    "lower": {
+     "at": 46.25,
+     "dur": 0.5,
+     "steps": 1,
+     "from_dy": -130
+    },
+    "swing": {
+     "amp_deg": 2.5,
+     "period_s": 1.6,
+     "decay_s": 2.0,
+     "floor": 0.25
+    }
+   },
+   "_note": "The sheet: 'would', on 'It would crack RSA!' (46.33 s), the next chorus member along."
+  },
+  "note_can": {
+   "cutout": "note_3",
+   "base": [
+    1588,
+    728
+   ],
+   "width": 78,
+   "hang": [
+    0.5,
+    0.0
+   ],
+   "grade": {
+    "gain_bgr": [
+     0.8,
+     0.88,
+     0.98
+    ],
+    "brightness": 0.86
+   },
+   "tag": {
+    "lines": [
+     "CAN"
+    ],
+    "margin": 0.12,
+    "top": 0.12,
+    "ink": [
+     34,
+     30,
+     28
+    ],
+    "lmin": 150,
+    "bmin": 0
+   },
+   "line": {
+    "top_y": 470,
+    "width": 1.0,
+    "opacity": 0.55,
+    "color_bgr": [
+     205,
+     208,
+     210
+    ]
+   },
+   "front_static": [
+    "valance"
+   ],
+   "occlude": null,
+   "shots": [
+    "ST05"
+   ],
+   "show": [
+    47.8,
+    67.3
+   ],
+   "motion": {
+    "lower": {
+     "at": 48.0,
+     "dur": 0.5,
+     "steps": 1,
+     "from_dy": -150
+    },
+    "swing": {
+     "amp_deg": 2.0,
+     "period_s": 1.6,
+     "decay_s": 2.0,
+     "floor": 0.25
+    }
+   },
+   "_note": "The poster: 'CAN', on 'It can break RSA!' (48.12 s), the next along."
+  },
+  "banner_will": {
+   "cutout": "banner",
+   "base": [
+    1560,
+    905
+   ],
+   "width": 230,
+   "hang": [
+    [
+     0.06,
+     0.02
+    ],
+    [
+     0.94,
+     0.02
+    ]
+   ],
+   "grade": {
+    "gain_bgr": [
+     0.8,
+     0.88,
+     0.98
+    ],
+    "brightness": 0.86
+   },
+   "tag": {
+    "lines": [
+     "WILL!"
+    ],
+    "margin": 0.12,
+    "top": 0.08,
+    "ink": [
+     34,
+     30,
+     28
+    ],
+    "lmin": 150,
+    "bmin": 0,
+    "quad": [
+     [
+      0.137,
+      0.051
+     ],
+     [
+      0.832,
+      0.051
+     ],
+     [
+      0.832,
+      0.914
+     ],
+     [
+      0.137,
+      0.914
+     ]
+    ]
+   },
+   "line": {
+    "top_y": 470,
+    "width": 1.0,
+    "opacity": 0.55,
+    "color_bgr": [
+     205,
+     208,
+     210
+    ]
+   },
+   "front_static": [
+    "valance"
+   ],
+   "occlude": null,
+   "shots": [
+    "ST05"
+   ],
+   "show": [
+    51.349999999999994,
+    67.3
+   ],
+   "motion": {
+    "drop": {
+     "at": 51.55,
+     "dur": 0.3,
+     "from_dy": -360,
+     "bounce": 0.04
+    },
+    "swing": {
+     "amp_deg": 0.8,
+     "period_s": 2.2,
+     "decay_s": 1.5,
+     "floor": 0.2
+    }
+   },
+   "_note": "The banner: 'WILL!', dropped on its two lines on 'The keys will fall!' (fall: 51.81 s), in front of the chorus and over the three hedged notes; it hangs there to the blackout."
   }
+ },
+ "shapes": {
+  "valance": [
+   [
+    760,
+    380
+   ],
+   [
+    1820,
+    380
+   ],
+   [
+    1820,
+    565
+   ],
+   [
+    1700,
+    596
+   ],
+   [
+    1660,
+    578
+   ],
+   [
+    1620,
+    594
+   ],
+   [
+    1550,
+    627
+   ],
+   [
+    1470,
+    646
+   ],
+   [
+    1400,
+    619
+   ],
+   [
+    1320,
+    559
+   ],
+   [
+    1290,
+    528
+   ],
+   [
+    1260,
+    564
+   ],
+   [
+    1200,
+    609
+   ],
+   [
+    1100,
+    648
+   ],
+   [
+    1000,
+    629
+   ],
+   [
+    950,
+    599
+   ],
+   [
+    900,
+    579
+   ],
+   [
+    860,
+    594
+   ],
+   [
+    760,
+    565
+   ]
+  ]
  }
 }

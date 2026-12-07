@@ -157,3 +157,16 @@ front (decisions 23, production log 23; `renders/m4_tests/st08_st11_padlock_r2.m
 **The surtitles and the programme swap roles** (human interventions 13, decisions 24). The bedsheet projects the
 lyric a line at a time. The evidence cards are the notes in the Society's printed programme, held up in the front row
 and turned as each card comes up.
+
+**The props on cue** (decisions 25–26, production log 25), set in code over the takes and timed to the lyric through
+the edit (`scripts/props.py`):
+- **ST04:** the planet, lowered on "Galactic" and hauled up before the chorus.
+- **ST04–ST05:** the NOT INCLUDED box, shoved on from the wing.
+- **ST05:** the Telephone's four notes reading "might?", "would", "CAN" and the dropped banner "WILL!". The words are
+  the agent's, open to the human.
+- **ST13–ST14:** the board's "50 ~~GRAND~~ K" (no take has the rub), DENIED on the second Messenger's placard (ST14
+  re-timed so it crosses on its line), and the two price tags, lowered beside the Herald.
+- **ST15–ST16:** the checklist scroll's "EO 14412 · TLS 1.3 · PQC".
+- **Blank:** the P=BQP scroll stays blank (rolled, blurred, half a second).
+- **The SRT:** `subtitles/sitting-on-it.en.srt` (`scripts/srt.py`), the same cues and line breaks as the bedsheet,
+  on the video's clock.

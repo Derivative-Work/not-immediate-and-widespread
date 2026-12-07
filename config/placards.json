@@ -1,5 +1,5 @@
 {
- "_doc": "M4: words on the Messengers' blank placards (scripts/placards.py; brief ST09: FT and NYT, plain text, no mastheads or brand colours). Per locked take, each placard's word and a seed point on its board: [frame, x, y] in clip pixels. 'detect': a board is white (HSV value over 'v', saturation under 's'), differs from the composite by over 'diff', and covers 'min_area' px. 'font': the company's own type (the easel sign's and the surtitles'). 'margin': the word's inset on the board, a fraction of each side. 'ink': black paint's reflectance against the board's white (multiplied in). 'shutter': the motion blur, as a fraction of the frame time. 'retired': the method's first test, on the three-messenger take ST09 no longer uses (production log 21); its outputs, from the first method, are in archive/m4_tests/first_method/. With the method's looser white threshold its two boards merge in the seed frame. 'static': props that stay put on the set, by name: the quad of their face in plate pixels, and the composite with the prop in place ('after'); a take's entry {'word', 'static': name} paints it (scripts/placards.py static_track).",
+ "_doc": "M4: words on the Messengers' blank placards (scripts/placards.py; brief ST09: FT and NYT, plain text, no mastheads or brand colours). Per locked take, each placard's word and a seed point on its board: [frame, x, y] in clip pixels. 'detect': a board is white (HSV value over 'v', saturation under 's'), differs from the composite by over 'diff', and covers 'min_area' px. 'font': the company's own type (the easel sign's and the surtitles'). 'margin': the word's inset on the board, a fraction of each side. 'ink': black paint's reflectance against the board's white (multiplied in). 'shutter': the motion blur, as a fraction of the frame time. 'retired': the method's first test, on the three-messenger take ST09 no longer uses (production log 21); its outputs, from the first method, are in archive/m4_tests/first_method/. With the method's looser white threshold its two boards merge in the seed frame. 'ref': the reference frame, when the automatic pick is a poor one (production log 25). 'static': props that stay put on the set, by name: the quad of their face in plate pixels, and the composite with the prop in place ('after'); a take's entry {'word', 'static': name} paints it (scripts/placards.py static_track).",
  "font": "remotion/public/fonts/OldStandard-Bold.ttf",
  "margin": 0.14,
  "ink": 0.12,
@@ -75,6 +75,25 @@
    {
     "word": "P-384",
     "static": "padlock"
+   }
+  ],
+  "ex_d2_s541": [
+   {
+    "word": "DENIED",
+    "seed": [
+     40,
+     860,
+     339
+    ],
+    "ref": 60
+   },
+   {
+    "word": "DENIED",
+    "seed": [
+     175,
+     878,
+     374
+    ]
    }
   ]
  },

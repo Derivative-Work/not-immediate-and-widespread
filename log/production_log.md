@@ -681,3 +681,62 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
     kneeling stagehand.
   - **Copy:** `renders/m4_tests/flip_064_080_share.mp4` (17 MB, two-pass x264 at 8 Mbit/s). The render itself
     is under the 30 MiB upload limit and was sent as it is.
+
+## 25. 2026-12-07 — The props on cue; the Exchange re-timed; the lyric SRT (CPU)
+
+- **`scripts/props.py` generalised** (decisions 25, 26). The RSA-3072 padlock's script now:
+  - **Places each prop in song time:** `placements()` is `Clips.tsx`'s `place()` in Python. A prop names its shots
+    and its song-time window; the takes it is drawn on follow from the edit.
+  - **Moves cut-outs:** lowered in tugs, dropped with a bounce, raised, slid from a wing. A hung prop swings about
+    its line's anchor, on one fishing line or two.
+  - **Draws chalk or painted lettering** (per-word times, strokes, foreshortening).
+  - **Hides props behind the valance:** `front_static`, a polygon measured on comp_mill and comp_exchange, the
+    same in every composite.
+  - **Skips takes where the prop never shows,** and records each overlay's placement.
+  - **Stages by placement:** `scripts/stage_public.py` stages the props by placement too, and stops if an
+    overlay was rendered for a placement the edit has since changed.
+- **The props** (`config/props.json`):
+  - **ST04:** the planet, lowered from the flies onto "Galactic" (25.45–26.75 s), swinging, hauled up 38.25–39.15 s.
+  - **ST04–ST05:** the NOT INCLUDED box, slid on from the stage-right wing (28.3–29.0 s) to the blackout.
+  - **ST05:** the Telephone's slip, sheet, poster and dropped banner ("might?", "would", "CAN", "WILL!").
+  - **ST13–ST14:** the chalkboard's "50 ~~GRAND~~ K"; the $12m+ and $860bn tags, lowered on their lines.
+  - **ST15–ST16:** the checklist scroll's "EO 14412 · TLS 1.3 · PQC", on the floor, foreshortened.
+  - **The command:** `.venv/bin/python -I scripts/props.py planet box chalk_exchange tag_12m tag_860bn note_might
+    note_would note_can banner_will scroll_lab` (CPU, about a minute).
+  - **Outputs:** `assets/gen/clips/<id>/<take>_<prop>.webm` and `.json`; sheets `review/m4/props_<prop>_<take>.jpg`.
+- **The placards** (`scripts/placards.py ex_d2_s541`): DENIED on the second Messenger's placard, both crossings.
+  - **The fix:** the automatic reference frame was 118, a duplicated frame in the turn-around (a still-looking
+    frame wins), and it registered 20 frames. A placard may now name its reference (`ref`); with frame 60 it
+    registers 80 of 82 visible frames (corner error median 4.4 px).
+  - **The second crossing** is seeded at frame 175, since frame 180 has no detection.
+  - **Outputs:** `ex_d2_s541_placards.mp4`; sheet `review/m4/placards_ex_d2_s541.jpg`.
+  - **P=BQP** was not painted: the "sheet" is a rolled scroll joined to the Messenger's white sleeve in every frame.
+- **The Exchange re-timed** (config/edit.json): ex_c2 anchored at 133.0 s (1.25×), ex_d2 at 137.9 s (0.8×), ex_e2
+  filling to 151.22 s (0.92×), ex_b2 filling ST13 (1.23×).
+- **First test render:** `cd remotion && npx remotion render Edit ../renders/m4_tests/exchange_126_152.mp4
+  --frames=4680-5460 --concurrency=10` (about 15 min, 45 MB).
+  - **Sheet:** `review/m4/exchange_126_152.jpg`.
+  - **What it shows:** the chalk reads in the wide shot. DENIED crosses on its line. The scroll messenger crosses
+    on the P=BQP line. The tags come down on their words.
+  - **A fault:** the tiny tag hung over the chalked K. The chalk was made smaller (44 px, ending at x 1362) and the
+    tag moved right, above the Herald's head; both re-rendered.
+- **The SRT:** `.venv/bin/python -I scripts/srt.py` → `subtitles/sitting-on-it.en.srt`. That is 47 cues, the same
+  windows and line breaks as the bedsheet (checked against `lyric.ts`'s `split2` in node), offset by the 30 s
+  pre-roll. Rerun it when the human's pre-roll replaces the placeholder.
+- **Second test renders**, after the fixes and the Telephone and scroll props:
+  - **Command:** `cd remotion && npx remotion render Edit ../renders/m4_tests/props_<a>_<b>.mp4 --frames=<900+30a>-<900+30b>
+    --concurrency=10` for 24–68 s, 142–152 s and 176–188 s, one after another (about 45 min in all).
+  - **The empty overlay:** note_would's mill_e2 overlay was never visible (the take ends with the sheet still in
+    the flies). `props.py` now writes no overlay for such a take, and staging skips it.
+  - **The banner's tag box:** the banner's word box was found as the cloth and its right pole together, which cut
+    off the "!". It is now given as a fraction of the cut-out (`quad`).
+- **24–68 s** (`props_024_068.mp4`, 87 MB; sheet `review/m4/props_024_068.jpg`):
+  - **The planet:** tilts on its way down on "Galactic", hangs left of the Herald, and is gone before the chorus.
+  - **The box:** in place by 28.5 s.
+  - **The Telephone:** "might?" from 39.8 s, "would" and "CAN" along the line, and "WILL!" dropping at 51.75 s and
+    hanging in front of the chorus to the blackout.
+- **142–152 s** (`props_142_152.mp4`, 17 MB; sheet `review/m4/props_142_152.jpg`): the board reads "50 ~~GRAND~~ K";
+  the tiny tag hangs right of the K, the large one beside the Herald.
+- **176–188 s** (`props_176_188.mp4`, 21 MB; sheet `review/m4/props_176_188.jpg`): the scroll's lettering reads on
+  the Lab floor from ST15 into ST16, and the traveller closes over it.
+- **Copy for sending:** `renders/m4_tests/props_024_068_share.mp4` (25 MB, two-pass x264 at 4.4 Mbit/s).

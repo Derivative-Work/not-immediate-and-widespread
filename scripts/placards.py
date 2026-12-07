@@ -148,8 +148,9 @@ def link(cands, seed, n, claimed):
     return det
 
 
-def reference(frames, det):
-    """The clean frame: rectangular, the board still, its size near the median."""
+def reference(frames, det, given=None):
+    """The clean frame: rectangular, the board still, its size near the median; or the one the config gives ('ref':
+    a fast crossing's duplicated frames look still, and a turn-around's can win)."""
     idx = [t for t, d in enumerate(det) if d is not None]
     med = np.median([det[t]["area"] for t in idx])
 
@@ -158,7 +159,7 @@ def reference(frames, det):
         nb = [det[u]["c"] for u in (t - 1, t + 1) if 0 <= u < len(det) and det[u] is not None]
         speed = np.mean([np.linalg.norm(det[t]["c"] - c) for c in nb]) if nb else 9.0
         return dev + 60 * (ratio - 1) + 4 * speed + 40 * abs(det[t]["area"] / med - 1)
-    r = min(idx, key=score)
+    r = given if given is not None else min(idx, key=score)
     q = det[r]["q"]
     # refine_quad reads Ever Present's white (V > 205): lift the board's own level to that first
     poly = np.zeros(frames[r].shape[:2], np.uint8)
@@ -705,7 +706,7 @@ def main():
                                "static": True, "alpha": word_alpha(p["word"], aspect, font, sp.get("margin", CFG["margin"]))})
                 continue
             det = link(cands, p["seed"], n, claimed)
-            r, q0 = reference(frames, det)
+            r, q0 = reference(frames, det, p.get("ref"))
             Q, flags = register(frames, det, r, q0)
             Qs = fill_smooth(Q)
             sig = edge_sigma(frames[r], q0)

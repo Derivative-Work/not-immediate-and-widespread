@@ -109,3 +109,29 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   swap, the messengers, the doors in unison, the scroll, the work light) gets its own clips or cut-outs (decisions 14).
 - Free image-to-video (no last frame) moves more, but the scene and the camera drift away from the composite: kept for
   one-way business at the end of a shot, if any.
+
+## 16. 2026-12-07 — The M1 and M2 gate (human; the open options chosen by the agent)
+
+- **Picks:** as provisional (`config/picks.json`), including the Stage Manager s541 (a young man in blacks, headset
+  and clipboard), whom the human voices.
+- **The Mill:** the sails turn in code (a cut-out of the sails over the locked composite, faster through Act 1); no
+  stagehand at the crank.
+- **The Ministry:** three Officials, where the brief has 4–6. The retakes that showed five hid the padlocked door or
+  lost the Herald, and the door and the Herald carry the section.
+- **The frame:** 16:9 as generated (the plate's 2560×1440 leaves room for the push-ins).
+- **The surtitles:** the cards as drafted, which already carry the proposed fixes (4.1–4.9): eight firms in the Dec 3
+  reports, nine on the statement now (V2b); Curran's "about ten days" after the viral comment (V1a2); no "under
+  review" for the UK (F2); the agencies credited for "immediate and widespread" (V2a, A2b, F3); the NSA's whole
+  sentence (V2a); the Guardian's wording with its times, after Anthropic's post (V1g, for "the press still merged the
+  two"); both titles of the lead paper (V1d); for the Nov 25 post that wasn't found, Musk's sourced Nov 29 reply on the
+  same rumour (A1e). Options the agent chose where the gate gave two:
+  - **4.6:** the Guardian's wording labelled with its times, not an empty card: the line stays answered on the sheet.
+  - **4.8:** the replacement in the draft (a sourced post on the same rumour), with no new source to archive.
+  - **4.10, the slip's embedded-engineers line:** kept, with its context and date (the FT via Tom's Hardware, June
+    2026, unconfirmed: about NSA use of Anthropic's Mythos model for offensive cyber operations, not cryptography).
+    Anthropic is a party to this story (CLAUDE.md), so the agent doesn't drop a report about it; the human's audit
+    can.
+  - **The slip and the audit prompt** take the same fixes when they are written (M4, M5): "one of the nine companies
+    (eight in the Dec 3 reports)"; Meta in the audit prompt's stake list; no "under review".
+- **The brief** stays at rev 22; this entry and `docs/surtitle_sources.md` record where the video departs from it. The
+  human rechecks the flagged facts with the audit (M5) and may repaint the surtitles.

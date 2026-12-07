@@ -70,3 +70,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** decisions 5–11; the lyrics as sung are final; M1 starts on the GPU.
 - **Still to come from the human:** the two Stage Manager recordings (the pre-show announcement and "so kindly
   migrate") and their own trim of the ending.
+
+## 6. 2026-12-07 — M1 and M2 gate answered
+
+- **What:** After the provisional picks, the composites, the edit's first frames, the cast sheet and the three M3 test
+  clips (sent on request: "Send me the test clips here too"), the human answered the M1 and M2 gate (`docs/plan.md`),
+  verbatim: "The recommendations all look good to me, keep going. I'll recheck the flagged facts later with the audit
+  and repaint if surtitles do turn out to be insufficient"
+- **Effect:** decisions 16: the picks stand, the Mill's sails turn in code, 16:9, and the surtitle cards as drafted
+  with the proposed fixes; M3 production starts. The flagged facts go to the human's audit (M5).

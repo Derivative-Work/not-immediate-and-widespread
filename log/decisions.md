@@ -372,3 +372,28 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - **Where:** the notes hang in the 80–90 px of curtain between the valance and the chorus's heads (plate y about
   640–730). They hang above the chorus, so nothing passes in front of them. The banner covers three chorus members
   from the head down for the chorus's last 15 s: the rumour mill behind its own banner.
+
+## 27. 2026-12-07 — The end cards: the programme and its two slips on a table (agent)
+
+- **What** (`remotion/src/components/EndCards.tsx`, `config/endcards.json`): after the trim's tail, 41.5 s of end
+  cards, shot from above on a table by the same camcorder, a slow zoom over each, and a fade to black at the end.
+  The table is oak planks made in code under one lamp.
+  - **The programme's credits page** (10 s), with the understudy slip (yellow) and the errata slip (pink) tucked
+    under its edge.
+  - **The understudy slip** (9 s), "At this performance".
+  - **The errata slip** (22 s), the disclosures and the production errata.
+- **The words are the brief's** (Program insert; Pre-show announcement and understudy slip), with three agent
+  additions or fills:
+  - **"Music: Suno v6"** (the take's own metadata, `docs/suno/clip.json`). **"Pictures: LTX-2.3 (Lightricks) and
+    FLUX.2 [dev] (Black Forest Labs)"**, the models the pipeline used.
+  - **"The Stage Manager: [creator]"**, added to the credits because the human voices both bookends (decisions 6).
+    The human may cut it.
+  - **"The auditors' makers are parties too: [each auditor's maker]"**, the brief's instruction "Name each one" made
+    a placeholder.
+- **Placeholders print in red** until they are filled: [creator] (the human's name, or the credit the human
+  wants), [third model] and the auditors' makers (after M5's audits). No name is filled in by the agent.
+- **Still open, unchanged from the brief:** "Reported, to verify: about six Anthropic engineers are embedded at the
+  NSA" stays as the brief has it, until the copy-check settles it or the human drops it. Anthropic is a party to
+  this story, so this one is the human's call (CLAUDE.md, conflict of interest). "Every claim on screen is sourced in
+  the description" stays too. The programme's notes now carry the sources on screen as well, and the description
+  is still to write (M6).

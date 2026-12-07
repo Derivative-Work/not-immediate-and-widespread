@@ -740,3 +740,16 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - **176–188 s** (`props_176_188.mp4`, 21 MB; sheet `review/m4/props_176_188.jpg`): the scroll's lettering reads on
   the Lab floor from ST15 into ST16, and the traveller closes over it.
 - **Copy for sending:** `renders/m4_tests/props_024_068_share.mp4` (25 MB, two-pass x264 at 4.4 Mbit/s).
+
+## 26. 2026-12-07 — The end cards (CPU)
+
+- **New:** `remotion/src/components/EndCards.tsx` and `config/endcards.json` (decisions 27). `remotion/src/config.ts`
+  extends the composition by the cards (`ENDCARDS_FROM_F`, `ENDCARDS_F`); `Edit.tsx` plays them after the trim's
+  tail, under the camcorder.
+  - **Length:** the edit is now 8772 frames (292.4 s): a 0.5 s lead-in, then the programme 10 s, the understudy
+    slip 9 s and the errata slip 22 s, ending in a 1 s fade.
+- **Checks:** `npx tsc --noEmit -p .` passes.
+- **Stills:** `cd remotion && npx remotion still Edit <out> --frame=7692|7962|8412`; sheet
+  `review/m4/endcards.jpg`.
+  - **First stills:** the table's grain read as horizontal streaks. It is now bent by a slower noise and has plank
+    seams. The errata slip left a quarter of the page empty, so its type went from 22.5 to 25 px.

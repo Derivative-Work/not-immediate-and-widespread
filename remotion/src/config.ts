@@ -2,6 +2,7 @@
 import look from '../../config/look.json';
 import seeds from '../../config/seeds.json';
 import tmap from '../../timing/map.json';
+import endcards from '../../config/endcards.json';
 import edit from '../../config/edit.json';
 import surtitles from '../../config/surtitles.json';
 
@@ -19,7 +20,10 @@ export const sec = (s: number) => Math.round(s * FPS);
 /** Song time 0 sits after the pre-roll (the pre-show announcement's placeholder). */
 export const PRE_F = sec(LOOK.preroll_s);
 export const END_S = LOOK.trim.silent_by_s as number;
-export const TOTAL_F = PRE_F + sec(END_S) + sec(EDIT.tail_s);
+/** The end cards (components/EndCards.tsx) start after the trim's tail. */
+export const ENDCARDS_FROM_F = PRE_F + sec(END_S) + sec(EDIT.tail_s);
+export const ENDCARDS_F = sec((endcards as any).lead_in_s + (endcards as any).cards.reduce((s: number, c: any) => s + c.dur_s, 0));
+export const TOTAL_F = ENDCARDS_FROM_F + ENDCARDS_F;
 export const songS = (frame: number) => (frame - PRE_F) / FPS;
 export const LINES: Record<string, any> = Object.fromEntries(MAP.lines.map((l: any) => [l.key, l]));
 export const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;

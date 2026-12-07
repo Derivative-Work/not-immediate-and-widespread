@@ -1,0 +1,69 @@
+{
+ "_doc": "M4: the end cards (brief, Program insert and Pre-show announcement and understudy slip; decisions 27): the Society's printed programme, its credits page, with the understudy slip and the errata slip tucked inside, shot from above on a table after the trim, by the same camcorder (remotion/src/components/EndCards.tsx). The words are the brief's. The 'placeholders' (in square brackets, as the brief has them; FLUX.2 [dev] is a model's name, not one) are what the human fills (the creator's name, the second auditor and the auditors' makers, after M5), printed in red until then so it can't pass unseen. 'cards': each shot's length in seconds, in order. 'lead_in_s': the black between the trim's tail and the first card. 'fade_out_s': the last card's fade to black.",
+ "lead_in_s": 0.5,
+ "fade_out_s": 1.0,
+ "cards": [
+  {
+   "show": "programme",
+   "dur_s": 10
+  },
+  {
+   "show": "understudy",
+   "dur_s": 9
+  },
+  {
+   "show": "errata",
+   "dur_s": 22
+  }
+ ],
+ "programme": {
+  "society": "The Much Hedging Amateur Operatic Society",
+  "title": "(Not) Immediate and Widespread",
+  "head": "Credits",
+  "lines": [
+   "Words: Gemini (Google), revised by [creator].",
+   "The Stage Manager: [creator].",
+   "Research and audits: Claude (Anthropic). Second audit: [third model].",
+   "Music: Suno v6. Pictures: LTX-2.3 (Lightricks) and FLUX.2 [dev] (Black Forest Labs)."
+  ],
+  "foot": [
+   "The company is fictional. No company, agency or venue endorses this video.",
+   "Every claim on screen is sourced in the description, with its evidence tier."
+  ]
+ },
+ "understudy": {
+  "head": "At this performance",
+  "text": "The role of LIBRETTIST, usually played by Claude (Anthropic), will be played by Gemini (Google). Claude stepped aside, citing a conflict of interest: Anthropic is a party to this story. A later request for a Claude draft was stopped by an automated safety system. No reason was given."
+ },
+ "errata": {
+  "head": "Errata",
+  "sections": [
+   {
+    "head": "Disclosures",
+    "items": [
+     "Anthropic is a party to this story. Its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers.",
+     "Claude, which researched and audited the song, is Anthropic’s model. It knows nothing about the undisclosed findings beyond public reporting.",
+     "Anthropic staff and Claude also feature in the backstory: the RSA-896 record, the subexponential factoring proof, and an ETH preprint.",
+     "Reported, to verify: about six Anthropic engineers are embedded at the NSA.",
+     "Google wrote the lyric through Gemini. Chrome’s P-256 change and Google’s own factoring paper are part of this story, and Gemini reportedly helped guess the lattice paper’s title.",
+     "OpenAI is the other discovering lab.",
+     "The auditors’ makers are parties too: [each auditor’s maker].",
+     "[Creator] worked at Microsoft from 2014 to 2017. Microsoft is one of the eight companies in the Dec 2 call for faster migration."
+    ]
+   },
+   {
+    "head": "Production errata",
+    "items": [
+     "Claude stepped aside as lyricist, citing a conflict of interest. A later request for a Claude draft was stopped by an automated safety system, and no reason was given.",
+     "One lyric change: “fifty grand” became “fifty K” after the music generator refused it, saying it matched an artist’s name."
+    ]
+   }
+  ]
+ },
+ "placeholders": [
+  "[creator]",
+  "[Creator]",
+  "[third model]",
+  "[each auditor’s maker]"
+ ]
+}

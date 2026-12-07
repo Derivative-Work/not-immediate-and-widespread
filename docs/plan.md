@@ -170,3 +170,7 @@ the edit (`scripts/props.py`):
 - **Blank:** the P=BQP scroll stays blank (rolled, blurred, half a second).
 - **The SRT:** `subtitles/sitting-on-it.en.srt` (`scripts/srt.py`), the same cues and line breaks as the bedsheet,
   on the video's clock.
+
+**The end cards** (decisions 27, production log 26): after the trim, the programme's credits page and its two slips
+(the understudy slip, the errata) on a table, shot from above, 41.5 s. The words are the brief's. The placeholders
+([creator], [third model], the auditors' makers) print in red until the human fills them.

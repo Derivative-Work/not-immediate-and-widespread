@@ -1,0 +1,8 @@
+=== 07:26:36 .venv/bin/python -I scripts/clips.py ex_a2 ex_b2 --seeds 542,543
+ex_a2 seed 542: assets/gen/clips/ex_a2/ex_a2_s542.mp4 (77.1 s)
+ex_a2 seed 543: assets/gen/clips/ex_a2/ex_a2_s543.mp4 (64.1 s)
+ex_b2 seed 542: assets/gen/clips/ex_b2/ex_b2_s542.mp4 (66.1 s)
+ex_b2 seed 543: assets/gen/clips/ex_b2/ex_b2_s543.mp4 (64.1 s)
+Memory: lowest available 22.3 GB, peak swap 6.6 GB, peak VRAM 31.1 GB
+After stop: 35638 MB available
+exit 0

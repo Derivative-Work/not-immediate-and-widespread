@@ -389,3 +389,29 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - **Adopted** for the remake (decisions 17). Batch a's clips are marked `retired` in `config/clips.json` (kept, with
   their prompts) and remade with new IDs (`<id>2`) in batch b (production log 19). Every take is in
   `log/prompts/clips.md`, every prompt in `log/prompts/clips/`.
+
+## 19. 2026-12-07 — M3: the production clips, the hall held (GPU; CPU lock)
+
+- **Batch b:** `scripts/comfy_batch.sh m3_clips_b '.venv/bin/python -I scripts/clips.py --skip-tests'`, 06:45–07:20,
+  32 clips (`<id>2` in `config/clips.json`; 43–80 s each; lowest available RAM 20.0 GB, peak VRAM 31.3 GB), then
+  `.venv/bin/python -I scripts/lock_clips.py`. Every take: shift ≤ 0.5 px, spill ≤ 0.8%, cover ≤ 25% (the
+  entrance, where the stage starts empty). No passers-by, no wipes, nobody through the hall.
+- **What works** (`review/m3/<take>.jpg`):
+  - **The Mill:** the Herald's patter on the spot (a2, b2, i2, j2); pointing up and down (c2); the chorus whispering,
+    bouncing, huddling and swaying (e2–h2). **LTX turns the sails** where asked (e2: a full turn and back; g2), so
+    the code sails (decisions 16) may not be needed.
+  - **The Ministry:** the Officials and the Herald file in from the right wing and land on the composite
+    (min_arrive2, ST07); the padlock business (b2); the Messengers cross with blank placards (c2, ST09; three of
+    them, not the brief's two); a Messenger hands the Herald his card (d2, ST10); the Officials deadpan in unison
+    (e2–g2).
+  - **The Exchange:** a Messenger with a blank scroll (c2) and one with a blank placard (d2), ST14.
+  - **The Laboratory:** the doors in unison (lab_arrive, batch a), the Spokespeople in unison (a2–c2), the scroll
+    unrolled (d2, e2).
+  - **The company:** arms wide and swaying, faster (a2–c2); at the halt the company freezes, the Stage Manager
+    walks in from the left with his clipboard, and everyone bows (co_sm2, 289 frames, free).
+- **What doesn't:** in the Exchange's empty floor LTX still adds a man: two extra men in ex_a2, one walking across in
+  ex_b2. Batch c, `scripts/comfy_batch.sh m3_clips_c '.venv/bin/python -I scripts/clips.py ex_a2 ex_b2 --seeds
+  542,543'` (07:22–07:27): all four retakes have a face peeking from the right wing; **ex_b2 s543** is the least
+  (the stagehand works the board, a face peeks from the curtain) and is picked for ST13. Small figures cross the
+  right wing in min_a2, e2 and f2.
+- **Picks** (provisional, for the M3 gate): seed 541 throughout, but ex_b2 s543; in `config/edit.json`.

@@ -41,3 +41,39 @@ Append-only: every clip, kept or rejected. LTX-2.3: `ltx-2.3-22b-distilled-fp8.s
 | ab_mill_h2 | 541 | 241 | `comp_mill_s541.png`: first and last (at 0.6); negative v2; hall held | `assets/gen/clips/ab_mill_h2/ab_mill_h2_s541.mp4` | 69.5 | 2026-12-07T06:40:01-05:00 |
 | ab_min_h2 | 541 | 241 | `comp_ministry_v2_s541.png`: first and last (at 0.6); negative v2; hall held | `assets/gen/clips/ab_min_h2/ab_min_h2_s541.mp4` | 69.5 | 2026-12-07T06:41:11-05:00 |
 | ab_mill_h3 | 541 | 161 | `comp_mill_s541.png`: first; negative v2; hall held | `assets/gen/clips/ab_mill_h3/ab_mill_h3_s541.mp4` | 38.2 | 2026-12-07T06:41:49-05:00 |
+| mill_a2 | 541 | 241 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_a2/mill_a2_s541.mp4` | 75.1 | 2026-12-07T06:47:06-05:00 |
+| mill_b2 | 541 | 241 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_b2/mill_b2_s541.mp4` | 66.1 | 2026-12-07T06:48:12-05:00 |
+| mill_i2 | 541 | 161 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_i2/mill_i2_s541.mp4` | 43.1 | 2026-12-07T06:48:56-05:00 |
+| mill_c2 | 541 | 241 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_c2/mill_c2_s541.mp4` | 70.1 | 2026-12-07T06:50:06-05:00 |
+| mill_d2 | 541 | 241 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_d2/mill_d2_s541.mp4` | 66.1 | 2026-12-07T06:51:12-05:00 |
+| mill_j2 | 541 | 161 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_j2/mill_j2_s541.mp4` | 43.1 | 2026-12-07T06:51:55-05:00 |
+| mill_e2 | 541 | 241 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_e2/mill_e2_s541.mp4` | 70.5 | 2026-12-07T06:53:05-05:00 |
+| mill_f2 | 541 | 241 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_f2/mill_f2_s541.mp4` | 67.1 | 2026-12-07T06:54:13-05:00 |
+| mill_g2 | 541 | 241 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_g2/mill_g2_s541.mp4` | 66.6 | 2026-12-07T06:55:19-05:00 |
+| mill_h2 | 541 | 241 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_h2/mill_h2_s541.mp4` | 66.1 | 2026-12-07T06:56:25-05:00 |
+| min_arrive2 | 541 | 193 | `comp_ministry_v2_s541.png`: last (at 1.0); negative v2; hall held | `assets/gen/clips/min_arrive2/min_arrive2_s541.mp4` | 49.1 | 2026-12-07T06:57:14-05:00 |
+| min_a2 | 541 | 241 | `comp_ministry_v2_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/min_a2/min_a2_s541.mp4` | 70.1 | 2026-12-07T06:58:25-05:00 |
+| min_b2 | 541 | 241 | `comp_ministry_v2_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/min_b2/min_b2_s541.mp4` | 65.4 | 2026-12-07T06:59:30-05:00 |
+| min_c2 | 541 | 241 | `comp_ministry_v2_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/min_c2/min_c2_s541.mp4` | 66.1 | 2026-12-07T07:00:36-05:00 |
+| min_d2 | 541 | 241 | `comp_ministry_v2_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/min_d2/min_d2_s541.mp4` | 65.4 | 2026-12-07T07:01:42-05:00 |
+| min_e2 | 541 | 241 | `comp_ministry_v2_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/min_e2/min_e2_s541.mp4` | 66.1 | 2026-12-07T07:02:48-05:00 |
+| min_f2 | 541 | 241 | `comp_ministry_v2_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/min_f2/min_f2_s541.mp4` | 66.1 | 2026-12-07T07:03:54-05:00 |
+| min_g2 | 541 | 241 | `comp_ministry_v2_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/min_g2/min_g2_s541.mp4` | 66.1 | 2026-12-07T07:05:00-05:00 |
+| ex_a2 | 541 | 241 | `comp_exchange_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/ex_a2/ex_a2_s541.mp4` | 70.3 | 2026-12-07T07:06:10-05:00 |
+| ex_b2 | 541 | 241 | `comp_exchange_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/ex_b2/ex_b2_s541.mp4` | 67.1 | 2026-12-07T07:07:17-05:00 |
+| ex_c2 | 541 | 241 | `comp_exchange_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/ex_c2/ex_c2_s541.mp4` | 66.2 | 2026-12-07T07:08:24-05:00 |
+| ex_d2 | 541 | 241 | `comp_exchange_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/ex_d2/ex_d2_s541.mp4` | 66.5 | 2026-12-07T07:09:30-05:00 |
+| ex_e2 | 541 | 97 | `comp_exchange_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/ex_e2/ex_e2_s541.mp4` | 25.4 | 2026-12-07T07:09:56-05:00 |
+| lab_a2 | 541 | 241 | `comp_lab_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/lab_a2/lab_a2_s541.mp4` | 71.2 | 2026-12-07T07:11:07-05:00 |
+| lab_b2 | 541 | 241 | `comp_lab_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/lab_b2/lab_b2_s541.mp4` | 66.1 | 2026-12-07T07:12:13-05:00 |
+| lab_c2 | 541 | 241 | `comp_lab_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/lab_c2/lab_c2_s541.mp4` | 66.1 | 2026-12-07T07:13:19-05:00 |
+| lab_d2 | 541 | 241 | `comp_lab_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/lab_d2/lab_d2_s541.mp4` | 66.1 | 2026-12-07T07:14:25-05:00 |
+| lab_e2 | 541 | 97 | `comp_lab_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/lab_e2/lab_e2_s541.mp4` | 24.3 | 2026-12-07T07:14:49-05:00 |
+| co_a2 | 541 | 241 | `comp_company_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/co_a2/co_a2_s541.mp4` | 70.1 | 2026-12-07T07:16:00-05:00 |
+| co_b2 | 541 | 241 | `comp_company_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/co_b2/co_b2_s541.mp4` | 66.1 | 2026-12-07T07:17:06-05:00 |
+| co_c2 | 541 | 241 | `comp_company_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/co_c2/co_c2_s541.mp4` | 66.1 | 2026-12-07T07:18:12-05:00 |
+| co_sm2 | 541 | 289 | `comp_company_s541.png`: first; negative v2; hall held | `assets/gen/clips/co_sm2/co_sm2_s541.mp4` | 80.1 | 2026-12-07T07:19:32-05:00 |
+| ex_a2 | 542 | 241 | `comp_exchange_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/ex_a2/ex_a2_s542.mp4` | 77.1 | 2026-12-07T07:27:53-05:00 |
+| ex_a2 | 543 | 241 | `comp_exchange_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/ex_a2/ex_a2_s543.mp4` | 64.1 | 2026-12-07T07:28:57-05:00 |
+| ex_b2 | 542 | 241 | `comp_exchange_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/ex_b2/ex_b2_s542.mp4` | 66.1 | 2026-12-07T07:30:03-05:00 |
+| ex_b2 | 543 | 241 | `comp_exchange_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/ex_b2/ex_b2_s543.mp4` | 64.1 | 2026-12-07T07:31:08-05:00 |

@@ -282,3 +282,24 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   is untouched" is in its news report, not the explainer); fixed. Second run: 39 cards, 45 quotes, 0 problems.
 - Tiers follow the report, never rounded up: Roberts' denial and Aaronson's relayed $1bn share one card at REPORTED
   (UNCONFIRMED); the NCSC line is an official's words as reported by The Record and the FT.
+
+## 14. 2026-12-07 — M2 composites, batch b: the Ministry, the Exchange, the Laboratory, the company (GPU; CPU lock)
+
+- **Command:** `scripts/comfy_batch.sh m2_comps_b '.venv/bin/python -I scripts/stills.py comp_ministry comp_exchange
+  comp_lab comp_company'`, 02:39–03:28 local, eight takes of 359–429 s (five or six references each). Memory: lowest
+  available 1.9 GB, peak swap 9.7 GB, peak VRAM 30.6 GB; 35.9 GB available after.
+- **Lock:** `.venv/bin/python -I scripts/lock_plate.py <item>` for each → `assets/gen/comps/`, `review/m2/<item>.jpg`.
+  Seed 541 kept the plate's framing every time (corners moved 0.3–3.8 px, hall difference 5.3–5.8/255); seed 542
+  reframed every time (corners moved 9.8–34.7 px, hall difference 7.7–19.3/255).
+- **Review (agent):**
+  - **The Ministry:** neither take works. s541 dresses the Herald in an Official's grey suit, and s542 leaves him out;
+    in both the Officials hide the padlocked door that ST08 pushes in on. Retaken as version 2 (production log 16).
+  - **The Exchange s541** (picked): the blank chalkboard with its rope line clear for the chalkboard correction, a
+    stagehand at the board, the Herald small at the right. s542's Herald stands nearly as tall as the arch in front of
+    the board.
+  - **The Laboratory s541** (picked): both doors open, the two Spokespeople reading in the doorways, the Herald centre,
+    two stagehands kneeling over the long scroll. s542 has the doors shut and larger figures.
+  - **The company s541** (picked): the whole company with arms out in front of the Laboratory flat. s542's crowd is
+    cut by the mask at both sides.
+- **Also redone:** the Mill as version 2, for the stagehand at the crank that s541 lacks (production log 16).
+

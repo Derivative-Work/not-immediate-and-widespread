@@ -22,6 +22,9 @@
   "plate_closed": "plate_closed_v2_s541",
   "cast_spokespeople": "cast_spokespeople_v2_s541",
   "plate_open": "plate_open_s541",
-  "comp_mill": "comp_mill_s541"
+  "comp_mill": "comp_mill_s541",
+  "comp_exchange": "comp_exchange_s541",
+  "comp_lab": "comp_lab_s541",
+  "comp_company": "comp_company_s541"
  }
 }

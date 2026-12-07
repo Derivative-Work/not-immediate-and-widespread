@@ -58,3 +58,11 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | plate_open (refs: plate_closed) | 542 | 2560×1440 | `assets/gen/stills/plate_open/plate_open_s542.png` | 141.3 | 2026-12-07T02:26:13-05:00 |
 | comp_mill (refs: plate_closed, flat_mill, cast_herald, cast_rumour_chorus, cast_stagehands) | 541 | 2560×1440 | `assets/gen/stills/comp_mill/comp_mill_s541.png` | 367.3 | 2026-12-07T02:32:20-05:00 |
 | comp_mill (refs: plate_closed, flat_mill, cast_herald, cast_rumour_chorus, cast_stagehands) | 542 | 2560×1440 | `assets/gen/stills/comp_mill/comp_mill_s542.png` | 358.8 | 2026-12-07T02:38:19-05:00 |
+| comp_ministry (refs: plate_closed, flat_ministry, cast_herald, cast_officials, cast_stagehands) | 541 | 2560×1440 | `assets/gen/stills/comp_ministry/comp_ministry_s541.png` | 385.8 | 2026-12-07T02:45:59-05:00 |
+| comp_ministry (refs: plate_closed, flat_ministry, cast_herald, cast_officials, cast_stagehands) | 542 | 2560×1440 | `assets/gen/stills/comp_ministry/comp_ministry_s542.png` | 359.2 | 2026-12-07T02:51:58-05:00 |
+| comp_exchange (refs: plate_closed, flat_exchange, cast_herald, cast_stagehands, cast_messengers) | 541 | 2560×1440 | `assets/gen/stills/comp_exchange/comp_exchange_s541.png` | 361.0 | 2026-12-07T02:58:00-05:00 |
+| comp_exchange (refs: plate_closed, flat_exchange, cast_herald, cast_stagehands, cast_messengers) | 542 | 2560×1440 | `assets/gen/stills/comp_exchange/comp_exchange_s542.png` | 358.9 | 2026-12-07T03:03:58-05:00 |
+| comp_lab (refs: plate_closed, flat_lab, cast_herald, cast_spokespeople, cast_stagehands) | 541 | 2560×1440 | `assets/gen/stills/comp_lab/comp_lab_s541.png` | 360.7 | 2026-12-07T03:09:59-05:00 |
+| comp_lab (refs: plate_closed, flat_lab, cast_herald, cast_spokespeople, cast_stagehands) | 542 | 2560×1440 | `assets/gen/stills/comp_lab/comp_lab_s542.png` | 358.8 | 2026-12-07T03:15:58-05:00 |
+| comp_company (refs: plate_closed, flat_lab, cast_herald, cast_rumour_chorus, cast_officials, cast_spokespeople) | 541 | 2560×1440 | `assets/gen/stills/comp_company/comp_company_s541.png` | 428.9 | 2026-12-07T03:23:07-05:00 |
+| comp_company (refs: plate_closed, flat_lab, cast_herald, cast_rumour_chorus, cast_officials, cast_spokespeople) | 542 | 2560×1440 | `assets/gen/stills/comp_company/comp_company_s542.png` | 427.5 | 2026-12-07T03:30:15-05:00 |

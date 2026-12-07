@@ -1,0 +1,12 @@
+=== 02:39:33 .venv/bin/python -I scripts/stills.py comp_ministry comp_exchange comp_lab comp_company
+comp_ministry seed 541: assets/gen/stills/comp_ministry/comp_ministry_s541.png (385.8 s)
+comp_ministry seed 542: assets/gen/stills/comp_ministry/comp_ministry_s542.png (359.2 s)
+comp_exchange seed 541: assets/gen/stills/comp_exchange/comp_exchange_s541.png (361.0 s)
+comp_exchange seed 542: assets/gen/stills/comp_exchange/comp_exchange_s542.png (358.9 s)
+comp_lab seed 541: assets/gen/stills/comp_lab/comp_lab_s541.png (360.7 s)
+comp_lab seed 542: assets/gen/stills/comp_lab/comp_lab_s542.png (358.8 s)
+comp_company seed 541: assets/gen/stills/comp_company/comp_company_s541.png (428.9 s)
+comp_company seed 542: assets/gen/stills/comp_company/comp_company_s542.png (427.5 s)
+Memory: lowest available 1.9 GB, peak swap 9.7 GB, peak VRAM 30.6 GB
+After stop: 35884 MB available
+exit 0

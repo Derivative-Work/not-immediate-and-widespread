@@ -1,5 +1,5 @@
 {
- "_doc": "M4 surtitles, drafted 2026-12-07 from docs/surtitle_sources.md (production log 13). Each card: the lyric lines it spans (timing/map.json keys), 'quotes' shown inside quotation marks (verbatim, each checked against its saved page in docs/sources/ by scripts/surtitles_check.py), 'say' (the production's own words, never in quotation marks), 'credit' (who, where, when) and 'tier' (RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · VERIFIED; never rounded up). 'gate' marks a card waiting on the human's answer (docs/plan.md, M1 and M2 gate, question 3.n); 'redact' keeps only the listed words of a quote visible (Act 2 chorus). 'release_day' marks cards to recheck at M6. 'say_after' puts the card's own words after its quotes; 'inline' runs them into the first quote.",
+ "_doc": "M4 surtitles, drafted 2026-12-07 from docs/surtitle_sources.md (production log 13). Each card: the lyric lines it spans (timing/map.json keys), 'quotes' shown inside quotation marks (verbatim, each checked against its saved page in docs/sources/ by scripts/surtitles_check.py), 'say' (the production's own words, never in quotation marks), 'credit' (who, where, when) and 'tier' (RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · VERIFIED; never rounded up). 'gate' marks a card waiting on the human's answer (docs/plan.md, M1 and M2 gate, question 4.n); 'redact' keeps only the listed words of a quote visible (Act 2 chorus). 'release_day' marks cards to recheck at M6. 'say_after' puts the card's own words after its quotes; 'inline' runs them into the first quote.",
  "cards": [
   {
    "id": "V1a",
@@ -20,7 +20,7 @@
    "shot": "ST03",
    "from": "Verse 1|1",
    "to": "Verse 1|1",
-   "gate": "3.2",
+   "gate": "4.2",
    "say": "The comment went viral. The rumour was older:",
    "quotes": [
     {
@@ -66,7 +66,7 @@
    "shot": "ST04",
    "from": "Verse 1|4",
    "to": "Verse 1|4",
-   "gate": "3.7",
+   "gate": "4.7",
    "say": "The lead paper's title, before (recovered from a hash posted Nov 29) and as released:",
    "quotes": [
     {
@@ -114,7 +114,7 @@
    "shot": "ST04",
    "from": "Verse 1|7",
    "to": "Verse 1|7",
-   "gate": "3.6",
+   "gate": "4.6",
    "quotes": [
     {
      "q": "Anthropic appears to have developed an algorithm that can break two widely used standards for post-quantum cryptography, called ML-KEM and ML-DSA.",
@@ -189,7 +189,7 @@
    "shot": "ST05",
    "from": "Act 1 chorus|1",
    "to": "Act 1 chorus|1",
-   "gate": "3.8",
+   "gate": "4.8",
    "say": "Replying to a post that read:",
    "quotes": [
     {
@@ -228,7 +228,7 @@
    "shot": "ST07",
    "from": "Verse 2|1",
    "to": "Verse 2|1",
-   "gate": "3.1",
+   "gate": "4.1",
    "say": "Reported Dec 3 as eight firms; the statement now lists nine:",
    "quotes": [
     {
@@ -590,7 +590,7 @@
    "shot": "ST17",
    "from": "Final chorus|2",
    "to": "Final chorus|2",
-   "gate": "3.3",
+   "gate": "4.3",
    "layout": "side_by_side",
    "quotes": [
     {
@@ -608,7 +608,7 @@
    "shot": "ST17",
    "from": "Final chorus|3",
    "to": "Final chorus|3",
-   "gate": "3.4",
+   "gate": "4.4",
    "quotes": [
     {
      "q": "do not present an immediate and widespread threat",

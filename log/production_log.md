@@ -319,3 +319,23 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   and 160 s → `review/m4/first_pass_frames.jpg`. The cards read on the sheet; the ST04 push keeps it in frame. A
   first attempt through a `Freeze` composition rendered the pre-roll for every time; removed. Then the credit line
   was enlarged and short cards set larger.
+
+## 16. 2026-12-07 — M2 retakes: the Ministry and the Mill, version 2 (GPU; CPU lock)
+
+- **Prompts** (`config/stills.json`, `"v": 2`): the Herald "in exactly his costume from image 3"; the Ministry's door
+  in the centre, "clearly visible and unobstructed", the Officials two to its left and three to its right, one
+  stagehand at the padlock and another at the trunk; the Mill's stagehand at the right-hand edge of the flat with both
+  hands on the crank. The planet and the box left out (decisions 14).
+- **Command:** `scripts/comfy_batch.sh m2_comps_c '.venv/bin/python -I scripts/stills.py comp_ministry comp_mill
+  --seeds 541,543,544'`, 03:32–04:10 local, six takes of 359–385 s (seed 541 again, since it alone has kept the
+  plate's framing). Memory: lowest available 2.0 GB, peak swap 9.7 GB, peak VRAM 30.4 GB.
+- **Lock:** seed 541's takes moved 0.7–0.8 px; 543's and 544's 11.7–17.8 px.
+- **Review (agent):**
+  - **The Ministry v2 s541** (picked): the Herald in his green coat, the padlocked door visible between the columns,
+    two stagehands kneeling at the padlock, the open trunk at the right; three Officials (the brief has 4–6; gate).
+    s543 hides the door behind five Officials and has no Herald; s544 shows the door clearly but no Herald.
+  - **The Mill:** s543 and s544 put the stagehand at the crank but outside the arch, so the lock cuts him in half;
+    s541 has no one at the crank. The first version's s541 stays picked; the turning sails are planned in code, as a
+    cut-out of the sails (gate).
+- **Gate numbering:** the plan's gate gained a question on the composites, so the source questions are now 4.1–4.10
+  (production log 13 called them 3.n); `config/surtitles.json`'s `gate` fields renumbered to match.

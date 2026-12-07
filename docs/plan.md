@@ -11,7 +11,7 @@ message 33).
 | --- | --- | --- | --- | --- |
 | M0 | Setup and timing (done 2026-12-07: production log 1–7; gate answered, human interventions 5) | Brief and lyric-brief mirrors, planning chat and Suno captures, the take and its 11 stems, audio checks, transcripts, lyrics as sung (draft), the timing map with every shot's span, logs, licences | The open questions below; the lyrics by ear | WhisperX (done; 30 s) |
 | M1 | Stills (made 2026-12-07: production log 9–10; picks provisional) | The hall plate once (stage, short sagging red curtain, bedsheet surtitle screen, foreground heads from behind); then the four flats and the props, every sign and label blank; takes with contact sheets | Pick takes | FLUX.2 [dev] |
-| M2 | Section composites (under way: production log 12) | One still per section: plate + flat + cast, the plate locked so the frame never moves | Approve the four composites | FLUX.2 [dev] |
+| M2 | Section composites (made 2026-12-07: production log 12, 14, 16; picks provisional) | One still per section: plate + flat + cast, the plate locked so the frame never moves | Approve the four composites | FLUX.2 [dev] |
 | M3 | Motion | An img2vid pass per composite, sized to its shots (`timing/map.json`); loops for the stagehands, messengers and company; the blackouts; the fallback (stills with Remotion sway, bob, slide) for any chorus that fails | Pick clips | LTX-2.3 |
 | M4 | Assembly in Remotion | Cuts on the map, blackouts, push-ins, the surtitles keystoned into the bedsheet, all words in code (easel sign, placards, board, scroll, price tags), the camcorder look, the pre-show announcement, the program insert and errata slip | Approve the cut | No |
 | M5 | Checks | Copy-check every quote against its primary page; the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
@@ -82,8 +82,13 @@ composites that use it.
    Laboratory s542; every prop s541; the Herald s542, the Rumour Chorus s541, the Officials s541, the Spokespeople v2
    s541 (two older women; the first takes repeated the Officials' young-man face), the Messengers s541, the
    stagehands s541, the Stage Manager s541. You voice the Stage Manager: keep this figure, or describe the look.
-2. **The frame:** 16:9 as generated, or a 4:3 camcorder crop at M4 (the stage and bedsheet fit either).
-3. **The surtitle sources** (`docs/surtitle_sources.md`, production log 11) contradict the brief or the lyric in
+2. **The composites** (`review/m2/`, locked to the plate, decisions 13): the Mill s541, the Ministry v2 s541, the
+   Exchange s541, the Laboratory s541, the company s541, and the open stage s541. Two gaps: the Mill has no stagehand
+   at the crank (the retakes that had one stood him outside the arch, where the lock cuts him in half), so the agent
+   proposes turning the sails in code, faster through Act 1; and the Ministry shows three Officials where the brief
+   has 4–6.
+3. **The frame:** 16:9 as generated, or a 4:3 camcorder crop at M4 (the stage and bedsheet fit either).
+4. **The surtitle sources** (`docs/surtitle_sources.md`, production log 11) contradict the brief or the lyric in
    places. The lyric is final as sung, so the agent proposes fixing the cards, the errata slip and the audit prompt,
    not the song. Each needs your decision, and whether to update the brief (rev 22) to match:
    1. **Eight firms are now nine.** Both live Dec 2 statement pages list nine signatories, Meta included (Anthropic's

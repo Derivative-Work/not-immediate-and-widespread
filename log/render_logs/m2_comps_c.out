@@ -1,0 +1,10 @@
+=== 03:32:29 .venv/bin/python -I scripts/stills.py comp_ministry comp_mill --seeds 541,543,544
+comp_ministry seed 541: assets/gen/stills/comp_ministry/comp_ministry_v2_s541.png (384.6 s)
+comp_ministry seed 543: assets/gen/stills/comp_ministry/comp_ministry_v2_s543.png (358.9 s)
+comp_ministry seed 544: assets/gen/stills/comp_ministry/comp_ministry_v2_s544.png (359.8 s)
+comp_mill seed 541: assets/gen/stills/comp_mill/comp_mill_v2_s541.png (372.0 s)
+comp_mill seed 543: assets/gen/stills/comp_mill/comp_mill_v2_s543.png (359.1 s)
+comp_mill seed 544: assets/gen/stills/comp_mill/comp_mill_v2_s544.png (359.2 s)
+Memory: lowest available 2.0 GB, peak swap 9.7 GB, peak VRAM 30.4 GB
+After stop: 35628 MB available
+exit 0

@@ -122,3 +122,20 @@ composites that use it.
    10. **The slip's embedded-engineers line:** the report (FT via Tom's Hardware, June 2026, unconfirmed) is about
        supporting the NSA's use of Anthropic's Mythos model for offensive cyber operations, not cryptography. Keep it
        with that context and date, or drop it (the brief's open item).
+
+## M3 gate (questions for the human)
+
+The draft cut (`renders/m3_draft/…_r2_540p.mp4`, half resolution) has every shot's clips in place, the plate's hall over them,
+the curtain, the torchlit blackouts, the work light and the surtitles; the props and every in-world word other than
+the easel sign are still to come (M4). Clips: `review/m3/<take>.jpg`; the recipe: decisions 17, production log 18–19.
+
+1. **The clips:** keep the picks (`config/edit.json`), or name shots to retake.
+2. **Three Messengers** cross in ST09 where the brief has two (the third can't be removed without a retake).
+3. **The sails:** LTX turns them in two of the Act 1 chorus clips and not in the others, as if the crank were
+   turned in fits. Keep that, or add the code sails throughout (decisions 16)?
+4. **The Exchange:** every take adds a face peeking from the right wing (four seeds tried). Keep, or try the code
+   fallback (the composite still with Remotion sway) for ST13?
+5. **The company's entrance** (decisions 18): the traveller closes on the Laboratory at the end of the bridge and
+   opens on the full company at the final chorus. Keep, or try an LTX entrance from the wings?
+6. **The push-ins** (ST04, ST08) ease in over 1.2 s and cut back to wide on the next section's first word. Keep the
+   cut, or ease out too?

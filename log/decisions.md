@@ -147,3 +147,17 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - The Stage Manager's walk-on is one free clip with the hall held, from the halt through the final chord (ST17–ST18).
 - The Mill's sails: two ST04 clips and two ST05 clips ask LTX to turn them. If they turn convincingly the code
   version (decisions 16) isn't needed; if not, it is.
+
+## 18. 2026-12-07 — The company is revealed by the traveller, not cut to (agent; for the M3 gate)
+
+- The company composite (ST17) has its own flat and about twenty people on stage; the Laboratory (ST16) has three.
+  The bridge's last word ends where the final chorus's first begins (187.355 s), so there is no room for a blackout,
+  and a straight cut on a locked camera makes the company appear in one frame (draft r1, production log 20).
+- So the stagehands haul the traveller shut on the bridge's last bars (ST16, four tugs on the beat over its last
+  2.0 s) and it opens in four tugs on the final chorus's first beats (ST17, over 2.2 s) on the full company. The
+  change is behind it, in the hall's own terms, and the music never stops. The brief's ST17 reuses the Laboratory's
+  composite; M2's company composite came with its own flat, which this hides.
+- The traveller now reaches down over the floor and plays under the hall, so the audience's heads stay in front and
+  no feet or scroll show under its hem.
+- **Alternatives for the gate:** an LTX entrance (the company filing on from the wings, chained from the
+  Laboratory), or a fourth blackout, which would cut into the final chorus.

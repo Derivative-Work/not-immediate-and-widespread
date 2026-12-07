@@ -1,0 +1,23 @@
+{
+ "_doc": "M4 prop cut-outs (decisions 14): each object is cut from its picked M1 still (config/picks.json) by OpenCV GrabCut inside 'rect' ([x0, y0, x1, y1] in the still's pixels; the stills are 1024x1024 but for the banner and the scroll, 1536x1024), seeded where a pixel's colour is more than 'thresh' (Lab) from the backdrop behind it, a pixel only darker than it counting 'shadow' times as far (cast shadows), every sizeable connected part kept, edges feathered by 'feather' px. Per object: 'init' 'rect' seeds GrabCut from the rectangle alone (the notes, the iron padlock); 'trim' drops what is within that distance of the backdrop after GrabCut (the grey cardboard padlock, the chrome shackle). Outputs assets/gen/cutouts/<name>.png (RGBA, cropped to the object) and review/m4/cutouts.jpg. Every word on them is set in code at M4.",
+ "feather": 2,
+ "thresh": 14,
+ "shadow": 0.35,
+ "objects": {
+  "planet": {"still": "prop_planet", "rect": [40, 290, 985, 885]},
+  "box": {"still": "prop_box", "rect": [70, 200, 960, 925]},
+  "padlock_small": {"still": "prop_padlocks", "rect": [50, 550, 205, 800], "thresh": 10, "trim": 14},
+  "padlock_big": {"still": "prop_padlocks", "rect": [212, 140, 648, 790], "trim": 14},
+  "padlock_iron": {"still": "prop_padlocks", "rect": [650, 360, 990, 800], "init": "rect"},
+  "note_1": {"still": "prop_banner", "rect": [125, 635, 258, 850], "init": "rect"},
+  "note_2": {"still": "prop_banner", "rect": [278, 528, 550, 845], "init": "rect"},
+  "note_3": {"still": "prop_banner", "rect": [578, 340, 938, 845], "init": "rect"},
+  "banner": {"still": "prop_banner", "rect": [955, 115, 1437, 845]},
+  "tag_small": {"still": "prop_price_tags", "rect": [150, 0, 410, 925]},
+  "tag_large": {"still": "prop_price_tags", "rect": [475, 0, 955, 925]},
+  "scroll": {"still": "prop_scroll", "rect": [190, 225, 1340, 920]},
+  "placard_left": {"still": "prop_placards", "rect": [35, 265, 386, 930]},
+  "placard_mid": {"still": "prop_placards", "rect": [389, 290, 652, 930]},
+  "placard_right": {"still": "prop_placards", "rect": [653, 270, 970, 930]}
+ }
+}

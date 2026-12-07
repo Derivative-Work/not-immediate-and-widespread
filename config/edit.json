@@ -1,15 +1,24 @@
 {
- "_doc": "M4 edit, first pass (production log 14): what each shot shows until the M3 clips exist. 'still' is a locked composite (assets/gen/comps/<item>/<pick>_locked.png, staged into remotion/public/gen/ by scripts/stage_public.py) or the plate; 'push' is a digital push-in as [cx, cy, zoom] in plate pixels, eased in over 'push_s'; pushes keep the bedsheet in frame, since the surtitles are projected on it. Blackouts snap (decisions 9). 'tail_s': black after the trim.",
+ "_doc": "M4 edit, first pass (production log 14): what each shot shows. 'still' is a locked composite (assets/gen/comps/<item>/<pick>_locked.png, staged into remotion/public/gen/ by scripts/stage_public.py) or the plate; 'push' is a digital push-in as [cx, cy, zoom] in plate pixels, eased in over 'push_s'; pushes keep the bedsheet in frame, since the surtitles are projected on it. Blackouts snap (decisions 9). 'tail_s': black after the trim. 'clips': M3's locked takes, played back to back to fill the shot (remotion/src/components/Clips.tsx). 'curtain': 'open' (ST02 and ST17, in jerks on the beat, over the shot or its first 'curtain_s' from 'curtain_from'), 'close' (ST16, shut over the shot's last 'curtain_s'), 'jam' (ST18, closes halfway and sticks) or 'closed'. A clip may be anchored: {'take', 'at' (song s), 'rate'}; the others fill the time around it. 'work_light': the halt's work light (config/look.json).",
  "tail_s": 1.0,
  "shots": {
   "ST01": {
-   "still": "plate_closed"
+   "still": "plate_closed",
+   "curtain": "closed"
   },
   "ST02": {
-   "still": "plate_open"
+   "still": "comp_mill",
+   "curtain": "open",
+   "clips": [
+    "mill_a2_s541"
+   ]
   },
   "ST03": {
-   "still": "comp_mill"
+   "still": "comp_mill",
+   "clips": [
+    "mill_b2_s541",
+    "mill_i2_s541"
+   ]
   },
   "ST04": {
    "still": "comp_mill",
@@ -18,16 +27,30 @@
     566,
     1.38
    ],
-   "push_s": 1.2
+   "push_s": 1.2,
+   "clips": [
+    "mill_c2_s541",
+    "mill_j2_s541",
+    "mill_d2_s541"
+   ]
   },
   "ST05": {
-   "still": "comp_mill"
+   "still": "comp_mill",
+   "clips": [
+    "mill_e2_s541",
+    "mill_f2_s541",
+    "mill_g2_s541",
+    "mill_h2_s541"
+   ]
   },
   "ST06": {
    "blackout": true
   },
   "ST07": {
-   "still": "comp_ministry"
+   "still": "comp_ministry",
+   "clips": [
+    "min_arrive2_s541"
+   ]
   },
   "ST08": {
    "still": "comp_ministry",
@@ -36,40 +59,94 @@
     566,
     1.38
    ],
-   "push_s": 1.2
+   "push_s": 1.2,
+   "clips": [
+    "min_b2_s541"
+   ]
   },
   "ST09": {
-   "still": "comp_ministry"
+   "still": "comp_ministry",
+   "clips": [
+    "min_c2_s541"
+   ]
   },
   "ST10": {
-   "still": "comp_ministry"
+   "still": "comp_ministry",
+   "clips": [
+    "min_d2_s541"
+   ]
   },
   "ST11": {
-   "still": "comp_ministry"
+   "still": "comp_ministry",
+   "clips": [
+    "min_e2_s541",
+    "min_f2_s541",
+    "min_g2_s541"
+   ]
   },
   "ST12": {
    "blackout": true
   },
   "ST13": {
-   "still": "comp_exchange"
+   "still": "comp_exchange",
+   "clips": [
+    "ex_b2_s543"
+   ]
   },
   "ST14": {
-   "still": "comp_exchange"
+   "still": "comp_exchange",
+   "clips": [
+    "ex_c2_s541",
+    "ex_d2_s541",
+    "ex_e2_s541"
+   ]
   },
   "ST14a": {
    "blackout": true
   },
   "ST15": {
-   "still": "comp_lab"
+   "still": "comp_lab",
+   "clips": [
+    "lab_arrive_s541",
+    "lab_a2_s541",
+    "lab_b2_s541",
+    "lab_c2_s541"
+   ]
   },
   "ST16": {
-   "still": "comp_lab"
+   "still": "comp_lab",
+   "clips": [
+    "lab_d2_s541",
+    "lab_e2_s541"
+   ],
+   "curtain": "close",
+   "curtain_s": 2.0
   },
   "ST17": {
-   "still": "comp_company"
+   "still": "comp_company",
+   "clips": [
+    "co_a2_s541",
+    "co_b2_s541",
+    "co_c2_s541",
+    {
+     "take": "co_sm2_s541",
+     "at": 210.16
+    }
+   ],
+   "work_light": true,
+   "curtain": "open",
+   "curtain_from": 0.0,
+   "curtain_s": 2.2
   },
   "ST18": {
-   "still": "comp_company"
+   "still": "comp_company",
+   "curtain": "jam",
+   "clips": [
+    {
+     "take": "co_sm2_s541",
+     "at": 210.16
+    }
+   ]
   }
  }
 }

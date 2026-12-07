@@ -32,3 +32,15 @@ From the WhisperX passes (production log 4); `lyrics/as_sung.txt` marks what nee
 - The take holds about 136 bpm throughout (tracked; 129–144 per 8 beats, no trend), and the soloist's patter slows a
   little: a median 4.9 syllables/s in Verse 1, 4.8 in Verse 2, 4.2 in Verse 3 and 4.2 in the Bridge (production log 5).
   So the brief's ST17 "accelerating" has no tempo in the music to follow.
+
+## 4. 2026-12-07 — What LTX-2.3 added to the M3 clips (production log 18–19)
+
+- **People nobody asked for:** without the hall held, passers-by in the hall, exits through it and wipes across the
+  lens (batch a, retired). With it held: a man walking across the Exchange's empty floor (ex_a2, ex_b2 at seed 541)
+  and, in every retake, a face peeking from the Exchange's right wing (ex_b2 s543 is picked; production log 19);
+  small figures crossing the Ministry's right wing (min_a2, e2, f2).
+- **Three Messengers** cross in ST09 (min_c2), where the brief and the prompt have two.
+- **The sails turn** in mill_e2 (a full turn and back) and mill_g2, as prompted; in the other Mill clips they stay
+  still.
+- **The Stage Manager's walk-on** (co_sm2, free) ends with the company bowing, as prompted; the ending isn't pinned to
+  the composite, so the last frame differs from it (stage diff 20).

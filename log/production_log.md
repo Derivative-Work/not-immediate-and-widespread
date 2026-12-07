@@ -415,3 +415,41 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   (the stagehand works the board, a face peeks from the curtain) and is picked for ST13. Small figures cross the
   right wing in min_a2, e2 and f2.
 - **Picks** (provisional, for the M3 gate): seed 541 throughout, but ex_b2 s543; in `config/edit.json`.
+
+## 20. 2026-12-07 — The M3 draft cut: the clips in the edit; the traveller hides the company's arrival; prop cut-outs (CPU)
+
+- **The edit takes the clips** (`config/edit.json`, `remotion/src/components/Clips.tsx`, `Stage.tsx`,
+  `Curtain.tsx`; `scripts/stage_public.py` links each locked take into `remotion/public/gen/clips/` and writes
+  `clips_meta.json`):
+  - Each shot's takes play back to back, retimed to fill the shot (about ±20%), with 6-frame crossfades. An
+    anchored take starts at a fixed song time: the Stage Manager's walk-on (co_sm2) at the halt, 210.16 s, through
+    ST17 and ST18.
+  - The plate's hall (`plate_hall.png`, the stage cut out with a feathered edge) lies over the clips at each clip's
+    recorded hall light (0.97–1.00), so the frame outside the stage is the plate's.
+  - **The traveller** (two halves cut from the closed plate) opens in four tugs on the beat in ST02 and jams halfway
+    in ST18. **Blackouts** show a stagehand's torch crossing the next scene. **The work light** comes on at the halt
+    (after "Final chorus|3").
+- **Draft r1:** `cd remotion && npx remotion render Edit ../renders/m3_draft/not-immediate_m3_draft_r1_540p.mp4
+  --scale=0.5 --concurrency=10` (28.6 min; `log/render_logs/m3_draft_r1.out`), 960×540, 250.9 s with the song.
+  Sheet `review/m3/draft_r1.jpg`.
+- **Check:** frame-to-frame change on the stage, all 7,527 frames. The largest jumps are the six blackout snaps and
+  the two push-ins (each eased in over 1.2 s, cut back to wide on the next section). No clip join shows. One that
+  shouldn't be there, at **187.355 s:** the Laboratory (three on stage) cuts straight to the company composite
+  (about twenty, another flat); the bridge's last word ends as the final chorus's first begins, so there is no gap
+  for a blackout.
+- **Fix** (decisions 18): ST16's traveller is hauled shut in four tugs over the bridge's last 2.0 s; ST17's opens in
+  four over 2.2 s on the full company (`curtain` 'close'; 'open' with `curtain_from` and `curtain_s`). Full-size
+  stills showed feet and the scroll under the hem and an arm past the traveller's right edge, so the traveller now
+  reaches x 1778 and down over the floor to y 1160 (feathered), bunches to 6% (was 16%), and plays under the hall,
+  which keeps the audience's heads in front (`config/look.json` curtain).
+- **Draft r2:** the same command to `…_r2_540p.mp4` (28.5 min; `log/render_logs/m3_draft_r2.out`). Against r1, frames
+  differ only in ST02, 186.0–189.1 s and ST18 (the curtain), and slightly during the two fast push-ins (encoder
+  noise, mean < 2.5). Sheet `review/m3/draft_r2.jpg`.
+- **Prop cut-outs** for M4 (`scripts/cutouts.py`, `config/cutouts.json`; decisions 14):
+  `.venv/bin/python -I scripts/cutouts.py` → `assets/gen/cutouts/<name>.png`, sheet `review/m4/cutouts.jpg`.
+  - GrabCut is seeded by each pixel's colour distance from the backdrop behind it (inpainted in 2D; shadows
+    discounted). Every sizeable part is kept, so the placards keep their sticks.
+  - First pass: the rects assumed 1536-wide stills, but six of the eight are 1024×1024.
+  - The notes and the iron padlock cut best from the rectangle alone. The grey cardboard padlock and the small
+    padlock's chrome shackle are trimmed by the distance map.
+  - All fifteen are clean but for a few table crumbs at the small padlock's base.

@@ -92,5 +92,36 @@
    "and Widespread",
    "One Night Only"
   ]
+ },
+ "curtain": {
+  "_doc": "The traveller curtain in plate pixels (remotion/src/components/Curtain.tsx): its edges inside the arch, the centre split, the top (faded in over 'fade' px under the valance) and the bottom, down over the floor to hide the cast's feet and the scroll (faded out over 'fade_bottom' px); 'bunched' is each half's width when fully open, as a fraction. ST02 and ST17 open it in 'steps' jerks on the beat, each 'jerk_s' long; ST16 hauls it shut the same way; ST18 closes it to 'jam_open' and it sticks.",
+  "left": 805,
+  "split": 1270,
+  "right": 1778,
+  "top": 560,
+  "bottom": 1160,
+  "fade": 80,
+  "bunched": 0.06,
+  "steps": 4,
+  "jerk_s": 0.22,
+  "jam_open": 0.5,
+  "fade_bottom": 24
+ },
+ "work_light": {
+  "_doc": "ST17's halt: a bare work light snaps on as the last word of the final chorus ends ('from_line') and off as ST18's final chord starts; a flat, cold, washed-out light over the whole picture (CSS filter, then a cool multiply).",
+  "from_line": "Final chorus|3",
+  "brightness": 1.1,
+  "saturate": 0.5,
+  "contrast": 0.9,
+  "tint": "#e4ebf5"
+ },
+ "torch": {
+  "_doc": "The blackouts' torchlit glimpse (decisions 9): a stagehand's torch sweeps the stage from 'x0' to 'x1' at height 'y' (plate px), lighting a circle of 'r' px of the next scene at 'brightness', on from 'lead_s' after the snap to 'lead_s' before the lights come up.",
+  "x0": 980,
+  "x1": 1600,
+  "y": 860,
+  "r": 150,
+  "brightness": 0.42,
+  "lead_s": 0.12
  }
 }

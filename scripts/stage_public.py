@@ -1,12 +1,22 @@
 """Stage the edit's inputs into remotion/public/gen/ (git-ignored): the picked plate, the picked locked composites
-(config/picks.json; assets/gen/comps/<item>/<pick>_locked.png) and the song. Hard links where possible, so nothing is
-copied twice. Items not picked yet are listed and skipped.
+(config/picks.json; assets/gen/comps/<item>/<pick>_locked.png), the song, the plate's hall as an overlay
+(plate_hall.png: the plate with the stage mask cut out, feathered as scripts/lock_plate.py does, so the clips play
+underneath it), and the locked M3 clips config/edit.json names (clips/<take>.mp4) with their frame counts and hall
+light (clips_meta.json, from scripts/lock_clips.py). Hard links where possible, so nothing is copied twice. Items not
+picked or locked yet are listed and skipped.
 Usage: .venv/bin/python -I scripts/stage_public.py
 """
 import json
 import os
 import shutil
+import sys
 from pathlib import Path
+
+import cv2
+import numpy as np
+
+sys.path.insert(0, str(Path(__file__).parent))
+from lock_plate import CFG as PLATE, stage_mask  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 PICKS = json.load(open(ROOT / "config/picks.json"))["stills"]
@@ -32,3 +42,27 @@ for item in ("plate_open", "comp_mill", "comp_ministry", "comp_exchange", "comp_
         continue
     put(ROOT / "assets/gen/comps" / item / f"{PICKS[item]}_locked.png", f"{item}.png")
 put(ROOT / "audio/song/sitting-on-it-suno.wav", "song.wav")
+
+plate = cv2.imread(str(ROOT / "assets/gen/stills/plate_closed" / f"{PICKS['plate_closed']}.png"))
+f = PLATE["feather"] * 2 + 1
+alpha = 255 - cv2.GaussianBlur(stage_mask(plate.shape), (f, f), 0)
+cv2.imwrite(str(OUT / "plate_hall.png"), np.dstack([plate, alpha]))
+print("plate_hall.png <- the plate, the stage mask cut out")
+
+EDIT = json.load(open(ROOT / "config/edit.json"))
+(OUT / "clips").mkdir(exist_ok=True)
+meta = {}
+for shot in EDIT["shots"].values():
+    for item in shot.get("clips", []):
+        take = item if isinstance(item, str) else item["take"]
+        cid = take.rsplit("_s", 1)[0]
+        src = ROOT / "assets/gen/clips" / cid / f"{take}_locked.mp4"
+        if not src.exists():
+            print(f"{take}: not locked yet")
+            continue
+        put(src, f"clips/{take}.mp4")
+        m = json.load(open(src.with_suffix(".json")))
+        meta[take] = {"frames": m["frames"], "crop": m.get("crop", json.load(open(ROOT / "config/clips.json"))["crop"]),
+                      "gain": [round(sum(g) / 3, 3) for g in m["hall_gain_rgb"]]}
+(OUT / "clips_meta.json").write_text(json.dumps(meta) + "\n")
+print(f"clips_meta.json: {len(meta)} takes")

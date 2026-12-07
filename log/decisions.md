@@ -80,3 +80,13 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - The Stage Manager's look isn't specified; the human voices the part (decisions 6), so the figure is picked at the
   M1 gate to suit.
 
+## 13. 2026-12-07 — The plate is locked in code; M2 starts on provisional picks (agent)
+
+- The brief's M2 is "plate + flat + cast, the plate locked so the frame never moves". FLUX.2 redraws the whole frame
+  even with the plate as a reference, so the hall would drift between composites. Each composite is aligned to the
+  picked plate (SIFT matches on the walls and the arch, a RANSAC homography; `scripts/lock_plate.py`) and only the
+  stage, the proscenium opening and the apron (`config/plate.json`), is taken from it. The walls, the bedsheet, the
+  easel, the two lamps and the three heads in front of the stage are the plate's own pixels in every composite, so the
+  surtitles (M4) keystone onto the same bedsheet in every shot. M3's clips get the same mask, frame by frame.
+- M2 starts before the M1 gate on the agent's provisional picks, since the human called this "the highest priority
+  project" (human interventions 5). A pick the human changes at the gate is remade with the composites that use it.

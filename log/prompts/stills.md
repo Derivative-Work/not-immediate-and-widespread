@@ -48,3 +48,9 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | cast_stagehands | 542 | 1536×1024 | `assets/gen/stills/cast_stagehands/cast_stagehands_s542.png` | 36.1 | 2026-12-07T02:06:16-05:00 |
 | cast_stage_manager | 541 | 1536×1024 | `assets/gen/stills/cast_stage_manager/cast_stage_manager_s541.png` | 37.1 | 2026-12-07T02:06:53-05:00 |
 | cast_stage_manager | 542 | 1536×1024 | `assets/gen/stills/cast_stage_manager/cast_stage_manager_s542.png` | 36.0 | 2026-12-07T02:07:29-05:00 |
+| plate_closed_v2 | 541 | 2560×1440 | `assets/gen/stills/plate_closed/plate_closed_v2_s541.png` | 133.8 | 2026-12-07T02:11:24-05:00 |
+| plate_closed_v2 | 542 | 2560×1440 | `assets/gen/stills/plate_closed/plate_closed_v2_s542.png` | 112.1 | 2026-12-07T02:13:17-05:00 |
+| plate_closed_v2 | 543 | 2560×1440 | `assets/gen/stills/plate_closed/plate_closed_v2_s543.png` | 113.8 | 2026-12-07T02:15:10-05:00 |
+| plate_closed_v2 | 544 | 2560×1440 | `assets/gen/stills/plate_closed/plate_closed_v2_s544.png` | 117.1 | 2026-12-07T02:17:08-05:00 |
+| cast_spokespeople_v2 | 541 | 1536×1024 | `assets/gen/stills/cast_spokespeople/cast_spokespeople_v2_s541.png` | 38.1 | 2026-12-07T02:17:46-05:00 |
+| cast_spokespeople_v2 | 542 | 1536×1024 | `assets/gen/stills/cast_spokespeople/cast_spokespeople_v2_s542.png` | 36.1 | 2026-12-07T02:18:22-05:00 |

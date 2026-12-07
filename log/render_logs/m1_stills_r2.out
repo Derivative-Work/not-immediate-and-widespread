@@ -1,0 +1,10 @@
+=== 02:09:11 .venv/bin/python -I scripts/stills.py plate_closed cast_spokespeople
+plate_closed seed 541: assets/gen/stills/plate_closed/plate_closed_v2_s541.png (133.8 s)
+plate_closed seed 542: assets/gen/stills/plate_closed/plate_closed_v2_s542.png (112.1 s)
+plate_closed seed 543: assets/gen/stills/plate_closed/plate_closed_v2_s543.png (113.8 s)
+plate_closed seed 544: assets/gen/stills/plate_closed/plate_closed_v2_s544.png (117.1 s)
+cast_spokespeople seed 541: assets/gen/stills/cast_spokespeople/cast_spokespeople_v2_s541.png (38.1 s)
+cast_spokespeople seed 542: assets/gen/stills/cast_spokespeople/cast_spokespeople_v2_s542.png (36.1 s)
+Memory: lowest available 1.1 GB, peak swap 10.3 GB, peak VRAM 31.3 GB
+After stop: 35350 MB available
+exit 0

@@ -18,6 +18,8 @@
   "cast_officials": "cast_officials_s541",
   "cast_messengers": "cast_messengers_s541",
   "cast_stagehands": "cast_stagehands_s541",
-  "cast_stage_manager": "cast_stage_manager_s541"
+  "cast_stage_manager": "cast_stage_manager_s541",
+  "plate_closed": "plate_closed_v2_s541",
+  "cast_spokespeople": "cast_spokespeople_v2_s541"
  }
 }

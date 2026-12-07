@@ -196,3 +196,26 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
     retaken as two older women (version 2).
 - **Picks:** `config/picks.json`, the agent's, provisional until the M1 gate.
 
+## 10. 2026-12-07 — M1 retakes: the plate (version 2) and the Spokespeople (GPU, FLUX.2 [dev])
+
+- **Prompts** (`config/stills.json`, `"v": 2`, stems `<item>_v2`; version 1's prompts stay in
+  `log/prompts/stills/<item>.txt`): the plate zoomed in so the stage and the bedsheet fill the middle of the frame, the
+  curtain's hem clear of the floor along its whole width and its top sagging, the bedsheet pinned to the wall without
+  covering the arch, the ceiling lights off and the windows curtained; the Spokespeople as two older women with
+  identical grey bobs and spectacles.
+- **Command:** `scripts/comfy_batch.sh m1_stills_r2 '.venv/bin/python -I scripts/stills.py plate_closed
+  cast_spokespeople'`, 02:09–02:18 local → `plate_closed_v2_s541`…`s544`, `cast_spokespeople_v2_s541`, `s542`; logs
+  `log/render_logs/m1_stills_r2{.out,_comfy.log,_mem.log}`.
+- **Memory:** lowest available 1.1 GB (02:10:59, while the models loaded), 0.1 GB above the wrapper's stop; peak swap
+  10.3 GB, peak VRAM 31.3 GB; 35.4 GB available after.
+- **Review (agent):** v2 s541 has the stage at about 40% of the frame width (a third before), the curtain's hem lit
+  from beneath along its width (it reads short), a swagged pelmet sagging in two dips, the bedsheet clear above the
+  arch, the windows curtained, the easel's board blank, two lamps on stands and the audience from behind; one man at
+  the far left shows his spectacles in part profile, small and dark. s542 and s543 drape the bedsheet over the arch,
+  s544 hangs it across the top of the stage opening, and s542 again has something dangling from the ceiling.
+  Provisional picks: the plate v2 s541; the Spokespeople v2 s541 (s542 is more caricatured).
+- **Plate mask** for M2: `config/plate.json` (decisions 13): the stage polygon, and the easel, the two lamps and the
+  three heads in front of the stage kept from the plate (drawn by hand: the curtain's shadows are as dark as the
+  heads, so a threshold can't separate them).
+- **Found:** the M0 transcription's memory sampler (production log 4) was still running and had been appending to
+  `log/render_logs/m0_transcribe_mem.log` since 01:35; stopped, and the file cut back to its committed length.

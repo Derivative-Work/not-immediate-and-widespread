@@ -753,3 +753,21 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   `review/m4/endcards.jpg`.
   - **First stills:** the table's grain read as horizontal streaks. It is now bent by a slower noise and has plank
     seams. The errata slip left a quarter of the page empty, so its type went from 22.5 to 25 px.
+
+## 27. 2026-12-07 — The M4 draft cut, r1 (CPU)
+
+- **Staging:** `.venv/bin/python -I scripts/stage_public.py`.
+- **Render:** `cd remotion && npx remotion render Edit ../renders/m4_draft/not-immediate_m4_draft_r1_540p.mp4
+  --scale=0.5 --concurrency=10` (41.8 min; `log/render_logs/m4_draft_r1.out`). It is 960×540 and 292.4 s: the
+  30 s pre-roll placeholder, the song to the agent's trim, 1 s of black, and the 41.5 s end cards. 127 MB.
+- **Sheet:** `.venv/bin/python -I scripts/render_sheet.py renders/m4_draft/not-immediate_m4_draft_r1_540p.mp4 0
+  review/m4/m4_draft_r1.jpg 5 -15 4 12 27 33 41 52 60 78 90 104 120 129 140 146 165 182 195 214 232`.
+- **What it shows:**
+  - every shot's clips, with their props and words: the easel sign, the placards, the padlocks, the planet, the box,
+    the Telephone's notes, the board, the tags and the scroll;
+  - the surtitles carrying the lyric, the programme carrying the notes, and the end cards.
+- **The page turn at 90.0 s** (frame 3600, a full-resolution still) catches the old page upright on its spine
+  over the new one. That is the 10-frame turn, not a clipping fault.
+- **Copies for sending,** split at the ST12 blackout: `…_r1_540p_part1.mp4` (0–155.25 s, 27 MB) and `…_part2.mp4`
+  (155.25–292.4 s, 24 MB). Two-pass x264 at 1.3 Mbit/s, AAC 128 kbit/s:
+  `ffmpeg -ss <a> -to <b> -i <cut> -c:v libx264 -b:v 1300k -pass 1|2 …`.

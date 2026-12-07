@@ -13,7 +13,7 @@ message 33).
 | M1 | Stills (done 2026-12-07: production log 9–10; picks approved, decisions 16) | The hall plate once (stage, short sagging red curtain, bedsheet surtitle screen, foreground heads from behind); then the four flats and the props, every sign and label blank; takes with contact sheets | Pick takes | FLUX.2 [dev] |
 | M2 | Section composites (done 2026-12-07: production log 12, 14, 16; approved, decisions 16) | One still per section: plate + flat + cast, the plate locked so the frame never moves | Approve the four composites | FLUX.2 [dev] |
 | M3 | Motion (done 2026-12-07: production log 17–22; gate answered, human interventions 10, decisions 21) | An img2vid pass per composite, sized to its shots (`timing/map.json`); loops for the stagehands, messengers and company; the blackouts; the fallback (stills with Remotion sway, bob, slide) for any chorus that fails | Pick clips | LTX-2.3 |
-| M4 | Assembly in Remotion | Cuts on the map, blackouts, push-ins, the surtitles keystoned into the bedsheet, all words in code (easel sign, placards, board, scroll, price tags), the camcorder look, the pre-show announcement, the program insert and errata slip | Approve the cut | No |
+| M4 | Assembly in Remotion (draft cut r1 2026-12-07: production log 27; gate open) | Cuts on the map, blackouts, push-ins, the surtitles keystoned into the bedsheet, all words in code (easel sign, placards, board, scroll, price tags), the camcorder look, the pre-show announcement, the program insert and errata slip | Approve the cut | No |
 | M5 | Checks | Copy-check every quote against its primary page (the notes, and the lyric's three quoted lines now on the surtitles: decisions 24); the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
 | M6 | Release day | Recheck the news (a disclosure, the contractor rule, Bitcoin Core's proposals); update the last surtitles and the program insert | Release | No |
 
@@ -174,3 +174,23 @@ the edit (`scripts/props.py`):
 **The end cards** (decisions 27, production log 26): after the trim, the programme's credits page and its two slips
 (the understudy slip, the errata) on a table, shot from above, 41.5 s. The words are the brief's. The placeholders
 ([creator], [third model], the auditors' makers) print in red until the human fills them.
+
+## M4 gate (open)
+
+The draft cut (`renders/m4_draft/not-immediate_m4_draft_r1_540p.mp4`, half resolution; production log 27) has every prop and word in place, the surtitles
+carrying the lyric, the programme carrying the notes, and the end cards. Still to come from the human: the two
+Stage Manager recordings and the trim (decisions 6, 7).
+
+1. **The cut:** approve it, or name what to change.
+2. **The Telephone's words** (ST05, decisions 26): "might?", "would", "CAN", then the dropped banner "WILL!", as the
+   hedge falls off. Keep them, blank the notes, or give other words.
+3. **The credits** (end cards, decisions 27): the name or credit for each [creator]. Keep or cut the added line "The
+   Stage Manager: [creator]".
+4. **The errata's NSA line**, "Reported, to verify: about six Anthropic engineers are embedded at the NSA". It stays
+   as the brief has it until the copy-check (M5). Anthropic is a party, so whether it stays unverified, is
+   reworded or is dropped is your call.
+5. **Smaller deviations, already made** (decisions 25): the board's correction is there from the start (no take has
+   the rub), the price tags are lowered rather than held, and the P=BQP scroll is blank. Keep them, or ask for a
+   retake.
+6. **Still open from decisions 24:** in the ST04 and ST08 push-ins the programme covers the stage's bottom-left
+   corner.

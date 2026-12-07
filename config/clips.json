@@ -1074,6 +1074,45 @@
    "prompt": "An amateur theatre performance on a small village-hall stage: the whole company in a line in front of a pale green flat, villagers in Victorian shawls and bonnets, men in grey suits and top hats, and in the centre a bearded man in a too-large bottle-green frock coat over a mustard waistcoat. Everyone suddenly stops and freezes mid-gesture. A young man dressed all in plain black, with a headset and a clipboard, walks out from the wing at the left of the stage to the front, stops, and says a few calm words to the audience. Then the whole company slowly lowers their arms and bows. Warm footlights.",
    "hold": true,
    "stay": true
+  },
+  "min_c3": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST09"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. Exactly two young messengers in flat caps, waistcoats and knee breeches, one behind the other, run in from the wing at the left of the stage. Each holds one blank white rectangular placard on a stick with both hands, high and flat, its blank face turned to the audience. They cross the stage in front of the officials and run off into the wing at the right; they are the only people who enter. Warm footlights.",
+   "hold": true,
+   "stay": true,
+   "last_strength": 0.45,
+   "_note": "ST09 retake (human, M3 gate): min_c2 at seed 541 had three messengers. Exactly two, placards held flat and facing out, for the words set in code (FT, NYT)."
+  },
+  "min_c4": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST09"
+   ],
+   "mode": "loop",
+   "frames": 97,
+   "hold": true,
+   "stay": true,
+   "last_strength": 0.45,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. A single young messenger in a flat cap, waistcoat and knee breeches runs in from the wing at the left of the stage, holding one blank white rectangular placard high on a stick, its blank face turned to the audience, runs across the stage in front of the officials and off into the wing at the right. No one else enters. Warm footlights.",
+   "_note": "ST09 retake (human, M3 gate: two Messengers). Nine takes of both crossing together (min_c2 s541-545, min_c3 s542-545) all had three to five; so one Messenger per clip, chained on the composite: FT on his own line (Verse 2|4), the word set in code (scripts/placards.py)."
+  },
+  "min_c5": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST09"
+   ],
+   "mode": "loop",
+   "frames": 129,
+   "hold": true,
+   "stay": true,
+   "last_strength": 0.45,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. A single young messenger in a flat cap, waistcoat and knee breeches runs in from the wing at the right of the stage, holding one blank white rectangular placard high on a stick, its blank face turned to the audience, runs across the stage in front of the officials and off into the wing at the left. No one else enters. Warm footlights.",
+   "_note": "ST09 retake (human, M3 gate: two Messengers). Nine takes of both crossing together (min_c2 s541-545, min_c3 s542-545) all had three to five; so one Messenger per clip, chained on the composite: NYT on his own line (Verse 2|5), the word set in code (scripts/placards.py)."
   }
  },
  "negatives": {

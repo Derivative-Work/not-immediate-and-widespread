@@ -12,7 +12,7 @@ composite at full strength; 'free' has the first frame only; 'chain' starts on t
 Inputs: the picked composite (config/picks.json) cropped to the clip crop and scaled to the model's size →
 assets/gen/clips/_inputs/<pick>.png. Outputs assets/gen/clips/<id>/<id>_s<seed>.mp4; prompts verbatim in
 log/prompts/clips/<id>.txt and one row per take in log/prompts/clips.md. Existing takes are skipped (resumable).
-Usage: .venv/bin/python -I scripts/clips.py [id ...] [--seeds 541,542] [--skip-tests]   (inside scripts/comfy_batch.sh)
+Usage: .venv/bin/python -I scripts/clips.py [id ...] [--seeds 541,542 | --seeds <list in config/seeds.json>] [--skip-tests]   (inside scripts/comfy_batch.sh)
 """
 import argparse
 import datetime
@@ -30,7 +30,8 @@ from lock_plate import stage_mask  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 CFG = json.load(open(ROOT / "config/clips.json"))
 PICKS = json.load(open(ROOT / "config/picks.json"))["stills"]
-SEEDS = json.load(open(ROOT / "config/seeds.json"))["m3_clips"]
+SEEDSETS = json.load(open(ROOT / "config/seeds.json"))
+SEEDS = SEEDSETS["m3_clips"]
 OUT, PROMPTS, LOG = ROOT / "assets/gen/clips", ROOT / "log/prompts/clips", ROOT / "log/prompts/clips.md"
 
 
@@ -162,7 +163,7 @@ def main():
                     raise SystemExit(f"{cid}: no last frame in {prev}")
                 cv2.imwrite(str(last_png), im)
             chain_name = cc.upload_image(last_png)
-        for seed in [int(s) for s in a.seeds.split(",")] if a.seeds else SEEDS[:c.get("takes", 1)]:
+        for seed in (SEEDSETS[a.seeds] if a.seeds in SEEDSETS else [int(s) for s in a.seeds.split(",")]) if a.seeds else SEEDS[:c.get("takes", 1)]:
             dest = OUT / cid / f"{cid}_s{seed}.mp4"
             if dest.exists():
                 continue

@@ -44,3 +44,10 @@ From the WhisperX passes (production log 4); `lyrics/as_sung.txt` marks what nee
   still.
 - **The Stage Manager's walk-on** (co_sm2, free) ends with the company bowing, as prompted; the ending isn't pinned to
   the composite, so the last frame differs from it (stage diff 20).
+
+## 5. 2026-12-07 — LTX-2.3 adds Messengers (production log 21)
+
+- Asked for two Messengers crossing together ("Exactly two ... they are the only people who enter", min_c3), or for
+  the original min_c2 prompt again, LTX put three to five on stage in all nine takes (min_c2 s541–545, min_c3
+  s542–545). Asked for one per clip (min_c4, min_c5), the picks have one each.
+- The placards LTX draws are blank, as prompted; every word on them is set in code (decisions 11, 19).

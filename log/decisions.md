@@ -161,3 +161,16 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   no feet or scroll show under its hem.
 - **Alternatives for the gate:** an LTX entrance (the company filing on from the wings, chained from the
   Laboratory), or a fourth blackout, which would cut into the final chorus.
+
+## 19. 2026-12-07 — ST09: one Messenger per clip; the placards' words painted in code (agent, after the human's retake request)
+
+- **One at a time.** The brief's ST09 has two Messengers crossing with plain-text placards. LTX won't put exactly two
+  on stage (AI changes 5), so they cross one after the other, each a clip chained on the Ministry composite: FT on
+  Verse 2|4, under the FT card, then NYT on Verse 2|5, under the NYT card. Each placard is up while its source is.
+- **The words are painted on LTX's own boards** (`scripts/placards.py`), not cut-outs (which decisions 14 planned for
+  the placards): the Messenger's arm, the stick, the swing and the light are LTX's, and only the word is added,
+  tracked onto the board.
+- **Plain text, no trade dress:** "FT" and "NYT" in the company's own type (Old Standard TT Bold, the easel sign's
+  and the surtitles'), black on the board as it comes, no masthead lettering, no brand colours (CLAUDE.md, the
+  brief's cautions).
+- **For the human:** min_c5_s543 is an equal alternative for NYT.

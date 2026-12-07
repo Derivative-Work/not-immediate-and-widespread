@@ -130,7 +130,10 @@ the curtain, the torchlit blackouts, the work light and the surtitles; the props
 the easel sign are still to come (M4). Clips: `review/m3/<take>.jpg`; the recipe: decisions 17, production log 18–19.
 
 1. **The clips:** keep the picks (`config/edit.json`), or name shots to retake.
-2. **Three Messengers** cross in ST09 where the brief has two (the third can't be removed without a retake).
+2. ~~**Three Messengers** cross in ST09 where the brief has two (the third can't be removed without a retake).~~
+   **Answered** (human interventions 7): retake for two, then test the words. LTX gave three to five in all nine
+   takes of two crossing together, so ST09 is one Messenger per clip, FT then NYT, the words set in code
+   (decisions 19, production log 21; `renders/m4_tests/st09_placards.mp4`).
 3. **The sails:** LTX turns them in two of the Act 1 chorus clips and not in the others, as if the crank were
    turned in fits. Keep that, or add the code sails throughout (decisions 16)?
 4. **The Exchange:** every take adds a face peeking from the right wing (four seeds tried). Keep, or try the code

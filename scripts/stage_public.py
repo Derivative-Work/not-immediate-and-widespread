@@ -2,7 +2,8 @@
 (config/picks.json; assets/gen/comps/<item>/<pick>_locked.png), the song, the plate's hall as an overlay
 (plate_hall.png: the plate with the stage mask cut out, feathered as scripts/lock_plate.py does, so the clips play
 underneath it), and the locked M3 clips config/edit.json names (clips/<take>.mp4) with their frame counts and hall
-light (clips_meta.json, from scripts/lock_clips.py). Hard links where possible, so nothing is copied twice. Items not
+light (clips_meta.json, from scripts/lock_clips.py). A take with placards (config/placards.json "takes"; scripts/placards.py) is
+staged painted, <take>_placards.mp4, frame for frame the locked take. Hard links where possible, so nothing is copied twice. Items not
 picked or locked yet are listed and skipped.
 Usage: .venv/bin/python -I scripts/stage_public.py
 """
@@ -50,6 +51,7 @@ cv2.imwrite(str(OUT / "plate_hall.png"), np.dstack([plate, alpha]))
 print("plate_hall.png <- the plate, the stage mask cut out")
 
 EDIT = json.load(open(ROOT / "config/edit.json"))
+PAINTED = set(json.load(open(ROOT / "config/placards.json"))["takes"])
 (OUT / "clips").mkdir(exist_ok=True)
 meta = {}
 for shot in EDIT["shots"].values():
@@ -60,7 +62,10 @@ for shot in EDIT["shots"].values():
         if not src.exists():
             print(f"{take}: not locked yet")
             continue
-        put(src, f"clips/{take}.mp4")
+        painted = src.with_name(f"{take}_placards.mp4")
+        if take in PAINTED and not painted.exists():
+            print(f"{take}: placards not painted yet (scripts/placards.py); staged blank")
+        put(painted if take in PAINTED and painted.exists() else src, f"clips/{take}.mp4")
         m = json.load(open(src.with_suffix(".json")))
         meta[take] = {"frames": m["frames"], "crop": m.get("crop", json.load(open(ROOT / "config/clips.json"))["crop"]),
                       "gain": [round(sum(g) / 3, 3) for g in m["hall_gain_rgb"]]}

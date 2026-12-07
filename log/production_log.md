@@ -453,3 +453,69 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   - The notes and the iron padlock cut best from the rectangle alone. The grey cardboard padlock and the small
     padlock's chrome shackle are trimmed by the distance map.
   - All fifteen are clean but for a few table crumbs at the small padlock's base.
+
+## 21. 2026-12-07 — ST09: the Messengers retaken, one per clip; FT and NYT painted on their boards (GPU; CPU)
+
+- **Asked** (human interventions 7): retake ST09 for two Messengers, then test setting the words on the placards,
+  with Ever Present's and Effective Immediately's alignment methods.
+- **Batch d** (`scripts/comfy_batch.sh m3_clips_d '.venv/bin/python -I scripts/clips.py min_c2 min_c3 --seeds
+  m3_retakes'`; seeds 542–545, `config/seeds.json`): min_c2 again, and min_c3, which asks for "Exactly two young
+  messengers ... one behind the other", each holding one blank placard flat and facing out, "the only people who
+  enter" (`log/prompts/clips.md`, `log/prompts/clips/min_c3.txt`). 64–76 s a take; memory: lowest available
+  21.5 GB, peak swap 11.4 GB, peak VRAM 31.1 GB (`log/render_logs/m3_clips_d*.{out,log}`). Locked with
+  `scripts/lock_clips.py`, sheets `review/m3/min_c2_s54[2-5].jpg`, `min_c3_s54[2-5].jpg`.
+- **No take has two.** With s541 (production log 19), all nine takes of two crossing together have three to five
+  Messengers (AI changes 5).
+- **Batch e** (`… m3_clips_e '.venv/bin/python -I scripts/clips.py min_c4 min_c5 --seeds m3_retakes'`): one
+  Messenger per clip, chained on the Ministry composite like every loop (decisions 19). min_c4 (97 frames) runs in
+  from the left wing and off right, min_c5 (129 frames) from the right and off left (`log/prompts/clips/min_c4.txt`,
+  `min_c5.txt`). 21–42 s a take; lowest available 28.5 GB, peak swap 9.8 GB, peak VRAM 31.3 GB
+  (`log/render_logs/m3_clips_e*`). Sheets `review/m3/min_c4_s54[2-5].jpg`, `min_c5_s54[2-5].jpg`; spill 0.02–2.4%.
+- **Picks:** min_c4_s545 (the only FT take that crosses with the board high and is off by the last frame) and
+  min_c5_s545 (s543 is as good: both enter right and are off left by frame 102). ST09 in `config/edit.json` is now
+  `["min_c4_s545", "min_c5_s545"]`; they fill the shot at 1.07× speed, so FT crosses about 83.6–85.4 s under the FT
+  card (Verse 2|4, 83.18–86.04 s) and NYT about 86.9–89.4 s under the NYT card (Verse 2|5, 85.80–90.04 s).
+- **The words** (`scripts/placards.py`, `config/placards.json`; `scripts/quads.py` is Ever Present's quad fitting,
+  copied unchanged): `.venv/bin/python -I scripts/placards.py` (CPU, 25 s for both) →
+  `assets/gen/clips/min_c{4,5}/<take>_placards.{mp4,json}`, sheets `review/m4/placards_<take>.jpg`, 2× zooms
+  `renders/m4_tests/placards_<take>_zoom.mp4`. `scripts/stage_public.py` stages the painted take in its place.
+  - **Tracking.** Ever Present's whole-object registration, on edge-magnitude images:
+    - **Reference:** one clean reference frame, its quad refined onto the board's edges.
+    - **Every frame:** registered to the reference by ECC, warm-started from the neighbour's fit carried along the
+      board's travel and turn. The fit is rigid, half size then full size, then refined by a homography where that
+      stays plausible.
+  - **What the first versions got wrong**, from the zoomed diagnostics:
+    1. **Track jumps:** the link jumped between boards; the search area now grows at most 1.6×.
+    2. **Late start, early end:** the tan FT board in the dim wing fails any white threshold.
+    3. **Sheared fits:** a free homography sheared on the featureless board far from the reference; the fit is now
+       rigid first.
+    4. **Lost swings:** the board swings 35° and recedes upstage at the ends, so tracks started 16 frames late.
+  - **Fixes for the ends:**
+    - **Chaining:** past where the reference holds, each frame is registered to its fitted neighbour instead.
+    - **Snap:** where the board looks smaller than the fit, the quad is refined onto the board's own colour region.
+      This applies only where the board shrinks: a sleeve of the board's colour can only enlarge it, and mid-track
+      the snap moves the fit by 1–5%.
+    - **Pillar guard:** no refinement may move a side onto a continuous edge the composite has too (a pillar or the
+      proscenium). There the board's full extent carries on behind, and so does the word.
+  - **Painting:**
+    - The word is set in the company's type (Old Standard TT Bold) inside a 14% margin.
+    - It is blurred to the board's own edge softness, plus motion blur along its travel.
+    - It is multiplied in at 12% ink, only on pixels of the board's own colour, so it is dim in the wing and goes
+      behind hands, sleeves, curtains and pillars.
+    - It fades in and out over 4 frames at the track ends.
+  - **Result:**
+    - **FT:** visible 59 frames (14–72), 38 registered to the reference, 21 chained, 22 snapped. Corners within a
+      median 5.0 px (p95 7.7) of the clean detections; jerk p95 1.9 px.
+    - **NYT:** visible 78 frames, 72 registered, 4 chained, 11 snapped. Corners within a median 4.4 px (p95 9.1) of
+      the clean detections; jerk p95 1.9 px.
+    - **What the detections are worth:** they are themselves a few pixels off, and merge with sleeves, so the
+      zoomed frame-by-frame diagnostics are the real check. These show the fit on the board from the wing to the
+      exit, and the word cut by both pillars.
+  - **Reproducibility:** ECC's sums varied in the last bits between processes (threads and SIMD alignment), which
+    tipped marginal end fits either way. With one thread and OpenCV's optimisations off, runs agree.
+  - The first-method test on the three-Messenger take (min_c2_s541) is retired from `config/placards.json`. Its
+    outputs are in `archive/m4_tests/first_method/`; earlier stray locks of `_placards` outputs are in
+    `archive/m4_tests/` (`scripts/lock_clips.py` now skips them).
+- **ST09 in the edit:** `cd remotion && npx remotion render Edit ../renders/m4_tests/st09_placards.mp4
+  --frames=3395-3600 --concurrency=10` (3.9 min, 1920×1080, with the song); sheet `review/m4/st09_placards.jpg`.
+  Sent to the human with both zooms.

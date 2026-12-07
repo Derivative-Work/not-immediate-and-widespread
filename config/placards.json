@@ -1,0 +1,57 @@
+{
+ "_doc": "M4: words on the Messengers' blank placards (scripts/placards.py; brief ST09: FT and NYT, plain text, no mastheads or brand colours). Per locked take, each placard's word and a seed point on its board: [frame, x, y] in clip pixels. 'detect': a board is white (HSV value over 'v', saturation under 's'), differs from the composite by over 'diff', and covers 'min_area' px. 'font': the company's own type (the easel sign's and the surtitles'). 'margin': the word's inset on the board, a fraction of each side. 'ink': black paint's reflectance against the board's white (multiplied in). 'shutter': the motion blur, as a fraction of the frame time. 'retired': the method's first test, on the three-messenger take ST09 no longer uses (production log 21); its outputs, from the first method, are in archive/m4_tests/first_method/. With the method's looser white threshold its two boards merge in the seed frame.",
+ "font": "remotion/public/fonts/OldStandard-Bold.ttf",
+ "margin": 0.14,
+ "ink": 0.12,
+ "shutter": 0.5,
+ "detect": {
+  "v": 150,
+  "s": 70,
+  "diff": 30,
+  "min_area": 600
+ },
+ "takes": {
+  "min_c4_s545": [
+   {
+    "word": "FT",
+    "seed": [
+     55,
+     636,
+     283
+    ]
+   }
+  ],
+  "min_c5_s545": [
+   {
+    "word": "NYT",
+    "seed": [
+     60,
+     673,
+     284
+    ]
+   }
+  ]
+ },
+ "retired": {
+  "min_c2_s541": [
+   {
+    "word": "FT",
+    "seed": [
+     60,
+     305,
+     315
+    ],
+    "test": true
+   },
+   {
+    "word": "NYT",
+    "seed": [
+     60,
+     439,
+     310
+    ],
+    "test": true
+   }
+  ]
+ }
+}

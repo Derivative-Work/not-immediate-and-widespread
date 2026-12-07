@@ -1,0 +1,12 @@
+=== 08:54:39 .venv/bin/python -I scripts/clips.py min_c2 min_c3 --seeds m3_retakes
+min_c2 seed 542: assets/gen/clips/min_c2/min_c2_s542.mp4 (76.2 s)
+min_c2 seed 543: assets/gen/clips/min_c2/min_c2_s543.mp4 (64.1 s)
+min_c2 seed 544: assets/gen/clips/min_c2/min_c2_s544.mp4 (64.1 s)
+min_c2 seed 545: assets/gen/clips/min_c2/min_c2_s545.mp4 (64.4 s)
+min_c3 seed 542: assets/gen/clips/min_c3/min_c3_s542.mp4 (82.7 s)
+min_c3 seed 543: assets/gen/clips/min_c3/min_c3_s543.mp4 (64.2 s)
+min_c3 seed 544: assets/gen/clips/min_c3/min_c3_s544.mp4 (64.2 s)
+min_c3 seed 545: assets/gen/clips/min_c3/min_c3_s545.mp4 (64.2 s)
+Memory: lowest available 21.5 GB, peak swap 11.4 GB, peak VRAM 31.1 GB
+After stop: 35628 MB available
+exit 0

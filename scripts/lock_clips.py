@@ -160,7 +160,7 @@ def main():
         stage, hall, ring = masks(crop, size)
         ref = cv2.imread(str(OUT / "_inputs" / name))
         for take in sorted((OUT / cid).glob(f"{cid}_s*.mp4")):
-            if take.stem.endswith("_locked"):
+            if take.stem.endswith(("_locked", "_placards")):   # outputs, not takes (scripts/placards.py)
                 continue
             dest = take.with_name(f"{take.stem}_locked.mp4")
             if dest.exists() and not a.force:

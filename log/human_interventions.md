@@ -79,3 +79,18 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   and repaint if surtitles do turn out to be insufficient"
 - **Effect:** decisions 16: the picks stand, the Mill's sails turn in code, 16:9, and the surtitle cards as drafted
   with the proposed fixes; M3 production starts. The flagged facts go to the human's audit (M5).
+
+## 7. 2026-12-07 — The Messengers' placards; ST09 retaken
+
+- **What:** The human asked, verbatim: "Is there anything supposed to go on the messengers' signs". The agent
+  answered from the brief: FT and NYT in ST09 as plain text (no mastheads, no brand colours), and the P=BQP scroll
+  and the DENIED placard in ST14. Then, verbatim: "Retake for two messengers, then test the compositing (see Ever
+  Present and Effective Immediately for reliable alignment methods)."
+- **Effect:** answers M3 gate question 2 (`docs/plan.md`). Batches d and e, one Messenger per clip, and the placard
+  words painted in code (production log 21, decisions 19).
+
+## 8. 2026-12-07 — The lock-changing scene doesn't read
+
+- **What:** While the placard test was finishing, verbatim: "once you're done with that, look into the lock changing
+  scene -- it's not reading as the lock being changed"
+- **Effect:** the next step, after production log 21.

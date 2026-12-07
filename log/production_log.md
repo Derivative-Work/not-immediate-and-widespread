@@ -582,3 +582,6 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   - **What it shows:** in ST08, pushed in, the stagehand unhooks the small padlock (77–80 s) and hangs the big
     one, which reads P-384 from about 81 s. The surtitle overhead is the Chrome Root Program's "P-384 and larger
     RSA keys …" card. P-384 is legible at 1080p and stays through ST11.
+  - **Copy for sending:** `renders/m4_tests/st08_st11_padlock_share.mp4` (28 MB, under the 30 MiB upload limit),
+    a two-pass x264 encode at 4.4 Mbit/s of the render (`ffmpeg -i st08_st11_padlock.mp4 -c:v libx264 -preset
+    slow -b:v 4400k -pass 1|2 … -c:a aac -b:a 160k`). Sent to the human with the sheet.

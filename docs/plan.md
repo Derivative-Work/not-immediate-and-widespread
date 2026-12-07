@@ -12,7 +12,7 @@ message 33).
 | M0 | Setup and timing (done 2026-12-07: production log 1–7; gate answered, human interventions 5) | Brief and lyric-brief mirrors, planning chat and Suno captures, the take and its 11 stems, audio checks, transcripts, lyrics as sung (draft), the timing map with every shot's span, logs, licences | The open questions below; the lyrics by ear | WhisperX (done; 30 s) |
 | M1 | Stills (done 2026-12-07: production log 9–10; picks approved, decisions 16) | The hall plate once (stage, short sagging red curtain, bedsheet surtitle screen, foreground heads from behind); then the four flats and the props, every sign and label blank; takes with contact sheets | Pick takes | FLUX.2 [dev] |
 | M2 | Section composites (done 2026-12-07: production log 12, 14, 16; approved, decisions 16) | One still per section: plate + flat + cast, the plate locked so the frame never moves | Approve the four composites | FLUX.2 [dev] |
-| M3 | Motion (under way: production log 17–) | An img2vid pass per composite, sized to its shots (`timing/map.json`); loops for the stagehands, messengers and company; the blackouts; the fallback (stills with Remotion sway, bob, slide) for any chorus that fails | Pick clips | LTX-2.3 |
+| M3 | Motion (done 2026-12-07: production log 17–22; gate answered, human interventions 10, decisions 21) | An img2vid pass per composite, sized to its shots (`timing/map.json`); loops for the stagehands, messengers and company; the blackouts; the fallback (stills with Remotion sway, bob, slide) for any chorus that fails | Pick clips | LTX-2.3 |
 | M4 | Assembly in Remotion | Cuts on the map, blackouts, push-ins, the surtitles keystoned into the bedsheet, all words in code (easel sign, placards, board, scroll, price tags), the camcorder look, the pre-show announcement, the program insert and errata slip | Approve the cut | No |
 | M5 | Checks | Copy-check every quote against its primary page; the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
 | M6 | Release day | Recheck the news (a disclosure, the contractor rule, Bitcoin Core's proposals); update the last surtitles and the program insert | Release | No |
@@ -123,25 +123,26 @@ composites that use it.
        supporting the NSA's use of Anthropic's Mythos model for offensive cyber operations, not cryptography. Keep it
        with that context and date, or drop it (the brief's open item).
 
-## M3 gate (questions for the human)
+## M3 gate (answered 2026-12-07: human interventions 10, decisions 21)
 
 The draft cut (`renders/m3_draft/…_r2_540p.mp4`, half resolution) has every shot's clips in place, the plate's hall over them,
 the curtain, the torchlit blackouts, the work light and the surtitles; the props and every in-world word other than
 the easel sign are still to come (M4). Clips: `review/m3/<take>.jpg`; the recipe: decisions 17, production log 18–19.
 
-1. **The clips:** keep the picks (`config/edit.json`), or name shots to retake.
+1. ~~**The clips:** keep the picks (`config/edit.json`), or name shots to retake.~~ **Answered:** keep them.
 2. ~~**Three Messengers** cross in ST09 where the brief has two (the third can't be removed without a retake).~~
    **Answered** (human interventions 7): retake for two, then test the words. LTX gave three to five in all nine
    takes of two crossing together, so ST09 is one Messenger per clip, FT then NYT, the words set in code
    (decisions 19, production log 21; `renders/m4_tests/st09_placards.mp4`).
-3. **The sails:** LTX turns them in two of the Act 1 chorus clips and not in the others, as if the crank were
-   turned in fits. Keep that, or add the code sails throughout (decisions 16)?
-4. **The Exchange:** every take adds a face peeking from the right wing (four seeds tried). Keep, or try the code
-   fallback (the composite still with Remotion sway) for ST13?
-5. **The company's entrance** (decisions 18): the traveller closes on the Laboratory at the end of the bridge and
-   opens on the full company at the final chorus. Keep, or try an LTX entrance from the wings?
-6. **The push-ins** (ST04, ST08) ease in over 1.2 s and cut back to wide on the next section's first word. Keep the
-   cut, or ease out too?
+3. ~~**The sails:** LTX turns them in two of the Act 1 chorus clips and not in the others, as if the crank were
+   turned in fits. Keep that, or add the code sails throughout (decisions 16)?~~ **Answered:** keep them as they
+   are ("the person responsible for turning it forgot halfway through").
+4. ~~**The Exchange:** every take adds a face peeking from the right wing (four seeds tried). Keep, or try the code
+   fallback (the composite still with Remotion sway) for ST13?~~ **Answered:** keep.
+5. ~~**The company's entrance** (decisions 18): the traveller closes on the Laboratory at the end of the bridge and
+   opens on the full company at the final chorus. Keep, or try an LTX entrance from the wings?~~ **Answered:** keep.
+6. ~~**The push-ins** (ST04, ST08) ease in over 1.2 s and cut back to wide on the next section's first word. Keep the
+   cut, or ease out too?~~ **Answered:** keep the cut.
 
 **Done since the draft** (human interventions 8–9): the lock change in ST08 didn't read. ST08 is now a swap clip
 from the small padlock to the big cardboard one, which stays: ST09–ST11 are remade from the new state, with P-384

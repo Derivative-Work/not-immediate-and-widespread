@@ -106,3 +106,10 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
      the FT/NYT placards repainted.
   3. The label: "Paint P-384 on it (Recommended)", set in code on the big padlock's face.
 - **Effect:** decisions 20, production log 22.
+
+## 10. 2026-12-07 — The M3 gate answered
+
+- **What:** The human answered M3 gate questions 1 and 3–6 (`docs/plan.md`), verbatim: "The rest of the clips are
+  fine. I'm good with the sails as-is: it reads (correctly IMO) as a cheap production where the person responsible
+  for turning it forgot halfway through. Exchange and company are fine as-is, as are the cuts."
+- **Effect:** decisions 21. M3 is closed.

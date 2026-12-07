@@ -213,3 +213,13 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - **For the human:**
   1. The Official holding the big padlock's shackle (FLUX's choice) could be inpainted out.
   2. P-384 could also go on the padlock while it is carried.
+
+## 21. 2026-12-07 — The M3 gate: everything as cut (human interventions 10)
+
+- **The clips:** the picks in `config/edit.json` stand, with ST08–ST11 as remade (decisions 20).
+- **The Mill's sails:** they stay as LTX turned them, in two of the Act 1 chorus clips and not the others. The
+  code-made sails (decisions 16, made a fallback in decisions 17) aren't built. The human reads it as part of the
+  joke: a cheap production whose sail-turner "forgot halfway through".
+- **The Exchange:** the face peeking from the right wing stays in ST13; no code fallback.
+- **The company's entrance:** the traveller closes on the Laboratory and opens on the full company (decisions 18).
+- **The push-ins** (ST04, ST08) keep their cut back to wide on the next section's first word.

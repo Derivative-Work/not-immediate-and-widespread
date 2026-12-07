@@ -3,7 +3,8 @@
 # turn with the models freed between stages, sample RAM, swap and VRAM every 2 s, interrupt the job if available RAM
 # stays under 1 GB, then free the models and stop the server by its PID. Takes are resumable, so a stopped batch
 # restarts with the same command.
-# From Effective Immediately's scripts/comfy_batch.sh (same author, MIT), unchanged.
+# From Press Create's (Effective Immediately's, MIT, with Sugar Push's --disable-pinned-memory: RAM ran within 1 GB of
+# 38 GB there, and within 0.6 GB here before the flag, production log 17).
 # Usage: scripts/comfy_batch.sh <name> '<stage command>' ['<stage command>' ...]
 set -uo pipefail
 cd "$(git rev-parse --show-toplevel)"
@@ -19,7 +20,7 @@ if [ "$(avail_mb)" -lt 28000 ]; then echo "Only $(avail_mb) MB available: refusi
 gpu=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits)
 if [ "$gpu" -gt 2000 ]; then echo "GPU has $gpu MiB in use: refusing to start"; exit 1; fi
 
-~/ComfyUI/.venv/bin/python ~/ComfyUI/main.py --listen 127.0.0.1 --port 8188 > "$LOGS/${name}_comfy.log" 2>&1 &
+~/ComfyUI/.venv/bin/python ~/ComfyUI/main.py --listen 127.0.0.1 --port 8188 --disable-pinned-memory > "$LOGS/${name}_comfy.log" 2>&1 &
 SERVER=$!
 
 (

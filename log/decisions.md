@@ -99,3 +99,13 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   scroll, the placards) are cut out of their M1 stills and placed over the locked composites at M4, where their words
   are set in code and their timing follows the map. The composites carry the flats and the cast only; anything FLUX
   hangs outside the stage is removed by the lock anyway.
+
+## 15. 2026-12-07 — M3: loops that start and end on the composite (agent)
+
+- One locked camera can't cut, so a section's motion is a chain of LTX-2.3 clips that each start on the section's
+  locked composite and are guided back to it at the end (the last frame at strength 0.6; production log 17). Clips of
+  one composite then join without a jump, in any order, and the hall stays still enough for the plate lock. Variety
+  comes from several prompts and seeds per composite; the brief's specific business (the Telephone note, the padlock
+  swap, the messengers, the doors in unison, the scroll, the work light) gets its own clips or cut-outs (decisions 14).
+- Free image-to-video (no last frame) moves more, but the scene and the camera drift away from the composite: kept for
+  one-way business at the end of a shot, if any.

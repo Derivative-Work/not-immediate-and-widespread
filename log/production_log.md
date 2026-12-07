@@ -339,3 +339,24 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
     cut-out of the sails (gate).
 - **Gate numbering:** the plan's gate gained a question on the composites, so the source questions are now 4.1–4.10
   (production log 13 called them 3.n); `config/surtitles.json`'s `gate` fields renumbered to match.
+
+## 17. 2026-12-07 — M3 tests: LTX-2.3 clips pinned at both ends (GPU)
+
+- `scripts/clips.py` and `config/clips.json` (Sugar Push's LTX graph without its IC-LoRA: the distilled checkpoint,
+  1280×704, 8 steps, 30 fps; the picked composite cropped to the stage and some hall as the first frame, and as the
+  last frame for a loop); `config/seeds.json` `m3_clips` [541, 542]. Tests only, on the Laboratory composite; outputs
+  `assets/gen/clips/test_*`, prompts in `log/prompts/clips/`, takes in `log/prompts/clips.md`.
+- **Test 1:** `scripts/comfy_batch.sh m3_test '.venv/bin/python -I scripts/clips.py test_lab_loop'` (04:10, 54 s; 161
+  frames, last frame at full strength). Faces and hands hold and the camera stays put, but nothing moves: the stage
+  differs from the first frame by 1.4/255 at most, the same as the hall (`review/m3/test_loop_full_strength.jpg`).
+- **Test 2:** `scripts/comfy_batch.sh m3_test2 '.venv/bin/python -I scripts/clips.py test_lab_free test_lab_loop06'`
+  (04:12, 63 and 38 s), a livelier prompt. With no last frame (`test_lab_free`) the stage changes by up to 26/255, but
+  the scene drifts (the Herald wanders to the left, a stagehand walks off, the centre door shuts) and so does the
+  camera (the hall by up to 8.9/255), which the plate lock can't hide. With the last frame at 0.6
+  (`test_lab_loop06`) the Herald throws his arms wide and points, then returns to his pose; the stage changes by up to
+  7.2/255, the hall by 1.3 (`review/m3/tests_free_vs_loop06.jpg`). Adopted for M3 (decisions 15).
+- **Memory:** test 2 fell to 0.6 GB available at 04:12:50 while LTX loaded (two samples under 1 GB, one short of the
+  wrapper's stop); peak swap 11.4 GB. `scripts/comfy_batch.sh` replaced by Press Create's, which starts ComfyUI with
+  `--disable-pinned-memory` (Sugar Push's flag; Press Create's LTX runs kept 20–26 GB available). Every batch after
+  this one uses it.
+- **Review sheet** of the provisional picks: `review/m2/picks.jpg`.

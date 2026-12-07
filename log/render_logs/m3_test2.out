@@ -1,0 +1,6 @@
+=== 04:12:00 .venv/bin/python -I scripts/clips.py test_lab_free test_lab_loop06
+test_lab_free seed 541: assets/gen/clips/test_lab_free/test_lab_free_s541.mp4 (63.4 s)
+test_lab_loop06 seed 541: assets/gen/clips/test_lab_loop06/test_lab_loop06_s541.mp4 (38.4 s)
+Memory: lowest available 0.6 GB, peak swap 11.4 GB, peak VRAM 31.1 GB
+After stop: 36111 MB available
+exit 0

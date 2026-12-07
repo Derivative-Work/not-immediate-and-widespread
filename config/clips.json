@@ -1,0 +1,48 @@
+{
+ "_doc": "M3: LTX-2.3 clips from the locked composites (scripts/clips.py; the graph after Sugar Push's scripts/m4_look.py ltx_graph, same author, MIT, without its IC-LoRA). Each clip starts on its composite (LTXVImgToVideoInplace) and, if 'loop', ends on it too (LTXVAddGuide at frame -1), so clips of one composite chain and loop without a jump: one locked camera can't cut. The input is the composite cropped to 'crop' (plate pixels; the stage with some hall around it, at the model's aspect) and scaled to 'size'; the edit scales the clip back into the crop and keeps the plate outside the stage mask (decisions 13). Seeds from config/seeds.json m3_clips.",
+ "model": {
+  "ckpt": "ltx-2.3-22b-distilled-fp8.safetensors",
+  "text_encoder": "gemma_3_12B_it_fp4_mixed.safetensors",
+  "steps": 8,
+  "cfg": 1.0,
+  "sampler": "euler_ancestral",
+  "scheduler": "linear_quadratic"
+ },
+ "size": [
+  1280,
+  704
+ ],
+ "fps": 30,
+ "crop": [
+  420,
+  260,
+  2320,
+  1305
+ ],
+ "camera": "A static, locked-off wide shot from a tripod at the back of a dim village hall, no camera movement, no zoom, no pan. ",
+ "negative": "camera movement, zoom, pan, shaky camera, cut, cartoon, video game, CGI, text, letters, numbers, logo, watermark, sign, brand, distorted faces, deformed hands, extra limbs, morphing, flicker",
+ "clips": {
+  "test_lab_loop": {
+   "comp": "comp_lab",
+   "frames": 161,
+   "loop": true,
+   "test": true,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat sings to the audience, gesturing with both hands. In each doorway a grey-haired woman in a black jacket reads aloud from an open paper scroll; the two move in exact unison. Two stagehands in black kneel on the floor and slowly unroll a long blank paper scroll across the stage. The dark heads of the audience in the foreground barely move. Warm footlights."
+  },
+  "test_lab_free": {
+   "comp": "comp_lab",
+   "frames": 161,
+   "loop": false,
+   "test": true,
+   "prompt": "An amateur theatre performance on a small village-hall stage, full of energy. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat sings a fast comic patter song, throwing his arms wide, pointing at the audience and stepping from side to side. In each doorway a grey-haired woman in a black jacket reads aloud from an open paper scroll; the two turn their heads, nod and turn the paper in exact unison. Two stagehands in black crawl backwards across the stage floor, unrolling a long blank paper scroll between them. Warm footlights."
+  },
+  "test_lab_loop06": {
+   "comp": "comp_lab",
+   "frames": 161,
+   "loop": true,
+   "last_strength": 0.6,
+   "test": true,
+   "prompt": "An amateur theatre performance on a small village-hall stage, full of energy. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat sings a fast comic patter song, throwing his arms wide, pointing at the audience and stepping from side to side. In each doorway a grey-haired woman in a black jacket reads aloud from an open paper scroll; the two turn their heads, nod and turn the paper in exact unison. Two stagehands in black crawl backwards across the stage floor, unrolling a long blank paper scroll between them. Warm footlights."
+  }
+ }
+}

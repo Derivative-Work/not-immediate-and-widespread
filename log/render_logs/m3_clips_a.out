@@ -1,0 +1,20 @@
+=== 06:01:56 .venv/bin/python -I scripts/clips.py lab_arrive
+lab_arrive seed 541: assets/gen/clips/lab_arrive/lab_arrive_s541.mp4 (49.8 s)
+=== 06:02:50 .venv/bin/python -I scripts/clips.py --skip-tests
+mill_a seed 541: assets/gen/clips/mill_a/mill_a_s541.mp4 (72.4 s)
+mill_b seed 541: assets/gen/clips/mill_b/mill_b_s541.mp4 (66.3 s)
+mill_c seed 541: assets/gen/clips/mill_c/mill_c_s541.mp4 (63.3 s)
+mill_d seed 541: assets/gen/clips/mill_d/mill_d_s541.mp4 (63.3 s)
+mill_e seed 541: assets/gen/clips/mill_e/mill_e_s541.mp4 (64.3 s)
+mill_f seed 541: assets/gen/clips/mill_f/mill_f_s541.mp4 (63.3 s)
+mill_g seed 541: assets/gen/clips/mill_g/mill_g_s541.mp4 (64.3 s)
+mill_h seed 541: assets/gen/clips/mill_h/mill_h_s541.mp4 (63.7 s)
+min_arrive seed 541: assets/gen/clips/min_arrive/min_arrive_s541.mp4 (44.1 s)
+min_a seed 541: assets/gen/clips/min_a/min_a_s541.mp4 (64.9 s)
+min_b seed 541: assets/gen/clips/min_b/min_b_s541.mp4 (64.6 s)
+min_c seed 541: assets/gen/clips/min_c/min_c_s541.mp4 (64.4 s)
+min_d seed 541: assets/gen/clips/min_d/min_d_s541.mp4 (64.3 s)
+min_e seed 541: assets/gen/clips/min_e/min_e_s541.mp4 (63.4 s)
+Memory: lowest available 23.2 GB, peak swap 8.2 GB, peak VRAM 31.3 GB
+Terminated                 bash -c "$stage"
+After stop: 35755 MB available

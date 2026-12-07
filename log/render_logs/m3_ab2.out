@@ -1,0 +1,10 @@
+=== 06:29:43 .venv/bin/python -I scripts/clips.py ab_mill_c1 ab_min_c1 ab_mill_c2 ab_min_c2 ab_mill_v5 ab_min_v5
+ab_mill_c1 seed 541: assets/gen/clips/ab_mill_c1/ab_mill_c1_s541.mp4 (39.2 s)
+ab_min_c1 seed 541: assets/gen/clips/ab_min_c1/ab_min_c1_s541.mp4 (33.4 s)
+ab_mill_c2 seed 541: assets/gen/clips/ab_mill_c2/ab_mill_c2_s541.mp4 (37.6 s)
+ab_min_c2 seed 541: assets/gen/clips/ab_min_c2/ab_min_c2_s541.mp4 (37.6 s)
+ab_mill_v5 seed 541: assets/gen/clips/ab_mill_v5/ab_mill_v5_s541.mp4 (38.2 s)
+ab_min_v5 seed 541: assets/gen/clips/ab_min_v5/ab_min_v5_s541.mp4 (38.2 s)
+Memory: lowest available 27.5 GB, peak swap 6.6 GB, peak VRAM 31.1 GB
+After stop: 35673 MB available
+exit 0

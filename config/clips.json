@@ -1,5 +1,5 @@
 {
- "_doc": "M3: LTX-2.3 clips from the locked composites (scripts/clips.py; the graph after Sugar Push's scripts/m4_look.py ltx_graph, same author, MIT, without its IC-LoRA). Each clip starts on its composite (LTXVImgToVideoInplace) and, if 'loop', ends on it too (LTXVAddGuide at frame -1), so clips of one composite chain and loop without a jump: one locked camera can't cut. The input is the composite cropped to 'crop' (plate pixels; the stage with some hall around it, at the model's aspect) and scaled to 'size'; the edit scales the clip back into the crop and keeps the plate outside the stage mask (decisions 13). Seeds from config/seeds.json m3_clips.",
+ "_doc": "M3: LTX-2.3 clips from the locked composites (scripts/clips.py; the graph after Sugar Push's scripts/m4_look.py ltx_graph, same author, MIT, without its IC-LoRA). Modes: 'loop' starts on the composite (LTXVImgToVideoInplace) and is guided back to it at the last frame (LTXVAddGuide, frame -1, 'last_strength', default 0.6: decisions 15), so loops of one composite chain in any order; 'arrive' has no first frame and lands on the composite at full strength (an entrance: the next loop carries on without a jump); 'free' starts on the composite and goes where the prompt goes (a one-way exit). The input is the composite cropped to 'crop' (plate pixels; the stage with some hall around it, at the model's aspect) and scaled to 'size'; the edit scales each clip back into the crop and keeps the plate outside the stage mask (decisions 13), after scripts/lock_clips.py holds every frame to the composite. 'shots' says where a clip is meant to go (the edit decides). Seeds from config/seeds.json m3_clips, the first 'takes' of them (default 1). Per clip: 'negative' names one of 'negatives' (default 'negative_default'; the first batch used v1); 'crop' and 'size' override the defaults (an LTX size is a multiple of 32); 'mid_guides' adds the composite as a weak guide inside the clip, [[frame (a multiple of 8), strength], ...]; 'still' appends 'still_sentence' to the prompt. (The distilled checkpoint runs at CFG 1, where the negative prompt has no effect: production log 18.) 'hold' (default 'hold_default') holds everything outside the stage, dilated by 'hold_dilate' plate px, to the composite in every frame. 'stay' appends 'stay_sentence' (for clips with entrances). 'retired' clips are kept as a record and skipped.",
  "model": {
   "ckpt": "ltx-2.3-22b-distilled-fp8.safetensors",
   "text_encoder": "gemma_3_12B_it_fp4_mixed.safetensors",
@@ -20,29 +20,1069 @@
   1305
  ],
  "camera": "A static, locked-off wide shot from a tripod at the back of a dim village hall, no camera movement, no zoom, no pan. ",
- "negative": "camera movement, zoom, pan, shaky camera, cut, cartoon, video game, CGI, text, letters, numbers, logo, watermark, sign, brand, distorted faces, deformed hands, extra limbs, morphing, flicker",
  "clips": {
   "test_lab_loop": {
    "comp": "comp_lab",
    "frames": 161,
-   "loop": true,
    "test": true,
-   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat sings to the audience, gesturing with both hands. In each doorway a grey-haired woman in a black jacket reads aloud from an open paper scroll; the two move in exact unison. Two stagehands in black kneel on the floor and slowly unroll a long blank paper scroll across the stage. The dark heads of the audience in the foreground barely move. Warm footlights."
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat sings to the audience, gesturing with both hands. In each doorway a grey-haired woman in a black jacket reads aloud from an open paper scroll; the two move in exact unison. Two stagehands in black kneel on the floor and slowly unroll a long blank paper scroll across the stage. The dark heads of the audience in the foreground barely move. Warm footlights.",
+   "mode": "loop",
+   "last_strength": 1.0,
+   "negative": "v1",
+   "hold": false
   },
   "test_lab_free": {
    "comp": "comp_lab",
    "frames": 161,
-   "loop": false,
    "test": true,
-   "prompt": "An amateur theatre performance on a small village-hall stage, full of energy. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat sings a fast comic patter song, throwing his arms wide, pointing at the audience and stepping from side to side. In each doorway a grey-haired woman in a black jacket reads aloud from an open paper scroll; the two turn their heads, nod and turn the paper in exact unison. Two stagehands in black crawl backwards across the stage floor, unrolling a long blank paper scroll between them. Warm footlights."
+   "prompt": "An amateur theatre performance on a small village-hall stage, full of energy. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat sings a fast comic patter song, throwing his arms wide, pointing at the audience and stepping from side to side. In each doorway a grey-haired woman in a black jacket reads aloud from an open paper scroll; the two turn their heads, nod and turn the paper in exact unison. Two stagehands in black crawl backwards across the stage floor, unrolling a long blank paper scroll between them. Warm footlights.",
+   "mode": "free",
+   "negative": "v1",
+   "hold": false
   },
   "test_lab_loop06": {
    "comp": "comp_lab",
    "frames": 161,
-   "loop": true,
    "last_strength": 0.6,
    "test": true,
-   "prompt": "An amateur theatre performance on a small village-hall stage, full of energy. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat sings a fast comic patter song, throwing his arms wide, pointing at the audience and stepping from side to side. In each doorway a grey-haired woman in a black jacket reads aloud from an open paper scroll; the two turn their heads, nod and turn the paper in exact unison. Two stagehands in black crawl backwards across the stage floor, unrolling a long blank paper scroll between them. Warm footlights."
+   "prompt": "An amateur theatre performance on a small village-hall stage, full of energy. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat sings a fast comic patter song, throwing his arms wide, pointing at the audience and stepping from side to side. In each doorway a grey-haired woman in a black jacket reads aloud from an open paper scroll; the two turn their heads, nod and turn the paper in exact unison. Two stagehands in black crawl backwards across the stage floor, unrolling a long blank paper scroll between them. Warm footlights.",
+   "mode": "loop",
+   "negative": "v1",
+   "hold": false
+  },
+  "mill_a": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST02",
+    "ST03"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. He throws his arms wide, then points at the audience and wags a finger; the villagers nod along and glance at each other. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "mill_b": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST03"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. He takes a step to the left and a step back, counting points off on his fingers; the villagers lean in to listen, one cups a hand to her ear. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "mill_c": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST04"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. He points high up into the air above the windmill and everyone looks up, then he points down at the floor and everyone looks down, puzzled. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "mill_d": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST04"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. He shrugs theatrically with both palms up and shakes his head; the villagers mime surprise, hands to their cheeks. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "mill_e": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers excitedly whisper into each other's ears one after another down the line, each gasping and turning to the next; he conducts them with both hands. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "mill_f": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. Everyone bounces on their heels in time to the music, the villagers clutching their shawls and throwing up their hands in alarm; he sings with his arms flung wide. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "mill_g": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers huddle together and whisper behind their hands, then spring apart with wide eyes; he marches on the spot, singing faster and faster. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "mill_h": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers sway from side to side together, singing with open mouths, and point at the audience in unison; he spins round once and points too. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "min_arrive": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "arrive",
+   "frames": 193,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats file in from the right wing in single file and stop in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right.  Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "min_a": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. He patters to the audience with emphatic gestures; the officials stand rigidly still; the stagehands fiddle with the chain. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "min_b": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST08"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. One stagehand lifts the padlock off the chain and holds it up to inspect it; the other reaches into the open trunk, lifts out a larger padlock and blows the dust off it. The officials do not move. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "min_c": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST09"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. Two young messengers in flat caps, waistcoats and knee breeches run in from the left wing, each holding a blank white placard high on a stick, cross the front of the stage and run off into the right wing. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "min_d": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST10"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. A young messenger in a flat cap runs in, hands the man in the green coat a small card and runs off; he reads the card and sings flatly, standing still. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "min_e": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST11"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. The three officials sing deadpan in unison, perfectly motionless except their mouths; behind them the stagehands keep working at the chain and padlock. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "min_f": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST11"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. The three officials turn their heads to the audience at the same moment and back again, expressionless, singing in unison; the stagehands tug at the chain. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "min_g": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST11"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. The three officials raise one hand in unison as if to say stop, then lower it, deadpan; he folds his arms and taps his foot; the stagehands keep working. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "ex_a": {
+   "comp": "comp_exchange",
+   "shots": [
+    "ST13"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a large blank blackboard in a wooden frame with a rope pinned across it as a price chart, a stagehand in black stands at the left of the board and a bearded man in a too-large bottle-green frock coat over a mustard waistcoat stands at the right holding a cloth. He patters to the audience, waving the cloth; the stagehand hurriedly tugs the rope chart lower, hand over hand, glancing back over his shoulder. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "ex_b": {
+   "comp": "comp_exchange",
+   "shots": [
+    "ST13"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a large blank blackboard in a wooden frame with a rope pinned across it as a price chart, a stagehand in black stands at the left of the board and a bearded man in a too-large bottle-green frock coat over a mustard waistcoat stands at the right holding a cloth. The stagehand rubs at the blackboard with the flat of his hand in a hurry, then steps back; he points at the board in dismay and turns to the audience. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "ex_c": {
+   "comp": "comp_exchange",
+   "shots": [
+    "ST14"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a large blank blackboard in a wooden frame with a rope pinned across it as a price chart, a stagehand in black stands at the left of the board and a bearded man in a too-large bottle-green frock coat over a mustard waistcoat stands at the right holding a cloth. A young messenger in a flat cap and waistcoat runs in from the right with a rolled paper scroll, unrolls it blank side towards the audience, holds it up, then rolls it and runs off. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "ex_d": {
+   "comp": "comp_exchange",
+   "shots": [
+    "ST14"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a large blank blackboard in a wooden frame with a rope pinned across it as a price chart, a stagehand in black stands at the left of the board and a bearded man in a too-large bottle-green frock coat over a mustard waistcoat stands at the right holding a cloth. A second young messenger runs in from the left holding a blank white placard high on a stick, shakes it at the audience, and runs off; the man in the green coat throws up his hands. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "ex_e": {
+   "comp": "comp_exchange",
+   "shots": [
+    "ST14"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a large blank blackboard in a wooden frame with a rope pinned across it as a price chart, a stagehand in black stands at the left of the board and a bearded man in a too-large bottle-green frock coat over a mustard waistcoat stands at the right holding a cloth. He holds up both hands, palms out, as if weighing two things, looking from one hand to the other; the stagehand stands stiffly by the board. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "lab_arrive": {
+   "comp": "comp_lab",
+   "shots": [
+    "ST15"
+   ],
+   "mode": "arrive",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two white doors that swing open in unison, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings in the centre. Behind each door a grey-haired woman in spectacles and a black jacket holds an open sheet of paper; two stagehands in black kneel on the floor with a long blank paper scroll.  Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false
+  },
+  "lab_a": {
+   "comp": "comp_lab",
+   "shots": [
+    "ST15"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings in the centre. In each doorway a grey-haired woman in spectacles and a black jacket holds an open sheet of paper; two stagehands in black kneel on the floor with a long blank paper scroll. He sings, throwing his arms wide and pointing at the audience; the two women read aloud from their sheets, turning their heads and nodding in exact unison. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "lab_b": {
+   "comp": "comp_lab",
+   "shots": [
+    "ST15"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings in the centre. In each doorway a grey-haired woman in spectacles and a black jacket holds an open sheet of paper; two stagehands in black kneel on the floor with a long blank paper scroll. The two women turn a page and look up at the audience at exactly the same moment, like mirror images; he looks from one to the other and shrugs. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "lab_c": {
+   "comp": "comp_lab",
+   "shots": [
+    "ST15"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings in the centre. In each doorway a grey-haired woman in spectacles and a black jacket holds an open sheet of paper; two stagehands in black kneel on the floor with a long blank paper scroll. He marches on the spot and counts on his fingers; the two women read in unison, lifting one finger at the same moment. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "lab_d": {
+   "comp": "comp_lab",
+   "shots": [
+    "ST16"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings in the centre. In each doorway a grey-haired woman in spectacles and a black jacket holds an open sheet of paper; two stagehands in black kneel on the floor with a long blank paper scroll. The two stagehands crawl backwards across the stage floor, unrolling the long blank paper scroll between them, then smooth it flat; he steps over it, singing. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "co_a": {
+   "comp": "comp_company",
+   "shots": [
+    "ST17"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage: the whole company in a line in front of a pale green flat, villagers in Victorian shawls and bonnets, men in grey suits and top hats, and in the centre a bearded man in a too-large bottle-green frock coat over a mustard waistcoat. Everyone sings with their arms flung wide, swaying from side to side together, faster and faster. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "co_b": {
+   "comp": "comp_company",
+   "shots": [
+    "ST17"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage: the whole company in a line in front of a pale green flat, villagers in Victorian shawls and bonnets, men in grey suits and top hats, and in the centre a bearded man in a too-large bottle-green frock coat over a mustard waistcoat. Everyone bounces on their heels and swings their arms in time to the music, which gets faster; the man in the green coat marches on the spot. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "co_c": {
+   "comp": "comp_company",
+   "shots": [
+    "ST17"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage: the whole company in a line in front of a pale green flat, villagers in Victorian shawls and bonnets, men in grey suits and top hats, and in the centre a bearded man in a too-large bottle-green frock coat over a mustard waistcoat. The line of performers sways and stamps, hats waved in the air, singing with open mouths, getting faster and more frantic. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "co_sm": {
+   "comp": "comp_company",
+   "shots": [
+    "ST17"
+   ],
+   "mode": "free",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage: the whole company in a line in front of a pale green flat, villagers in Victorian shawls and bonnets, men in grey suits and top hats, and in the centre a bearded man in a too-large bottle-green frock coat over a mustard waistcoat. Everyone suddenly freezes mid-gesture. A young man dressed all in plain black, with a headset and a clipboard, walks in from the left wing to the front of the stage, stops, and speaks calmly to the audience. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "negative": "v1",
+   "hold": false,
+   "retired": "production log 18: passers-by, wipes and exits through the hall; remade as <id>2 with the hall held"
+  },
+  "ab_mill_v1": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers excitedly whisper into each other's ears one after another down the line, each gasping and turning to the next; he conducts them with both hands. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "test": true,
+   "still": true,
+   "hold": false
+  },
+  "ab_mill_v2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers excitedly whisper into each other's ears one after another down the line, each gasping and turning to the next; he conducts them with both hands. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "test": true,
+   "still": true,
+   "mid_guides": [
+    [
+     80,
+     0.25
+    ]
+   ],
+   "hold": false
+  },
+  "ab_mill_v3": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers excitedly whisper into each other's ears one after another down the line, each gasping and turning to the next; he conducts them with both hands. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "test": true,
+   "still": true,
+   "crop": [
+    520,
+    480,
+    2270,
+    1180
+   ],
+   "size": [
+    1600,
+    640
+   ],
+   "hold": false
+  },
+  "ab_mill_v4": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers excitedly whisper into each other's ears one after another down the line, each gasping and turning to the next; he conducts them with both hands. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "test": true,
+   "still": true,
+   "crop": [
+    520,
+    480,
+    2270,
+    1180
+   ],
+   "size": [
+    1600,
+    640
+   ],
+   "hold": false
+  },
+  "ab_min_v1": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. He patters to the audience with emphatic gestures; the officials stand rigidly still; the stagehands fiddle with the chain. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "test": true,
+   "still": true,
+   "hold": false
+  },
+  "ab_min_v2": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. He patters to the audience with emphatic gestures; the officials stand rigidly still; the stagehands fiddle with the chain. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "test": true,
+   "still": true,
+   "mid_guides": [
+    [
+     80,
+     0.25
+    ]
+   ],
+   "hold": false
+  },
+  "ab_min_v3": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. He patters to the audience with emphatic gestures; the officials stand rigidly still; the stagehands fiddle with the chain. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "test": true,
+   "still": true,
+   "crop": [
+    520,
+    480,
+    2270,
+    1180
+   ],
+   "size": [
+    1600,
+    640
+   ],
+   "hold": false
+  },
+  "ab_min_v4": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. He patters to the audience with emphatic gestures; the officials stand rigidly still; the stagehands fiddle with the chain. Warm footlights. The dark heads of the audience in the foreground barely move.",
+   "test": true,
+   "still": true,
+   "crop": [
+    520,
+    480,
+    2270,
+    1180
+   ],
+   "size": [
+    1600,
+    640
+   ],
+   "hold": false
+  },
+  "ab_mill_c1": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "free",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers excitedly whisper into each other's ears one after another down the line, each gasping and turning to the next; he conducts them with both hands. Warm footlights.",
+   "test": true,
+   "still": true,
+   "hold": false
+  },
+  "ab_mill_c2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers excitedly whisper into each other's ears one after another down the line, each gasping and turning to the next; he conducts them with both hands. Warm footlights.",
+   "test": true,
+   "still": true,
+   "last_strength": 0.3,
+   "hold": false
+  },
+  "ab_mill_v5": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers excitedly whisper into each other's ears one after another down the line, each gasping and turning to the next; he conducts them with both hands. Warm footlights.",
+   "test": true,
+   "still": true,
+   "hold": false
+  },
+  "ab_min_c1": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "free",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. He patters to the audience with emphatic gestures; the officials stand rigidly still; the stagehands fiddle with the chain. Warm footlights.",
+   "test": true,
+   "still": true,
+   "hold": false
+  },
+  "ab_min_c2": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. He patters to the audience with emphatic gestures; the officials stand rigidly still; the stagehands fiddle with the chain. Warm footlights.",
+   "test": true,
+   "still": true,
+   "last_strength": 0.3,
+   "hold": false
+  },
+  "ab_min_v5": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. He patters to the audience with emphatic gestures; the officials stand rigidly still; the stagehands fiddle with the chain. Warm footlights.",
+   "test": true,
+   "still": true,
+   "hold": false
+  },
+  "ab_mill_h1": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers excitedly whisper into each other's ears one after another down the line, each gasping and turning to the next; he conducts them with both hands. Warm footlights.",
+   "test": true,
+   "still": true,
+   "hold": true
+  },
+  "ab_mill_h2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers excitedly whisper into each other's ears one after another down the line, each gasping and turning to the next; he conducts them with both hands. Warm footlights.",
+   "test": true,
+   "still": true,
+   "hold": true
+  },
+  "ab_min_h1": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. He patters to the audience with emphatic gestures; the officials stand rigidly still; the stagehands fiddle with the chain. Warm footlights.",
+   "test": true,
+   "still": true,
+   "hold": true
+  },
+  "ab_min_h2": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. He patters to the audience with emphatic gestures; the officials stand rigidly still; the stagehands fiddle with the chain. Warm footlights.",
+   "test": true,
+   "still": true,
+   "hold": true
+  },
+  "ab_mill_h3": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "free",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers excitedly whisper into each other's ears one after another down the line, each gasping and turning to the next; he conducts them with both hands. Warm footlights.",
+   "test": true,
+   "still": true,
+   "hold": true
+  },
+  "mill_a2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST02"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The man in the green coat throws his arms wide and sings out to the audience; the villagers turn their heads to him, nod and smile. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "mill_b2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST03"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The man in the green coat counts points off on his fingers and wags a finger at the audience without moving his feet; the villagers lean towards each other and one cups a hand to her ear. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "mill_i2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST03"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The man in the green coat taps the side of his nose knowingly and winks; the villagers glance at each other and nod. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "mill_c2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST04"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The man in the green coat points high up into the air and all the villagers look up, then he points down at the floor and they all look down, puzzled. Behind them the wooden sails of the windmill on the painted flat turn slowly round. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "mill_d2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST04"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The man in the green coat shrugs theatrically with both palms up and shakes his head; the villagers mime surprise with their hands to their cheeks. Behind them the wooden windmill sails turn slowly. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "mill_j2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST04"
+   ],
+   "mode": "loop",
+   "frames": 161,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The man in the green coat holds up an empty hand as if showing something that is not there; the villagers peer at it and frown. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "mill_e2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers whisper into each other's ears one after another down the line, each gasping and turning to the next, while the man in the green coat conducts them with both hands. The windmill sails behind them spin faster and faster. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "mill_f2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. Everyone bounces on their heels on the spot in time to the music; the villagers clutch their shawls and throw up their hands in alarm; the man in the green coat sings with his arms flung wide. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "mill_g2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers huddle together and whisper behind their hands, then spring apart with wide eyes; the man in the green coat marches on the spot, singing faster and faster. The windmill sails spin. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "mill_h2": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST05"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings a fast comic patter song to the audience. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat, and a stagehand dressed in black at the right. The villagers sway from side to side together, singing with open mouths, and point at the audience in unison; the man in the green coat points too. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "min_arrive2": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "arrive",
+   "frames": 193,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats file in from the wing at the right of the stage, one behind the other, and stop in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right.  Warm footlights.",
+   "hold": true,
+   "stay": true
+  },
+  "min_a2": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST07"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. The man in the green coat patters to the audience with emphatic gestures; the officials stand rigidly still; the stagehands fiddle with the chain. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "min_b2": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST08"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. One stagehand lifts the padlock off the chain and holds it up to inspect it, then hangs it back; the other reaches into the open trunk, lifts out a larger padlock, blows the dust off it and puts it back. The officials do not move. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "min_c2": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST09"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. Two young messengers in flat caps, waistcoats and knee breeches run in from the wing at the left of the stage, each holding a blank white placard high on a stick, cross the stage in front of the officials and run off into the wing at the right. Warm footlights.",
+   "hold": true,
+   "stay": true,
+   "last_strength": 0.45
+  },
+  "min_d2": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST10"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. A young messenger in a flat cap runs in from the wing at the right of the stage, hands the man in the green coat a small card and runs back off; the man in the green coat reads the card and sings flatly, standing still. Warm footlights.",
+   "hold": true,
+   "stay": true,
+   "last_strength": 0.45
+  },
+  "min_e2": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST11"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. The three officials sing deadpan in unison, perfectly motionless except their mouths; beside them the stagehands keep working at the chain and padlock. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "min_f2": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST11"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. The three officials turn their heads to the audience at the same moment and back again, expressionless, singing in unison; the stagehands tug at the chain. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "min_g2": {
+   "comp": "comp_ministry",
+   "shots": [
+    "ST11"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and padlock; an old open trunk stands at the right. The three officials raise one hand in unison as if to say stop, then lower it, deadpan; the man in the green coat folds his arms and taps his foot; the stagehands keep working. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "ex_a2": {
+   "comp": "comp_exchange",
+   "shots": [
+    "ST13"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a large blank blackboard in a wooden frame with a rope pinned across it as a price chart, a stagehand in black stands at the left of the board and a bearded man in a too-large bottle-green frock coat over a mustard waistcoat stands at the right holding a cloth. The man in the green coat patters to the audience, waving the cloth; the stagehand hurriedly tugs the rope chart lower, hand over hand, glancing back over his shoulder. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "ex_b2": {
+   "comp": "comp_exchange",
+   "shots": [
+    "ST13"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a large blank blackboard in a wooden frame with a rope pinned across it as a price chart, a stagehand in black stands at the left of the board and a bearded man in a too-large bottle-green frock coat over a mustard waistcoat stands at the right holding a cloth. The stagehand rubs at the blackboard with the flat of his hand in a hurry, then steps back; the man in the green coat points at the board in dismay and turns to the audience. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "ex_c2": {
+   "comp": "comp_exchange",
+   "shots": [
+    "ST14"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a large blank blackboard in a wooden frame with a rope pinned across it as a price chart, a stagehand in black stands at the left of the board and a bearded man in a too-large bottle-green frock coat over a mustard waistcoat stands at the right holding a cloth. A young messenger in a flat cap and waistcoat runs in from the wing at the right of the stage with a rolled paper scroll, unrolls it blank side towards the audience, holds it up, then rolls it and runs back off. Warm footlights.",
+   "hold": true,
+   "stay": true,
+   "last_strength": 0.45
+  },
+  "ex_d2": {
+   "comp": "comp_exchange",
+   "shots": [
+    "ST14"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a large blank blackboard in a wooden frame with a rope pinned across it as a price chart, a stagehand in black stands at the left of the board and a bearded man in a too-large bottle-green frock coat over a mustard waistcoat stands at the right holding a cloth. A second young messenger runs in from the wing at the left of the stage holding a blank white placard high on a stick, shakes it at the audience and runs back off; the man in the green coat throws up his hands. Warm footlights.",
+   "hold": true,
+   "stay": true,
+   "last_strength": 0.45
+  },
+  "ex_e2": {
+   "comp": "comp_exchange",
+   "shots": [
+    "ST14"
+   ],
+   "mode": "loop",
+   "frames": 97,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a large blank blackboard in a wooden frame with a rope pinned across it as a price chart, a stagehand in black stands at the left of the board and a bearded man in a too-large bottle-green frock coat over a mustard waistcoat stands at the right holding a cloth. The man in the green coat holds up both hands, palms out, as if weighing two things, looking from one hand to the other; the stagehand stands stiffly by the board. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "lab_a2": {
+   "comp": "comp_lab",
+   "shots": [
+    "ST15"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings in the centre. In each doorway a grey-haired woman in spectacles and a black jacket holds an open sheet of paper; two stagehands in black kneel on the floor with a long blank paper scroll. The man in the green coat throws his arms wide and points at the audience; the two women read aloud from their sheets, turning their heads and nodding in exact unison. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "lab_b2": {
+   "comp": "comp_lab",
+   "shots": [
+    "ST15"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings in the centre. In each doorway a grey-haired woman in spectacles and a black jacket holds an open sheet of paper; two stagehands in black kneel on the floor with a long blank paper scroll. The two women turn a page and look up at the audience at exactly the same moment, like mirror images; the man in the green coat looks from one to the other and shrugs. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "lab_c2": {
+   "comp": "comp_lab",
+   "shots": [
+    "ST15"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings in the centre. In each doorway a grey-haired woman in spectacles and a black jacket holds an open sheet of paper; two stagehands in black kneel on the floor with a long blank paper scroll. The man in the green coat marches on the spot and counts on his fingers; the two women read in unison, lifting one finger at the same moment. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "lab_d2": {
+   "comp": "comp_lab",
+   "shots": [
+    "ST16"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings in the centre. In each doorway a grey-haired woman in spectacles and a black jacket holds an open sheet of paper; two stagehands in black kneel on the floor with a long blank paper scroll. The two stagehands shuffle backwards on their knees, unrolling the long blank paper scroll across the stage floor between them; the man in the green coat steps carefully over it, singing. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "lab_e2": {
+   "comp": "comp_lab",
+   "shots": [
+    "ST16"
+   ],
+   "mode": "loop",
+   "frames": 97,
+   "prompt": "An amateur theatre performance on a small village-hall stage. In front of a pale green painted laboratory flat with two open white doors, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings in the centre. In each doorway a grey-haired woman in spectacles and a black jacket holds an open sheet of paper; two stagehands in black kneel on the floor with a long blank paper scroll. The two stagehands smooth the paper scroll flat on the floor and sit back on their heels; the two women lower their sheets in unison. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "co_a2": {
+   "comp": "comp_company",
+   "shots": [
+    "ST17"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage: the whole company in a line in front of a pale green flat, villagers in Victorian shawls and bonnets, men in grey suits and top hats, and in the centre a bearded man in a too-large bottle-green frock coat over a mustard waistcoat. Everyone sings with their arms flung wide, swaying from side to side together on the spot, faster and faster. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "co_b2": {
+   "comp": "comp_company",
+   "shots": [
+    "ST17"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage: the whole company in a line in front of a pale green flat, villagers in Victorian shawls and bonnets, men in grey suits and top hats, and in the centre a bearded man in a too-large bottle-green frock coat over a mustard waistcoat. Everyone bounces on their heels and swings their arms in time to the music, which gets faster; the man in the green coat marches on the spot. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "co_c2": {
+   "comp": "comp_company",
+   "shots": [
+    "ST17"
+   ],
+   "mode": "loop",
+   "frames": 241,
+   "prompt": "An amateur theatre performance on a small village-hall stage: the whole company in a line in front of a pale green flat, villagers in Victorian shawls and bonnets, men in grey suits and top hats, and in the centre a bearded man in a too-large bottle-green frock coat over a mustard waistcoat. The line of performers sways and stamps on the spot, hats waved in the air, singing with open mouths, more and more frantic. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "co_sm2": {
+   "comp": "comp_company",
+   "shots": [
+    "ST17",
+    "ST18"
+   ],
+   "mode": "free",
+   "frames": 289,
+   "prompt": "An amateur theatre performance on a small village-hall stage: the whole company in a line in front of a pale green flat, villagers in Victorian shawls and bonnets, men in grey suits and top hats, and in the centre a bearded man in a too-large bottle-green frock coat over a mustard waistcoat. Everyone suddenly stops and freezes mid-gesture. A young man dressed all in plain black, with a headset and a clipboard, walks out from the wing at the left of the stage to the front, stops, and says a few calm words to the audience. Then the whole company slowly lowers their arms and bows. Warm footlights.",
+   "hold": true,
+   "stay": true
   }
- }
+ },
+ "negatives": {
+  "v1": "camera movement, zoom, pan, shaky camera, cut, cartoon, video game, CGI, text, letters, numbers, logo, watermark, sign, brand, distorted faces, deformed hands, extra limbs, morphing, flicker",
+  "v2": "camera movement, zoom, pan, shaky camera, cut, cartoon, video game, CGI, text, letters, numbers, logo, watermark, sign, brand, distorted faces, deformed hands, extra limbs, morphing, flicker, people entering or leaving, people running across the stage, new characters, a person passing in front of the camera, foreground obstruction, someone standing up in the audience, close-up, heavy motion blur"
+ },
+ "negative_default": "v2",
+ "still_sentence": "Only the people already on stage appear; no one enters or leaves, and nothing passes in front of the camera.",
+ "hold_dilate": 24,
+ "hold_default": true,
+ "stay_sentence": "Everyone stays on the stage, inside the arch, and nothing passes in front of the camera."
 }

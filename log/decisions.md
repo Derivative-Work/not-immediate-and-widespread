@@ -135,3 +135,15 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
     (eight in the Dec 3 reports)"; Meta in the audit prompt's stake list; no "under review".
 - **The brief** stays at rev 22; this entry and `docs/surtitle_sources.md` record where the video departs from it. The
   human rechecks the flagged facts with the audit (M5) and may repaint the surtitles.
+
+## 17. 2026-12-07 — M3: the hall held, looser loops (agent; revises decisions 15)
+
+- Every clip holds everything outside the stage to the composite, frame by frame (a noise mask; production log 18).
+  LTX otherwise invents passers-by, exits through the hall and wipes in front of the lens, which the plate's hall
+  would cut in half; no prompt stopped it.
+- With the hall held the motion is calmer, so loops are 241 frames (8 s) and are guided back to the composite at
+  0.45, not 0.6 (decisions 15). Short fillers are 161 or 97 frames. Business with an entrance (the Officials, the
+  Messengers, the Stage Manager) enters from the wings inside the arch.
+- The Stage Manager's walk-on is one free clip with the hall held, from the halt through the final chord (ST17–ST18).
+- The Mill's sails: two ST04 clips and two ST05 clips ask LTX to turn them. If they turn convincingly the code
+  version (decisions 16) isn't needed; if not, it is.

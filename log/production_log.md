@@ -360,3 +360,32 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   `--disable-pinned-memory` (Sugar Push's flag; Press Create's LTX runs kept 20–26 GB available). Every batch after
   this one uses it.
 - **Review sheet** of the provisional picks: `review/m2/picks.jpg`.
+
+## 18. 2026-12-07 — M3: the first clip batch, three A/B tests, and the hall held (GPU; CPU lock)
+
+- **Set-up:** `config/clips.json` (30 clips for the five composites, with modes `loop`, `arrive` and `free`;
+  `scripts/clips.py`), and `scripts/lock_clips.py`, which holds each frame to its composite (SIFT on the hall, a
+  RANSAC similarity), records the hall's light per frame, and flags 'spill' (a performer crossing the stage edge) and
+  'cover' (something passing in front of the lens). A sheet per take: `review/m3/<take>.jpg`.
+- **Batch a:** `scripts/comfy_batch.sh m3_clips_a '.venv/bin/python -I scripts/clips.py lab_arrive'
+  '.venv/bin/python -I scripts/clips.py --skip-tests'`, 06:01–06:22, stopped by the agent after 13 of 30 clips
+  (lab_arrive, mill_a–h, min_arrive, min_a–e; 44–72 s each; lowest available RAM 23.2 GB with
+  `--disable-pinned-memory`). Ten of the 13 invent people: villagers who run across and off into the hall (mill_a,
+  b, f, g), a blurred figure passing in front of the lens around frame 96 (mill_c, d, e, min_a, min_e: the model's
+  way back to the last frame), the Officials' entrance starting out of the plate's framing and walking through the
+  hall (min_arrive), three Messengers instead of two, one leaving through the hall (min_c). The lock itself works:
+  loops move at most 1.6 px, and a free clip's drift is mostly light, not position. Usable: lab_arrive (both doors
+  swing open in unison and the lights come up), min_b.
+- **A/B 1** (`m3_ab`, 8 clips on mill_e's and min_a's prompts): 161 frames with a longer negative prompt and a
+  "no one enters or leaves" sentence (v1); a guide back to the composite at frame 80 (v2); a tight 1600×640 crop of
+  the stage (v3; v4 at 241 frames). Passers-by in every one; the mid guide and the tight crop were worse (spill
+  23–69%). The negative prompt can't help: the distilled checkpoint samples at CFG 1, where it isn't used.
+- **A/B 2** (`m3_ab2`, 6 clips, the audience sentence dropped): free (c1), loop at 0.3 (c2) and at 0.6 (v5).
+  Passers-by in all, and a camera crane in one.
+- **A/B 3** (`m3_ab3`, 5 clips): the hall held. The composite is encoded as a still video, and a noise mask
+  (`LTXVSetVideoLatentNoiseMasks`, from ComfyUI-LTXVideo) lets the sampler change only the stage, dilated 24 px;
+  the first frame stays in place on top. Spill 0–0.3%, cover 2–6%: no passers-by and no wipes in any of the five.
+  The motion is calmer, most in the 241-frame loops; free with the hall held lets the set itself drift (h3).
+- **Adopted** for the remake (decisions 17). Batch a's clips are marked `retired` in `config/clips.json` (kept, with
+  their prompts) and remade with new IDs (`<id>2`) in batch b (production log 19). Every take is in
+  `log/prompts/clips.md`, every prompt in `log/prompts/clips/`.

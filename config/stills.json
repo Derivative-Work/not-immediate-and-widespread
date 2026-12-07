@@ -1,0 +1,217 @@
+{
+ "_doc": "M1: FLUX.2 [dev] stills via ComfyUI (scripts/stills.py, after Effective Immediately's; same graph). Prompt = the item's subject + its style. The brief's M1: the hall plate once, then the four flats and the props, all with blank signs; the cast references are the agent's addition, for consistent costumes in the M2 composites (decisions 12). Every word on screen is added in code, so every surface is prompted blank (brief). No composer, opera, production or real person is named (brief, cautions).",
+ "model": {
+  "unet": "flux2_dev_fp8mixed.safetensors",
+  "clip": "mistral_3_small_flux2_fp4_mixed.safetensors",
+  "vae": "flux2-vae.safetensors",
+  "steps": 28,
+  "guidance": 4.0,
+  "sampler": "euler"
+ },
+ "styles": {
+  "plate": "realistic documentary photograph, natural colour, warm tungsten stage light, slightly underexposed, no text, no letters, no numbers, no logos, no signage, no posters",
+  "ref": "clean reference photograph, plain mid-grey backdrop, even soft light, no text, no letters, no numbers, no logos"
+ },
+ "items": {
+  "plate_closed": {
+   "stage": "plate",
+   "size": [
+    2560,
+    1440
+   ],
+   "takes": 4,
+   "style": "plate",
+   "subject": "Wide view from the back of a small English village parish hall during an amateur theatre evening, the camera at seated eye height in the centre aisle, looking straight down the hall at a small raised stage at the far end with a plain painted proscenium arch. A dark red velvet stage curtain is closed across the stage; it is slightly too short, stopping a hand's width above the stage floor, and sags in the middle where its two halves meet. Above the proscenium arch a plain white bedsheet is stretched flat across the wall as a projection screen, wider than the stage opening, blank and evenly lit. On the stage apron at the left stands a wooden easel holding a large blank white board. Warm footlights and two small spotlights on stands light the curtain; the hall's ceiling lights are off. Rows of grey folding chairs fill the hall; across the bottom of the frame the backs of the audience's heads and shoulders in the nearest rows are dark silhouettes, seen only from behind. Cream painted walls, tall windows covered by dark curtains, a wooden parquet floor, a radiator. The stage and the bedsheet above it sit in the centre of the frame. Everything is a little shabby and homemade"
+  },
+  "flat_mill": {
+   "stage": "flats",
+   "size": [
+    1792,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "A theatre flat: a naive painted landscape of a green hill under a pale blue sky with a tall white windmill tower in the centre. The windmill's four sails are a separate practical piece made of cardboard and thin wooden slats, fixed to a round wooden hub on the flat, with a large wooden hand crank sticking out from the side of the hub. Hand-painted on canvas stretched over a wooden frame, visible brushstrokes and slightly wobbly lines, homemade amateur theatre scenery, photographed straight on, filling the frame, standing on a bare black stage floor against a black backdrop, lit evenly from the front"
+  },
+  "flat_ministry": {
+   "stage": "flats",
+   "size": [
+    1792,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "A theatre flat: a grey government building facade painted in flat greys, rows of stone blocks, two plain columns, small high barred windows, and in the centre a large practical double door made of grey-painted cardboard with a heavy chain and a small padlock across its handles. No flags, no crests, no emblems, no lettering. Hand-painted on canvas stretched over a wooden frame, visible brushstrokes and slightly wobbly lines, homemade amateur theatre scenery, photographed straight on, filling the frame, standing on a bare black stage floor against a black backdrop, lit evenly from the front"
+  },
+  "flat_exchange": {
+   "stage": "flats",
+   "size": [
+    1792,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "A theatre flat: an old trading room painted in brown wood panelling, with a large completely blank black chalkboard in the centre in a wooden frame with a chalk ledge and a felt eraser. A thick rope is strung in a zigzag across the front of the chalkboard on hooks, like the line of a chart. Hand-painted on canvas stretched over a wooden frame, visible brushstrokes and slightly wobbly lines, homemade amateur theatre scenery, photographed straight on, filling the frame, standing on a bare black stage floor against a black backdrop, lit evenly from the front"
+  },
+  "flat_lab": {
+   "stage": "flats",
+   "size": [
+    1792,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "A theatre flat: a plain institutional laboratory wall painted pale green, with two identical white wooden doors side by side, each with a small round porthole window and a plain metal push plate, completely unlabelled, a few painted pipes along the top. Hand-painted on canvas stretched over a wooden frame, visible brushstrokes and slightly wobbly lines, homemade amateur theatre scenery, photographed straight on, filling the frame, standing on a bare black stage floor against a black backdrop, lit evenly from the front"
+  },
+  "prop_planet": {
+   "stage": "props",
+   "size": [
+    1024,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "A homemade theatre prop: a cardboard planet with a wide flat cardboard ring around it, painted orange and cream with visible brush marks, about sixty centimetres across, hanging slightly tilted from two lengths of clear fishing line"
+  },
+  "prop_box": {
+   "stage": "props",
+   "size": [
+    1024,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "A theatre prop: an empty plain brown cardboard box, about the size of a microwave oven, flaps open and empty inside, with a blank white paper label taped on its front"
+  },
+  "prop_padlocks": {
+   "stage": "props",
+   "size": [
+    1024,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "Three theatre prop padlocks side by side on a wooden table: a small ordinary brass padlock, a huge oversized padlock made of grey painted cardboard as big as a person's head, and an old dusty black iron padlock with a blank paper luggage tag tied to it with string"
+  },
+  "prop_trunk": {
+   "stage": "props",
+   "size": [
+    1024,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "An old battered wooden theatre costume trunk with metal corners and leather handles, its lid open, spilling fabric and costume pieces"
+  },
+  "prop_banner": {
+   "stage": "props",
+   "size": [
+    1536,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "Four blank white theatre props of increasing size laid out in a row on a stage floor: a small slip of paper, a single sheet of paper, a large poster board, and a long cloth banner on two wooden poles, all completely blank"
+  },
+  "prop_price_tags": {
+   "stage": "props",
+   "size": [
+    1024,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "Two blank white cardboard theatre price tags on loops of string, side by side: one tiny, the size of a matchbox, and one enormous, taller than a person, both completely blank"
+  },
+  "prop_scroll": {
+   "stage": "props",
+   "size": [
+    1536,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "A very long blank cream paper scroll on two wooden rollers, partly unrolled across a wooden stage floor, completely blank"
+  },
+  "prop_placards": {
+   "stage": "props",
+   "size": [
+    1024,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "Three homemade theatre placards: blank white cardboard rectangles on wooden handles, completely blank"
+  },
+  "cast_herald": {
+   "stage": "cast",
+   "size": [
+    1536,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "Costume reference of one invented amateur theatre performer, a middle-aged man with a round face and a short beard, in a slightly too-large bottle-green Victorian frock coat with brass buttons, a mustard waistcoat, a white cravat, grey striped trousers and black boots, shown twice side by side, once from the front and once from behind, full body, standing"
+  },
+  "cast_rumour_chorus": {
+   "stage": "cast",
+   "size": [
+    1792,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "Costume reference of seven invented amateur theatre chorus singers of mixed ages and sizes standing in a row, in mismatched Victorian and Edwardian costumes from a village costume box: a bonnet and shawl, a bowler hat with a checked waistcoat, a bustled skirt, a straw boater with braces, a cape, a lace cap and apron, a top hat that is too big, full body"
+  },
+  "cast_officials": {
+   "stage": "cast",
+   "size": [
+    1792,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "Costume reference of five invented amateur theatre chorus singers standing in a row in identical plain grey three-piece Edwardian suits, identical grey bowler hats and identical black ties, all standing in exactly the same stiff pose with arms at their sides and the same blank expression, full body"
+  },
+  "cast_spokespeople": {
+   "stage": "cast",
+   "size": [
+    1536,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "Costume reference of two invented amateur theatre performers dressed identically in black Edwardian frock coats and grey waistcoats, each holding an identical rolled paper scroll, standing side by side in the same pose, full body"
+  },
+  "cast_messengers": {
+   "stage": "cast",
+   "size": [
+    1536,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "Costume reference of two invented young amateur theatre performers dressed as Victorian errand runners in flat caps, waistcoats, rolled shirt sleeves, knee breeches and long socks, each holding a blank white placard on a stick, full body"
+  },
+  "cast_stagehands": {
+   "stage": "cast",
+   "size": [
+    1536,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "Costume reference of three invented theatre stagehands dressed entirely in plain black modern clothes, black long-sleeved tops, black trousers and black trainers, one with a roll of tape on a belt, one holding a small torch, full body"
+  },
+  "cast_stage_manager": {
+   "stage": "cast",
+   "size": [
+    1536,
+    1024
+   ],
+   "takes": 2,
+   "style": "ref",
+   "subject": "Costume reference of one invented amateur theatre stage manager in plain black modern clothes, wearing a headset with a small microphone and holding a clipboard, shown twice side by side, once from the front and once from behind, full body, standing"
+  }
+ }
+}

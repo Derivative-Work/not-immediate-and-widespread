@@ -1,4 +1,10 @@
 {
- "_doc": "Every random process reads its seed from here by name (series rule). The brief names no seed; main is 541, for the \"five-four-one pages\" of Verse 1 (decisions 4).",
- "main": 541
+ "_doc": "Every random process reads its seed from here by name (series rule). The brief names no seed; main is 541, for the \"five-four-one pages\" of Verse 1 (decisions 4). m1_stills: the seeds of the M1 takes, in order; an item with n takes uses the first n.",
+ "main": 541,
+ "m1_stills": [
+  541,
+  542,
+  543,
+  544
+ ]
 }

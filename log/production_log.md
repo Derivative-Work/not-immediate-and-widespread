@@ -159,3 +159,40 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - `NLTK_DATA=… .venv/bin/python -I scripts/timing_map.py` → `timing/map.json`: words as before; ST14a 151.22–152.73 s
   (1.51 s), ST18 212.42–219.90 s (7.48 s).
 - `CLAUDE.md`, `docs/plan.md` and `LICENSE-media.md` updated for the title and the answers.
+
+## 9. 2026-12-07 — M1 stills, batch 1: 42 takes (GPU, FLUX.2 [dev])
+
+- **Setup:** `config/stills.json` (20 items: the hall plate, the four flats, eight props and seven cast references,
+  decisions 12; every surface prompted blank); `config/seeds.json` `m1_stills` [541, 542, 543, 544];
+  `scripts/stills.py` (Effective Immediately's FLUX.2 graph, this project's paths); `scripts/comfy_batch.sh`
+  (Effective Immediately's, unchanged); `scripts/comfy_client.py` client id `sitting-on-it`;
+  `scripts/contact_sheet.py` reads `assets/gen/stills/` and `config/picks.json`.
+- **Command:** `scripts/comfy_batch.sh m1_stills '.venv/bin/python -I scripts/stills.py'` →
+  `assets/gen/stills/<item>/<item>_s<seed>.png`; prompts verbatim in `log/prompts/stills/<item>.txt`, one row per take
+  in `log/prompts/stills.md`; console `log/render_logs/m1_stills.out`, server `m1_stills_comfy.log`, memory
+  `m1_stills_mem.log`.
+- **Run:** 01:37–02:07 local, 42 takes: the plates 113–137 s each at 2560×1440, the rest about 36 s.
+- **Memory:** lowest available 1.9 GB (01:44), under 4 GB for 816 of the 895 samples (ComfyUI holds the RAM, as in
+  the sibling projects), peak swap 9.3 GB, peak VRAM 31.3 GB; never near the 1 GB stop. 35.8 GB available after the
+  server stopped.
+- **Contact sheets:** `.venv/bin/python -I scripts/contact_sheet.py review/m1/<sheet>.jpg <thumb height> <items>` →
+  `review/m1/plate_closed.jpg`, `flats.jpg`, `props.jpg`, `cast.jpg`.
+- **Review (agent):**
+  - **The plate:** all four takes have the bedsheet, the easel with a blank board, footlights, folding chairs and the
+    audience from behind, and no lettering or logos. None has the short curtain (each reaches the floor) or a clear
+    sag; the stage is about a third of the frame width, so the push-ins would crop deep; s541's and s542's windows
+    show daylight (prompted covered); s543 and s544 hang the bedsheet over the arch; s542 has a small object dangling
+    from the ceiling. Retaken as version 2 (production log 10).
+  - **The flats:** all eight takes are usable and blank. Provisional picks: the Mill s541 (s542's tower carries a
+    small dark mark like a sign), the Ministry s541, the Exchange s542 (its rope reads as a chart line), the Laboratory
+    s542.
+  - **The props:** all blank; s541 picked for each. The price tags came out about 1:2, not tiny against enormous: the
+    gag's scale is set in the composite or at M4.
+  - **The cast:** no lettering or logos; the faces are invented and none looks like the story's named people at a
+    glance (the M5 frame check compares them properly). Picks: the Herald s542, the Rumour Chorus s541 (six people,
+    not seven), the Officials s541, the Messengers s541, the stagehands s541, the Stage Manager s541 (the clipboard's
+    sheet shows lines in the back view, tiny at stage distance; covered or redrawn at M4 if it reads as text). Both
+    Spokespeople takes have the young-man face the Officials and Messengers have, so the stage would read as one face:
+    retaken as two older women (version 2).
+- **Picks:** `config/picks.json`, the agent's, provisional until the M1 gate.
+

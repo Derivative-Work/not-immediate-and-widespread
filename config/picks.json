@@ -1,0 +1,23 @@
+{
+ "_doc": "Picked takes per item (stem without .png). Provisional picks are the agent's until the human's gate.",
+ "stills": {
+  "flat_mill": "flat_mill_s541",
+  "flat_ministry": "flat_ministry_s541",
+  "flat_exchange": "flat_exchange_s542",
+  "flat_lab": "flat_lab_s542",
+  "prop_planet": "prop_planet_s541",
+  "prop_box": "prop_box_s541",
+  "prop_padlocks": "prop_padlocks_s541",
+  "prop_trunk": "prop_trunk_s541",
+  "prop_banner": "prop_banner_s541",
+  "prop_price_tags": "prop_price_tags_s541",
+  "prop_scroll": "prop_scroll_s541",
+  "prop_placards": "prop_placards_s541",
+  "cast_herald": "cast_herald_s542",
+  "cast_rumour_chorus": "cast_rumour_chorus_s541",
+  "cast_officials": "cast_officials_s541",
+  "cast_messengers": "cast_messengers_s541",
+  "cast_stagehands": "cast_stagehands_s541",
+  "cast_stage_manager": "cast_stage_manager_s541"
+ }
+}

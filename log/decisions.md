@@ -68,3 +68,15 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   (the easel sign, placards, the chalkboard, price tags, labels, the scroll, the program insert) are part of the set
   and are made in code.
 - The licences stand as in decisions 2 (human).
+
+## 12. 2026-12-07 — M1 adds cast references; the frame is 16:9 with a 4:3 crop kept open (agent)
+
+- The brief's M1 is the hall plate, the four flats and the props. M1 also makes one costume reference per cast group
+  (the Herald, the Rumour Chorus, the Officials, the Spokespeople, the Messengers, the stagehands, the Stage Manager),
+  so the four M2 composites dress the same people the same way across blackouts. Faces are invented and small in the
+  wide frame; the frame check (M5) still compares them with the story's cast.
+- The plate is 2560×1440 (16:9), so the digital push-ins (brief) have about twice the 1080p picture to crop from. The
+  stage and the bedsheet are prompted into the centre, so a 4:3 crop (a period camcorder's frame) stays possible at M4.
+- The Stage Manager's look isn't specified; the human voices the part (decisions 6), so the figure is picked at the
+  M1 gate to suit.
+

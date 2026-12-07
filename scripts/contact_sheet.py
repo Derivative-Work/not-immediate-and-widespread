@@ -1,5 +1,5 @@
-"""M4 contact sheets: one row per plate (or clip, from 5 frames), takes labelled with their seeds, the pick framed.
-After Effective Immediately's scripts/contact_sheet.py (MIT).
+"""Contact sheets: one row per still item (or clip, from 5 frames), takes labelled with their seeds, the pick framed.
+From Press Create's (after Effective Immediately's; same author, MIT): this project's folders and picks.
 Usage: .venv/bin/python -I scripts/contact_sheet.py <out.jpg> [thumb_h=240] [ID ...]
 """
 import json
@@ -10,9 +10,9 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-PICKS = json.load(open(ROOT / "config/picks.json")) if (ROOT / "config/picks.json").exists() else {}
+PICKS = json.load(open(ROOT / "config/picks.json"))["stills"] if (ROOT / "config/picks.json").exists() else {}
 OUT, TH = Path(sys.argv[1]), int(sys.argv[2]) if len(sys.argv) > 2 else 240
-ids = sys.argv[3:] or sorted(p.name for p in (ROOT / "assets/gen/plates").iterdir())
+ids = sys.argv[3:] or sorted(p.name for p in (ROOT / "assets/gen/stills").iterdir())
 F = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", max(14, TH // 13))
 
 
@@ -31,7 +31,7 @@ def frames_of(mp4, n=5):
 
 rows = []
 for pid in ids:
-    for base in ("plates", "clips"):
+    for base in ("stills", "clips"):
         d = ROOT / "assets/gen" / base / pid
         if not d.exists():
             continue
@@ -45,7 +45,7 @@ for pid in ids:
                 strip.paste(i, (x, 0))
                 x += i.width
             dr = ImageDraw.Draw(strip)
-            picked = PICKS.get(pid) == str(p.relative_to(ROOT))
+            picked = PICKS.get(pid) == p.stem
             dr.rectangle([0, 0, strip.width - 1, TH - 1], outline=(230, 40, 40) if picked else (60, 60, 60), width=6 if picked else 2)
             dr.text((8, 6), p.stem + ("  PICK" if picked else ""), fill=(255, 255, 0), font=F, stroke_width=2, stroke_fill=(0, 0, 0))
             cells.append(strip)

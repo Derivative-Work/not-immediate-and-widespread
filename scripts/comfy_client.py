@@ -37,7 +37,7 @@ def upload_image(path):
 def run(graph, poll=1.0, timeout=3600):
     """Queue a graph and wait for it. Returns (outputs, seconds)."""
     t0 = time.time()
-    body = json.dumps({"prompt": graph, "client_id": "press-create"}).encode()
+    body = json.dumps({"prompt": graph, "client_id": "sitting-on-it"}).encode()
     resp = json.loads(_req("/prompt", body, {"Content-Type": "application/json"}))
     if resp.get("node_errors"):
         raise RuntimeError(f"node errors: {resp['node_errors']}")

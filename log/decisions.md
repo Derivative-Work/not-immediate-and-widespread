@@ -174,3 +174,42 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   and the surtitles'), black on the board as it comes, no masthead lettering, no brand colours (CLAUDE.md, the
   brief's cautions).
 - **For the human:** min_c5_s543 is an equal alternative for NYT.
+
+## 20. 2026-12-07 — ST08: the padlock is swapped, and stays swapped (agent, with the human's three choices)
+
+- **The fault** (human interventions 8): the take in the edit (min_b2_s541) was a loop that hung the same small
+  padlock back. The padlock was about 25 plate px, under a bent stagehand, so no change of lock could read.
+- **The after state** (human interventions 9, choice 2): `comp_ministry_after`, the Ministry composite with the
+  M1 cardboard padlock (`cutout:padlock_big` as the reference) on the chain at about three times the old one's size,
+  and the stagehand who was bent over the old one painted out.
+  - **How:** FLUX.2 [dev] inpainting of one region (`scripts/inpaint.py`, `config/inpaint.json`). Every pixel
+    outside the feathered polygon is the composite's own, so the after state is locked to the plate as the
+    composite is.
+  - **Why not code:** a code composite of the cut-out was tried first. The stagehand's back hid it.
+  - **Pick s541:** the padlock hangs flat in front of the middle Official. FLUX put his hands on the shackle, as if
+    holding it (AI changes 6). s542 hangs it low on a slack chain, with two small plates painted on the door above it;
+    s543 and s544 paint a second door around it.
+  - **One touch-up:** a shoe-sized mark the polygon left on the floor, filled from around it (`touchup`).
+- **The swap clip** (choice 1): `min_swap` starts on the composite and is guided at its last frame to the after
+  state (`scripts/clips.py`, new key `end`; last_strength 0.6), so the change holds.
+  - **Pick s544:** the stagehand unhooks the small padlock, fetches the big one, hangs it by frame 175 and walks
+    off right. Nobody else enters.
+  - **Rejects:** s542 hangs the small one back, then shows two big ones. s543 adds a second man in green. s545 adds
+    stagehands from the left wing.
+- **ST09–ST11 regenerated from the after state** (choice 2): min_c4p, min_c5p, min_d2p, min_e2p, min_f2p and
+  min_g2p, each with its earlier clip's action and settings. The scene sentence now names "a large grey cardboard
+  padlock wrapped in duct tape hanging from the chain in the middle of the door" and one stagehand at the left.
+  - **Picks:** c4p s545 (FT), c5p s545 (NYT), d2p s542, e2p s545, f2p s545, g2p s543.
+  - The earlier ST09 placard takes (min_c4_s545, min_c5_s545) are retired in `config/placards.json`. Their outputs
+    stay where they are.
+- **P-384** (choice 3) is set in code on the big padlock's face, in the company's type (`scripts/placards.py`, the
+  new `static` mode). The small padlock stays unlabelled.
+  - **No claim about what is broken:** the label names the new padlock only (the brief's cautions).
+  - **When it shows:** on the swap it fades in as the padlock is hung (frames 172–176). It is not on the face while
+    the stagehand carries it (frames about 109–171); tracking a carried, turning face would need the full placard
+    tracker.
+  - **Occlusion:** a Messenger walking across in front cuts the word per pixel, and it goes when more than 70% of
+    the face is covered.
+- **For the human:**
+  1. The Official holding the big padlock's shackle (FLUX's choice) could be inpainted out.
+  2. P-384 could also go on the padlock while it is carried.

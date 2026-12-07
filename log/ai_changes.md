@@ -51,3 +51,22 @@ From the WhisperX passes (production log 4); `lyrics/as_sung.txt` marks what nee
   the original min_c2 prompt again, LTX put three to five on stage in all nine takes (min_c2 s541–545, min_c3
   s542–545). Asked for one per clip (min_c4, min_c5), the picks have one each.
 - The placards LTX draws are blank, as prompted; every word on them is set in code (decisions 11, 19).
+
+## 6. 2026-12-07 — What FLUX.2 and LTX-2.3 added around the padlock swap (production log 22)
+
+- **FLUX.2 (the after state):**
+  - In s541 (the pick) it put the middle Official's hands on the big padlock's shackle, as if he held it; the
+    prompt has nobody touching it.
+  - It painted a second, smaller door around the padlock in s543 and s544.
+- **LTX-2.3, the swap (min_swap):**
+  - s542 hangs the small padlock back, then has a big one on the chain while the stagehand carries another off.
+  - s543 brings on a second man in a green coat; s545 brings stagehands on from the left wing.
+  - In s544 (the pick) the big padlock is at the door by frame 109, before the stagehand goes back to the trunk.
+    It is hung at 153–175.
+- **LTX-2.3, the loops after the swap (ST09–ST11):**
+  - People added: a second Messenger (c5p s542, d2p s544), a woman at the right wing (e2p s542, f2p s544), a man
+    in grey (d2p s543, e2p s543) and a fourth Official (f2p s542, f2p s543).
+  - Messengers left on stage at the last frame: c4p s543 and s544, c5p s544.
+  - The picks have none of these.
+- **The padlock itself:** LTX lets the face's lightness drift (L 124–176 on one hung padlock) and lets it sway up to
+  8 px. The painted word follows both (decisions 20).

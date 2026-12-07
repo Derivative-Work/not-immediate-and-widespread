@@ -26,6 +26,7 @@
   "comp_exchange": "comp_exchange_s541",
   "comp_lab": "comp_lab_s541",
   "comp_company": "comp_company_s541",
-  "comp_ministry": "comp_ministry_v2_s541"
+  "comp_ministry": "comp_ministry_v2_s541",
+  "comp_ministry_after": "comp_ministry_after_s541"
  }
 }

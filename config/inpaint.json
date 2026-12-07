@@ -1,0 +1,80 @@
+{
+ "_doc": "M4: changes of state painted into a locked composite by FLUX.2 [dev] (scripts/inpaint.py; decisions 20). Per item: 'from', the composite (config/picks.json); 'region', the plate rectangle [x0, y0, x1, y1] given to the model, scaled to 'size'; 'polygon', plate pixels, the part repainted (feathered by 'feather' px), the rest of the region is context; 'refs', reference images ('cutout:<name>' is an M4 cut-out on plain grey, else a picked still); 'prompt'. No words: any lettering on a prop is set in code. 'touchup': per seed, small polygons (plate pixels) filled from their surroundings after the blend.",
+ "items": {
+  "comp_ministry_after": {
+   "from": "comp_ministry",
+   "region": [
+    1120,
+    780,
+    1504,
+    1164
+   ],
+   "size": [
+    1024,
+    1024
+   ],
+   "polygon": [
+    [
+     1256,
+     900
+    ],
+    [
+     1352,
+     898
+    ],
+    [
+     1394,
+     952
+    ],
+    [
+     1402,
+     1048
+    ],
+    [
+     1398,
+     1102
+    ],
+    [
+     1268,
+     1102
+    ],
+    [
+     1262,
+     1040
+    ],
+    [
+     1258,
+     990
+    ]
+   ],
+   "feather": 6,
+   "refs": [
+    "cutout:padlock_big"
+   ],
+   "prompt": "A close view of an amateur village-hall stage: a grey painted cardboard door with a heavy iron chain hung across it at hip height, and men in grey three-piece suits standing against it. From the lowest point of the chain hangs one large, comically oversized padlock made of grey cardboard wrapped in grey duct tape, wider than a man's waist, its plain blank face turned to the audience. Below it the bare painted door and the wooden stage floor; a stagehand in black kneels at the far left. Warm footlights, the soft, slightly grainy look of an old camcorder recording.",
+   "_note": "ST08's padlock swap (decisions 20): the old padlock and the stagehand bent under it are painted out, and the M1 cardboard padlock hangs from the chain at about three times the old one's size, in view. ST08 is guided to this state; ST09-ST11 start from it.",
+   "touchup": {
+    "541": [
+     [
+      [
+       1268,
+       1092
+      ],
+      [
+       1298,
+       1092
+      ],
+      [
+       1300,
+       1104
+      ],
+      [
+       1268,
+       1104
+      ]
+     ]
+    ]
+   }
+  }
+ }
+}

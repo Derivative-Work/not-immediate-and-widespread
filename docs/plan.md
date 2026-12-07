@@ -142,3 +142,7 @@ the easel sign are still to come (M4). Clips: `review/m3/<take>.jpg`; the recipe
    opens on the full company at the final chorus. Keep, or try an LTX entrance from the wings?
 6. **The push-ins** (ST04, ST08) ease in over 1.2 s and cut back to wide on the next section's first word. Keep the
    cut, or ease out too?
+
+**Done since the draft** (human interventions 8–9): the lock change in ST08 didn't read. ST08 is now a swap clip
+from the small padlock to the big cardboard one, which stays: ST09–ST11 are remade from the new state, with P-384
+painted on the big padlock (decisions 20, production log 22; `renders/m4_tests/st08_st11_padlock.mp4`).

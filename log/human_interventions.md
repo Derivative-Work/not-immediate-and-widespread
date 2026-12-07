@@ -94,3 +94,15 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **What:** While the placard test was finishing, verbatim: "once you're done with that, look into the lock changing
   scene -- it's not reading as the lock being changed"
 - **Effect:** the next step, after production log 21.
+
+## 9. 2026-12-07 — How the padlock swap is fixed
+
+- **What:** The agent diagnosed ST08 (its take is a loop that hangs the same small padlock back, and the padlock is
+  about 25 plate px, under a bent stagehand) and sent a mock-up of the M1 cardboard padlock at about 3× on the chain.
+  The human then chose, from the agent's options (each the recommended one):
+  1. The swap: "LTX swap clip (Recommended)", new ST08 clips pinned on the composite at the start and guided at the
+     end to the state with the big padlock.
+  2. Continuity: "Regenerate from it (Recommended)", new loops for ST09–ST11 from the big-padlock state, new picks,
+     the FT/NYT placards repainted.
+  3. The label: "Paint P-384 on it (Recommended)", set in code on the big padlock's face.
+- **Effect:** decisions 20, production log 22.

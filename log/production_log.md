@@ -519,3 +519,66 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - **ST09 in the edit:** `cd remotion && npx remotion render Edit ../renders/m4_tests/st09_placards.mp4
   --frames=3395-3600 --concurrency=10` (3.9 min, 1920×1080, with the song); sheet `review/m4/st09_placards.jpg`.
   Sent to the human with both zooms.
+
+## 22. 2026-12-07 — ST08: the padlock swapped for the big one; ST09–ST11 remade after it; P-384 painted (GPU; CPU)
+
+- **Asked** (human interventions 8, 9): the lock-changing scene didn't read as a change. The human chose a swap
+  clip to a new after state, ST09–ST11 remade from that state, and P-384 painted on the new padlock (decisions 20).
+- **The after state** (`scripts/inpaint.py`, new; `config/inpaint.json`, new; seeds `m4_inpaint` 541–544 in
+  `config/seeds.json`):
+  - **Run:** `scripts/comfy_batch.sh m4_inpaint_a '.venv/bin/python -I scripts/inpaint.py comp_ministry_after'`.
+    57–67 s a take. Memory: lowest available 31.7 GB, peak swap 6.7 GB, peak VRAM 31.1 GB
+    (`log/render_logs/m4_inpaint_a_*`).
+  - **Inputs:** FLUX.2 [dev] repaints a polygon of a 384 px region of the Ministry composite, at 1024², with the M1
+    padlock cut-out as its reference and DifferentialDiffusion for a soft seam. The prompt (verbatim in
+    `log/prompts/stills/comp_ministry_after.txt`) asks for a blank face and no words.
+  - **Outputs:** `assets/gen/comps/comp_ministry_after/comp_ministry_after_s54[1-4]_locked.png`, sheet
+    `review/m4/comp_ministry_after.jpg`. The model's raw outputs are kept in `_inputs/`; the blend and a one-spot
+    touch-up on s541 are rebuilt from them without the GPU.
+  - **Pick:** s541, in `config/picks.json`; staged by `scripts/stage_public.py`.
+- **The clips** (`scripts/clips.py`, new key `end`; `config/clips.json`):
+  - **Run:** `scripts/comfy_batch.sh m4_padlock_clips '.venv/bin/python -I scripts/clips.py min_swap min_c4p
+    min_c5p min_d2p min_e2p min_f2p min_g2p --seeds m3_retakes'`. Seeds 542–545, 28 takes, 21–84 s a take.
+    Memory: lowest available 21.1 GB, peak swap 8.6 GB, peak VRAM 31.2 GB; 34.4 GB available after the stop
+    (`log/render_logs/m4_padlock_clips_*`). Prompts verbatim in `log/prompts/clips/min_{swap,c4p,c5p,d2p,e2p,f2p,g2p}.txt`.
+  - **min_swap** (ST08): 241 frames, the hall held. First frame the composite, last frame guided to the after state at
+    0.6. On the pick the door region ends a mean 13.7 from the after state (39.7 from the start).
+  - **The six loops** for ST09–ST11 start on the after state, with their earlier settings.
+  - **Locked:** `.venv/bin/python -I scripts/lock_clips.py min_swap min_c4p min_c5p min_d2p min_e2p min_f2p min_g2p`.
+    Shift ≤ 0.6 px, spill ≤ 2.1%, cover ≤ 9% on every take; sheets `review/m3/<take>.jpg`.
+  - **Picks and rejects:** decisions 20, AI changes 6. `config/edit.json`: ST08 min_swap_s544; ST09
+    min_c4p_s545 + min_c5p_s545; ST10 min_d2p_s542; ST11 min_e2p_s545 + min_f2p_s545 + min_g2p_s543. ST09–ST11
+    sit on `comp_ministry_after`.
+- **The words** (`scripts/placards.py`, `config/placards.json`):
+  - **Run:** `.venv/bin/python -I scripts/placards.py` (CPU, 4.7 min for the seven takes). Sheets
+    `review/m4/placards_<take>.jpg`, zooms `renders/m4_tests/placards_<take>_zoom.mp4`.
+  - **FT** (c4p s545): the board turns edge-on between frames 40 and 48, so it is two tracks, seeded either side.
+    They show the word on 15–40 and 49–86.
+  - **NYT** (c5p s545): from 24 in the right wing to 117 behind the left proscenium. c5p s543, also clean, lost the
+    word at both ends and was not picked (`retired`).
+  - **P-384, the new `static` mode:**
+    - **Where:** the padlock face's quad in the after state (`static.padlock`), followed by translation-only ECC on
+      edge maps against the after composite.
+    - **When:** present where the padlock is there, by structure, since LTX lets the face's lightness drift. Short
+      gaps are bridged and runs grow back while 30% of the face shows, never before it is hung.
+    - **Paint:** inked per pixel by the face's colour, carried from the nearest frame where the face was seen
+      whole.
+    - **Results:** the swap shows the word from 172 (hung at about 174) to the end. ST09 and ST11 show it on every
+      frame. ST10 shows it on 211 of 241, where the Messenger walks across in front and back. Sway up to 8 px.
+  - **Fixes on the way:**
+    - **Reference:** registration was first to frame 0, which on the swap is the before state. It is now to the
+      after composite.
+    - **Lightness:** presence by colour failed on the drifting lightness, so it now goes by structure.
+    - **Reach:** a 4 px limit cut off the padlock's swing just after it is hung; it is now 8 px.
+    - **Occluders:** bridging long gaps would have inked the Messenger's trousers, so the face colour is carried
+      instead.
+- **In the edit:**
+  - **Render:** `.venv/bin/python -I scripts/stage_public.py`, then `cd remotion && npx remotion render Edit
+    ../renders/m4_tests/st08_st11_padlock.mp4 --frames=3150-4625 --concurrency=10` (26.5 min, 1920×1080, with the
+    song: the end of ST07 to the ST12 blackout).
+  - **Sheet:** `.venv/bin/python -I scripts/render_sheet.py renders/m4_tests/st08_st11_padlock.mp4 3150
+    review/m4/st08_st11_padlock.jpg 4 75.8 77.6 79.4 80.3 81.3 82.9 84.6 88.0 92.5 95.5 104 118`
+    (`scripts/render_sheet.py`, new: frames at song times, labelled with time and shot).
+  - **What it shows:** in ST08, pushed in, the stagehand unhooks the small padlock (77–80 s) and hangs the big
+    one, which reads P-384 from about 81 s. The surtitle overhead is the Chrome Root Program's "P-384 and larger
+    RSA keys …" card. P-384 is legible at 1080p and stays through ST11.

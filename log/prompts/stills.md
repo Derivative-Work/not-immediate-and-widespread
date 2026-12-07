@@ -72,3 +72,7 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | comp_mill_v2 (refs: plate_closed, flat_mill, cast_herald, cast_rumour_chorus, cast_stagehands) | 541 | 2560×1440 | `assets/gen/stills/comp_mill/comp_mill_v2_s541.png` | 372.0 | 2026-12-07T03:57:05-05:00 |
 | comp_mill_v2 (refs: plate_closed, flat_mill, cast_herald, cast_rumour_chorus, cast_stagehands) | 543 | 2560×1440 | `assets/gen/stills/comp_mill/comp_mill_v2_s543.png` | 359.1 | 2026-12-07T04:03:04-05:00 |
 | comp_mill_v2 (refs: plate_closed, flat_mill, cast_herald, cast_rumour_chorus, cast_stagehands) | 544 | 2560×1440 | `assets/gen/stills/comp_mill/comp_mill_v2_s544.png` | 359.2 | 2026-12-07T04:09:03-05:00 |
+| comp_ministry_after (inpaint of comp_ministry, region [1120, 780, 1504, 1164]) | 541 | 1024x1024 | `assets/gen/comps/comp_ministry_after/comp_ministry_after_s541_locked.png` | 67.1 | 2026-12-07T10:11:20-05:00 |
+| comp_ministry_after (inpaint of comp_ministry, region [1120, 780, 1504, 1164]) | 542 | 1024x1024 | `assets/gen/comps/comp_ministry_after/comp_ministry_after_s542_locked.png` | 57.1 | 2026-12-07T10:12:18-05:00 |
+| comp_ministry_after (inpaint of comp_ministry, region [1120, 780, 1504, 1164]) | 543 | 1024x1024 | `assets/gen/comps/comp_ministry_after/comp_ministry_after_s543_locked.png` | 57.2 | 2026-12-07T10:13:15-05:00 |
+| comp_ministry_after (inpaint of comp_ministry, region [1120, 780, 1504, 1164]) | 544 | 1024x1024 | `assets/gen/comps/comp_ministry_after/comp_ministry_after_s544_locked.png` | 57.2 | 2026-12-07T10:14:12-05:00 |

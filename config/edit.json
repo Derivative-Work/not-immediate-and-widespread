@@ -61,28 +61,28 @@
    ],
    "push_s": 1.2,
    "clips": [
-    "min_b2_s541"
+    "min_swap_s544"
    ]
   },
   "ST09": {
-   "still": "comp_ministry",
+   "still": "comp_ministry_after",
    "clips": [
-    "min_c4_s545",
-    "min_c5_s545"
+    "min_c4p_s545",
+    "min_c5p_s545"
    ]
   },
   "ST10": {
-   "still": "comp_ministry",
+   "still": "comp_ministry_after",
    "clips": [
-    "min_d2_s541"
+    "min_d2p_s542"
    ]
   },
   "ST11": {
-   "still": "comp_ministry",
+   "still": "comp_ministry_after",
    "clips": [
-    "min_e2_s541",
-    "min_f2_s541",
-    "min_g2_s541"
+    "min_e2p_s545",
+    "min_f2p_s545",
+    "min_g2p_s543"
    ]
   },
   "ST12": {

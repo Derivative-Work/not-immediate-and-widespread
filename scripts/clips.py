@@ -9,6 +9,8 @@ through the hall or past the lens; 'arrive' has no first frame and lands on the
 composite at full strength; 'free' has the first frame only; 'chain' starts on the last frame of an earlier take
 ('after', a take's stem), so the join is exact, and with 'pull' is guided back toward the composite at the end at
 'last_strength' (default 0.3), so a chain of them doesn't wander off.
+'end' (another composite's name, in config/picks.json) guides a loop's last frame to that composite instead of back
+to its own: a change of state that the shots after it start from (ST08's padlock swap, decisions 20).
 Inputs: the picked composite (config/picks.json) cropped to the clip crop and scaled to the model's size →
 assets/gen/clips/_inputs/<pick>.png. Outputs assets/gen/clips/<id>/<id>_s<seed>.mp4; prompts verbatim in
 log/prompts/clips/<id>.txt and one row per take in log/prompts/clips.md. Existing takes are skipped (resumable).
@@ -152,6 +154,9 @@ def main():
         (PROMPTS / f"{cid}.txt").write_text(prompt + "\n")
         src = input_for(c)
         name = cc.upload_image(src)
+        # 'end': guide the last frame to another composite (a change of state: ST08's padlock swap), not back
+        end_src = input_for({**c, "comp": c["end"]}) if c.get("end") else None
+        end_name = cc.upload_image(end_src) if end_src else name
         if mode == "chain":
             prev = c["after"]
             last_png = OUT / "_inputs" / f"{prev}_last.png"
@@ -168,7 +173,7 @@ def main():
             if dest.exists():
                 continue
             first = None if mode == "arrive" else chain_name if mode == "chain" else name
-            last = name if mode in ("loop", "arrive") or (mode == "chain" and c.get("pull")) else None
+            last = end_name if mode in ("loop", "arrive") or (mode == "chain" and c.get("pull")) else None
             ls = c.get("last_strength", {"loop": 0.6, "chain": 0.3}.get(mode, 1.0))
             hold = (name, cc.upload_image(hold_mask(c))) if c.get("hold", CFG.get("hold_default", False)) else None
             g, save = graph(prompt, seed, c["frames"], first, last, f"soi/{cid}_s{seed}", ls, c.get("size"), negative,
@@ -177,7 +182,8 @@ def main():
             vid = next(v for k, vs in outputs[save].items() if k in ("images", "videos", "gifs") for v in vs)
             cc.download(vid, dest)
             when = datetime.datetime.now().astimezone().isoformat(timespec="seconds")
-            fl = f"`{src.name}`: " + {"loop": f"first and last (at {ls})", "arrive": f"last (at {ls})",
+            fl = f"`{src.name}`: " + {"loop": f"first and last (at {ls})" if not end_src
+                                       else f"first; last `{end_src.name}` (at {ls})", "arrive": f"last (at {ls})",
                                        "free": "first", "chain": f"first from {c.get('after')}'s last frame"
                                        + (f"; last (at {ls})" if last else "")}[mode]
             fl += "".join(f", frame {i} (at {st})" for i, st in c.get("mid_guides", ()))

@@ -53,6 +53,8 @@ from quads import _edge_quad, order, rect_score, rectangular, refine_quad  # noq
 
 ROOT = Path(__file__).resolve().parents[1]
 CFG = json.load(open(ROOT / "config/placards.json"))
+CLIPS = json.load(open(ROOT / "config/clips.json"))
+PICKS = json.load(open(ROOT / "config/picks.json"))["stills"]
 FPS = 30
 
 
@@ -65,21 +67,26 @@ def changed(frame, base, thresh):
     return (np.abs(frame.astype(np.int16) - base.astype(np.int16)).max(2) > thresh).astype(np.uint8) * 255
 
 
-def paint_mask(frame, base, q, board):
+def paint_mask(frame, base, q, board, ref=None):
     """Where the paint goes inside the quad: pixels close to this frame's own board colour (the median Lab of the
     quad's middle) and closer to it than to the composite there (a pillar or curtain in front of the board matches
-    the composite; a tan board in front of the pale flat is still the board). Soft, 0-1."""
+    the composite; a tan board in front of the pale flat is still the board). Soft, 0-1. With no composite (a prop
+    that stays on the set, in front of a door of nearly its own grey) only the colour counts, and its colour may be
+    given ('ref', from a frame where its face was seen whole: a leg may cover most of it here)."""
     h, w = frame.shape[:2]
     c = q.mean(0)
     mid = np.zeros((h, w), np.uint8)
     cv2.fillConvexPoly(mid, (c + (q - c) * 0.6).astype(np.int32), 255)
     lab = cv2.cvtColor(frame, cv2.COLOR_BGR2LAB).astype(np.float32)
-    ref = np.median(lab[mid > 0], axis=0)
+    if ref is None:
+        ref = np.median(lab[mid > 0], axis=0)
     if np.hypot(*(ref[1:] - board[1:])) > 15 or not board[0] - 170 < ref[0] < board[0] + 40:   # dim in the wing
         return np.zeros(frame.shape[:2], np.float32)      # the board's middle is hidden: nothing to paint on
     d = np.linalg.norm(lab - ref, axis=2)
-    dc = np.linalg.norm(lab - cv2.cvtColor(base, cv2.COLOR_BGR2LAB).astype(np.float32), axis=2)
-    m = np.clip((34 - d) / 14, 0, 1) * np.clip((dc - d) / 8 + 0.5, 0, 1)
+    m = np.clip((34 - d) / 14, 0, 1)
+    if base is not None:
+        dc = np.linalg.norm(lab - cv2.cvtColor(base, cv2.COLOR_BGR2LAB).astype(np.float32), axis=2)
+        m = m * np.clip((dc - d) / 8 + 0.5, 0, 1)
     return cv2.GaussianBlur(m.astype(np.float32), (3, 3), 0)
 
 
@@ -587,6 +594,75 @@ def motion_blur(a, v, shutter):
     return cv2.filter2D(a, -1, ker / ker.sum())
 
 
+def static_track(frames, q0, ref, reach=8.0, sigma=2.0, gap=16, shortest=4, part=0.3):
+    """A prop that stays put (a padlock on a door): the quad of its face in the composite it hangs in ('ref', config
+    'static'), followed through LTX's slight drift by ECC on edge maps of each frame against that composite,
+    translation only, around the quad and a rim. Where the correlation is high (cc >= 0.8) the prop is there and the
+    shift is kept (if under 'reach' px: a cardboard padlock just hung swings 4-6 px); elsewhere the last kept shift
+    holds. Present: registered and its face not dark (someone's back in front). LTX lets the face's lightness drift
+    (L 124-176 on one hung padlock), so presence goes by structure, not by colour. Gaps up to 'gap' frames between
+    present runs are bridged (once hung it stays) and runs under 'shortest' frames dropped (a prop being hung).
+    The face's colour in each frame is the median of its middle where present, else the nearest present frame's
+    (the drift is slow). In the longer gaps (someone walking across in front), presence grows in from both runs
+    while at least 'part' of the face's middle is that colour; paint_mask, given the colour, then inks only the
+    face's own pixels. Never before the first run (the door, of nearly the face's grey, is there before it is
+    hung). Returns the quads (n, 4, 2), presence (n,) 0-1 with 4-frame fades, the face's Lab colour per frame
+    (n, 3), and the registered count."""
+    n = len(frames)
+    h, w = frames[0].shape[:2]
+    Er = edges(ref)
+    c = q0.mean(0)
+    rim = np.zeros((h, w), np.uint8)
+    cv2.fillConvexPoly(rim, (c + (q0 - c) * 1.3).astype(np.int32), 255)
+    mid = np.zeros((h, w), np.uint8)
+    cv2.fillConvexPoly(mid, (c + (q0 - c) * 0.8).astype(np.int32), 255)
+    labs = [cv2.cvtColor(f, cv2.COLOR_BGR2LAB).astype(np.float32)[mid > 0] for f in frames]
+    crit = (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 60, 1e-5)
+    shift, ok = np.zeros((n, 2), np.float32), np.zeros(n, bool)
+    for t in range(n):
+        W = np.float32([[1, 0, 0], [0, 1, 0]])
+        try:
+            cc, W = cv2.findTransformECC(Er, edges(frames[t]), W, cv2.MOTION_TRANSLATION, crit, rim, 5)
+        except cv2.error:
+            cc = -1.0
+        if cc >= 0.8 and np.hypot(*W[:, 2]) < reach and np.median(labs[t][:, 0]) >= 90:
+            shift[t], ok[t] = W[:, 2], True
+        elif t:
+            shift[t] = shift[t - 1]
+    first = int(np.argmax(ok)) if ok.any() else n
+    shift[:first] = shift[first] if first < n else 0
+    shift = gaussian_filter1d(shift, sigma, axis=0, mode="nearest")
+
+    def runs_of(x):                       # [start, end) of each run of True
+        return np.flatnonzero(np.diff(np.r_[0, x.astype(int), 0])).reshape(-1, 2)
+
+    pres = ok.copy()
+    for (_, e0), (s1, _) in zip(runs_of(pres)[:-1], runs_of(pres)[1:]):
+        if s1 - e0 <= gap:
+            pres[e0:s1] = True
+    for s0, e0 in runs_of(pres):
+        if e0 - s0 < shortest:
+            pres[s0:e0] = False
+    face = np.zeros((n, 3), np.float32)
+    seen = np.flatnonzero(pres & ok)
+    if len(seen):
+        for t in range(n):
+            face[t] = np.median(labs[t if pres[t] and ok[t] else seen[np.argmin(np.abs(seen - t))]], axis=0)
+        shows = [(np.linalg.norm(labs[t] - face[t], axis=1) < 18).mean() >= part for t in range(n)]
+        for (_, e0), (s1, _) in zip(runs_of(pres)[:-1], runs_of(pres)[1:]):
+            t = e0
+            while t < s1 and shows[t]:
+                pres[t], t = True, t + 1
+            t = s1 - 1
+            while t >= e0 and shows[t]:
+                pres[t], t = True, t - 1
+    fade = np.zeros(n, np.float32)
+    for t in np.flatnonzero(pres):
+        edge = min([abs(u - t) for u in range(t - 3, t + 4) if 0 <= u < n and not pres[u]] + [4])
+        fade[t] = min(1.0, edge / 4)
+    return q0[None] + shift[:, None, :], fade, face, int(ok.sum())
+
+
 def zoom_crop(frames, tracks):
     pts = np.concatenate([t["Q"][~np.isnan(t["Q"][:, 0, 0])].reshape(-1, 2) for t in tracks])
     x0, y0 = np.maximum(pts.min(0) - 40, 0).astype(int)
@@ -606,6 +682,28 @@ def main():
         cands = [candidates(f, base, CFG["detect"]) for f in frames]
         tracks, claimed = [], {}
         for p in CFG["takes"][take]:
+            if "static" in p:       # a prop that stays put: its quad from the composite, its own word
+                sp = CFG["static"][p["static"]]
+                (cx0, cy0, cx1, cy1), (cw, ch) = CLIPS["crop"], CLIPS["size"]
+                q0 = ((np.float32(sp["quad"]) - [cx0, cy0]) * [cw / (cx1 - cx0), ch / (cy1 - cy0)]).astype(np.float32)
+                after = cv2.resize(cv2.imread(str(ROOT / "assets/gen/comps" / sp["after"] /
+                                                  f"{PICKS[sp['after']]}_locked.png"))[cy0:cy1, cx0:cx1],
+                                   (cw, ch), interpolation=cv2.INTER_AREA)
+                Qs, pres, face, nreg = static_track(frames, q0, after)
+                mid = np.zeros(base.shape[:2], np.uint8)
+                cv2.fillConvexPoly(mid, (q0.mean(0) + (q0 - q0.mean(0)) * 0.6).astype(np.int32), 255)
+                board = np.median(cv2.cvtColor(after, cv2.COLOR_BGR2LAB).astype(np.float32)[mid > 0], axis=0)
+                aspect = (np.linalg.norm(q0[1] - q0[0]) + np.linalg.norm(q0[2] - q0[3])) / \
+                         (np.linalg.norm(q0[3] - q0[0]) + np.linalg.norm(q0[2] - q0[1]))
+                drift = np.linalg.norm(Qs[:, 0] - q0[0], axis=1)
+                stats = {"word": p["word"], "static": p["static"], "board_px": round(size(q0) * 2, 1),
+                         "present": int((pres > 0.5).sum()), "frames": n, "registered": nreg,
+                         "drift_px_max": round(float(drift.max()), 2)}
+                print(take, json.dumps(stats), flush=True)
+                tracks.append({"p": p, "Q": Qs, "det": np.zeros(n, bool), "sigma": edge_sigma(base, q0),
+                               "stats": stats, "fade": pres, "board": board, "base": None, "face": face,
+                               "static": True, "alpha": word_alpha(p["word"], aspect, font, sp.get("margin", CFG["margin"]))})
+                continue
             det = link(cands, p["seed"], n, claimed)
             r, q0 = reference(frames, det)
             Q, flags = register(frames, det, r, q0)
@@ -636,13 +734,14 @@ def main():
             cv2.fillConvexPoly(mid, (q0.mean(0) + (q0 - q0.mean(0)) * 0.6).astype(np.int32), 255)
             board = np.median(cv2.cvtColor(frames[r], cv2.COLOR_BGR2LAB).astype(np.float32)[mid > 0], axis=0)
             tracks.append({"p": p, "Q": Qs, "det": flags[:, 0], "sigma": sig, "stats": stats, "fade": fade, "board": board,
+                           "base": base, "static": False,
                            "alpha": word_alpha(p["word"], aspect, font, CFG["margin"])})
         out = []
         for t, f in enumerate(frames):
             img = f.astype(np.float32)
             live = [k for k in tracks if not np.isnan(k["Q"][t, 0, 0])]
-            # nearer first: detected whole, then larger
-            live.sort(key=lambda k: (k["det"][t], cv2.contourArea(k["Q"][t])), reverse=True)
+            # nearer first: what is carried before what stays on the set; detected whole, then larger
+            live.sort(key=lambda k: (not k["static"], k["det"][t], cv2.contourArea(k["Q"][t])), reverse=True)
             cover = np.zeros(f.shape[:2], np.float32)
             for k in live:
                 q = k["Q"][t]
@@ -650,18 +749,19 @@ def main():
                 if k["sigma"] > 0.3:
                     a = cv2.GaussianBlur(a, (0, 0), k["sigma"])
                 nb = [k["Q"][u].mean(0) for u in (t - 1, t + 1) if 0 <= u < n and not np.isnan(k["Q"][u, 0, 0])]
-                if len(nb) == 2:
+                if len(nb) == 2 and not k["static"]:
                     a = motion_blur(a, (nb[1] - nb[0]) / 2, CFG["shutter"])
                 poly = np.zeros(f.shape[:2], np.uint8)
                 cv2.fillConvexPoly(poly, np.round(q * 16).astype(np.int32), 255, cv2.LINE_AA, 4)
-                a = a * paint_mask(f, base, q, k["board"]) * (1 - cover) * k["fade"][t]
+                a = a * paint_mask(f, k["base"], q, k["board"], k["face"][t] if k["static"] else None) * \
+                    (1 - cover) * k["fade"][t]
                 img *= (1 - a * (1 - CFG["ink"]))[..., None]
                 cover = np.maximum(cover, poly.astype(np.float32) / 255)
             out.append(img.clip(0, 255).astype(np.uint8))
         dest = src.with_name(f"{take}_placards.mp4")
         write(out, dest, FPS)
         json.dump({"take": take, "source": str(src.relative_to(ROOT)), "fps": FPS,
-                   "placards": [{**k["stats"], "seed": k["p"]["seed"],
+                   "placards": [{**k["stats"], "seed": k["p"].get("seed"),
                                  "corners": [None if np.isnan(q[0, 0]) else np.round(q, 2).tolist() for q in k["Q"]]}
                                 for k in tracks]},
                   open(dest.with_suffix(".json"), "w"))

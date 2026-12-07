@@ -37,7 +37,8 @@ def put(src, name):
 
 
 put(ROOT / "assets/gen/stills/plate_closed" / f"{PICKS['plate_closed']}.png", "plate_closed.png")
-for item in ("plate_open", "comp_mill", "comp_ministry", "comp_exchange", "comp_lab", "comp_company"):
+for item in ("plate_open", "comp_mill", "comp_ministry", "comp_ministry_after", "comp_exchange", "comp_lab",
+             "comp_company"):
     if item not in PICKS:
         print(f"{item}: not picked yet")
         continue

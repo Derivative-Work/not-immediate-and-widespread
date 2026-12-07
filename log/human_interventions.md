@@ -52,3 +52,21 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   which come from the Suno take at https://suno.com/s/QQx8ufzr75Gtdz4i (which you'll also need to archive). The
   previous songs, which you may look but not touch, are in the parent directory for reference."
 - **Why:** Start of production (M0).
+
+## 5. 2026-12-07 — M0 gate answered
+
+- **What:** The human's answers to the M0 gate questions (`docs/plan.md`), verbatim:
+  1. "The lyric spots sound right."
+  2. "Let's go with \"(Not) Immediate and Widespread\""
+  3. "I'll voice both Stage Manager bookends"
+  4. "Try your trim for now; I'll replace it with mine later once I have the bookends for you"
+  5. "Yes add the blackout."
+  6. "Yes snap the blackouts with the music."
+  7. "Society name is fine."
+  8. "They've *all* been Claude to date."
+  9. "Correct, only put the surtitles as on-screen text."
+  10. "GPU should be free right now. This is the highest priority project."
+  11. "Yes, licenses are good."
+- **Effect:** decisions 5–11; the lyrics as sung are final; M1 starts on the GPU.
+- **Still to come from the human:** the two Stage Manager recordings (the pre-show announcement and "so kindly
+  migrate") and their own trim of the ending.

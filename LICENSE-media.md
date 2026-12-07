@@ -2,13 +2,13 @@
 
 Copyright 2026 Albert Armea.
 
-"Sitting On It" (the video; working title, brief open items) and its assets are licensed under the
-[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+"(Not) Immediate and Widespread" (the video; working name Sitting On It) and its assets are licensed under
+the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 (CC BY-NC-SA 4.0). The full legal code is in [LICENSES/CC-BY-NC-SA-4.0.txt](LICENSES/CC-BY-NC-SA-4.0.txt).
 
 The code is under the MIT licence instead: see [LICENSE](LICENSE).
 
-This follows the rest of the series (decisions 2), for the human to confirm. Suno's record of the take gives its
+This follows the rest of the series (decisions 2), confirmed by the human. Suno's record of the take gives its
 ownership reason as "subscribed" (a paid plan), so the free tier's terms, under which Suno owns the song, don't apply.
 
 ## What this covers
@@ -35,5 +35,5 @@ ownership reason as "subscribed" (a paid plan), so the free tier's terms, under 
 
 ## Attribution
 
-Credit "Sitting On It" by Albert Armea, made with Claude Code (Opus 5.5), Gemini and Suno v6, licensed CC BY-NC-SA
-4.0, with a link to the repository once it is public.
+Credit "(Not) Immediate and Widespread" by Albert Armea, made with Claude Code (Opus 5.5), Gemini and Suno v6,
+licensed CC BY-NC-SA 4.0, with a link to the repository once it is public.

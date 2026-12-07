@@ -1,5 +1,5 @@
 {
- "_doc": "The brief's shot list (rev 22), verbatim but for the anchor, which says where each shot sits on the song (scripts/timing_map.py -> timing/map.json). IDs never change: inserts take a letter suffix, removals retire their ID.",
+ "_doc": "The brief's shot list (rev 22), verbatim but for the anchor and the inserted ST14a, which says where each shot sits on the song (scripts/timing_map.py -> timing/map.json). IDs never change: inserts take a letter suffix, removals retire their ID.",
  "shots": [
   {
    "id": "ST01",
@@ -156,6 +156,18 @@
    }
   },
   {
+   "id": "ST14a",
+   "section": "Blackout",
+   "action": "Flat change (the Exchange to the Laboratory)",
+   "surtitle": "None",
+   "assets": "Short dark clip",
+   "inserted": "decisions 8 (human, M0 gate): the brief's shot list had no blackout here",
+   "anchor": {
+    "after_end_of": "Verse 3|5",
+    "to_line": "Bridge|0"
+   }
+  },
+  {
    "id": "ST15",
    "section": "Bridge",
    "action": "The Laboratory: both doors open in unison; two identical Spokespeople read identical scrolls",
@@ -196,8 +208,8 @@
    "assets": "Curtain still",
    "anchor": {
     "after_end_of": "Outro|0",
-    "to_line": "Outro|1",
-    "_doc": "the final chord; the take's cut-off repeat of the spoken line starts at the to_line (AI changes 1)"
+    "to_s": 219.9,
+    "_doc": "the final chord and coda; the agent's trim fades out by 219.90 s, before the take restarts the spoken line at 219.95 s (decisions 7)"
    }
   }
  ]

@@ -1,9 +1,10 @@
-# Sitting On It: lyrics as sung in Suno's take "The Rumor Mill" (clip 6205c5b5-…, 220.76 s), DRAFT until the human's
-# listen. Base: the lyrics as pasted into Suno (lyrics/as_pasted.txt = the brief's v5 but for "GPUs" and one comma).
+# (Not) Immediate and Widespread: lyrics as sung in Suno's take "The Rumor Mill" (clip 6205c5b5-…, 220.76 s),
+# confirmed by the human's listen (human interventions 5). Base: the lyrics as pasted into Suno
+# (lyrics/as_pasted.txt = the brief's v5 but for "GPUs" and one comma).
 # Evidence: WhisperX on the lead and backing stems and the song (timing/whisper_{lead,backing,song}.json).
 # "# " lines are notes; "e| " lines are the ensemble chorus (the brief's [Ensemble Chorus] parts; they sound on both
 # the lead and backing stems and are aligned on the lead); other lines are the soloist (the Herald). Section names are
-# the map's. "# CHECK" marks what the human's ear decides.
+# the map's. The "# Checked" notes were settled by ear.
 
 [Intro]
 # Overture only, 0 to about 6.9 s; no words.
@@ -16,11 +17,11 @@ Five-four-one pages dropped a quantum hit on structured lattices!
 Anthropic held the drafts two weeks—the lead word now "Galactic",
 Not R-S-A, not factoring—a quantum lattice tactic;
 "Dramatic'lly slower than the methods that already exist!"
-# CHECK: "merged the two into" (heard "merged the tune to" in the lead pass)
+# Checked: "merged the two into" (heard "merged the tune to" in the lead pass)
 The press still merged the two into a scare that old keys won't persist!
 
 [Act 1 chorus]
-# CHECK: "It's in P now!" (heard "It's impede now" on the lead, "it's empty now" on the backing)
+# Checked: "It's in P now!" (heard "It's impede now" on the lead, "it's empty now" on the backing)
 e| They might be close! It's in P now! The labs are sitting on it all!
 e| It would crack R-S-A! It can break R-S-A! The keys will fall!
 The hedge falls off at ev'ry step, the web feeds lose composure,
@@ -66,7 +67,7 @@ With E-O fourteen-four-twelve still in place, and T-L-S one-three,
 Proposed new rules this month for federal contractors—P-Q-C!
 
 [Final chorus]
-# CHECK: the first line's words (the ensemble enters about 187 s; heard "Oh, what a lovely logical bouquet" on the
+# Checked: the first line's words (the ensemble enters about 187 s; heard "Oh, what a lovely logical bouquet" on the
 # backing, "What a lousy, lousy cookbook. Uncanny bit of news" on the lead, "A lovely, lovely, cool, opaque, uncanny
 # bit of news" in the song).
 e| Oh, what a lovely, logical, opaque, uncanny bit of news:
@@ -78,5 +79,6 @@ They "do not present an immediate and widespread threat"—no name!
 # The orchestra halts after "no name" (about 209-210 s), one stab, then the spoken line over the decay.
 ...so kindly migrate.
 # The orchestra plays on from about 212.8 s; then the take repeats the line and the file ends mid-word (AI changes 1).
-# CHECK: the repeat, heard "So kindly, my girl" from 219.95 s to the end of the file at 220.76 s.
+# The repeat, heard "So kindly, my girl", runs from 219.95 s to the end of the file at 220.76 s; the agent's trim fades
+# out before it (decisions 7).
 So kindly mi—

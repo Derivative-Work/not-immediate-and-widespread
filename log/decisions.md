@@ -30,3 +30,41 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 
 - The brief names no seed. `config/seeds.json` main is 541, for Verse 1's "five-four-one pages". Every random process
   reads its seed from there by name.
+
+## 5. 2026-12-07 — Title: "(Not) Immediate and Widespread" (human, M0 gate)
+
+- The video's title. "Sitting On It" stays the working name of the brief and this repository; Suno's record keeps
+  "The Rumor Mill". The easel sign (ST01) and the program carry the new title.
+
+## 6. 2026-12-07 — The human voices the Stage Manager (human, M0 gate)
+
+- Both bookends: the pre-show announcement before the overture (ST01) and the spoken "so kindly migrate" (ST17), with
+  the Stage Manager on stage for it as the brief has it. Until the recordings arrive, the cut uses a timed placeholder
+  for the announcement and Suno's spoken line for the outro. Each recording is logged as a human intervention.
+
+## 7. 2026-12-07 — The ending: the agent's trim for now (human, M0 gate)
+
+- The song fades out over the coda and is silent by 219.90 s, before the take restarts the spoken line at 219.95 s
+  (AI changes 1); the picture fades with it (ST18). The fade's start is set at M4 on the coda's last chord. The human
+  replaces this with their own trim once their bookends are in.
+
+## 8. 2026-12-07 — ST14a: a blackout from the Exchange to the Laboratory (human, M0 gate)
+
+- Inserted after ST14 (151.22–152.73 s), so every flat change is a blackout: ST06, ST12 and ST14a.
+
+## 9. 2026-12-07 — Snap blackouts on the music (human, M0 gate)
+
+- Each blackout snaps to black as the last word of a section ends and back up as the next section's first word
+  starts (1.2, 2.8 and 1.5 s), the orchestra playing through. The stagehands' torchlit flat swap is a glimpse.
+
+## 10. 2026-12-07 — The Much Hedging Amateur Operatic Society; "usually played by Claude" (human, M0 gate)
+
+- The company's name, checked by web search (production log 7). The announcement keeps "usually": every song in the
+  series to date had words by Claude (the human).
+
+## 11. 2026-12-07 — On-screen text: the surtitles, no lyric captions (human, M0 gate)
+
+- The only captions are the surtitles; the lyrics go in an SRT for the upload. The in-world words the brief stages
+  (the easel sign, placards, the chalkboard, price tags, labels, the scroll, the program insert) are part of the set
+  and are made in code.
+- The licences stand as in decisions 2 (human).

@@ -1,14 +1,15 @@
-# Sitting On It
+# (Not) Immediate and Widespread
 
-A Gilbert & Sullivan-style patter song about the "Factoring in P" rumours, the undisclosed cryptography findings and
-the vague official statements around them, staged as an invented village amateur operatic society's one-night run,
-filmed from the back of a parish hall on one locked camcorder. The production is visibly cheap, and that's the joke:
-institutions that won't show their work, staged by a company that can't afford to hide theirs. Projected surtitles
-carry every source, date and evidence tier; the lyric never has to. The words are Gemini's, revised by the human: Claude
-stepped aside as lyricist, citing a conflict of interest, and a later Claude draft was stopped by an automated safety
-system with no reason given. The pre-show announcement and the understudy slip say so. The human approves at each
-milestone gate (M1–M6), picks takes, and supplies what the agent can't reach (Suno, other labs' apps for the audits,
-any voice recording).
+Working name: Sitting On It (the brief, this repository). A Gilbert & Sullivan-style patter song about the "Factoring in
+P" rumours, the undisclosed cryptography findings and the vague official statements around them, staged as the Much
+Hedging Amateur Operatic Society's one-night run (an invented village company), filmed from the back of a parish hall on
+one locked camcorder. The production is visibly cheap, and that's the joke: institutions that won't show their work,
+staged by a company that can't afford to hide theirs. Projected surtitles carry every source, date and evidence tier;
+the lyric never has to. The words are Gemini's, revised by the human: Claude stepped aside as lyricist, citing a
+conflict of interest, and a later Claude draft was stopped by an automated safety system with no reason given. The
+pre-show announcement and the understudy slip say so. The human approves at each milestone gate (M1–M6), picks takes,
+and supplies what the agent can't reach (Suno, other labs' apps for the audits, and the Stage Manager's two bookends,
+which the human voices: decisions 6).
 
 **Start here:** the brief is the Claude Doc https://claude.ai/artifact/3hLGYUoZRXAYQy6wjFPpps (doc
 `15d3e705-e2dc-4bd3-a164-d4dcb9b5ef04`, one tab, body `e9006582-29d5`): concept and look, lyrics (v5), sets, cast
@@ -38,14 +39,16 @@ Gemini's v2 was written from in `docs/lyric_brief_v2.md`, the Suno take in `docs
   levels from the song. No fixed grid: beats are tracked (about 136 bpm; the take doesn't accelerate, AI changes 3).
   Sections, lines, words and each shot's span are in `timing/map.json` (`scripts/timing_map.py`).
 - **Licence:** like the rest of the series, MIT code (`LICENSE`) and CC BY-NC-SA 4.0 video and assets
-  (`LICENSE-media.md`), for the human to confirm; the take is on a paid plan ("subscribed").
+  (`LICENSE-media.md`), confirmed by the human; the take is on a paid plan ("subscribed").
 - **Logs:** `log/production_log.md` gets one entry per generation, render or analysis step, with the command and output
   paths. Every human action goes in `log/human_interventions.md`. Anything the generator changed goes in
   `log/ai_changes.md`; deviations from the brief and open choices go in `log/decisions.md`. Every prompt and seed
   verbatim in `log/prompts/`; auditor outputs verbatim in `log/audits/`. Nothing is deleted: rejects go to `archive/`.
   One git commit per logged step. A contact sheet for every render goes to `review/<shot>.jpg`.
 - **Seeds:** every random process reads its seed from `config/seeds.json`; main seed 541 (decisions 4).
-- **Shot IDs** (ST01–ST18) never change: inserts take a letter suffix, removals retire their ID.
+- **Shot IDs** (ST01–ST18, ST14a) never change: inserts take a letter suffix, removals retire their ID.
+- **On screen:** the surtitles are the only captions (no lyric captions; an SRT for the upload); every blackout snaps
+  with the music; the agent's trim fades the song out by 219.90 s until the human's replaces it (decisions 7–11).
 - **Large files** (audio, generated assets, renders, the edit) stay out of git; run `scripts/manifest.sh` after adding
   any. Log the command that regenerates them. Check `df -h ~` before big renders (91 GB free at setup).
 - **Sibling projects** in `~/Projects` are reference only: read them for method, never modify them.

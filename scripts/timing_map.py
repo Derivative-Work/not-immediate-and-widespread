@@ -10,7 +10,8 @@ and Ever Present). Changes:
   the stem's first onset and ends before a pause to where the voice drops (refine).
 - Beats: no fixed grid. The take has no project tempo, so beats come from librosa's beat tracker on the rhythm stems
   (timing/m0_audio_checks.json); each word and shot gets its nearest tracked beat. Meter and downbeats are unsettled.
-- Shots: config/shots.json anchors (ST01-ST18): a line's first word, the end of a line, or a time, to the next anchor.
+- Shots: config/shots.json anchors (ST01-ST18 and inserts): a line's first word, the end of a line, or a time, to the
+  next anchor.
 Usage: NLTK_DATA=$PWD/.venv/nltk_data .venv/bin/python -I scripts/timing_map.py
 """
 import difflib
@@ -218,7 +219,8 @@ def main():
             rec.update({"start": None, "end": 0.0, "_doc": a["_doc"]})
         else:
             t0 = at(a)
-            t1 = by_key[a["to_line"]]["start"] if "to_line" in a else by_key[a["to_end_of"]]["end"]
+            t1 = (a["to_s"] if "to_s" in a else by_key[a["to_line"]]["start"] if "to_line" in a
+                  else by_key[a["to_end_of"]]["end"])
             rec.update({"start": t0, "end": t1, "dur": round(t1 - t0, 3), "start_frame": frame(t0),
                         "end_frame": frame(t1), "start_beat": beat(t0)})
             if "_doc" in a:

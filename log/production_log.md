@@ -150,3 +150,12 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - **The society's name** (brief, open items): a web search for "Much Hedging" with "operatic society" and with
   "village" found neither; the nearest real names are Much Hadham (Hertfordshire) and Hedgerley (Buckinghamshire).
   Proposed in `docs/plan.md` for the human.
+
+## 8. 2026-12-07 — M0 gate: shot list, lyrics and timing map updated (CPU, GPU align)
+
+- `config/shots.json`: ST14a inserted (decisions 8); ST18 ends at the trim, 219.90 s (decisions 7).
+  `scripts/timing_map.py` takes a time as a shot's end (`to_s`).
+- `lyrics/as_sung.txt`: the checks settled by ear (human interventions 5); no word changed.
+- `NLTK_DATA=… .venv/bin/python -I scripts/timing_map.py` → `timing/map.json`: words as before; ST14a 151.22–152.73 s
+  (1.51 s), ST18 212.42–219.90 s (7.48 s).
+- `CLAUDE.md`, `docs/plan.md` and `LICENSE-media.md` updated for the title and the answers.

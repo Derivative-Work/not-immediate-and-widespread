@@ -10,7 +10,8 @@
  },
  "styles": {
   "plate": "realistic documentary photograph, natural colour, warm tungsten stage light, slightly underexposed, no text, no letters, no numbers, no logos, no signage, no posters",
-  "ref": "clean reference photograph, plain mid-grey backdrop, even soft light, no text, no letters, no numbers, no logos"
+  "ref": "clean reference photograph, plain mid-grey backdrop, even soft light, no text, no letters, no numbers, no logos",
+  "comp": "realistic documentary photograph, natural colour, warm tungsten stage light, no text, no letters, no numbers, no logos, no signage"
  },
  "items": {
   "plate_closed": {
@@ -214,6 +215,105 @@
    "takes": 2,
    "style": "ref",
    "subject": "Costume reference of one invented amateur theatre stage manager in plain black modern clothes, wearing a headset with a small microphone and holding a clipboard, shown twice side by side, once from the front and once from behind, full body, standing"
+  },
+  "plate_open": {
+   "stage": "comp",
+   "size": [
+    2560,
+    1440
+   ],
+   "takes": 2,
+   "style": "comp",
+   "refs": [
+    "plate_closed"
+   ],
+   "subject": "The same parish hall as in image 1, from exactly the same camera position, zoom and framing: the same proscenium arch, the same blank white bedsheet above it, the same easel with its blank board, the same lights, and the same dark heads of the audience along the bottom edge. The red stage curtain is now drawn open and bunched at both sides of the stage. The stage is bare and empty: a plain black back wall and black side curtains, no scenery and no performers"
+  },
+  "comp_mill": {
+   "stage": "comp",
+   "size": [
+    2560,
+    1440
+   ],
+   "takes": 2,
+   "style": "comp",
+   "refs": [
+    "plate_closed",
+    "flat_mill",
+    "cast_herald",
+    "cast_rumour_chorus",
+    "cast_stagehands"
+   ],
+   "subject": "The same parish hall as in image 1, from exactly the same camera position, zoom and framing: the same proscenium arch, the same blank white bedsheet above it, the same easel with its blank board, the same lights, and the same dark heads of the audience along the bottom edge. The red stage curtain is now drawn open and bunched at both sides of the stage. Across the back of the stage stands the painted windmill flat from image 2. The performer from image 3, in his too-large green frock coat, stands downstage centre facing the audience, singing, one arm raised. The chorus from image 4, in their mismatched costumes, stand in a loose group around the windmill, leaning in to whisper to each other. A stagehand dressed all in black from image 5 stands at the side of the flat turning the windmill's wooden hand crank. A homemade cardboard ringed planet hangs high above the left of the stage on visible fishing line, and an empty cardboard box with a blank white label sits on the stage floor at the right. The performers are ordinary amateurs of mixed ages in a cheap village production, small in the wide view, lit by warm footlights and the two spotlights"
+  },
+  "comp_ministry": {
+   "stage": "comp",
+   "size": [
+    2560,
+    1440
+   ],
+   "takes": 2,
+   "style": "comp",
+   "refs": [
+    "plate_closed",
+    "flat_ministry",
+    "cast_herald",
+    "cast_officials",
+    "cast_stagehands"
+   ],
+   "subject": "The same parish hall as in image 1, from exactly the same camera position, zoom and framing: the same proscenium arch, the same blank white bedsheet above it, the same easel with its blank board, the same lights, and the same dark heads of the audience along the bottom edge. The red stage curtain is now drawn open and bunched at both sides of the stage. Across the back of the stage stands the grey government building flat from image 2, its cardboard double door chained and padlocked. The five officials from image 4, in identical grey suits and bowler hats, stand in a straight row in front of the facade, motionless, arms at their sides. The performer from image 3, in his too-large green frock coat, stands downstage left, singing. A stagehand in black from image 5 kneels by the door at the padlock, and an open old wooden costume trunk sits on the stage floor at the right, inside the arch. Everything and everyone stays inside the proscenium opening and on the stage floor, the performers about half the height of the opening, small in the wide view; nothing hangs in the hall. The performers are ordinary amateurs of mixed ages in a cheap village production, lit by warm footlights and the two spotlights"
+  },
+  "comp_exchange": {
+   "stage": "comp",
+   "size": [
+    2560,
+    1440
+   ],
+   "takes": 2,
+   "style": "comp",
+   "refs": [
+    "plate_closed",
+    "flat_exchange",
+    "cast_herald",
+    "cast_stagehands",
+    "cast_messengers"
+   ],
+   "subject": "The same parish hall as in image 1, from exactly the same camera position, zoom and framing: the same proscenium arch, the same blank white bedsheet above it, the same easel with its blank board, the same lights, and the same dark heads of the audience along the bottom edge. The red stage curtain is now drawn open and bunched at both sides of the stage. Across the back of the stage stands the trading-room flat from image 2, with its completely blank black chalkboard and the rope chart line strung across it. A stagehand in black from image 4 stands at the chalkboard holding a piece of chalk and a felt eraser. The performer from image 3, in his too-large green frock coat, stands downstage right, singing. One of the young messengers from image 5 runs in from the left holding a blank white placard on a stick. Everything and everyone stays inside the proscenium opening and on the stage floor, the performers about half the height of the opening, small in the wide view; nothing hangs in the hall. The performers are ordinary amateurs of mixed ages in a cheap village production, lit by warm footlights and the two spotlights"
+  },
+  "comp_lab": {
+   "stage": "comp",
+   "size": [
+    2560,
+    1440
+   ],
+   "takes": 2,
+   "style": "comp",
+   "refs": [
+    "plate_closed",
+    "flat_lab",
+    "cast_herald",
+    "cast_spokespeople",
+    "cast_stagehands"
+   ],
+   "subject": "The same parish hall as in image 1, from exactly the same camera position, zoom and framing: the same proscenium arch, the same blank white bedsheet above it, the same easel with its blank board, the same lights, and the same dark heads of the audience along the bottom edge. The red stage curtain is now drawn open and bunched at both sides of the stage. Across the back of the stage stands the laboratory flat from image 2 with both of its identical white doors open. In each doorway stands one of the two identical women from image 4, each reading from an identical open blank paper scroll. The performer from image 3, in his too-large green frock coat, stands downstage centre, singing. Two stagehands in black from image 5 kneel at the front of the stage with a long blank paper scroll, partly unrolled across the floor. Everything and everyone stays inside the proscenium opening and on the stage floor, the performers about half the height of the opening, small in the wide view; nothing hangs in the hall. The performers are ordinary amateurs of mixed ages in a cheap village production, lit by warm footlights and the two spotlights"
+  },
+  "comp_company": {
+   "stage": "comp",
+   "size": [
+    2560,
+    1440
+   ],
+   "takes": 2,
+   "style": "comp",
+   "refs": [
+    "plate_closed",
+    "flat_lab",
+    "cast_herald",
+    "cast_rumour_chorus",
+    "cast_officials",
+    "cast_spokespeople"
+   ],
+   "subject": "The same parish hall as in image 1, from exactly the same camera position, zoom and framing: the same proscenium arch, the same blank white bedsheet above it, the same easel with its blank board, the same lights, and the same dark heads of the audience along the bottom edge. The red stage curtain is now drawn open and bunched at both sides of the stage. Across the back of the stage stands the laboratory flat from image 2. The whole company crowds the stage for the finale, singing with arms out: the performer from image 3 in his too-large green frock coat in the centre, the chorus from image 4 in their mismatched costumes, the officials from image 5 in identical grey suits and bowler hats, and the two identical women from image 6 with their scrolls. Everything and everyone stays inside the proscenium opening and on the stage floor, the performers about half the height of the opening, small in the wide view; nothing hangs in the hall. The performers are ordinary amateurs of mixed ages in a cheap village production, lit by warm footlights and the two spotlights"
   }
  }
 }

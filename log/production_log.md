@@ -242,3 +242,30 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - **Kept:** the pages' text, the JSON and the EO 14412 and M-26-15 PDFs in git; the HTML dumps and the four lattice
   papers in the manifest (`.gitignore`; `scripts/manifest.sh` now covers `docs/sources`).
 
+## 12. 2026-12-07 — M2 composites, batch a: the open stage and the Mill (GPU, FLUX.2 [dev]; CPU lock)
+
+- **Config:** `config/stills.json` style `comp`; `plate_open` (reference: the picked plate) and `comp_mill`
+  (references: the plate, the Mill flat, the Herald, the Rumour Chorus and the stagehands, the provisional picks, named
+  "image 1" to "image 5" in the prompt in that order).
+- **A false start:** the first launch refused (`log/render_logs/m2_comps_a.out`): the wrapper's check for a running
+  ComfyUI matched the agent's own shell line, which contained the pattern. Nothing was running; relaunched alone.
+- **Command:** `scripts/comfy_batch.sh m2_comps_a1 '.venv/bin/python -I scripts/stills.py plate_open comp_mill'`,
+  02:21–02:37 local → `plate_open_s541`, `s542` (141–161 s each) and `comp_mill_s541`, `s542` (359–367 s each with
+  five references). Memory: lowest available 1.8 GB, peak swap 9.5 GB, peak VRAM 31.3 GB.
+- **Lock:** `.venv/bin/python -I scripts/lock_plate.py <item>` → `assets/gen/comps/<item>/<stem>_locked.png` and
+  `review/m2/<item>.jpg` (the take, the locked still, the difference outside the stage):
+
+| Take | Inliers | Median error | Corners moved | Hall difference |
+| --- | --- | --- | --- | --- |
+| plate_open_s541 | 321/351 | 0.47 px | 0.6 px | 7.6/255 |
+| plate_open_s542 | 130/163 | 0.73 px | 5.5 px | 7.9/255 |
+| comp_mill_s541 | 314/343 | 0.43 px | 0.4 px | 6.5/255 |
+| comp_mill_s542 | 63/131 | 0.79 px | 50.9 px | 20.5/255 |
+
+- **Review (agent):** `plate_open_s541` (the curtains drawn to the sides, a bare black stage) picked. `comp_mill_s541`:
+  the Herald centre stage singing, arm out, the Rumour Chorus around the windmill flat in front of the house curtain,
+  the hall unchanged; but no stagehand at the crank, and the planet hung over the hall, outside the stage, so the lock
+  dropped it (decisions 14). `s542` has the stagehand at the crank and the box, but it reframed the hall: after the lock
+  its performers stand nearly as tall as the arch, and the mask cuts the chorus at the left. Picked `s541`.
+- **Before the next batch:** the other four composites' prompts keep everything inside the proscenium opening, the
+  performers about half its height, nothing hanging in the hall.

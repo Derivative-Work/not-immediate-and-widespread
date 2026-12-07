@@ -54,3 +54,7 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | plate_closed_v2 | 544 | 2560×1440 | `assets/gen/stills/plate_closed/plate_closed_v2_s544.png` | 117.1 | 2026-12-07T02:17:08-05:00 |
 | cast_spokespeople_v2 | 541 | 1536×1024 | `assets/gen/stills/cast_spokespeople/cast_spokespeople_v2_s541.png` | 38.1 | 2026-12-07T02:17:46-05:00 |
 | cast_spokespeople_v2 | 542 | 1536×1024 | `assets/gen/stills/cast_spokespeople/cast_spokespeople_v2_s542.png` | 36.1 | 2026-12-07T02:18:22-05:00 |
+| plate_open (refs: plate_closed) | 541 | 2560×1440 | `assets/gen/stills/plate_open/plate_open_s541.png` | 161.0 | 2026-12-07T02:23:51-05:00 |
+| plate_open (refs: plate_closed) | 542 | 2560×1440 | `assets/gen/stills/plate_open/plate_open_s542.png` | 141.3 | 2026-12-07T02:26:13-05:00 |
+| comp_mill (refs: plate_closed, flat_mill, cast_herald, cast_rumour_chorus, cast_stagehands) | 541 | 2560×1440 | `assets/gen/stills/comp_mill/comp_mill_s541.png` | 367.3 | 2026-12-07T02:32:20-05:00 |
+| comp_mill (refs: plate_closed, flat_mill, cast_herald, cast_rumour_chorus, cast_stagehands) | 542 | 2560×1440 | `assets/gen/stills/comp_mill/comp_mill_s542.png` | 358.8 | 2026-12-07T02:38:19-05:00 |

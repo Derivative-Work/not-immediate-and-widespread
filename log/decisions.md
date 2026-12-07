@@ -90,3 +90,12 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   surtitles (M4) keystone onto the same bedsheet in every shot. M3's clips get the same mask, frame by frame.
 - M2 starts before the M1 gate on the agent's provisional picks, since the human called this "the highest priority
   project" (human interventions 5). A pick the human changes at the gate is remade with the composites that use it.
+
+## 14. 2026-12-07 — Props on cue are cut-outs over the composites (agent)
+
+- As the brief's production column has it ("Planet and box props over ST03", "Banner prop, 4 sizes", "Padlock and
+  trunk props", "price tags", "Scroll prop"), the props that appear, grow or swap on a cue (the planet on its line,
+  the NOT INCLUDED box, the padlock swap and the RSA-3072 lock, the Telephone note's four sizes, the price tags, the
+  scroll, the placards) are cut out of their M1 stills and placed over the locked composites at M4, where their words
+  are set in code and their timing follows the map. The composites carry the flats and the cast only; anything FLUX
+  hangs outside the stage is removed by the lock anyway.

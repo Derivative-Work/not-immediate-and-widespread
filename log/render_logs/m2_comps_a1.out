@@ -1,0 +1,8 @@
+=== 02:21:10 .venv/bin/python -I scripts/stills.py plate_open comp_mill
+plate_open seed 541: assets/gen/stills/plate_open/plate_open_s541.png (161.0 s)
+plate_open seed 542: assets/gen/stills/plate_open/plate_open_s542.png (141.3 s)
+comp_mill seed 541: assets/gen/stills/comp_mill/comp_mill_s541.png (367.3 s)
+comp_mill seed 542: assets/gen/stills/comp_mill/comp_mill_s542.png (358.8 s)
+Memory: lowest available 1.8 GB, peak swap 9.5 GB, peak VRAM 31.3 GB
+After stop: 35783 MB available
+exit 0

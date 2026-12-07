@@ -1,0 +1,619 @@
+{
+ "_doc": "M4 surtitles, drafted 2026-12-07 from docs/surtitle_sources.md (production log 13). Each card: the lyric lines it spans (timing/map.json keys), 'quotes' shown inside quotation marks (verbatim, each checked against its saved page in docs/sources/ by scripts/surtitles_check.py), 'say' (the production's own words, never in quotation marks), 'credit' (who, where, when) and 'tier' (RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · VERIFIED; never rounded up). 'gate' marks a card waiting on the human's answer (docs/plan.md, M1 and M2 gate, question 3.n); 'redact' keeps only the listed words of a quote visible (Act 2 chorus). 'release_day' marks cards to recheck at M6.",
+ "cards": [
+  {
+   "id": "V1a",
+   "shot": "ST03",
+   "from": "Verse 1|0",
+   "to": "Verse 1|1",
+   "quotes": [
+    {
+     "q": "I’ve now heard many, many rumors that one or both labs are sitting on Factoring in P. I don’t know how much to credit this.",
+     "file": "aaronson_2026-11-24_p10362.txt"
+    }
+   ],
+   "credit": "Scott Aaronson, comment on his blog Shtetl-Optimized · Nov 24, 2026",
+   "tier": "RUMOUR"
+  },
+  {
+   "id": "V1a2",
+   "shot": "ST03",
+   "from": "Verse 1|1",
+   "to": "Verse 1|1",
+   "gate": "3.2",
+   "say": "The comment went viral. The rumour was older:",
+   "quotes": [
+    {
+     "q": "this rumor has persisted for about ten days",
+     "file": "x_andrewcurran_2026-11-25_crack_rsa.txt"
+    }
+   ],
+   "credit": "Andrew Curran on X · Nov 25, 2026",
+   "tier": "RUMOUR"
+  },
+  {
+   "id": "V1b",
+   "shot": "ST03",
+   "from": "Verse 1|2",
+   "to": "Verse 1|2",
+   "say": "GPU factoring records with the old method (GNFS): RSA-260 (Cognition, Sept 2026), RSA-896 (Stephen A. Weis of Anthropic, with Claude, Sept 19), RSA-270 (Cognition, Nov 12; via Wikipedia). Factors checked.",
+   "quotes": [
+    {
+     "q": "I report essentially no algorithmic advancements",
+     "file": "cognition_2026-09_rsa260.txt"
+    }
+   ],
+   "credit": "Eric Lu, Cognition blog (RSA-260) · saweis.net (RSA-896)",
+   "tier": "VERIFIED"
+  },
+  {
+   "id": "V1c",
+   "shot": "ST04",
+   "from": "Verse 1|3",
+   "to": "Verse 1|3",
+   "say": "Four papers, 541 pages, published Nov 30, 2026. Drafts went to several outside cryptographers on Nov 16.",
+   "quotes": [
+    {
+     "q": "The results are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA.",
+     "file": "anthropic_formal_math_lattices.txt"
+    }
+   ],
+   "credit": "Anthropic, github.com/anthropics/formal-math · CIRG statement, Nov 30",
+   "tier": "PUBLISHED"
+  },
+  {
+   "id": "V1d",
+   "shot": "ST04",
+   "from": "Verse 1|4",
+   "to": "Verse 1|4",
+   "gate": "3.7",
+   "say": "The lead paper's title, before (recovered from a hash posted Nov 29) and as released:",
+   "quotes": [
+    {
+     "q": "Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings",
+     "file": "x_mixy1_2026-11-30_title_guess.txt"
+    },
+    {
+     "q": "Galactic quasi-polynomial quantum algorithms for integral and module lattices",
+     "file": "anthropic_formal_math_lattices.txt"
+    }
+   ],
+   "credit": "Charles Hoskinson's hash (Nov 29), guessed by Michael Debono (Nov 30) · Anthropic, Nov 30",
+   "tier": "PUBLISHED"
+  },
+  {
+   "id": "V1e",
+   "shot": "ST04",
+   "from": "Verse 1|5",
+   "to": "Verse 1|5",
+   "quotes": [
+    {
+     "q": "The results do not have practical, real-world consequences for today’s security systems.",
+     "file": "x_anthropicai_2026-11-30_lattice_papers.txt"
+    }
+   ],
+   "credit": "Anthropic on X · Nov 30, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "V1f",
+   "shot": "ST04",
+   "from": "Verse 1|6",
+   "to": "Verse 1|6",
+   "quotes": [
+    {
+     "q": "For real-world key sizes, the method is still dramatically slower than the methods that already exist.",
+     "file": "x_anthropicai_2026-11-30_lattice_papers.txt"
+    }
+   ],
+   "credit": "Anthropic on X · Nov 30, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "V1g",
+   "shot": "ST04",
+   "from": "Verse 1|7",
+   "to": "Verse 1|7",
+   "gate": "3.6",
+   "quotes": [
+    {
+     "q": "Anthropic appears to have developed an algorithm that can break two widely used standards for post-quantum cryptography, called ML-KEM and ML-DSA.",
+     "file": "guardian_2026-11-30_explainer.txt"
+    },
+    {
+     "q": "So far, a more commonly used form of encryption, RSA, is untouched.",
+     "file": "guardian_2026-11-30_anthropic_to_announce.txt"
+    }
+   ],
+   "credit": "The Guardian, Nov 30, 2026: explainer (18.48 EST) and news report (19.00 EST), both after Anthropic's post",
+   "tier": "REPORTED"
+  },
+  {
+   "id": "A1a",
+   "shot": "ST05",
+   "from": "Act 1 chorus|0",
+   "to": "Act 1 chorus|0",
+   "quotes": [
+    {
+     "q": "vagueposting about a polynomial time factoring algorithm being close.",
+     "file": "x_intangiblecoins_2026-11-28_chain_trace.txt"
+    }
+   ],
+   "credit": "A protected X account, Nov 21, 2026, as quoted by Alex Thorn (Nov 28)",
+   "tier": "RUMOUR"
+  },
+  {
+   "id": "A1b",
+   "shot": "ST05",
+   "from": "Act 1 chorus|0",
+   "to": "Act 1 chorus|0",
+   "quotes": [
+    {
+     "q": "I am hearing seemingly credible rumours that factoring is in P now…",
+     "file": "aaronson_2026-11-23_p10359.txt"
+    }
+   ],
+   "credit": "An anonymous commenter on Shtetl-Optimized · Nov 23, 2026",
+   "tier": "RUMOUR"
+  },
+  {
+   "id": "A1c",
+   "shot": "ST05",
+   "from": "Act 1 chorus|0",
+   "to": "Act 1 chorus|0",
+   "quotes": [
+    {
+     "q": "one or both labs are sitting on Factoring in P",
+     "file": "aaronson_2026-11-24_p10362.txt"
+    }
+   ],
+   "credit": "Scott Aaronson · Nov 24, 2026 (\"I don’t know how much to credit this.\")",
+   "tier": "RUMOUR"
+  },
+  {
+   "id": "A1d",
+   "shot": "ST05",
+   "from": "Act 1 chorus|1",
+   "to": "Act 1 chorus|1",
+   "quotes": [
+    {
+     "q": "This would crack RSA.",
+     "file": "x_andrewcurran_2026-11-25_crack_rsa.txt"
+    }
+   ],
+   "credit": "Andrew Curran on X · Nov 25, 2026",
+   "tier": "RUMOUR"
+  },
+  {
+   "id": "A1e",
+   "shot": "ST05",
+   "from": "Act 1 chorus|1",
+   "to": "Act 1 chorus|1",
+   "gate": "3.8",
+   "say": "Replying to a post that read:",
+   "quotes": [
+    {
+     "q": "There are still rumors that one of the frontier AI labs cracked 2048-bit RSA.",
+     "file": "x_elonmusk_2026-11-29_reply.txt"
+    },
+    {
+     "q": "I’ve heard this from a few people",
+     "file": "x_elonmusk_2026-11-29_reply.txt"
+    }
+   ],
+   "credit": "Elon Musk on X · Nov 29, 2026",
+   "tier": "RUMOUR"
+  },
+  {
+   "id": "V2a",
+   "shot": "ST07",
+   "from": "Verse 2|0",
+   "to": "Verse 2|0",
+   "layout": "side_by_side",
+   "quotes": [
+    {
+     "q": "This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information.",
+     "file": "nsa_2026-12-02_release.txt"
+    },
+    {
+     "q": "recent SI advances do not present an immediate and widespread threat to that cryptography.",
+     "file": "cisa_2026-12-02_joint_statement.txt"
+    }
+   ],
+   "credit": "NSA press release · ONCD, NSA and CISA joint statement · both Dec 2, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "V2b",
+   "shot": "ST07",
+   "from": "Verse 2|1",
+   "to": "Verse 2|1",
+   "gate": "3.1",
+   "say": "Reported Dec 3 as eight firms; the statement now lists nine:",
+   "quotes": [
+    {
+     "q": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle",
+     "file": "anthropic_2026-12-02_joint_statement_pqc.txt"
+    }
+   ],
+   "credit": "Joint statement on transition to post-quantum cryptography · Dec 2, 2026 (page modified Dec 3)",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "V2c",
+   "shot": "ST08",
+   "from": "Verse 2|2",
+   "to": "Verse 2|2",
+   "quotes": [
+    {
+     "q": "we recommend P-384, or RSA with a modulus of at least 3072 bits",
+     "file": "ccadb_chrome_p256_notice.txt"
+    }
+   ],
+   "credit": "Chrome Root Program, CCADB public list · Dec 3, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "V2d",
+   "shot": "ST08",
+   "from": "Verse 2|3",
+   "to": "Verse 2|3",
+   "layout": "side_by_side",
+   "quotes": [
+    {
+     "q": "Due to the increasing urgency to move to post-quantum cryptography and, in the meantime, stronger classical algorithms",
+     "file": "ccadb_chrome_p256_notice.txt"
+    },
+    {
+     "q": "P-384 and larger RSA keys do not protect against quantum computers.",
+     "file": "ccadb_chrome_p256_notice.txt"
+    }
+   ],
+   "credit": "Chrome Root Program, CCADB public list · Dec 3, 2026 (P-256 CA keys distrusted from March 15, 2027)",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "V2e",
+   "shot": "ST09",
+   "from": "Verse 2|4",
+   "to": "Verse 2|4",
+   "say": "Two people familiar with the disclosures: the findings, from OpenAI and Anthropic, did not compromise RSA-2048.",
+   "credit": "Financial Times, Dec 3, 2026, via Decrypt and Bitcoin Magazine",
+   "tier": "REPORTED"
+  },
+  {
+   "id": "V2f",
+   "shot": "ST09",
+   "from": "Verse 2|5",
+   "to": "Verse 2|5",
+   "say": "The NSA asked OpenAI and Anthropic to pause their cryptography research, which is now",
+   "quotes": [
+    {
+     "q": "tightly restricted to a small, dedicated team that coordinates closely with the spy agency.",
+     "file": "bitcoinmagazine_nyt_pause.txt"
+    }
+   ],
+   "credit": "The New York Times, Dec 3, 2026, via Bitcoin Magazine · not addressed by the NSA, OpenAI or Anthropic",
+   "tier": "REPORTED (UNCONFIRMED)"
+  },
+  {
+   "id": "V2g",
+   "shot": "ST10",
+   "from": "Verse 2|6",
+   "to": "Verse 2|7",
+   "quotes": [
+    {
+     "q": "that discovery is new, and that discovery is valid",
+     "file": "therecord_2026-12-03_uk_ncsc.txt"
+    }
+   ],
+   "credit": "Ollie Whitehouse, NCSC CTO, to journalists · Dec 3, 2026, as reported by The Record and the FT",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "A2a",
+   "shot": "ST11",
+   "from": "Act 2 chorus|0",
+   "to": "Act 2 chorus|2",
+   "quotes": [
+    {
+     "q": "Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use.",
+     "file": "nsa_2026-12-02_release.txt"
+    }
+   ],
+   "redact": [
+    "recent",
+    "some",
+    "currently"
+   ],
+   "credit": "NSA press release · Dec 2, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "A2b",
+   "shot": "ST11",
+   "from": "Act 2 chorus|3",
+   "to": "Act 2 chorus|5",
+   "quotes": [
+    {
+     "q": "Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.",
+     "file": "cisa_2026-12-02_joint_statement.txt"
+    }
+   ],
+   "redact": [
+    "current",
+    "assessment,",
+    "recent",
+    "do",
+    "not",
+    "present",
+    "an",
+    "immediate",
+    "and",
+    "widespread",
+    "threat"
+   ],
+   "credit": "ONCD, NSA and CISA joint statement · Dec 2, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "A2c",
+   "shot": "ST11",
+   "optional": true,
+   "from": "Act 2 chorus|5",
+   "to": "Act 2 chorus|5",
+   "quotes": [
+    {
+     "q": "This plan reflects what we know today. As new information emerges, we may need to take further action.",
+     "file": "ccadb_chrome_p256_notice.txt"
+    }
+   ],
+   "credit": "Chrome Root Program, CCADB public list · Dec 3, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "V3a",
+   "shot": "ST13",
+   "from": "Verse 3|0",
+   "to": "Verse 3|0",
+   "quotes": [
+    {
+     "q": "The bitcoin price fell below $50,000 shortly after 1 p.m. ET on Friday",
+     "file": "bitcoinmagazine_2026-12-04_below_50000.txt"
+    }
+   ],
+   "say": "Production note: this line said “fifty grand” until the music generator refused it, saying it matched an artist's name.",
+   "credit": "Bitcoin Magazine · Dec 4, 2026",
+   "tier": "REPORTED",
+   "also_in": [
+    "docs/planning_chat/planning_chat.md"
+   ]
+  },
+  {
+   "id": "V3b",
+   "shot": "ST13",
+   "from": "Verse 3|1",
+   "to": "Verse 3|1",
+   "quotes": [
+    {
+     "q": "That makes $9B in losses in two days, the most ever.",
+     "file": "glassnode_telegram_2026-12-07.txt"
+    }
+   ],
+   "credit": "Glassnode (realized losses, Dec 3 and 4, 2026)",
+   "tier": "PUBLISHED"
+  },
+  {
+   "id": "V3c",
+   "shot": "ST14",
+   "from": "Verse 3|2",
+   "to": "Verse 3|2",
+   "quotes": [
+    {
+     "q": "OPENAI DISCLOSES P=BQP TO INTELLIGENCE COMMUNITY, SOURCES",
+     "file": "x_martinshkreli_2026-12-04_pbqp.txt"
+    }
+   ],
+   "credit": "Martin Shkreli on X, quoting Godel Terminal (which he co-founded) · Dec 4, 2026",
+   "tier": "RUMOUR"
+  },
+  {
+   "id": "V3d",
+   "shot": "ST14",
+   "from": "Verse 3|3",
+   "to": "Verse 3|3",
+   "layout": "side_by_side",
+   "quotes": [
+    {
+     "q": "Can confirm we do not have this result.",
+     "file": "x_danintheory_2026-12-04_denial.txt"
+    },
+    {
+     "q": "Apparently, Shkreli’s announcement singlehandedly caused the valuations of quantum computing companies to go down by about a billion dollars",
+     "file": "aaronson_2026-12-05_p10454.txt"
+    }
+   ],
+   "credit": "Dan Roberts, OpenAI researcher, on X (his own post), Dec 4 · Scott Aaronson, Shtetl-Optimized, Dec 5 (relayed, no data cited)",
+   "tier": "REPORTED (UNCONFIRMED)"
+  },
+  {
+   "id": "V3e",
+   "shot": "ST14",
+   "from": "Verse 3|4",
+   "to": "Verse 3|4",
+   "quotes": [
+    {
+     "q": "upward of $12 million per key",
+     "file": "cryptobriefing_cost_estimates.txt"
+    }
+   ],
+   "say": "Benedikt Bünz's estimate for a rumoured attack of 2^85 operations, priced at Bitcoin-mining costs.",
+   "credit": "Crypto Briefing, reporting Bünz · Dec 4–5, 2026 · the attack itself: rumoured",
+   "tier": "RUMOUR"
+  },
+  {
+   "id": "V3f",
+   "shot": "ST14",
+   "from": "Verse 3|5",
+   "to": "Verse 3|5",
+   "quotes": [
+    {
+     "q": "roughly $860 billion in cloud rental to break one key",
+     "file": "x_guillemet_2026-12-05_cost.txt"
+    },
+    {
+     "q": "roughly $15 million of electricity",
+     "file": "x_guillemet_2026-12-05_cost.txt"
+    }
+   ],
+   "say": "The same rumoured 2^85 attack, priced two ways by Charles Guillemet (Ledger): rented GPUs, and the Bitcoin mining network.",
+   "credit": "Charles Guillemet on X · Dec 5, 2026 · the attack itself: rumoured",
+   "tier": "RUMOUR"
+  },
+  {
+   "id": "B1",
+   "shot": "ST15",
+   "from": "Bridge|0",
+   "to": "Bridge|1",
+   "quotes": [
+    {
+     "q": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+     "file": "joint_statement_anthropic_2026-12-05.txt"
+    }
+   ],
+   "credit": "Anthropic and OpenAI, joint statement (Anthropic's page) · Dec 5, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "B2",
+   "shot": "ST15",
+   "from": "Bridge|2",
+   "to": "Bridge|2",
+   "quotes": [
+    {
+     "q": "The weaknesses are in the underlying mathematics and have always existed.",
+     "file": "joint_statement_anthropic_2026-12-05.txt"
+    },
+    {
+     "q": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+     "file": "joint_statement_anthropic_2026-12-05.txt"
+    }
+   ],
+   "credit": "Anthropic and OpenAI, joint statement · Dec 5, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "B3",
+   "shot": "ST15",
+   "from": "Bridge|3",
+   "to": "Bridge|3",
+   "quotes": [
+    {
+     "q": "These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.",
+     "file": "joint_statement_anthropic_2026-12-05.txt"
+    }
+   ],
+   "credit": "Anthropic and OpenAI, joint statement · Dec 5, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "B4",
+   "shot": "ST15",
+   "from": "Bridge|4",
+   "to": "Bridge|4",
+   "quotes": [
+    {
+     "q": "We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines.",
+     "file": "joint_statement_anthropic_2026-12-05.txt"
+    }
+   ],
+   "credit": "Anthropic and OpenAI, joint statement · Dec 5, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "B5",
+   "shot": "ST15",
+   "from": "Bridge|5",
+   "to": "Bridge|5",
+   "quotes": [
+    {
+     "q": "first half of 2027",
+     "file": "joint_statement_anthropic_2026-12-05.txt"
+    },
+    {
+     "q": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+     "file": "joint_statement_anthropic_2026-12-05.txt"
+    }
+   ],
+   "say": "Their own systems' migration brought forward to the",
+   "credit": "Anthropic and OpenAI, joint statement · Dec 5, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "B6",
+   "shot": "ST16",
+   "from": "Bridge|6",
+   "to": "Bridge|6",
+   "say": "Executive Order 14412 (June 22, 2026): post-quantum key establishment by Dec 31, 2030 and signatures by Dec 31, 2031, for high-value and high-impact federal systems. OMB M-26-15 (June 24, 2026): TLS 1.3 by Jan 2, 2030 (from EO 14306).",
+   "credit": "Federal Register, June 25, 2026 · OMB memorandum M-26-15",
+   "tier": "PUBLISHED"
+  },
+  {
+   "id": "B7",
+   "shot": "ST16",
+   "from": "Bridge|7",
+   "to": "Bridge|7",
+   "release_day": true,
+   "say": "EO 14412 orders a proposed rule requiring federal contractors to comply by Dec 31, 2030, within 180 days: by about Dec 19, 2026. Not yet published (Federal Register, checked Dec 7).",
+   "credit": "EO 14412 §6(c) · Federal Register search, Dec 7, 2026",
+   "tier": "PUBLISHED"
+  },
+  {
+   "id": "F1",
+   "shot": "ST17",
+   "from": "Final chorus|1",
+   "to": "Final chorus|1",
+   "quotes": [
+    {
+     "q": "to immediately accelerate the transition to post-quantum cryptography (PQC)",
+     "file": "nsa_2026-12-02_release.txt"
+    }
+   ],
+   "credit": "NSA, to national security system owners, operators and vendors · Dec 2, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "F2",
+   "shot": "ST17",
+   "from": "Final chorus|2",
+   "to": "Final chorus|2",
+   "gate": "3.3",
+   "layout": "side_by_side",
+   "quotes": [
+    {
+     "q": "completing the highest priority actions by 1st January 2031.",
+     "file": "ncsc_2026-12_urgent_action_pqc.txt"
+    }
+   ],
+   "say": "UK: unchanged. US: EO 14412's dates unchanged (2030 and 2031).",
+   "credit": "NCSC, Dec 2, 2026 · EO 14412",
+   "tier": "OFFICIAL STATEMENT"
+  },
+  {
+   "id": "F3",
+   "shot": "ST17",
+   "from": "Final chorus|3",
+   "to": "Final chorus|3",
+   "gate": "3.4",
+   "quotes": [
+    {
+     "q": "do not present an immediate and widespread threat",
+     "file": "cisa_2026-12-02_joint_statement.txt"
+    }
+   ],
+   "say": "No finding named.",
+   "credit": "ONCD, NSA and CISA joint statement · Dec 2, 2026",
+   "tier": "OFFICIAL STATEMENT"
+  }
+ ]
+}

@@ -269,3 +269,16 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   its performers stand nearly as tall as the arch, and the mask cuts the chorus at the left. Picked `s541`.
 - **Before the next batch:** the other four composites' prompts keep everything inside the proscenium opening, the
   performers about half its height, nothing hanging in the hall.
+
+## 13. 2026-12-07 — Surtitles drafted from the checked sources (CPU)
+
+- `config/surtitles.json`: 39 cards across ST03–ST17, each tied to the lyric lines it spans (`timing/map.json`), with
+  its quotes (45, each naming its saved page), the production's own words outside quotation marks, the credit and the
+  tier. Eight cards wait on the human (gate questions 3.1–3.4, 3.6–3.8); the contractor-rule card is rechecked on
+  release day (M6); the Chrome "as new information emerges" card is optional (brief).
+- `.venv/bin/python -I scripts/surtitles_check.py`: every quote found verbatim in its page, every quotation in a card's
+  own words found in its pages, every line key in the map, every tier the brief's. First run: two quotes pointed at
+  the wrong page (the released title is in the repository's README, not the paper's text layer; the Guardian's "RSA,
+  is untouched" is in its news report, not the explainer); fixed. Second run: 39 cards, 45 quotes, 0 problems.
+- Tiers follow the report, never rounded up: Roberts' denial and Aaronson's relayed $1bn share one card at REPORTED
+  (UNCONFIRMED); the NCSC line is an official's words as reported by The Record and the FT.

@@ -10,8 +10,8 @@ message 33).
 | # | Milestone | Agent does | Human gate | Needs the GPU |
 | --- | --- | --- | --- | --- |
 | M0 | Setup and timing (done 2026-12-07: production log 1–7; gate answered, human interventions 5) | Brief and lyric-brief mirrors, planning chat and Suno captures, the take and its 11 stems, audio checks, transcripts, lyrics as sung (draft), the timing map with every shot's span, logs, licences | The open questions below; the lyrics by ear | WhisperX (done; 30 s) |
-| M1 | Stills | The hall plate once (stage, short sagging red curtain, bedsheet surtitle screen, foreground heads from behind); then the four flats and the props, every sign and label blank; takes with contact sheets | Pick takes | FLUX.2 [dev] |
-| M2 | Section composites | One still per section: plate + flat + cast, the plate locked so the frame never moves | Approve the four composites | FLUX.2 [dev] |
+| M1 | Stills (made 2026-12-07: production log 9–10; picks provisional) | The hall plate once (stage, short sagging red curtain, bedsheet surtitle screen, foreground heads from behind); then the four flats and the props, every sign and label blank; takes with contact sheets | Pick takes | FLUX.2 [dev] |
+| M2 | Section composites (under way: production log 12) | One still per section: plate + flat + cast, the plate locked so the frame never moves | Approve the four composites | FLUX.2 [dev] |
 | M3 | Motion | An img2vid pass per composite, sized to its shots (`timing/map.json`); loops for the stagehands, messengers and company; the blackouts; the fallback (stills with Remotion sway, bob, slide) for any chorus that fails | Pick clips | LTX-2.3 |
 | M4 | Assembly in Remotion | Cuts on the map, blackouts, push-ins, the surtitles keystoned into the bedsheet, all words in code (easel sign, placards, board, scroll, price tags), the camcorder look, the pre-show announcement, the program insert and errata slip | Approve the cut | No |
 | M5 | Checks | Copy-check every quote against its primary page; the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
@@ -42,7 +42,7 @@ Shot spans are in `timing/map.json` and production log 5.
 - **On-screen text:** the surtitles only, besides the set's own words; lyrics in an SRT (decisions 11).
 - **Licences** confirmed. **M1 on the GPU now:** "This is the highest priority project."
 
-<details><summary>The questions as asked</summary>
+<details><summary>The M0 questions as asked</summary>
 
 1. **The lyrics by ear** (`lyrics/as_sung.txt`, clips in `audio/check/`): "merged the two into" (37–38 s,
    `v1_merged_two_into_*`); "It's in P now!" (40.9–42.3 s, `act1_in_p_now_*`); the final chorus's first line
@@ -71,3 +71,49 @@ Shot spans are in `timing/map.json` and production log 5.
 11. **Licences:** MIT code and CC BY-NC-SA 4.0 media, as in the series (decisions 2).
 
 </details>
+
+## M1 and M2 gate (questions for the human)
+
+Sheets: `review/m1/` (the picks framed in red) and `review/m2/` (each composite before and after the lock). The agent
+went ahead on provisional picks because this is the highest-priority project; a changed pick is remade with the
+composites that use it.
+
+1. **The picks** (`config/picks.json`): the plate v2 s541; the Mill s541, the Ministry s541, the Exchange s542, the
+   Laboratory s542; every prop s541; the Herald s542, the Rumour Chorus s541, the Officials s541, the Spokespeople v2
+   s541 (two older women; the first takes repeated the Officials' young-man face), the Messengers s541, the
+   stagehands s541, the Stage Manager s541. You voice the Stage Manager: keep this figure, or describe the look.
+2. **The frame:** 16:9 as generated, or a 4:3 camcorder crop at M4 (the stage and bedsheet fit either).
+3. **The surtitle sources** (`docs/surtitle_sources.md`, production log 11) contradict the brief or the lyric in
+   places. The lyric is final as sung, so the agent proposes fixing the cards, the errata slip and the audit prompt,
+   not the song. Each needs your decision, and whether to update the brief (rev 22) to match:
+   1. **Eight firms are now nine.** Both live Dec 2 statement pages list nine signatories, Meta included (Anthropic's
+      page modified Dec 3, 23:14 UTC); the Dec 3 reports list eight. Proposed card: "eight at first (Dec 3 reports);
+      the statement now lists nine, adding Meta". The slip's "one of the eight companies" and the audit prompt's
+      stake list need the same fix (Meta also makes models an auditor might be).
+   2. **The blog comment didn't start the rumour.** Curran wrote on Nov 25 that it "has persisted for about ten days";
+      a commenter on the same blog wrote "factoring is in P now…" on Nov 23. Proposed card: "the Nov 24 blog comment
+      that went viral", with Curran's line. Verse 1's "It started … with a quiet comment on a blog" then reads as the
+      Herald's version, corrected on the bedsheet.
+   3. **No source says the UK's 2031 target is "under review".** The Record: "The NCSC has not revised its
+      timetable". Proposed: drop "(under review)" from the final-chorus card and the audit prompt.
+   4. **"Immediate and widespread" is the agencies' wording** (ONCD/NSA/CISA, Dec 2), not the labs'; the labs' Dec 5
+      words are "aren’t an immediate threat to the public". The cards credit the agencies.
+   5. **The NSA's "a significant threat"** covers the discoveries "alongside the existing concerns about quantum
+      computing": the card carries the whole sentence.
+   6. **"The press still merged the two" has no source.** The Guardian's "break" wording about ML-KEM is timestamped
+      after Anthropic's Nov 30 post, and the Guardian kept RSA separate. Options: no card for that line, or the
+      Guardian's wording labelled with its time.
+   7. **The paper's title** gained "Galactic" and also lost "of small rank over power-of-two cyclotomic rings", a phrase
+      that states a limit of the result. This concerns Anthropic, so it's stated plainly: proposed card shows both
+      titles.
+   8. **The Nov 25 "can break RSA" post wasn't found.** Replace that card with a sourced Nov 25 post (Polymarket's,
+      to be archived) or drop it.
+   9. **Smaller:** Shkreli's words are "OPENAI DISCLOSES P=BQP TO INTELLIGENCE COMMUNITY, SOURCES" (the "astronomical
+      constants" line is Aaronson's paraphrase); Aaronson relays the $1bn ("Apparently"); Roberts' denial is his own
+      post, not OpenAI's; the two cost estimates price the same rumoured attack with different cost models, so each
+      card gives its assumptions; Chrome did state a reason (urgency), and named no finding; the Bitcoin low was about
+      $42K; the TLS 1.3 date comes from EO 14306 via M-26-15; EO 14412's dates cover high-value and high-impact
+      systems, not national security systems.
+   10. **The slip's embedded-engineers line:** the report (FT via Tom's Hardware, June 2026, unconfirmed) is about
+       supporting the NSA's use of Anthropic's Mythos model for offensive cyber operations, not cryptography. Keep it
+       with that context and date, or drop it (the brief's open item).

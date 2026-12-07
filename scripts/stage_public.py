@@ -3,7 +3,9 @@
 (plate_hall.png: the plate with the stage mask cut out, feathered as scripts/lock_plate.py does, so the clips play
 underneath it), and the locked M3 clips config/edit.json names (clips/<take>.mp4) with their frame counts and hall
 light (clips_meta.json, from scripts/lock_clips.py). A take with placards (config/placards.json "takes"; scripts/placards.py) is
-staged painted, <take>_placards.mp4, frame for frame the locked take. Hard links where possible, so nothing is copied twice. Items not
+staged painted, <take>_placards.mp4, frame for frame the locked take. A take with props on cue (config/props.json;
+scripts/props.py) has each prop's transparent video staged (props/<take>_<prop>.webm) and listed, with its box in plate
+pixels, under the take's "overlays" in clips_meta.json. Hard links where possible, so nothing is copied twice. Items not
 picked or locked yet are listed and skipped.
 Usage: .venv/bin/python -I scripts/stage_public.py
 """
@@ -53,7 +55,9 @@ print("plate_hall.png <- the plate, the stage mask cut out")
 
 EDIT = json.load(open(ROOT / "config/edit.json"))
 PAINTED = set(json.load(open(ROOT / "config/placards.json"))["takes"])
+PROPS = json.load(open(ROOT / "config/props.json"))["props"]
 (OUT / "clips").mkdir(exist_ok=True)
+(OUT / "props").mkdir(exist_ok=True)
 meta = {}
 for shot in EDIT["shots"].values():
     for item in shot.get("clips", []):
@@ -70,5 +74,15 @@ for shot in EDIT["shots"].values():
         m = json.load(open(src.with_suffix(".json")))
         meta[take] = {"frames": m["frames"], "crop": m.get("crop", json.load(open(ROOT / "config/clips.json"))["crop"]),
                       "gain": [round(sum(g) / 3, 3) for g in m["hall_gain_rgb"]]}
+        for name, prop in PROPS.items():
+            if take not in prop["takes"]:
+                continue
+            ov = src.with_name(f"{take}_{name}.webm")
+            if not ov.exists():
+                print(f"{take}: prop {name} not rendered yet (scripts/props.py); skipped")
+                continue
+            put(ov, f"props/{take}_{name}.webm")
+            meta[take].setdefault("overlays", []).append(
+                {"src": f"props/{take}_{name}.webm", "box": json.load(open(ov.with_suffix(".json")))["box"]})
 (OUT / "clips_meta.json").write_text(json.dumps(meta) + "\n")
 print(f"clips_meta.json: {len(meta)} takes")

@@ -70,3 +70,30 @@ From the WhisperX passes (production log 4); `lyrics/as_sung.txt` marks what nee
   - The picks have none of these.
 - **The padlock itself:** LTX lets the face's lightness drift (L 124–176 on one hung padlock) and lets it sway up to
   8 px. The painted word follows both (decisions 20).
+
+## 7. 2026-12-07 — LTX-2.3 on the RSA-3072 dust-off (production log 23)
+
+- **min_swap2**, asked for both ST08 actions by one stagehand (seeds 542–545); no take is usable:
+  - **s542:** leaves the small padlock on the chain until about frame 190. The big one then appears hung with
+    nobody hanging it.
+  - **s543:** brings on extra people, among them a man in a black uniform, two faces blurred at 142, and a figure
+    with a white board.
+  - **s544:** does the beat. The stagehand holds an old brown iron padlock up high (frames 55–100) and puts it
+    back in the trunk. But LTX dresses him as a fourth Official (grey jacket, bowler hat), and no tag shows.
+  - **s545:** never takes out an iron padlock, and ends with two big padlocks, one hung and one held up.
+- **min_swap3**, the same action spelled out with "dressed all in black" and "only one large padlock" (seeds
+  546–549); no take is usable:
+  - The stagehand stays in black in all four.
+  - The "large blank white card tag" becomes a big white padlock: s547 and s548 hold one up and hang it, and s543
+    of min_swap2 had a white board.
+  - s546 and s549 show no separate old padlock.
+- **For comparison:** min_b2_s541 (the old ST08 loop), where the trunk beat was the second stagehand's only
+  action, did it. The stagehand lifts something out at 53, holds it up at 80–107 and puts it back by 160.
+- **min_swap4**, the same action with no tag and the stagehand's blacks named (seeds 550–557); no take is usable:
+  - In all eight the small padlock stays on the chain to about frame 208. The big one appears at the end with
+    nobody hanging it, pulled there by the guided last frame.
+  - Several (s550, s552, s553, s554, s555) hold up something dark around 136–172. s555's stagehand has red sleeves.
+    s554 brings on a figure in grey trousers who carries the big padlock.
+  - s551 and s556 do the swap cleanly but skip the old padlock.
+- **In all:** 16 takes on three prompts. Asked for both ST08 actions in one 8.5 s clip, LTX drops the swap's
+  mechanics (decisions 23).

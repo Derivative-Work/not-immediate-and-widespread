@@ -2,7 +2,9 @@
 // staged by scripts/stage_public.py) play back to back, each crossfading into the next over XF of its frames; their
 // speed is set so they fill the shot exactly (each clip starts on the composite, and a loop comes back to it, so
 // any order joins). Each clip sits in its own crop of the plate (config/clips.json), and the plate's hall goes over
-// them, lit as the clip's own hall is (per frame): an entrance after a blackout brings the house up with it.
+// them, lit as the clip's own hall is (per frame): an entrance after a blackout brings the house up with it. A take's
+// props on cue (scripts/props.py: transparent, frame for frame the take, at plate resolution) play over it at its
+// own speed, inside its crossfade, so they push in and fade with it.
 import React from 'react';
 import {Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import clipsCfg from '../../../config/clips.json';
@@ -10,7 +12,8 @@ import meta from '../../public/gen/clips_meta.json';
 import {clamp, H, PRE_F, PS, W} from '../config';
 
 const XF = 6;
-const META = meta as Record<string, {frames: number; crop?: number[]; gain: number[]}>;
+type Overlay = {src: string; box: number[]};
+const META = meta as Record<string, {frames: number; crop?: number[]; gain: number[]; overlays?: Overlay[]}>;
 const CROP = (clipsCfg as any).crop as number[];
 
 type Placed = {take: string; from: number; dur: number; rate: number; n: number};
@@ -82,6 +85,11 @@ export const Clips: React.FC<{takes: Item[]; start: number; end: number; childre
         <Sequence key={p.take + i} from={p.from} durationInFrames={p.dur} layout="none">
           <Fade first={i === 0} rate={p.rate}>
             <OffthreadVideo src={staticFile(`gen/clips/${p.take}.mp4`)} playbackRate={p.rate} muted style={box(p.take)} />
+            {(META[p.take].overlays ?? []).map((o) => (
+              <OffthreadVideo key={o.src} src={staticFile(`gen/${o.src}`)} transparent playbackRate={p.rate} muted
+                style={{position: 'absolute', left: o.box[0] * PS, top: o.box[1] * PS,
+                  width: (o.box[2] - o.box[0]) * PS, height: (o.box[3] - o.box[1]) * PS}} />
+            ))}
           </Fade>
         </Sequence>
       ))}

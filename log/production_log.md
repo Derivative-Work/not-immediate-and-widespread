@@ -585,3 +585,69 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   - **Copy for sending:** `renders/m4_tests/st08_st11_padlock_share.mp4` (28 MB, under the 30 MiB upload limit),
     a two-pass x264 encode at 4.4 Mbit/s of the render (`ffmpeg -i st08_st11_padlock.mp4 -c:v libx264 -preset
     slow -b:v 4400k -pass 1|2 … -c:a aac -b:a 160k`). Sent to the human with the sheet.
+
+## 23. 2026-12-07 — ST08's RSA-3072 lock: three LTX retakes fail; the lock is a prop set in code (GPU; CPU)
+
+- **The retakes** (decisions 22; `config/clips.json` min_swap2–4; prompts verbatim in
+  `log/prompts/clips/min_swap{2,3,4}.txt`). 257 frames each, from the Ministry composite, last frame guided to
+  `comp_ministry_after` at 0.6, the hall held:
+  - **min_swap2**, both ST08 actions by one stagehand: `scripts/comfy_batch.sh m4_swap2 '.venv/bin/python -I
+    scripts/clips.py min_swap2 --seeds m3_retakes'`. Seeds 542–545, 70–85 s a take. Memory: lowest available
+    22.5 GB, peak swap 7.5 GB, peak VRAM 31.3 GB (`log/render_logs/m4_swap2_*`).
+  - **min_swap3**, the same with the stagehand's blacks and "only one large padlock": `scripts/comfy_batch.sh
+    m4_swap3 '.venv/bin/python -I scripts/clips.py min_swap3 --seeds m4_retakes2'`. Seeds 546–549, 70–81 s a take.
+    Memory: 22.4 GB, 6.8 GB, 31.3 GB (`log/render_logs/m4_swap3_*`).
+  - **min_swap4**, no tag: `scripts/comfy_batch.sh m4_swap4 '.venv/bin/python -I scripts/clips.py min_swap4
+    --seeds m4_retakes3'`. Seeds 550–557, 70–95 s a take. Memory: 26.7 GB, 12.7 GB, 31.3 GB
+    (`log/render_logs/m4_swap4_*`).
+  - **Locked:** `.venv/bin/python -I scripts/lock_clips.py min_swap2` (and min_swap3, min_swap4, each after its
+    batch); sheets
+    `review/m3/min_swap{2,3,4}_s*.jpg`.
+  - **Result:** none usable (AI changes 7). The human chose a code prop (human interventions 12, decisions 23).
+    The takes stay in `assets/gen/clips/min_swap{2,3,4}/`; no shot uses them.
+- **The prop** (`scripts/props.py` and `config/props.json`, both new; CPU, 6 s for the seven takes):
+  - **Run:** `.venv/bin/python -I scripts/props.py`.
+  - **What it is:** the M1 cut-out `padlock_iron`, mirrored and 96 plate px wide. It stands at plate (1444, 1052),
+    on the trunk's contents at its left end. Graded to the stage light, softened 0.6 px, with a contact shadow.
+  - **The tag:** "RSA-" over "3072" in Old Standard TT Bold, set at 4× and reduced. The tag is found in the
+    cut-out by colour, and the words are warped onto its quad.
+  - **In front of it:** a pixel of the take that differs from the take's median over all its frames by more than
+    30 (after a 3×3 blur) is a mover. Only movers connected to the trunk's front band, plate [1370, 1058, 1610,
+    1112], hide it. The first test let any mover hide it, and an Official's hand behind the trunk (g2p s543,
+    40 frames) cut into the shackle; the band fixed that. On the swap (`all_front`) every mover counts.
+  - **Outputs:** per take, `assets/gen/clips/<id>/<take>_rsa3072.webm` (VP9, yuva420p, CRF 16; box plate [1390,
+    914, 1498, 1068], frame for frame the take) and `.json`. Sheets `review/m4/props_<take>.jpg`, the box before
+    over after, eight frames, 2×.
+  - **Results:**
+
+    | Take | Shown from | Frames over 10% hidden | Most hidden |
+    | --- | --- | --- | --- |
+    | min_swap_s544 | 64 (fade 6) | 82 | 70% |
+    | min_c4p_s545 | 0 | 10 | 59% |
+    | min_c5p_s545 | 0 | 14 | 68% |
+    | min_d2p_s542 | 0 | 53 | 72% |
+    | min_e2p_s545 | 0 | 0 | 0 |
+    | min_f2p_s545 | 0 | 0 | 0 |
+    | min_g2p_s543 | 0 | 0 | 0 |
+
+    - **Swap:** the stagehand reaching into the trunk (135–150) and walking off in front of it (180–195).
+    - **c4p, c5p:** the Messengers' legs cross in front of it.
+    - **d2p:** the Messenger crosses in front of it and back.
+- **In the edit:** `scripts/stage_public.py` stages each overlay as `props/<take>_rsa3072.webm` and lists it, with
+  its box, under the take's `overlays` in `clips_meta.json`. `remotion/src/components/Clips.tsx` plays it, with
+  `transparent`, over its take at the take's rate, inside the take's crossfade and the push. `npx tsc --noEmit -p .`
+  passes.
+  - **When:** on min_swap_s544 frame 64, about 77.5 s, during "yet R-S-A's proposed" and under the Chrome card
+    quoting "RSA with a modulus of at least 3072 bits".
+  - **Render:** `.venv/bin/python -I scripts/stage_public.py`, then `cd remotion && npx remotion render Edit
+    ../renders/m4_tests/st08_st11_padlock_r2.mp4 --frames=3150-4625 --concurrency=10` (about 27 min, 84 MB). It
+    was bundled before the surtitles and the programme swapped roles (production log 24), so it still has the
+    evidence cards on the bedsheet.
+  - **Sheet:** `.venv/bin/python -I scripts/render_sheet.py renders/m4_tests/st08_st11_padlock_r2.mp4 3150
+    review/m4/st08_st11_padlock_r2.jpg 4 76.6 77.5 77.8 78.6 80.3 82.9 84.6 86.5 88.0 92.5 95.5 118`.
+  - **Zoom:** `review/m4/st08_rsa3072_zoom.jpg`, the trunk under the push from 77.3 to 81.8 s.
+  - **What it shows:** the stagehand's hand is in the trunk at 77.3–77.55 s. The padlock fades in as his arm comes
+    back across it (77.6–77.8 s, partly behind the arm) and stands on the trunk through the swap. Its tag reads
+    RSA-3072 beside the P-384 padlock from 81 s. The Messengers' legs pass in front of it in ST09 and ST10.
+  - **Copy for sending:** `renders/m4_tests/st08_st11_padlock_r2_share.mp4` (28 MB; the same two-pass x264 encode
+    at 4.4 Mbit/s as production log 22).

@@ -1,5 +1,5 @@
 {
- "_doc": "Every random process reads its seed from here by name (series rule). The brief names no seed; main is 541, for the \"five-four-one pages\" of Verse 1 (decisions 4). m1_stills: the seeds of the M1 takes, in order; an item with n takes uses the first n. m3_clips: the seeds of the M3 clips, in order. m3_retakes: the seeds of a clip retake (scripts/clips.py --seeds m3_retakes). m4_inpaint: the seeds of an inpainted change of state (scripts/inpaint.py).",
+ "_doc": "Every random process reads its seed from here by name (series rule). The brief names no seed; main is 541, for the \"five-four-one pages\" of Verse 1 (decisions 4). m1_stills: the seeds of the M1 takes, in order; an item with n takes uses the first n. m3_clips: the seeds of the M3 clips, in order. m3_retakes: the seeds of a clip retake (scripts/clips.py --seeds m3_retakes). m4_inpaint: the seeds of an inpainted change of state (scripts/inpaint.py). m4_retakes2: a second set of four for an M4 retake whose first four (m3_retakes) all failed. m4_retakes3: eight more for the same retake.",
  "main": 541,
  "m1_stills": [
   541,
@@ -22,5 +22,21 @@
   542,
   543,
   544
+ ],
+ "m4_retakes2": [
+  546,
+  547,
+  548,
+  549
+ ],
+ "m4_retakes3": [
+  550,
+  551,
+  552,
+  553,
+  554,
+  555,
+  556,
+  557
  ]
 }

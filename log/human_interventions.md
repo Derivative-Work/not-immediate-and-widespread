@@ -113,3 +113,23 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   fine. I'm good with the sails as-is: it reads (correctly IMO) as a cheap production where the person responsible
   for turning it forgot halfway through. Exchange and company are fine as-is, as are the cuts."
 - **Effect:** decisions 21. M3 is closed.
+
+## 11. 2026-12-07 — ST08's RSA-3072 beat: retake ST08 only
+
+- **What:** The agent reported that its ST08 swap prompt (min_swap) had dropped the brief's second prop gag: a
+  stagehand digs an old padlock labelled RSA-3072 out of the trunk and dusts it off. The human chose, from the
+  agent's options, "Retake ST08 only (Recommended)": new swap takes in which the stagehand at the trunk also lifts
+  out the old iron padlock with a big blank tag, blows the dust off, shows it and puts it back, then hangs the big
+  padlock. The after state is unchanged, so ST09–ST11 stay, and RSA-3072 is set in code on the tag if it is big
+  enough to read; otherwise the surtitle carries it.
+- **Effect:** decisions 22, production log 23.
+
+## 12. 2026-12-07 — ST08's RSA-3072 lock: a code prop on the trunk
+
+- **What:** The agent reported that LTX couldn't fit both ST08 actions into one take: 16 takes on three prompts.
+  Asked for both, it skipped the unhook, and the big padlock appeared on the chain by itself. The one take that did
+  the dust-off turned the stagehand into a fourth Official. The human chose, from the agent's options, "Code prop on
+  the trunk (Recommended)": keep the approved swap (min_swap_s544), and set the M1 old-iron-padlock cut-out on the
+  trunk in code, with an oversized tag lettered RSA-3072. It appears as the stagehand's arm comes up out of the
+  trunk and stays through ST11, behind anyone who passes in front. There is no dust-off motion.
+- **Effect:** decisions 23, production log 23.

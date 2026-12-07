@@ -223,3 +223,43 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - **The Exchange:** the face peeking from the right wing stays in ST13; no code fallback.
 - **The company's entrance:** the traveller closes on the Laboratory and opens on the full company (decisions 18).
 - **The push-ins** (ST04, ST08) keep their cut back to wide on the next section's first word.
+
+## 22. 2026-12-07 — ST08 retaken with the RSA-3072 dust-off (agent, after the human's choice)
+
+- **The gap:** min_swap's prompt (decisions 20) dropped the brief's second ST08 gag, the old padlock labelled
+  RSA-3072 dug out of the trunk and dusted off (human interventions 11). The old ST08 clip (min_b2) had it.
+- **The retake:** `min_swap2` asks the swap stagehand to do both. He drops the small padlock in the trunk, digs out
+  an old rusty iron padlock with a large blank white card tag, blows the dust off and holds it up tag out, puts it
+  back, then hangs the big padlock and walks off. The ending is guided to the same after state, so ST09–ST11 stand.
+  - **Length:** 257 frames, not 241, for the two actions. The edit fills ST08 (7.66 s) by playing it at about 1.12×.
+  - **Why one stagehand:** the trunk is at the right, and the kneeling stagehand is at the far left. A second
+    stagehand crossing to the trunk mid-swap would put two people at the trunk at once.
+- **The tag** is prompted blank. RSA-3072 is set in code (`scripts/placards.py`, tracked like the placards) if the
+  tag is big and steady enough to read. If not, it stays blank, and the surtitle overhead, "P-384, or RSA with a
+  modulus of at least 3072 bits", carries the number.
+- **Outcome:** no take is usable after 16 on three prompts (min_swap2–4; AI changes 7). Superseded by decisions 23.
+
+## 23. 2026-12-07 — The RSA-3072 lock is a prop set in code on the trunk (agent, with the human's choice)
+
+- **As decisions 14 planned it** (human interventions 12): props on cue are M1 cut-outs over the clips, with their
+  words in code. ST08 keeps the approved swap, min_swap_s544.
+- **The prop:** the old iron padlock cut-out (`padlock_iron`), mirrored so its tag hangs toward the trunk.
+  - **Size and place:** 96 plate px wide, standing on the trunk's contents at its left end. Comically large, like
+    the production's P-384 padlock, so that the tag reads at 1080p.
+  - **The tag:** "RSA-" over "3072" in the company's type (Old Standard TT Bold), dark ink on the paper tag.
+  - **Grade:** a warm stage-light grade, a little softness and a soft contact shadow.
+  - **Render:** at plate resolution, so the words stay sharp under the push. The clips are 1280×704, and words
+    painted into them would blur.
+- **When:** it appears at min_swap_s544 frame 64 (about 77.5 s), fading in over 6 frames as the stagehand's arm comes
+  up out of the trunk. That is under the Chrome card quoting "RSA with a modulus of at least 3072 bits". It stays
+  through ST11 and is still there under the next card, "P-384 and larger RSA keys do not protect against quantum
+  computers", the brief's "let viewers draw the inference". Neither prop says anything is broken.
+- **What goes in front:** anything in the take that moves and connects to the trunk's front panel or the floor before
+  it. The ST09 and ST10 Messengers and the departing stagehand pass in front of the trunk, so they hide it. An
+  Official raising a hand behind the trunk doesn't. In the swap every mover counts, since only the stagehand moves.
+- **How it plays:** per take, a transparent VP9 video at plate scale, frame for frame the take
+  (`scripts/props.py`, `config/props.json`). `Clips.tsx` plays it over the take at the take's rate, inside its
+  crossfade and the push. The same machinery serves the brief's other props on cue (planet, box, Telephone note,
+  price tags, scroll).
+- **What's lost:** there is no dust-off motion. The stagehand reaching into the trunk is all that suggests it is dug
+  out.

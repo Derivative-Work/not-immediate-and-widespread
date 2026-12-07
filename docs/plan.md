@@ -147,3 +147,8 @@ the easel sign are still to come (M4). Clips: `review/m3/<take>.jpg`; the recipe
 **Done since the draft** (human interventions 8–9): the lock change in ST08 didn't read. ST08 is now a swap clip
 from the small padlock to the big cardboard one, which stays: ST09–ST11 are remade from the new state, with P-384
 painted on the big padlock (decisions 20, production log 22; `renders/m4_tests/st08_st11_padlock.mp4`).
+
+**ST08's RSA-3072 lock** (human interventions 11–12): LTX couldn't fit the trunk beat into the swap (16 takes on
+three prompts). The old iron padlock, tagged RSA-3072, is a prop set in code on the trunk. It appears as the
+stagehand's arm comes up out of the trunk (about 77.5 s) and stays through ST11, behind anyone who crosses in
+front (decisions 23, production log 23; `renders/m4_tests/st08_st11_padlock_r2.mp4`).

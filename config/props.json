@@ -1,0 +1,67 @@
+{
+ "_doc": "M4: props on cue, set in code over the clips (decisions 14, 23; scripts/props.py). Per prop: 'cutout', an M1 cut-out (assets/gen/cutouts/<name>.png), 'flip' to mirror it; 'base', plate pixels of the middle of its bottom edge, and 'width', its width in plate pixels; 'grade', the stage light on it: a gain per BGR channel times 'brightness'; 'shadow', a soft contact shadow under it [width, height, opacity] in plate pixels; 'tag', the words set on its tag ('lines', in the company's type, 'margin' a fraction of each side, 'ink' BGR, 'top' the fraction of the tag above the words, the hole and its ring), the tag found in the cut-out by its colour; 'occlude', what counts as in front of it: a pixel of the take that differs from the take's own median over all its frames by more than 'diff' (0-255, after a 3x3 blur), opened by 'open' px and grown by 'grow' px, and connected to the 'front' band [x0, y0, x1, y1] (plate pixels: the trunk's front panel and the floor before it) by at least 'front_min_px' clip pixels, so that someone behind the trunk never hides it ('all_front' on a take: every one counts); 'takes', the takes it is in, each optionally with 'from' (the frame it appears on) and 'fade' (frames). Each take gets assets/gen/clips/<id>/<take>_<prop>.webm (VP9 with alpha, frame for frame the take, the prop's box at plate scale), which scripts/stage_public.py stages and remotion/src/components/Clips.tsx plays over the take.",
+ "font": "remotion/public/fonts/OldStandard-Bold.ttf",
+ "props": {
+  "rsa3072": {
+   "cutout": "padlock_iron",
+   "flip": true,
+   "base": [
+    1444,
+    1052
+   ],
+   "width": 96,
+   "grade": {
+    "gain_bgr": [
+     0.82,
+     0.93,
+     1.06
+    ],
+    "brightness": 0.92
+   },
+   "shadow": [
+    70,
+    10,
+    0.45
+   ],
+   "tag": {
+    "lines": [
+     "RSA-",
+     "3072"
+    ],
+    "margin": 0.12,
+    "top": 0.3,
+    "ink": [
+     38,
+     34,
+     32
+    ]
+   },
+   "occlude": {
+    "diff": 30,
+    "open": 1,
+    "grow": 1,
+    "front": [
+     1370,
+     1058,
+     1610,
+     1112
+    ],
+    "front_min_px": 6
+   },
+   "takes": {
+    "min_swap_s544": {
+     "from": 64,
+     "fade": 6,
+     "all_front": true
+    },
+    "min_c4p_s545": {},
+    "min_c5p_s545": {},
+    "min_d2p_s542": {},
+    "min_e2p_s545": {},
+    "min_f2p_s545": {},
+    "min_g2p_s543": {}
+   },
+   "_note": "The brief's prop trunk gag: the old padlock labelled RSA-3072, the interim RSA option (human interventions 12, decisions 23). It stands on the trunk's contents at its left end. In ST08 it appears as the stagehand's arm comes up out of the trunk (min_swap_s544 frame 64, about 77.5 s, under the Chrome card quoting 'RSA with a modulus of at least 3072 bits'), and it stays through ST11."
+  }
+ }
+}

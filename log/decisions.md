@@ -263,3 +263,51 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   price tags, scroll).
 - **What's lost:** there is no dust-off motion. The stagehand reaching into the trunk is all that suggests it is dug
   out.
+
+## 24. 2026-12-07 — The surtitles carry the lyric; the programme carries the notes (human; agent's layout)
+
+- **The change** (human interventions 13): as in a real house, the surtitles over the stage show the words being
+  sung, and the printed programme shows the notes. The evidence cards (sources, dates, tiers) move from the bedsheet
+  to the programme. This replaces decisions 11 and departs from the brief's Surtitles section, which has the cards on
+  the bedsheet. The brief's rules for the cards hold in print: verbatim only inside quotation marks, tiers never
+  rounded up, and real people named only there.
+- **The surtitles** (`remotion/src/lyric.ts`, `Surtitles.tsx`; look.json `surtitle.mode` "lyric"):
+  - One slide per sung line, split in two at the break nearest its middle. Old Standard TT at up to 84 slide px
+    (about 36 px in the frame), smaller when a half-line is long.
+  - Up 0.12 s before the line and held 1.2 s after it, or until the next line is due. The carousel's lamp still dips
+    at each change. Nothing is projected in gaps between sections or in a blackout.
+  - The mode 'evidence' brings the cards back to the bedsheet, as M4 first had it.
+- **The text** (`config/captions.json`, also the source for the planned SRT):
+  - The timing map's lines, as sung. Suno's spellings are turned back into the names they stand for: N-S-A is
+    NSA, P-two-fifty-six C-A's is P-256 CAs, R-S-A twenty-forty-eight is RSA-2048, E-O fourteen-four-twelve is EO
+    14412, T-L-S one-three is TLS 1.3.
+  - Other numbers stay in words, as the brief's lyric has them ("fifty K", "half-one twenty-seven",
+    "thirty-one").
+  - Curly quotes and apostrophes; the line after the trim ("So kindly mi—", 220.00 s) is left out.
+- **The lyric's quotation marks are now on screen.** Three quoted lyric lines read as quotes:
+  - Verse 1: "Dramatic'lly slower than the methods that already exist!"
+  - Verse 2 and the Act 2 chorus: "That discovery is new, and that discovery is valid!"
+  - Bridge: "Not publishing our methods or exact discovery timelines".
+
+  The M5 copy-check now covers them as well as the notes (docs/plan.md). The lyric is the human's and Gemini's, so
+  any mark that doesn't match its source goes to the human.
+- **The programme** (`remotion/src/components/Playbill.tsx`; look.json `playbill`):
+  - **What it is:** the Society's printed playbill, held up by someone in the front row at the bottom left,
+    760×350 frame px, tilted, with a hand's slow drift. Cream stock, a double rule, the company's type, and
+    hedera ornaments (Noto Sans Symbols 2, OFL, added to `remotion/public/fonts`).
+  - **The pages:** the cover first. Then one page per card, laid out as the card was on the bedsheet (Surtitles'
+    `Slide`, scaled to about 0.44, a little larger than the bedsheet showed it). Each page is headed "Notes", the
+    section and the note's number.
+  - **The turn:** each card's page turns over its left edge in 10 frames, finishing 0.3 s before the card's window,
+    on the windows the bedsheet used.
+  - **Print effects:** the Act 2 redactions print as black bars.
+  - **Lighting and the push:** it is in front of the camera. It doesn't push in with the stage, it sits under the
+    camcorder's softness and grain, and a blackout darkens it to 0.3.
+  - **The end cards:** the brief's program insert becomes this same programme at the end.
+- **The trial before the swap:** three playbills carrying the lyric. Cue cards on a flip pad in front of the lens, a
+  line a card; the programme with a couplet a page; and the Book of Words, a section a page with a manicule. Stills
+  are in `review/m4/playbill_lyric_trial.jpg` and the code in `archive/m4_tests/playbill_lyric_trial.tsx.txt`. They
+  were superseded before any was rendered as a clip.
+- **Open:** in the push-ins (ST04, ST08) the page covers the bottom-left corner of the stage. A programme held up
+  in front of a camera would do that. Its size, place and tilt are in look.json.
+- **Updated:** CLAUDE.md (the concept line, the guardrails, the notes' rules, on-screen text).

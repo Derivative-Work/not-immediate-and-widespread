@@ -651,3 +651,33 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
     RSA-3072 beside the P-384 padlock from 81 s. The Messengers' legs pass in front of it in ST09 and ST10.
   - **Copy for sending:** `renders/m4_tests/st08_st11_padlock_r2_share.mp4` (28 MB; the same two-pass x264 encode
     at 4.4 Mbit/s as production log 22).
+
+## 24. 2026-12-07 — The surtitles carry the lyric; the programme carries the notes (CPU)
+
+- **The lyric's text:** `config/captions.json` (new), written from `timing/map.json` by a one-off script in the
+  session. Suno's spellings are turned back into the names they stand for; curly quotes are set; the line after the
+  trim is left out (decisions 24). It is the text the planned SRT will use.
+- **The first trial,** before the human's swap (human interventions 13): three playbills carrying the lyric (cue
+  cards, a programme with a couplet a page, a Book of Words with a manicule).
+  - Stills: `npx remotion still Edit <out> --frame=3075|3162 --props='{"playbill":"cue|programme|book"}'`.
+  - Sheet `review/m4/playbill_lyric_trial.jpg`; code kept in `archive/m4_tests/playbill_lyric_trial.tsx.txt`.
+- **The swap** (`remotion/src/lyric.ts`, `components/Playbill.tsx`, both new; `Surtitles.tsx`, `Edit.tsx`,
+  `Fonts.tsx`; look.json `surtitle.mode` and `playbill`):
+  - **The bedsheet:** the lyric, one slide per sung line.
+  - **The programme:** held up in the front row at the bottom left, one evidence card a page. It uses the
+    bedsheet's card layout (`Slide`, now exported) and its windows.
+  - **Ornaments:** Noto Sans Symbols 2 (OFL) added to `remotion/public/fonts`, with its licence and source.
+  - **Checks:** `npx tsc --noEmit -p .` passes.
+  - **Stills:** frames 3075, 3161, 3300, 3990 and 1950; sheets `review/m4/surtitles_programme_flip.jpg` and
+    `review/m4/programme_notes_zoom.jpg`.
+- **Test render:** `cd remotion && npx remotion render Edit ../renders/m4_tests/flip_064_080.mp4 --frames=2820-3300
+  --concurrency=10`. That is 64–80 s: the end of the Act 1 chorus, the ST06 blackout, Verse 2 to the ST08 push. It
+  took about 7 min and came to 29 MB.
+  - **Sheet:** `.venv/bin/python -I scripts/render_sheet.py renders/m4_tests/flip_064_080.mp4 2820
+    review/m4/flip_064_080.jpg 4 64.5 66.6 67.6 68.2 68.35 69.6 71.95 72.6 75.3 75.4 77.0 79.3`.
+  - **What it shows:** a slide per line with the lamp dip between them, and nothing on the sheet in the
+    blackout. In the blackout the programme dims to 0.3 and turns to the first Verse 2 note (68.14–68.48 s).
+    Each page turns over its left edge in 10 frames. Under the ST08 push the programme stays put and clears the
+    kneeling stagehand.
+  - **Copy:** `renders/m4_tests/flip_064_080_share.mp4` (17 MB, two-pass x264 at 8 Mbit/s). The render itself
+    is under the 30 MiB upload limit and was sent as it is.

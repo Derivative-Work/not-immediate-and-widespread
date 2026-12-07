@@ -14,7 +14,7 @@ message 33).
 | M2 | Section composites (done 2026-12-07: production log 12, 14, 16; approved, decisions 16) | One still per section: plate + flat + cast, the plate locked so the frame never moves | Approve the four composites | FLUX.2 [dev] |
 | M3 | Motion (done 2026-12-07: production log 17–22; gate answered, human interventions 10, decisions 21) | An img2vid pass per composite, sized to its shots (`timing/map.json`); loops for the stagehands, messengers and company; the blackouts; the fallback (stills with Remotion sway, bob, slide) for any chorus that fails | Pick clips | LTX-2.3 |
 | M4 | Assembly in Remotion | Cuts on the map, blackouts, push-ins, the surtitles keystoned into the bedsheet, all words in code (easel sign, placards, board, scroll, price tags), the camcorder look, the pre-show announcement, the program insert and errata slip | Approve the cut | No |
-| M5 | Checks | Copy-check every quote against its primary page; the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
+| M5 | Checks | Copy-check every quote against its primary page (the notes, and the lyric's three quoted lines now on the surtitles: decisions 24); the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
 | M6 | Release day | Recheck the news (a disclosure, the contractor rule, Bitcoin Core's proposals); update the last surtitles and the program insert | Release | No |
 
 ## The take against the brief (M0)
@@ -39,7 +39,8 @@ Shot spans are in `timing/map.json` and production log 5.
 - **The ending:** the agent's trim fades out by 219.90 s for now; the human's trim replaces it (decisions 7).
 - **Blackouts:** ST14a added; all three snap with the music (decisions 8, 9).
 - **The Much Hedging Amateur Operatic Society**; "usually played by Claude" stands (decisions 10).
-- **On-screen text:** the surtitles only, besides the set's own words; lyrics in an SRT (decisions 11).
+- **On-screen text:** ~~the surtitles only, besides the set's own words; lyrics in an SRT (decisions 11).~~
+  Replaced: the surtitles carry the lyric and the programme the notes (human interventions 13, decisions 24).
 - **Licences** confirmed. **M1 on the GPU now:** "This is the highest priority project."
 
 <details><summary>The M0 questions as asked</summary>
@@ -152,3 +153,7 @@ painted on the big padlock (decisions 20, production log 22; `renders/m4_tests/s
 three prompts). The old iron padlock, tagged RSA-3072, is a prop set in code on the trunk. It appears as the
 stagehand's arm comes up out of the trunk (about 77.5 s) and stays through ST11, behind anyone who crosses in
 front (decisions 23, production log 23; `renders/m4_tests/st08_st11_padlock_r2.mp4`).
+
+**The surtitles and the programme swap roles** (human interventions 13, decisions 24). The bedsheet projects the
+lyric a line at a time. The evidence cards are the notes in the Society's printed programme, held up in the front row
+and turned as each card comes up.

@@ -1,5 +1,8 @@
-// The surtitles (brief, Surtitles): a slide projected onto the bedsheet above the stage, the quote on top and the
-// source, date and tier underneath. Cards come from config/surtitles.json, timed on their lyric lines; cards that
+// The surtitles: a slide projected onto the bedsheet above the stage. As a house's surtitles do, they carry the words
+// being sung, one slide per line (look.json surtitle.mode 'lyric'; src/lyric.ts; human interventions 13, decisions
+// 24). The brief's evidence cards (config/surtitles.json: the quote on top, the source, date and tier underneath)
+// moved to the programme's notes (Playbill.tsx), which lays out each card with Slide, below; mode 'evidence' projects
+// them here again, as M4 first had it. Cards come timed on their lyric lines; cards that
 // share a span split it evenly, and a later card takes over from an earlier one. The slide is corner-pinned into the
 // sheet: a projector can't darken a lit sheet, so the slide brightens it (screen) and the type is where the light
 // isn't (multiply), a little soft, softer at the edges.
@@ -7,6 +10,7 @@ import React from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 import {pinMatrix, insetQuad, Quad} from '../look/pin';
 import {CARDS, clamp, FPS, LINES, LOOK, PS, songS} from '../config';
+import {lyricWindows, split2, tie} from '../lyric';
 
 type Win = {card: any; start: number; end: number};
 
@@ -27,7 +31,8 @@ export const windows = (cards: any[] = CARDS.filter((c) => !c.optional)): Win[] 
   return split.map((w, i) => ({...w, end: Math.min(w.end, split[i + 1]?.start ?? Infinity)}));
 };
 
-const WINDOWS = windows();
+const WINDOWS = LOOK.surtitle.mode === 'evidence' ? windows() : [];
+const LYRIC = LOOK.surtitle.mode === 'evidence' ? [] : lyricWindows();
 const S = LOOK.surtitle;
 const [SW, SH] = LOOK.projection.slide as [number, number];
 
@@ -40,8 +45,22 @@ const Quote: React.FC<{q: string; redact?: string[]}> = ({q, redact}) => {
   ))}”</>);
 };
 
-/** One slide, laid out in slide pixels (projection.slide). */
-const Slide: React.FC<{card: any}> = ({card}) => {
+/** A sung line's slide: the line in two, as large as fits. */
+const LyricSlide: React.FC<{text: string}> = ({text}) => {
+  const [a, b] = split2(text);
+  const pad = 70;
+  const size = Math.min(S.lyric_px, (SW - 2 * pad) / (S.lyric_em_per_char * Math.max(a.length, b.length)));
+  return (
+    <div style={{width: SW, height: SH, padding: `0 ${pad}px`, boxSizing: 'border-box', display: 'flex',
+      alignItems: 'center', justifyContent: 'center', fontFamily: S.font, color: LOOK.projection.ink,
+      fontSize: size, lineHeight: 1.16, textAlign: 'center'}}>
+      <div>{tie(a)}{b ? <><br />{tie(b)}</> : null}</div>
+    </div>
+  );
+};
+
+/** One evidence card, laid out in slide pixels (projection.slide): on the bedsheet, or printed in the programme. */
+export const Slide: React.FC<{card: any}> = ({card}) => {
   const quotes: any[] = card.quotes ?? [];
   const chars = quotes.reduce((n, q) => n + q.q.length, 0) + (card.say?.length ?? 0);
   const k = Math.min(1.25, Math.sqrt(210 / Math.max(chars, 1)));  // long cards set smaller, short ones larger
@@ -74,7 +93,8 @@ const Slide: React.FC<{card: any}> = ({card}) => {
 export const Surtitles: React.FC = () => {
   const frame = useCurrentFrame();
   const t = songS(frame);
-  const w = WINDOWS.find((x) => t >= x.start && t < x.end);
+  const lw = LYRIC.find((x) => t >= x.start && t < x.end);
+  const w = lw ?? WINDOWS.find((x) => t >= x.start && t < x.end);
   if (!w) return null;
   // A slide change: the lamp dips for a few frames as the carousel turns.
   const dip = 4 / FPS;
@@ -90,7 +110,7 @@ export const Surtitles: React.FC = () => {
         filter: `blur(${P.edge_blur_px}px)`}} />
       <div style={{position: 'absolute', left: 0, top: 0, width: SW, height: SH, transformOrigin: '0 0', transform: m,
         mixBlendMode: 'multiply', filter: `blur(${P.blur_px}px)`}}>
-        <Slide card={w.card} />
+        {lw ? <LyricSlide text={lw.text} /> : <Slide card={(w as Win).card} />}
       </div>
     </AbsoluteFill>
   );

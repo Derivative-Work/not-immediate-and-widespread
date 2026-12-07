@@ -4,8 +4,9 @@ Working name: Sitting On It (the brief, this repository). A Gilbert & Sullivan-s
 P" rumours, the undisclosed cryptography findings and the vague official statements around them, staged as the Much
 Hedging Amateur Operatic Society's one-night run (an invented village company), filmed from the back of a parish hall on
 one locked camcorder. The production is visibly cheap, and that's the joke: institutions that won't show their work,
-staged by a company that can't afford to hide theirs. Projected surtitles carry every source, date and evidence tier;
-the lyric never has to. The words are Gemini's, revised by the human: Claude stepped aside as lyricist, citing a
+staged by a company that can't afford to hide theirs. As in a real house, the projected surtitles carry the words
+being sung, and the printed programme, held up in the front row, carries every source, date and evidence tier as
+its notes, so the lyric never has to (decisions 24; the brief has them on the surtitles). The words are Gemini's, revised by the human: Claude stepped aside as lyricist, citing a
 conflict of interest, and a later Claude draft was stopped by an automated safety system with no reason given. The
 pre-show announcement and the understudy slip say so. The human approves at each milestone gate (M1–M6), picks takes,
 and supplies what the agent can't reach (Suno, other labs' apps for the audits, and the Stage Manager's two bookends,
@@ -24,16 +25,16 @@ Gemini's v2 was written from in `docs/lyric_brief_v2.md`, the Suno take in `docs
   wrote the brief. Any audit finding Claude rejects goes to the human. Don't suggest the stopped draft was Anthropic
   shielding itself; state each refusal with the reason it gave, or that it gave none, and stop there. Don't name or
   guess the artist Suno matched. Show no workarounds for either filter.
-- **Guardrails (brief, cautions):** no guessing on stage (no prop, sign or surtitle says any algorithm, curve or key
-  size is broken); no real people on stage (individuals appear only on surtitle cards, named and sourced; check every
+- **Guardrails (brief, cautions):** no guessing on stage (no prop, sign, surtitle or note says any algorithm, curve or
+  key size is broken); no real people on stage (individuals appear only in the programme's notes, named and sourced; check every
   generated face against the story's cast); no logos or trade dress (company and newspaper names as plain text only);
   nothing from *The Mikado* and nothing copied from a known production (generic Victorian and Edwardian dress); no
   composer, opera or song names in any prompt; no trading signals. Every word on screen is made in code: prompt every
   sign, placard, board and scroll blank. Avoid the series' devices: Effective Immediately's rising board hands, All
   Systems Operational's broadcast frame, Did Not Sign Up's camera clocks (no timestamp overlay), Sandbox Rhapsody's
   operatic look.
-- **Surtitles:** verbatim only inside quotation marks, copied from the primary page, never from the lyric or a news
-  summary. Tier tags RUMOUR · REPORTED (UNCONFIRMED) · OFFICIAL STATEMENT · PUBLISHED · VERIFIED, never rounded up.
+- **Programme notes** (the brief's surtitle cards, `config/surtitles.json`): verbatim only inside quotation marks,
+  copied from the primary page, never from the lyric or a news summary. Tier tags RUMOUR · REPORTED (UNCONFIRMED) · OFFICIAL STATEMENT · PUBLISHED · VERIFIED, never rounded up.
 - **Audio:** Suno's take as generated (`audio/song/sitting-on-it-suno.wav`, 220.76 s, "The Rumor Mill") and its 11
   Suno Studio stems (`audio/stems/suno/`), all on one timeline. The stems are separations: timings from the stems,
   levels from the song. No fixed grid: beats are tracked (about 136 bpm; the take doesn't accelerate, AI changes 3).
@@ -47,8 +48,9 @@ Gemini's v2 was written from in `docs/lyric_brief_v2.md`, the Suno take in `docs
   One git commit per logged step. A contact sheet for every render goes to `review/<shot>.jpg`.
 - **Seeds:** every random process reads its seed from `config/seeds.json`; main seed 541 (decisions 4).
 - **Shot IDs** (ST01–ST18, ST14a) never change: inserts take a letter suffix, removals retire their ID.
-- **On screen:** the surtitles are the only captions (no lyric captions; an SRT for the upload); every blackout snaps
-  with the music; the agent's trim fades the song out by 219.90 s until the human's replaces it (decisions 7–11).
+- **On screen:** the surtitles are the lyric, one slide per sung line (`config/captions.json`; an SRT for the upload
+  too); the programme's notes are the evidence; no other captions (decisions 24, replacing 11). Every blackout snaps
+  with the music; the agent's trim fades the song out by 219.90 s until the human's replaces it (decisions 7–10).
 - **Large files** (audio, generated assets, renders, the edit) stay out of git; run `scripts/manifest.sh` after adding
   any. Log the command that regenerates them. Check `df -h ~` before big renders (91 GB free at setup).
 - **Sibling projects** in `~/Projects` are reference only: read them for method, never modify them.

@@ -1,11 +1,13 @@
 // The edit (M4, first pass): the pre-roll (the pre-show announcement's placeholder, decisions 6), then the song on
-// the map, the surtitles in the bedsheet, the camcorder over everything, and the agent's trim (decisions 7).
+// the map, the surtitles in the bedsheet (the lyric) and the programme held up in the hall (the notes: decisions 24),
+// the camcorder over everything, and the agent's trim (decisions 7).
 import React from 'react';
 import {AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {clamp, LOOK, PRE_F, sec, songS} from './config';
 import {Fonts} from './Fonts';
 import {Stage} from './components/Stage';
 import {Surtitles} from './components/Surtitles';
+import {Playbill} from './components/Playbill';
 import {Camcorder} from './look/Camcorder';
 
 export const Edit: React.FC = () => {
@@ -16,7 +18,7 @@ export const Edit: React.FC = () => {
     <AbsoluteFill style={{background: '#000'}}>
       <Fonts />
       <AbsoluteFill style={{opacity: fade}}>
-        <Camcorder><Stage><Surtitles /></Stage></Camcorder>
+        <Camcorder><Stage><Surtitles /></Stage><Playbill /></Camcorder>
       </AbsoluteFill>
       <Sequence from={PRE_F} durationInFrames={sec(T.silent_by_s) + 1}>
         <Audio src={staticFile('gen/song.wav')}

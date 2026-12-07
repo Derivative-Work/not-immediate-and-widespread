@@ -1,0 +1,209 @@
+// The lyric on a playbill (human interventions 13; decisions 24, trial): the Society's printed Book of Words,
+// turned as the song goes. Three variants to compare (look.json "playbill"; pick one per render with
+// --props='{"playbill":"<variant>"}'):
+//   cue:       cue cards on a flip pad held up in front of the lens, one line per card, flipped over the top on each
+//              line;
+//   programme: the programme held up in the front row, bottom right, a couplet a page, the page turned on each
+//              couplet, a manicule at the line being sung;
+//   book:      the Book of Words open in the front row, bottom left, a section a page, turned in the blackout
+//              before each section, the manicule following the lines.
+// They are in the hall, in front of the camera, so they don't push in with the stage, they sit under the camcorder's
+// softness and grain, and a blackout darkens them. The words come from config/captions.json (the timing map's lines
+// as they read), set in the company's type; the ornaments are Noto Sans Symbols 2's.
+import React from 'react';
+import {Easing, getInputProps, interpolate, random, useCurrentFrame} from 'remotion';
+import captions from '../../../config/captions.json';
+import {clamp, EDIT, FPS, LINES, LOOK, SEED, songS} from '../config';
+import {shotAt} from './Stage';
+
+const CAP = captions as any;
+const P = LOOK.playbill as any;
+const ORN = "'Noto Sans Symbols 2'";
+const FACE = LOOK.surtitle.font as string;
+
+type Page = {start: number; section: string | null; keys: string[]};
+const KEYS = Object.keys(CAP.lines);
+const secOf = (k: string) => k.split('|')[0];
+
+/** A variant's pages, each turned to at its start (song seconds): the cover first, then a line, a couplet or a
+ * section a page. A section's first page is turned in the gap before it (the blackout, where there is one). */
+const pages = (per: string, lead: number): Page[] => {
+  const out: Page[] = [{start: -1e9, section: null, keys: []}];
+  const groups: string[][] = [];
+  KEYS.forEach((k, i) => {
+    const prev = KEYS[i - 1];
+    const newSec = !prev || secOf(prev) !== secOf(k);
+    const g = groups[groups.length - 1];
+    if (per === 'line' || newSec || (per === 'couplet' && g.length === 2)) groups.push([k]);
+    else g.push(k);
+  });
+  groups.forEach((g) => {
+    const first = LINES[g[0]];
+    const i = KEYS.indexOf(g[0]);
+    const prev = i > 0 ? LINES[KEYS[i - 1]] : null;
+    const opens = !prev || secOf(KEYS[i - 1]) !== secOf(g[0]);
+    const start = opens && prev && per !== 'line' ? Math.max(prev.end + 0.2, Math.min((prev.end + first.start) / 2, first.start - lead))
+      : first.start - lead;
+    out.push({start, section: secOf(g[0]), keys: g});
+  });
+  return out;
+};
+
+/** The line being sung, or the last one sung. */
+const current = (t: number) => {
+  let cur: string | null = null;
+  KEYS.forEach((k) => { if (LINES[k].start - 0.12 <= t) cur = k; });
+  return cur;
+};
+
+/** Split a line in two at the break nearest its middle: punctuation first, then a space. */
+const split2 = (s: string): [string, string] => {
+  if (s.length < 34) return [s, ''];
+  const mid = s.length / 2;
+  let best = -1;
+  [/[,;:!—]\s?/g, /\s/g].some((re) => {
+    let m: RegExpExecArray | null;
+    while ((m = re.exec(s))) {
+      const at = m.index + m[0].length;
+      if (at > s.length * 0.3 && at < s.length * 0.72 && (best < 0 || Math.abs(at - mid) < Math.abs(best - mid))) best = at;
+    }
+    return best > 0;
+  });
+  return best > 0 ? [s.slice(0, best).trim(), s.slice(best).trim()] : [s, ''];
+};
+
+/** Keep a one- or two-letter word after an opening quote with the next word (no “a | significant threat”). */
+const tie = (s: string) => s.replace(/“(\S{1,2}) /g, '“$1\u00a0');
+
+/** A hand's slow drift: a few seeded sines (px and degrees). */
+const drift = (t: number, amp: number, key: string) => {
+  const s = (i: number) => random(`${SEED}-${key}-${i}`);
+  const w = (i: number) => Math.sin(t * (0.35 + s(i) * 0.6) * 2 * Math.PI + s(i + 9) * 6.28);
+  return {x: amp * (w(1) * 0.7 + w(2) * 0.3), y: amp * (w(3) * 0.7 + w(4) * 0.3), r: amp * 0.18 * w(5)};
+};
+
+/** Printed paper: cream stock, a little fibre and foxing, ink that bites. */
+const Paper: React.FC<{w: number; h: number; children: React.ReactNode; rule?: boolean; style?: React.CSSProperties}> = ({w, h, children, rule = true, style}) => (
+  <div style={{position: 'absolute', left: 0, top: 0, width: w, height: h, background: P.paper, overflow: 'hidden',
+    boxShadow: 'inset 0 0 38px rgba(120, 92, 50, 0.28)', fontFamily: FACE, color: P.ink,
+    textShadow: `0 0 0.7px ${P.ink}`, ...style}}>
+    <svg width={w} height={h} style={{position: 'absolute', left: 0, top: 0, mixBlendMode: 'multiply', opacity: 0.32}}>
+      <filter id={`fibre-${w}`}>
+        <feTurbulence type="fractalNoise" baseFrequency="0.55 0.08" numOctaves="3" seed={SEED} />
+        <feColorMatrix type="matrix" values="0 0 0 0 0.62  0 0 0 0 0.55  0 0 0 0 0.44  0 0 0 -1.1 1.05" />
+      </filter>
+      <rect width="100%" height="100%" filter={`url(#fibre-${w})`} />
+    </svg>
+    {rule ? <div style={{position: 'absolute', inset: 12, border: `3px solid ${P.ink}`, outline: `1px solid ${P.ink}`,
+      outlineOffset: -8, opacity: 0.85}} /> : null}
+    <div style={{position: 'absolute', inset: 0}}>{children}</div>
+  </div>
+);
+
+const Head: React.FC<{text: string; size: number}> = ({text, size}) => (
+  <div style={{fontSize: size, letterSpacing: size * 0.16, textTransform: 'uppercase', textAlign: 'center'}}>
+    <span style={{fontFamily: ORN, fontSize: size * 0.95, letterSpacing: 0, marginRight: size * 0.5}}>❧</span>
+    {text}
+    <span style={{fontFamily: ORN, fontSize: size * 0.95, letterSpacing: 0, marginLeft: size * 0.5, display: 'inline-block',
+      transform: 'scaleX(-1)'}}>❧</span>
+  </div>
+);
+
+const Cover: React.FC<{w: number; h: number; k: number}> = ({w, h, k}) => (
+  <Paper w={w} h={h}>
+    <div style={{display: 'flex', flexDirection: 'column', height: '100%', alignItems: 'center', justifyContent: 'center',
+      textAlign: 'center', gap: 6 * k}}>
+      <div style={{fontSize: 17 * k, letterSpacing: 2.5 * k, textTransform: 'uppercase'}}>{CAP.cover[0]}</div>
+      <Head text={CAP.cover[1]} size={15 * k} />
+      <div style={{fontSize: 40 * k, fontWeight: 700, lineHeight: 1.05}}>{CAP.cover[2]}</div>
+    </div>
+  </Paper>
+);
+
+/** A page's words. 'card': the line in two, large; 'list': each line a paragraph, the manicule at the one being sung. */
+const Words: React.FC<{page: Page; w: number; h: number; t: number; layout: 'card' | 'list'; size: number}> = ({page, w, h, t, layout, size}) => {
+  if (!page.section) return <Cover w={w} h={h} k={size / 30} />;
+  const title = CAP.sections[page.section] as string;
+  if (layout === 'card') {
+    const [a, b] = split2(CAP.lines[page.keys[0]]);
+    return (
+      <Paper w={w} h={h}>
+        <div style={{position: 'absolute', top: P.cue.text_top, left: 0, right: 0, textAlign: 'center'}}>
+          <Head text={title} size={size * 0.34} />
+          <div style={{fontSize: size, lineHeight: 1.12, marginTop: size * 0.16}}>{tie(a)}<br />{tie(b)}</div>
+        </div>
+      </Paper>
+    );
+  }
+  const cur = current(t);
+  return (
+    <Paper w={w} h={h}>
+      <div style={{position: 'absolute', top: size * 1.2, left: size * 2.2, right: size * 1.6}}>
+        <Head text={title} size={size * 0.52} />
+        <div style={{marginTop: size * 0.5}}>
+          {page.keys.map((k) => (
+            <div key={k} style={{position: 'relative', fontSize: size, lineHeight: 1.18, paddingLeft: size * 0.8,
+              textIndent: -size * 0.8, marginBottom: size * 0.22}}>
+              {k === cur ? <span style={{position: 'absolute', left: -size * 1.6, top: size * 0.02, fontFamily: ORN,
+                fontSize: size * 1.05, textIndent: 0}}>☛</span> : null}
+              {tie(CAP.lines[k])}
+            </div>
+          ))}
+        </div>
+      </div>
+    </Paper>
+  );
+};
+
+export const Playbill: React.FC = () => {
+  const frame = useCurrentFrame();
+  const t = songS(frame);
+  const variant = ((getInputProps() as any).playbill ?? P.variant) as string;
+  const V = P[variant];
+  if (!V || t < P.from_s) return null;
+  const pg = pages(V.per, V.lead_s);
+  let i = 0;
+  pg.forEach((p, j) => { if (p.start <= t) i = j; });
+  const dur = V.turn_frames / FPS;
+  const k = i > 0 ? interpolate(t, [pg[i].start, pg[i].start + dur], [0, 1], {...clamp, easing: Easing.inOut(Easing.quad)}) : 1;
+  const [w, h] = V.size as [number, number];
+  const layout = V.per === 'line' ? 'card' : 'list';
+  const shot = shotAt(t);
+  const lit = EDIT.shots[shot.id]?.blackout ? P.blackout_brightness : 1;
+  const fadeIn = interpolate(t, [P.from_s, P.from_s + 1], [0, 1], clamp);
+  const d = drift(t, V.drift_px, variant);
+  const under = <Words page={pg[i]} w={w} h={h} t={t} layout={layout} size={V.type_px} />;
+  const over = k < 1 ? <Words page={pg[i - 1]} w={w} h={h} t={t} layout={layout} size={V.type_px} /> : null;
+  // The turn: a cue card swings up over the pad's top edge; a page turns over its left edge (the fold).
+  const turn = V.turn === 'flip'
+    ? {transformOrigin: '50% 0', transform: `rotateX(${95 * k}deg)`}
+    : {transformOrigin: '0 50%', transform: `rotateY(${-95 * k}deg)`};
+  const shade = 1 - 0.45 * Math.sin(Math.min(k, 1) * Math.PI / 2);
+  return (
+    <div style={{position: 'absolute', left: V.at[0] + d.x, top: V.at[1] + d.y, width: w, height: h,
+      transform: `perspective(1800px) rotateX(${V.tilt[0]}deg) rotateY(${V.tilt[1]}deg) rotate(${V.tilt[2] + d.r}deg)`,
+      transformOrigin: '50% 100%', opacity: fadeIn, filter: `brightness(${(V.light * lit).toFixed(3)}) sepia(${V.sepia})`,
+      boxShadow: '0 10px 28px rgba(0,0,0,0.55)'}}>
+      {under}
+      {over ? <div style={{position: 'absolute', inset: 0, perspective: V.turn === 'flip' ? 1400 : 2800, perspectiveOrigin: V.turn === 'flip' ? '50% 0' : '0 50%'}}>
+        <div style={{position: 'absolute', inset: 0, ...turn, filter: `brightness(${shade.toFixed(3)})`, backfaceVisibility: 'hidden'}}>
+          {over}
+        </div>
+      </div> : null}
+      {V.turn === 'flip' ? <Rings w={w} /> : null}
+    </div>
+  );
+};
+
+/** The flip pad's wire binding along the top. */
+const Rings: React.FC<{w: number}> = ({w}) => {
+  const n = Math.floor(w / 26);
+  return (
+    <div style={{position: 'absolute', left: 0, top: -9, width: w, height: 22, display: 'flex', justifyContent: 'space-evenly'}}>
+      {[...Array(n).keys()].map((i) => (
+        <div key={i} style={{width: 9, height: 20, borderRadius: 5, border: '2.5px solid #3a3836', borderBottomColor: 'transparent',
+          background: 'transparent'}} />
+      ))}
+    </div>
+  );
+};

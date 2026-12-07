@@ -5,6 +5,7 @@ import {continueRender, delayRender, staticFile} from 'remotion';
 const FACES: [string, string, string][] = [
   ['Old Standard TT', 'fonts/OldStandard-Regular.ttf', '400'],
   ['Old Standard TT', 'fonts/OldStandard-Bold.ttf', '700'],
+  ['Noto Sans Symbols 2', 'fonts/NotoSansSymbols2-Regular.ttf', '400'],
 ];
 
 export const Fonts: React.FC = () => {

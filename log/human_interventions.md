@@ -133,3 +133,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   trunk in code, with an oversized tag lettered RSA-3072. It appears as the stagehand's arm comes up out of the
   trunk and stays through ST11, behind anyone who passes in front. There is no dust-off motion.
 - **Effect:** decisions 23, production log 23.
+
+## 13. 2026-12-07 — The lyric on screen; the surtitles and the programme swap roles
+
+- **What:** The human asked: "Let's also try some options for burned in subtitles. I'm thinking a playbill of sorts
+  that is turned periodically". While the agent was trying three playbill variants for the lyric, the human added:
+  "Hm let's flip the surtitles and playbill to match how they would actually be used in a theater context".
+- **Effect:** the surtitles project the lyric, one line at a time, and the programme, held up in the front row,
+  carries the evidence cards as its notes. This replaces decisions 11 (the human's M0 answer 9: the surtitles as the
+  only on-screen text). Decisions 24, production log 24.

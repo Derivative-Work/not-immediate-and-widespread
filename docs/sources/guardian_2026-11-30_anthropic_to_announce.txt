@@ -1,0 +1,209 @@
+Skip to main content
+Skip to navigation
+Support the Guardian
+Fund independent journalism with $15 per month
+Make a year-end gift
+Sign in
+US
+The Guardian - Back to home
+The Guardian
+News
+Opinion
+Sport
+Culture
+Lifestyle
+Show more
+News
+Opinion
+Sport
+Culture
+Lifestyle
+Search input
+google-search
+Search
+Support us
+Print subscriptions
+Newsletters
+Download the app
+Digital Archive
+Guardian Licensing
+Advertise with us
+Live events
+About Us
+The Guardian app
+Video
+Podcasts
+Pictures
+Inside the Guardian
+Guardian Weekly
+Crosswords
+Puzzles & games
+Corrections
+Tips
+UK
+US politics
+World
+Climate crisis
+Middle East
+Ukraine
+Football
+Newsletters
+Business
+Environment
+UK politics
+Science
+Tech
+Global development
+Obituaries
+View image in fullscreen
+The new Anthropic algorithm affects a standard of encryption promoted by the US’s National Institute of Standards and Technology. Photograph: Shannon Stapleton/Reuters
+Anthropic
+Anthropic says it has cracked form of advanced data protection encryption
+
+AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat
+
+What is Anthropic’s encryption breakthrough and how will it affect data security?
+
+Aisha Down and Dan Milmo
+Mon 30 Nov 2026 19.00 EST
+Share
+Prefer the Guardian on Google
+
+Anthropic has said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers.
+
+The revelation came as the $1.3tn (£1tn) company behind the Claude AI chatbot revealed it was delaying development of its next model by at least six weeks in order to reduce the safety threat, as concerns mount over the risk posed by the escalating pace of AI breakthroughs.
+
+“Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers,” a post from the company’s X account reads.
+
+The new Anthropic algorithm affects the ML-KEM and ML-DSA standards of encryption that have been promoted by the US’s National Institute of Standards and Technology and are now widely used.
+
+ML-KEM and ML-DSA were intended to keep information secure in a world in which quantum computers were able to break an older set of algorithms developed to protect secure information such as bank transfer instructions, diplomatic cables and personal messages.
+
+What is Anthropic’s encryption breakthrough and how will it affect data security?
+Read more
+
+Anthropic’s announcement will call into question the safety of these standards. Crucially, however, it is unlikely to cause chaos in the immediate term, because what Anthropic appears to have found is a quantum algorithm – and therefore requires a quantum computer to execute.
+
+“The results do not have practical, real-world consequences for today’s security systems,” the company’s X post reads. “We tested whether [the method] could be extended to pose a practical threat to widely-deployed security schemes—it could not.”
+
+The finding will instead mean time and cost for the cloud providers, VPNs and messaging apps that use the standard – from Signal to Amazon to the US’s National Security Agency. They will have to find a different way to keep the world’s information safe amid rapid advances in both quantum computing and the capabilities of artificial intelligence.
+
+The algorithm Anthropic has found will still be difficult to deploy in a post-quantum future, according to the company, which means it is unclear what immediate impact the breakthrough will have.
+
+Concerns will grow about what else leading AI companies may have uncovered during a recent series of mathematical advances.
+
+Scott Aaronson, a pre-eminent theoretical computer scientist, told the Guardian he had been aware of the encryption breakthrough for some time, and that it was very plausible – given recent developments – that other revelations could follow. So far, a more commonly used form of encryption, RSA, is untouched.
+
+“We don’t know what else might come,” Aaronson said. “If there’s a classical algorithm to break RSA, then I think it’s almost certain that AI will be the thing that discovers it.”
+
+skip past newsletter promotion
+Free newsletter |
+Weekly
+
+Sign up to TechScape
+
+A weekly dive in to how technology is shaping our lives
+
+Enter your email
+Sign up
+
+after newsletter promotion
+
+AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe
+Read more
+
+Anthropic has been contacted for comment.
+
+Dario Amodei, Anthropic’s chief executive, also announced a six-week development pause that will be extended further if Anthropic is not satisfied with progress in making cutting-edge models safer.
+
+In a blogpost published on Monday, Amodei wrote that more progress was needed in alignment, the industry term for ensuring AI adheres to human values and goals. “We recently decided that, to train the next generation of models, we would require a higher standard of alignment and security than we had at that time,” Amodei wrote.
+
+The initial training phase of Anthropic’s next AI model – the technology that underpins tools such as chatbots – will be delayed as a result.
+
+The Anthropic boss said the self-imposed delay was “very substantial” in the context of a highly competitive industry and added the slowdown was not due to a specific incident or “credible concern”.
+
+Without addressing Anthropic’s revelation, Sam Altman – the CEO of rival firm OpenAI – weighed in on Monday with a blogpost titled “People must remain in control of the future”. He cautioned that even if a “perfectly aligned” AI system were built, it would be “vastly beyond our understanding” and “may also be beyond our control”. Altman said every frontier lab should commit to building AI in a way that ensures humans stay in control.
+
+Explore more on these topics
+Anthropic
+AI (artificial intelligence)
+Computing
+Encryption
+Data and computer security
+news
+Share
+Reuse this content
+More on this story
+What is Anthropic’s encryption breakthrough and how will it affect data security?
+6d ago
+Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day of trading
+20 Nov 2026
+Anthropic targets valuation of up to $1.4tn in stock market flotation
+10 Nov 2026
+Anthropic’s Claude AI model accessed Georgia voter data in US
+26 Oct 2026
+Anthropic sued for allegedly using 274 Elvis Presley songs to train AI models
+25 Oct 2026
+AI firm Anthropic to commit 5% of shares to fund for ‘public good’
+19 Oct 2026
+Anthropic ‘warns of existential AI risks to humanity’ in IPO document
+29 Sept 2026
+Architect of UK’s AI strategy joins Anthropic amid conflict of interest warning
+2 Sept 2026
+Anthropic investigates report of rogue access to hack-enabling Mythos AI
+22 Apr 2026
+Most viewed
+News
+Opinion
+Sport
+Culture
+Lifestyle
+Original reporting and incisive analysis, direct from the Guardian every morning
+Sign up for our email
+About us
+Help
+Complaints & corrections
+Contact us
+Tip us off
+SecureDrop
+Privacy policy
+Cookie policy
+Tax strategy
+Terms & conditions
+All topics
+All writers
+Newsletters
+Digital newspaper archive
+Bluesky
+Facebook
+Instagram
+LinkedIn
+Threads
+TikTok
+YouTube
+Advertise with us
+Guardian Labs
+Work with us
+Accessibility settings
+ 
+Back to top
+© 2026 Guardian News & Media Limited or its affiliated companies. All rights reserved. (dcr, b)
+Now live: Our critical year-end fundraiser
+Year-end fundraiser
+$1,570,210 of $2,000,000 goal
+
+The Guardian has something US newsrooms don’t: guaranteed independence. With no billionaire or big corporate owner, our journalists are free to scrutinize the rich and powerful, not take orders from them.
+
+Please help us reach our year-end goal: even $5 helps, and it takes just 37 seconds. For the most impact (and to see far fewer fundraising requests like this) please consider a monthly gift. Thank you for protecting the free press.
+
+Support once from just $1
+Support once from just $1
+Support $15/month
+Support $15/month
+Far fewer asks for support
+Ad-free reading on all your devices
+Intro offer
+Support another way
+Support another way
+Continue
+Collapse banner

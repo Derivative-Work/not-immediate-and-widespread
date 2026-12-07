@@ -1,0 +1,297 @@
+SKIP TO MAIN CONTENT
+Symbolic Software
+☰
+
+RESEARCH
+
+The Post-Quantum Transition Is Now an Operational Priority
+PUBLISHED
+December 2, 2026
+AUTHOR
+Symbolic Software
+READING TIME
+15 min read
+TAGS
+Post-Quantum
+CONTENTS · 15 MIN READ
+
+On December 2, 2026, the United States National Security Agency (NSA) published an advisory calling for an immediate acceleration of the transition to post-quantum cryptography. The announcement is accompanied by a technical document, Immediate Actions to Push Toward Post-Quantum, and a joint statement from the NSA, the Cybersecurity and Infrastructure Security Agency (CISA), and the Office of the National Cyber Director.
+
+What distinguishes these announcements from previous government guidance on post-quantum migration is the explicit acknowledgment of advances in AI-assisted cryptanalysis as an additional source of risk, alongside the development of quantum computers.
+
+In April of this year, Symbolic Software published Recommending Post-Quantum Native Design Under Epistemic Duress, in which we advised our clients to design new cryptographic systems as post-quantum native. In May, we followed this with our freely available Post-Quantum Migration Playbook, providing practical engineering guidance for organizations undertaking the transition.
+
+We are extending our April recommendation to existing production systems. We see no public evidence that anyone can practically break P-256, X25519 or Ed25519 today. Our working assessment is that their classical security margin has likely narrowed significantly. Where key exchange or signatures depend on these curves alone, start migrating now and complete the transition within two to three years.
+
+What the US Government Has Actually Announced
+
+Today’s joint statement contains two important assertions. First, that American AI companies have privately disclosed discoveries affecting the security of certain cryptographic systems currently in use. Second, that the government’s assessment, developed in consultation with these companies, is that recent advances:
+
+Do not present an immediate and widespread threat to that cryptography.
+
+Both parts of this statement deserve equal attention. The first is a meaningful acknowledgment of the growing capabilities of AI-assisted mathematical research. The second places an important qualification on the practical significance of those capabilities.
+
+The statements do not identify the affected cryptographic primitives, the relevant parameter sets, the nature of the attacks, or the computational resources required to execute them. They also do not establish whether the discoveries referred to extend beyond the research that has already been made public.
+
+It would therefore be inappropriate to conclude from these announcements that RSA, elliptic-curve cryptography, or any standardized post-quantum primitive has suffered a practical, general-purpose break.
+
+The accompanying NSA technical advisory reinforces this interpretation. Its recommended post-quantum algorithm suite remains unchanged, with ML-KEM-1024 and ML-DSA-87 prescribed for National Security Systems under CNSA 2.0. The advisory also continues to recognize RSA with a minimum 3072-bit modulus and elliptic-curve cryptography using P-384 as acceptable classical interim options under CNSA 1.0.
+
+These are not the technical recommendations one would ordinarily expect in response to an established, practical break of the underlying mathematical assumptions at those parameters. While the continued endorsement of these algorithms is not proof of their security, it provides useful context for interpreting the urgency of the accompanying press release.
+
+The United Kingdom’s National Cyber Security Centre (NCSC) also issued a statement on December 1, specifically addressing the research recently published by Anthropic. The NCSC characterizes the relevant lattice cryptanalysis result as a significant theoretical advance whose practical computational requirements remain prohibitive. It explicitly reaffirms the security of ML-KEM and ML-DSA and leaves its existing post-quantum migration guidance unchanged.
+
+The British and American statements address somewhat different questions, and should not necessarily be read as contradictory.
+
+Ed25519 and the Classical Security of 256-Bit Curves
+
+P-256 and the curves used by X25519 key exchange and Ed25519 signatures have traditionally been assigned about 128 bits of classical security. That figure describes the estimated work needed to recover a key. The December 2 disclosures give no new estimate for any of them. NIST SP 800-186, Table 1
+
+The NSA advisory names EdDSA, the signature family that includes Ed25519, among the algorithms it asks operators to inventory. Its preference for P-384 in National Security Systems is longstanding. In 2021 the agency explained that it had retained P-384 because systems already used the curve and needed to interoperate. NSA’s August 2021 FAQ, page 5
+
+There has been public progress on the mathematics. In a paper revised on December 2, Akshima and colleagues describe a conditional algorithm for the elliptic-curve discrete logarithm problem (ECDLP). They estimate that their method becomes faster than Pollard’s rho, the usual benchmark for recovering a key, only at curve sizes far beyond P-256 or Ed25519. A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm, §1.4
+
+The pace of this research and the private disclosures have changed how much confidence we place in the old margin. We think it likely that the margin is materially smaller than previously assumed. The agencies have not identified the affected algorithms, and the published work gives us no basis for putting a number on that loss. We see no evidence that an adversary can forge Ed25519 signatures in practice today. We would nevertheless advise a firmware team to retire any update path that accepts Ed25519 alone by December 2029.
+
+What Has Changed?
+
+The technical arguments for migrating to post-quantum cryptography are largely the same as they were six months ago. The standardized primitives remain the same. The engineering challenges associated with deploying them remain the same. The consequences of failing to complete the transition in time remain the same.
+
+What is becoming more difficult to assess is how much time we have, and how confidently we can characterize the pace of future cryptanalytic research.
+
+Historically, much of the discussion around post-quantum migration has been anchored to projections concerning the arrival of a cryptographically relevant quantum computer. These projections are already subject to substantial uncertainty, involving assumptions about hardware scaling, error correction, quantum circuit optimization and algorithmic improvements.
+
+AI-assisted mathematical research introduces another source of uncertainty. Advances in cryptanalysis may change the computational requirements of known attacks, identify weaknesses in specific constructions, or produce insights into mathematical problems that have resisted sustained human investigation.
+
+This does not mean that AI models will inevitably break the mathematical assumptions underlying modern cryptography. Nor does it mean that post-quantum algorithms are inherently more resistant to AI-assisted mathematical research than classical algorithms. Post-quantum cryptography addresses a particular class of computational threats; it is not a general defense against mathematical discovery.
+
+Nevertheless, the developments of this year strengthen the case for building cryptographic systems that are both resistant to known quantum attack algorithms and capable of accommodating future changes in our understanding of cryptographic security.
+
+Our Recommendations for Organizations
+
+The NSA’s technical advisory is a sensible document. Its emphasis on cryptographic inventory, infrastructure modernization, vendor readiness and the prioritization of difficult-to-replace systems is broadly applicable beyond the US national security context.
+
+However, organizations should distinguish the NSA’s specific requirements for National Security Systems from the requirements appropriate to their own deployments. An international commercial service, a secure messaging application, a cryptocurrency protocol and a classified government network have substantially different threat models and operational constraints.
+
+The following recommendations reflect our assessment of what is appropriate for most commercial organizations and cryptographic engineering teams as of December 2026.
+
+1. Design New Cryptographic Systems as Post-Quantum Native
+
+Our recommendation from April remains unchanged. New cryptographic systems should incorporate post-quantum security at the design stage, rather than treating it as a feature to be retrofitted at some later point.
+
+ML-KEM remains our default recommendation for post-quantum key encapsulation, and ML-DSA remains our default recommendation for general-purpose post-quantum digital signatures. Parameter selection should be informed by the application’s threat model, applicable standards, regulatory requirements and expected operational lifetime.
+
+Hybrid key establishment, combining classical and post-quantum mechanisms, remains particularly attractive during the transition. The additional classical component can provide security against unexpected weaknesses in the post-quantum component, while the latter provides protection against known quantum attacks on classical key establishment, assuming a sound construction and implementation.
+
+Hybrid signatures present a different set of engineering trade-offs and should be evaluated separately. We discuss these distinctions in detail in our migration playbook.
+
+2. Establish a Cryptographic Inventory
+
+An organization cannot reliably migrate cryptography that it does not know it is using.
+
+The inventory should extend beyond the cryptographic algorithms explicitly selected by application developers. It should include infrastructure dependencies, third-party libraries, hardware security modules, authentication systems, certificate authorities, firmware validation mechanisms, cloud services and externally managed products.
+
+For each significant cryptographic dependency, establish:
+
+Which algorithms and parameter sets are actually in use, and what security properties they provide.
+Which information or operations they protect, and for how long that protection must remain effective.
+Whether the cryptographic implementation can be updated independently of the surrounding system.
+Whether the organization or an external vendor controls the migration.
+Whether a standardized, adequately reviewed post-quantum replacement is available.
+What operational consequences would follow from a failure of the existing cryptography.
+
+The inventory should eventually become a maintained engineering resource, rather than a document produced once to satisfy a compliance requirement.
+
+3. Deploy Hybrid Post-Quantum Key Establishment in TLS
+
+For many organizations, TLS represents the most accessible opportunity to introduce meaningful post-quantum protections into production infrastructure.
+
+RFC 10024 standardizes hybrid classical and post-quantum key agreement mechanisms for TLS 1.3. For general-purpose commercial deployments, X25519MLKEM768 is a reasonable default where supported and consistent with applicable regulatory requirements.
+
+Organizations should evaluate enabling hybrid key establishment across their web servers, reverse proxies, load balancers, content delivery networks and relevant internal services. Where connections traverse multiple TLS termination points, each segment should be considered independently.
+
+Deployments should be tested for interoperability, performance, handshake size and failure behavior. Organizations should also monitor which key establishment mechanisms are actually being negotiated in production, including the extent to which connections continue to fall back to classical-only configurations.
+
+An important distinction: hybrid post-quantum key establishment protects session confidentiality against certain future attacks on classical key establishment. It does not, by itself, provide post-quantum authentication. A TLS connection negotiating a hybrid key exchange may still rely on a classical certificate and classical digital signatures.
+
+This is nonetheless a worthwhile incremental improvement. Organizations should not postpone the deployment of post-quantum key establishment merely because their certificate infrastructure is not yet ready to migrate.
+
+4. Prioritize Information Requiring Long-Term Confidentiality
+
+The harvest-now-decrypt-later threat remains one of the most compelling reasons to deploy post-quantum key establishment today.
+
+An adversary does not need to possess the capability to break a cryptographic system at the time encrypted information is collected. If the information remains valuable when that capability eventually becomes available, collecting it today can be worthwhile.
+
+Medical records, sensitive personal information, intellectual property, diplomatic communications, trade secrets and certain financial records may require confidentiality for decades. Organizations handling such information should assign correspondingly greater priority to migrating the public-key mechanisms used to protect its transmission and storage.
+
+This risk exists independently of the recent AI-assisted cryptanalysis announcements. Those announcements provide additional motivation to address it, rather than fundamentally changing its nature.
+
+5. Examine Firmware Signing, Hardware Roots of Trust and PKI
+
+One of the most important recommendations in the NSA’s advisory concerns cryptographic dependencies that are difficult or impossible to replace after a product has been manufactured and deployed.
+
+Embedded devices, industrial equipment, automotive systems, secure boot implementations and hardware roots of trust can have operational lifetimes extending well beyond those of conventional software products.
+
+Organizations designing or procuring such systems should establish whether their cryptographic verification mechanisms can accommodate post-quantum signatures, larger public keys, larger signatures and future changes in algorithm selection.
+
+Particular attention should be paid to immutable verification keys, boot ROMs, firmware update mechanisms and long-lived certificate authorities.
+
+For existing public-key infrastructure, the appropriate immediate step will often be to establish and test a migration path rather than to replace every certificate in production. Post-quantum authentication involves interoperability, certificate lifecycle management, hardware support and trust-distribution challenges that cannot always be resolved through a simple configuration change.
+
+For a product that accepts firmware signed with Ed25519, work backward from the last device that must recognize the replacement key. Allow time to distribute the new verifier, confirm that devices can install a valid update, and retire the path that accepts the old signature alone. If the verifier is fixed in ROM, the migration schedule must include hardware replacement or retirement.
+
+6. Treat Cryptographic Agility as a Security Property
+
+Cryptographic agility is frequently discussed in terms of supporting multiple algorithms. This is only one part of the problem.
+
+A genuinely agile cryptographic system must be capable of transitioning away from an algorithm without introducing downgrade vulnerabilities, ambiguous negotiation behavior, incompatible key formats or disruptions to its security model.
+
+It must also be possible to distribute updated implementations, migrate persistent cryptographic state, replace trust anchors where necessary, and verify that deprecated mechanisms are no longer being used.
+
+For some systems, particularly distributed protocols with independent implementations, cryptographic agility will require substantial architectural and governance work.
+
+The recent developments reinforce the importance of this property. A system that can safely accommodate changes in cryptographic assumptions is better positioned to respond to future research, regardless of whether that research originates from human mathematicians, AI-assisted investigation or advances in quantum computing.
+
+7. Do Not Introduce Vulnerabilities in the Name of Post-Quantum Security
+
+A post-quantum migration can itself become a significant source of security vulnerabilities.
+
+The replacement of a cryptographic primitive affects more than its immediate mathematical operation. It can change protocol message flows, serialization requirements, key management, authentication semantics, error handling, memory consumption and the assumptions made by surrounding application code.
+
+Implementation correctness, side-channel resistance and protocol composition all deserve particular attention when deploying newer cryptographic primitives.
+
+Organizations should favor standardized constructions and established, maintained implementations over bespoke designs. Migration work should include independent conformance testing, protocol-level security analysis, implementation review and a carefully managed rollout.
+
+At Symbolic Software, we consider these activities integral to post-quantum migration. Tools such as our cryptographic conformance testing framework, Crucible, and our protocol analysis software, Verifpal, are intended to help address different aspects of this problem.
+
+A system using post-quantum cryptography is not necessarily a secure system. Replacing an adequately understood classical construction with a poorly understood or incorrectly implemented post-quantum construction can make a system less secure against the adversaries it faces today.
+
+8. Retain Perspective on Symmetric Cryptography
+
+The announcements do not provide public evidence of a new practical attack against established symmetric cryptographic primitives.
+
+Well-established authenticated encryption constructions and cryptographic hash functions remain appropriate for use within their documented security bounds. AES-256 remains a conservative choice for new systems requiring substantial long-term security margins.
+
+The two-to-three-year target concerns reliance on elliptic curves for key exchange and signatures. The December announcements give us no reason to set the same deadline for replacing correctly deployed symmetric cryptography.
+
+A Particular Note for Cryptocurrency and Blockchain Projects
+
+Cryptocurrency protocols present distinctive post-quantum migration challenges. Their cryptographic dependencies frequently extend beyond digital signatures to include commitment schemes, zero-knowledge proofs, pairing-based constructions, consensus mechanisms and distributed key management.
+
+Migration can require coordinated changes across wallets, custodians, validators, smart contracts, protocol implementations and the broader ecosystem. Some cryptographic commitments and historical records may be difficult or impossible to migrate retroactively.
+
+For a protocol that authorizes a spend with a secp256k1 or Ed25519 signature, the migration schedule has to allow time for more than a consensus vote. Wallets and custodians need to support the new authorization rules, and holders need time to move to them before the old rules expire. Projects should work backward from completing those steps within the same two-to-three-year window.
+
+The public evidence gives individual holders no reason to make emergency transfers. Protocol maintainers can use that time to test the transition and give holders adequate notice.
+
+What Organizations Should Do Over the Coming Months
+
+For organizations that have not yet begun substantive post-quantum migration work, we suggest the following indicative timetable:
+
+PERIOD	RECOMMENDED MILESTONES
+Next few weeks	Assign responsibility for the transition, identify critical cryptographic dependencies, assess long-term confidentiality requirements and determine which infrastructure already supports post-quantum cryptography.
+Next one to three months	Test and begin deploying hybrid TLS where feasible, assess vendor readiness, establish migration priorities and identify difficult-to-replace cryptographic dependencies.
+Following months	Expand production deployments, develop and validate authentication and signing migration paths, address legacy systems and establish funded modernization plans.
+Target December 2028, finish by December 2029	Complete migration of systems that depend solely on curves at the 128-bit security level. Verify that connections negotiate post-quantum key exchange and that verifiers reject an old curve signature presented on its own.
+Ongoing	Monitor negotiated algorithms, developments in cryptanalytic research, evolving standards and implementation security. Maintain and periodically exercise migration capabilities.
+
+The two-to-three-year window is Symbolic Software’s engineering judgment. The NSA sets no such deadline in its advisory, and the public evidence cannot tell us when a practical attack might arrive. Teams with a funded migration already under way should check whether its completion date covers the last production dependency, including any classical-only fallback.
+
+What Should Members of the General Public Do?
+
+For most individuals, the appropriate response to these announcements is considerably simpler.
+
+Keep operating systems, browsers and messaging applications updated. Prefer reputable products whose developers have a documented approach to cryptographic modernization. Continue using established security practices, including strong authentication, password managers and end-to-end encrypted communications where appropriate.
+
+Much of the post-quantum transition will take place within the software and infrastructure that individuals already use. The responsibility for implementing it correctly lies primarily with the organizations designing, developing and operating those systems.
+
+There is currently no public evidence suggesting that individuals should make extraordinary changes to their banking arrangements, communications habits or cryptocurrency holdings solely in response to these announcements.
+
+We would particularly caution against replacing established, well-reviewed security products with unfamiliar alternatives on the strength of claims that they offer superior protection against quantum computers or artificial intelligence. Such claims should be subjected to the same scrutiny as any other cryptographic security claim.
+
+The Importance of Responsible Cryptanalytic Disclosure
+
+In our April article, we discussed the tension between the need to make engineering decisions under uncertainty and the evidentiary standards that have historically characterized applied cryptography.
+
+Today’s announcements bring that tension into sharper focus.
+
+The US government has indicated that it possesses information relevant to the security of deployed cryptography that is not described in sufficient technical detail in its public statements for independent researchers to assess its significance.
+
+There may be legitimate reasons to withhold aspects of cryptanalytic research temporarily, particularly where disclosure would enable attacks against systems that cannot be remediated quickly. Responsible disclosure has an important and established role in security research.
+
+However, organizations being asked to make consequential engineering decisions would benefit from a clearer characterization of the underlying risks. Where possible, disclosures should identify the affected mathematical assumptions, algorithm families, parameter sets, attack models, computational requirements and practical implications.
+
+This information need not necessarily include everything required to reproduce an attack.
+
+There is also a responsibility on the part of AI companies to communicate the significance and scope of their cryptographic research accurately. The discovery of a theoretical weakness, an improvement to an asymptotic complexity bound, a reduction in quantum resource estimates and a practical attack against a deployed implementation are substantially different developments.
+
+Communicating those distinctions clearly is particularly important in a field where public confidence has direct economic and security consequences.
+
+We should be able to take precautionary engineering measures while continuing to insist on rigorous evidence for claims about cryptographic security.
+
+Resources for the Transition
+
+We have updated the Post-Quantum Migration Playbook (v0.3, PDF) alongside this recommendation. The December 2 edition walks through two decisions a production team might face this quarter: enabling hybrid TLS between a CDN and its origin, and buying devices whose firmware verifier will be fixed for their entire service life. It includes a dependency inventory, a first-quarter rollout plan, and updated references for hybrid TLS and US National Security Systems.
+
+The companion readiness scorecard and scanner now distinguishes what one endpoint negotiated from what a team observes across production traffic. A successful hybrid handshake confirms that connection. Measuring how often other clients or the origin connection use classical key exchange requires telemetry from those services.
+
+The Recommendation
+
+We continue to recommend post-quantum native design for new systems. For existing systems that depend on roughly 128-bit elliptic-curve security, deploy hybrid key exchange wherever it is mature and give the people responsible for signatures, trust anchors and device updates a date by which the classical key alone must cease to be sufficient.
+
+Calling these curves practically broken today would be irresponsible. On our assessment of the risk, it would be equally irresponsible to leave production systems dependent on them alone beyond the next two to three years.
+
+READ MORE
+Audit reports, security advisories, software releases, and research from Symbolic Software.
+RSS GITHUB
+OLDER →
+Our Audit of Massa Labs' Post-Quantum Encryption Library
+Related posts
+08 Aug 2026
+SOFTWARE
+Verifpal 0.80.0: Nuancing Weak Cryptography Modeling and Witness-Based Unlinkability
+
+Verifpal 0.80.0 lets a model declare that a particular piece of cryptography is broken (weak, forgeable, and from a chosen phase onward) instead of approximating the break with a list of leaked values, and decides unlinkability queries by searching for a concrete link witness that it then reports back to you.
+
+19 min read
+05 Aug 2026
+SOFTWARE
+Verifpal 0.70.0: Post-Quantum Key Exchange, and an Attacker That Works Backwards
+
+Verifpal 0.70.0 removes Diffie-Hellman equations from the modelling language, adds a generic KEM for post-quantum and hybrid key exchange, rebuilds the active attacker around a search that works backwards from each query, and narrates every attack it finds as numbered causal steps.
+
+20 min read
+31 May 2026
+RESEARCH
+How Jevil works
+
+A playground-first, interactive explainer for Jevil, a post-quantum, transparent few-time signature scheme whose key-recovery threshold is a single sharp cliff rather than a slow slope.
+
+11 min read
+Discuss a cryptography review
+
+Tell us what you are building, what you need reviewed, and your deadline.
+
+PLAN A REVIEW
+Symbolic Software
+
+Independent applied-cryptography consultancy.
+
+2017 · PARIS, FRANCE
+business@symbolic.software
+PRACTICE
+Security audits
+Software
+Course
+Blog
+About
+CONNECT
+GitHub
+X
+Bluesky
+LinkedIn
+Discord
+© 2026 Symbolic Software
+PRIVACY
+RSS
+SITEMAP

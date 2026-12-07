@@ -1,0 +1,47 @@
+Post
+Log in
+Sign up
+Martin Shkreli on X: "posted on Godel Terminal 5 min ago: **OPENAI DISCLOSES P=BQP TO INTELLIGENCE COMMUNITY, SOURCES **OPENAI ALGORITHM FOR P=BQP IS PRESENTLY GALACTIC, BUT NOT EXPECTED TO STAY, SOURCES **MOST CRYPTOGRAPHY WILL BE AFFECTED, CURRENT SYSTEMS WILL NOT “WEATHER THE STORM”, SOURCES"
+Conversation
+Martin Shkreli
+@MartinShkreli
+posted on Godel Terminal 5 min ago:
+
+**OPENAI DISCLOSES P=BQP TO INTELLIGENCE COMMUNITY, SOURCES
+
+**OPENAI ALGORITHM FOR P=BQP IS PRESENTLY GALACTIC, BUT NOT EXPECTED TO STAY, SOURCES
+
+**MOST CRYPTOGRAPHY WILL BE AFFECTED, CURRENT SYSTEMS WILL NOT “WEATHER THE STORM”, SOURCES
+Readers added context they thought people might want to know
+This claim is unverified. Neither OpenAI nor U.S. intelligence agencies have confirmed a P=BQP proof. Notably, Shkreli co-founded Godel Terminal, making this a self-sourced rumor.
+
+Source: officechai.com/ai/martin-shkr…
+Context is written by people who use X, and appears when rated helpful by others.  Find out more.
+2:54 PM · Dec 4, 2026
+·
+5.1M
+Views
+1.3K
+2K
+8.2K
+3K
+Martin Shkreli
+@MartinShkreli
+Dec 4
+**NSA/NIST ACTIONS EXPECTED TO SOFTEN THE BLOW, SOURCES
+
+**ALGORITHM WILL LIKELY HAVE NON-GALACTIC IMPLEMENTATION, SOURCES
+56
+39
+1.2K
+367K
+Luke Hutchison
+@LH
+Dec 4
+Unlike 𝖯 = 𝖭𝖯, 𝖯 = 𝖡𝖰𝖯 violates no widely believed post-quantum assumption (LWE, BPR12, PH infinite, P != NP, ETH all survive unscathed).
+
+Even if true, this would collapse Abelian Cryptomania only (RSA, ECC, DH). Leaves LWE, hashes, PH, 3-SAT, and all 5 post-quantum Show more
+550
+756
+4.5K
+4.3M

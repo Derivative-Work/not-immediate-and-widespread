@@ -1,0 +1,132 @@
+Post
+Log in
+Sign up
+Andrey Sobol on X: "1/9 TLDR: Anthropic’s research that will be announced soon is highly likely to break lattice-based cryptography. Or achieve practical or theoretical results in this particular field."
+Conversation
+Andrey Sobol
+@andrENsobol
+1/9
+
+TLDR: Anthropic’s research that will be announced soon is highly likely to break lattice-based cryptography.
+
+Or achieve practical or theoretical results in this particular field.
+5:38 PM · Nov 29, 2026
+·
+98.3K
+Views
+9
+11
+295
+137
+Andrey Sobol
+@andrENsobol
+Nov 29
+2/9
+
+November 16–17, MIT. A private, invitation-only workshop called Lattice Frontier.
+
+latticefrontier.org
+1
+37
+13K
+Andrey Sobol
+@andrENsobol
+Nov 29
+3/9
+
+The GitHub history of the workshop's website contins two interesting commits.
+
+The first change: from "To be announced" to "Understanding the Anthropic results"
+ckpt · zkpstandard/latticefrontier@3c054e8
+From github.com
+1
+28
+12K
+Andrey Sobol
+@andrENsobol
+Nov 29
+4/9
+
+Second change: from "Understanding the Anthropic results" to "Discussion"
+ckpt · zkpstandard/latticefrontier@fc671dd
+From github.com
+1
+24
+10K
+Andrey Sobol
+@andrENsobol
+Nov 29
+5/9
+
+Connection to the recently announced Cryptography Incident Review Group (CIRG).
+
+14 of its 21 members were publicly named in the workshop program.
+
+All six workshop organizers and hosts are CIRG members.
+Steve Weis
+@sweis
+Nov 29
+Cryptography Incident Review Group
+
+cirg.org
+1
+21
+10K
+Andrey Sobol
+@andrENsobol
+Nov 29
+6/9
+
+CIRG named in the Workshop program (14): Dan Boneh, Alessandro Chiesa, Giacomo Fenzi, Jonathan Rouach, Yael Tauman Kalai, Vinod Vaikuntanathan, Matthew Green, Nadia Heninger, Chris Peikert, Alexander May, Phong Q. Nguyen, Aayush Jain, Eran Tromer, Stefano Tessaro.
+
+CIRG not Show more
+1
+15
+9.6K
+Andrey Sobol
+@andrENsobol
+Nov 29
+7/9
+
+Research backgrounds of all 21 CIRG members.
+
+At least 18 of them have authored papers on lattices.
+
+1. Divesh Aggarwal: Solving the Shortest Vector Problem in 2ⁿ Time
+2. Dan Boneh: Lattice-Based DAPS and Generalizations
+3. Alessandro Chiesa: Lattice-Based Succinct Show more
+1
+1
+19
+9.2K
+Andrey Sobol
+@andrENsobol
+Nov 29
+8/9
+
+Timeline:
+
+Nov 16–17 private workshop.
+Nov 20 rumors starts
+Anthony Leverrier
+@letonyo
+Nov 20
+anybody else hearing rumors that Anthropic has an attack on ring-LWE?
+1
+19
+8.8K
+Andrey Sobol
+@andrENsobol
+Nov 29
+9/9
+
+This doesn't mean the results are related to lattices. They could be about something else. But if it looks like a duck, walks like a duck, and quacks like a duck, it's probably a duck.
+3
+37
+8.2K
+dreadnaught
+@dr3dn0t
+Nov 30
+TLDR: this post is a waste of time. you'll be fine.
+5
+1.6K

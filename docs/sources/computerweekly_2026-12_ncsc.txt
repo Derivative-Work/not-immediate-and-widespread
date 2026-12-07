@@ -1,0 +1,106 @@
+An Informa TechTarget Publication
+Home Artificial intelligence, automation and robotics
+
+SAKKMESTERKE - STOCK.ADOBE.COM
+
+SAKKMESTERKE - STOCK.ADOBE.COM
+
+NEWS
+AI discoveries pose national security threat to encryption, says NCSC
+Breakthroughs in AI pose national security risk to encryption techniques and deadlines to upgrade to advanced post-quantum cryptography by 2031 can no longer be viewed as optional
+By
+Bill Goodwin, Investigations Editor
+Published: 03 Dec 2026 19:21
+
+Advances in artificial intelligence (AI) disclosed to the US and UK governments pose a long-term threat to national security by undermining current encryption algorithms, the UK government’s cyber intelligence organisation confirmed today.
+
+The National Cyber Security Centre (NCSC), part of the Government Communications Headquarters, said deadlines for companies and governments to move to more advanced, quantum computer-ready encryption could no longer be seen as optional.
+
+Ollie Whitehouse, chief technology officer at the NCSC, confirmed there had been a significant development in AI capabilities that could weaken current encryption techniques, posing a future national security risk.
+
+He was speaking after six big US technology companies backed calls by the US National Security Agency (NSA) to accelerate the replacement of existing encryption algorithms with more secure post-quantum cryptography.
+
+Cloudflare announced it had shortened its timeline to be fully post-quantum by two years, from 2029 to 2027, in response to developments in mathematical problem-solving by US AI companies that could impact the integrity of encryption.
+
+Responsible disclosure
+
+The NSA warned yesterday that AI capabilities revealed under “responsible disclosure” to the US government had real “implications for the digital security systems” used to secure communications and other infrastructure.
+
+Its statement was backed by eight big tech companies: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle.
+
+Elon Musk said in a post on social media that organisations needed to urgently upgrade their systems as older security systems were no longer secure.
+
+Whitehouse said organisations should make sure they are hitting recommended targets to move to advanced post-quantum encryption algorithms by 2031 for the most critical systems and 2035 for all systems.
+
+“These aren’t optional,” he said. “They must, and should be, hit now … because of the new discovery.”
+
+There were no plans to make meeting the deadlines compulsory, but if politicians and regulators wanted to do so, they could amend the Cyber Security Resilience Bill currently going through Parliament.
+
+Fixing encryption as complex as Y2K
+
+Whitehouse described the operation to replace current cryptographic algorithms as akin to fixing the Millennium Bug in complexity, given how dependent organisations have become on cryptography in digital systems.
+
+Upgrading to post-quantum computing would touch every piece of software that communicates over the internet, but he said that progress had been made.
+
+Smaller and medium-sized companies that used modern devices and kept third-party software up to date would be able to rely on key technology suppliers to upgrade encryption algorithms.
+
+Internet traffic in the UK is 70% post-quantum protected, but internal networks in some very large complex organisations will require “work and focus”.
+
+“If you’re at the other end of that spectrum, in which you’re a critical national infrastructure supplier with custom software and solutions … you’re naturally going to have a much more invasive, complex project and execution plan in order to make yourself resilient,” said Whitehouse.
+
+The NCSC said it was now necessary for companies to adopt an agile approach to cryptography algorithms.
+
+That meant they needed to develop the ability to adopt new cryptographic algorithms and stop using weaker or deprecated algorithms without disrupting operations, it said in a blog post.
+
+National security risk
+
+Whitehouse refused to disclose details of the nature of the AI breakthrough, but confirmed the risk was at a national security level, rather than from cyber criminals.
+
+“I’m not going to be drawn on speculation by a third party on the algorithms, and if they’re affected and what the implications of that might be,” he said.
+
+UK prime minister Andy Burnham told Sky News that protecting cyber security was urgent for public and private sector organisations.
+
+“This is not a tomorrow issue – protecting cyber security – it’s a today issue, and people really do need to focus on that,” he said.
+
+Read more about post-quantum cryptography
+Has AI really broken data encryption? What you need to know: Rumours and revelations about AI’s ability to break current and future encryption algorithms have raised alarm. Find out what’s really happening, and how to stay ahead of the post-quantum threat today.
+Tech companies warn of threat to encryption from AI and quantum computing: Big tech firms and US and UK governments double down on calls to move to more secure forms of encryption following ‘responsible disclosures’ by AI companies.
+The US Treasury has established a quantum readiness task force to help financial services institutions through the transition to post-quantum cryptography.
+Partnership between the UAE Cyber Security Council and QuantumGate aims to provide nationwide visibility of cryptographic assets, helping critical infrastructure operators to prepare for emerging risks.
+Google’s decision to move up its timeline for migration to post-quantum cryptography highlights that some of the cyber security risks posed by quantum computing are already reality.
+Read more on Artificial intelligence, automation and robotics
+Has AI really broken data encryption? What you need to know
+By: Alex Scroxton
+Tech companies warn of threat to encryption from AI and quantum computing
+By: Bill Goodwin
+Arqit to support NCSC’s post-quantum cryptography pilot
+By: Alex Scroxton
+Microsoft starts including PQC algorithms in cyber foundations
+By: Alex Scroxton
+About Us
+Editorial Ethics Policy
+Meet The Editors
+Contact Us
+Our Use of Cookies
+Business Partners
+Media Kit
+Informa TechTarget Website
+Contributors
+Reprints
+Answers
+E-Products
+Events
+In Depth
+Guides
+Opinions
+Quizzes
+Photo Stories
+Tips
+Tutorials
+Videos
+Computer Weekly Topics
+
+©2026 TechTarget, Inc. d/b/a Informa TechTarget.
+All Rights Reserved. Privacy Policy
+Cookie Preferences
+Do Not Sell or Share My Personal Information

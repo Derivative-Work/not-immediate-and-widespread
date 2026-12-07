@@ -1,0 +1,235 @@
+Skip to content
+Create account
+Fear & Greed
+8 Extreme Fear
+Crypto market
+$1.75T
++6%
+24h breadth
+229 up
+15 down
+Bitcoin
+$46,093
++6.9%
+Ethereum
+$1,437
++9.5%
+Solana
+$62
++10.7%
+XRP
+$0.769
++5.5%
+BNB
+$458
++8.6%
+Top gainers
+RAIN
+$0.0021
++49.4%
+STRK
+$0.066
++34%
+BC
+$0.025
++29.3%
+Top losers
+MORPHO
+$1.22
+−5.4%
+KITE
+$0.092
+−4.1%
+NEX
+$0.00000044
+−2.1%
+Stocks
+NVDA
+$139
+−7.8%
+TSLA
+$411
+−3.3%
+AAPL
+$346
+−0.3%
+MSFT
+$450
+−3.7%
+COIN
+$91
+−6.2%
+Fear & Greed
+8 Extreme Fear
+Crypto market
+$1.75T
++6%
+24h breadth
+229 up
+15 down
+Bitcoin
+$46,093
++6.9%
+Ethereum
+$1,437
++9.5%
+Solana
+$62
++10.7%
+XRP
+$0.769
++5.5%
+BNB
+$458
++8.6%
+Top gainers
+RAIN
+$0.0021
++49.4%
+STRK
+$0.066
++34%
+BC
+$0.025
++29.3%
+Top losers
+MORPHO
+$1.22
+−5.4%
+KITE
+$0.092
+−4.1%
+NEX
+$0.00000044
+−2.1%
+Stocks
+NVDA
+$139
+−7.8%
+TSLA
+$411
+−3.3%
+AAPL
+$346
+−0.3%
+MSFT
+$450
+−3.7%
+COIN
+$91
+−6.2%
+Advertisement
+Benedikt Bünz says rumored elliptic curve attack would cost $12M+ per key
+
+Photo: Steve A Johnson / Pexels
+
+The Espresso Systems chief scientist calls the rumored cube-root attack concerning but not catastrophic for 256-bit curves
+
+by Estefano Gomez
+
+Fri 4 Dec 2026 · 11:36 EST · 3 min read
+
+In Education
+
+Follow on Google
+Sponsored:
+Vera -
+AI-powered prediction market intelligence, built for serious analysts
+Explore Vera
+
+A rumor is circulating that someone may have found a faster way to break elliptic curve cryptography, the math that guards a large share of the internet’s secrets. Benedikt Bünz has run the numbers, and his verdict is measured: worrying, yes, but nowhere near the end of the world.
+
+In a post on X on December 4, 2026, Bünz said the rumored attack would cut the security of standard 256-bit curves from 2^128 operations to 2^85. He also estimated that breaking a single key would still cost more than $12 million.
+
+What the rumored attack would actually do
+
+Bünz is Chief Scientist at Espresso Systems and a computer science professor at NYU Courant. His post addressed talk of a so-called n^{1/3} attack, a method that would work in roughly the cube root of a curve’s size.
+
+A 256-bit curve is commonly rated at 2^128 security, which is the square root of its roughly 2^256 size. A cube-root attack changes that math. Take the cube root instead of the square root, and the exponent falls from 128 to about 85.
+
+Bünz described the situation as concerning rather than catastrophic. His reasoning rests on economics as much as on mathematics. He anchored his $12 million-plus estimate to Bitcoin mining economics. Mining is one of the few places where the world pays a visible market price for enormous amounts of raw computation, so it makes a handy yardstick for what 2^85 operations would cost in practice.
+
+Advertisement
+
+The important words are “a single key.” Under his estimate, an attacker would face that bill for every individual key they wanted to crack.
+
+A rumor without a paper
+
+So far, the attack exists mostly as a rumor. No practical algorithm had been disclosed and no documented proof had appeared as of Bünz’s post.
+
+The news moving money, markets, and the world, before your day starts.
+
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+
+Email address
+Subscribe free
+
+We respect your privacy. Unsubscribe anytime.
+
+The discussion so far has pointed to possible advances in AI-assisted mathematics and subexponential improvements in attack techniques. The people raising those possibilities also stress that any real-world impact on deployed security systems remains speculative.
+
+The curves in the conversation include P-256 and Curve25519/secp256k1. These are not obscure academic objects. They secure everyday systems, and secp256k1 in particular is central to crypto key security.
+
+The NSA backdrop
+
+The rumor has been linked to a December 2026 NSA advisory on post-quantum cryptography. One reading of that advisory is that it hints classical encryption methods may be weaker than generally assumed. Another is that it is a routine push toward quantum-resistant systems with little to do with any secret classical attack.
+
+Bünz has emphasized the need for proactive migration to stronger security protocols.
+
+What this means for crypto holders and builders
+
+For crypto, the stakes are direct. Ownership of digital assets comes down to private keys, and those keys rely on the hardness of elliptic curve problems.
+
+If Bünz’s estimate holds, the per-key price tag shapes who could realistically be targeted. Spending more than $12 million to unlock one key only pencils out for an attacker if that key controls something worth more than the bill. That points the risk toward large, concentrated holdings rather than small retail wallets.
+
+The cost figure also carries a quieter warning. Computation tends to get cheaper over time, and any estimate anchored to today’s mining economics is a snapshot, not a permanent ceiling.
+
+For now, the attack is unproven, the algorithm is undisclosed, and the most concrete public analysis is Bünz’s back-of-the-envelope cost estimate.
+
+The things to watch are straightforward. First, whether anyone publishes an actual algorithm or proof behind the n^{1/3} claim. Second, whether other cryptographers independently verify or dispute the 2^85 figure. Third, whether the NSA advisory pushes protocols, including major blockchains, to speed up concrete migration plans.
+
+Advertisement
+
+Disclosure: This article was edited by Estefano Gomez. For more information on how we create and review content, see our Editorial Policy.
+
+Next in Education
+Arthur Hayes flags $34 billion in emergency bank borrowing from the Fed
+
+Crypto and stocks news, every morning.
+
+Sections
+Crypto
+Bitcoin
+Ethereum
+Altcoins
+DeFi
+Stablecoins
+Regulation
+Security
+Stocks
+Predictions
+AI
+Tech
+Data
+Newsletter
+Company
+About us
+Team
+Contact
+Advertising
+Follow
+X
+Facebook
+Telegram
+LinkedIn
+
+All content is for informational purposes only and does not constitute investment advice. CryptoBriefing does not provide recommendations to buy, sell, or hold any asset or contract. See our Disclaimer & risk disclosure.
+
+© Decentral Media and Crypto Briefing® 2026.
+
+Editorial policy
+Disclaimer
+Press release disclaimer
+Privacy policy
+RSS
+Español

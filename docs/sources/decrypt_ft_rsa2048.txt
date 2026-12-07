@@ -1,0 +1,1134 @@
+Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report
+
+BTC
+Bitcoin
+$48,298.00
++10.92%
+ETH
+Ethereum
+$1,495.53
++7.79%
+SOL
+Solana
+$62.03
++6.20%
+XRP
+$0.795077
++7.54%
+HYPE
+Hyperliquid
+$62.91
++6.71%
+USDC
+$0.999797
++0.02%
+BNB
+$465.70
++7.03%
+FIGR_HELOC
+Figure Heloc
+$1.022
+-4.02%
+TRX
+TRON
+$0.265341
++2.81%
+ZEC
+Zcash
+$797.19
+-1.51%
+LEO
+LEO Token
+$8.96
++0.34%
+DOGE
+Dogecoin
+$0.050263
++10.13%
+USDS
+$1.00
++0.02%
+WBT
+WhiteBIT Coin
+$50.41
++10.64%
+LINK
+Chainlink
+$7.67
++4.46%
+XMR
+Monero
+$306.19
++17.82%
+ADA
+Cardano
+$0.130329
++6.71%
+USDE
+Ethena USDe
+$0.99959
++0.05%
+XLM
+Stellar
+$0.118715
++4.60%
+BCH
+Bitcoin Cash
+$187.20
++13.07%
+NEAR
+NEAR Protocol
+$2.87
++1.11%
+XAUT
+Tether Gold
+$3,735.75
+-0.35%
+CC
+Canton
+$0.074262
++5.82%
+RLUSD
+Ripple USD
+$0.999986
+0.00%
+LTC
+Litecoin
+$35.24
++7.40%
+AVAX
+Avalanche
+$5.80
++7.12%
+USDG
+Global Dollar
+$1.00
+-0.01%
+SUI
+$0.598307
++6.02%
+UNI
+Uniswap
+$4.08
++6.81%
+USDY
+Ondo US Dollar Yield
+$1.16
+-0.03%
+PYUSD
+PayPal USD
+$1.00
++0.01%
+GRAM
+Gram (prev. Toncoin)
+$0.807226
++4.31%
+USYC
+Circle USYC
+$1.15
+0.00%
+HBAR
+Hedera
+$0.050202
++2.72%
+EURSAFO
+Spiko Amundi Overnight Swap Fund (EUR)
+$1.10
+-0.03%
+USD1
+$0.999202
++0.04%
+SHIB
+Shiba Inu
+$0.00000331
++10.20%
+TAO
+Bittensor
+$157.87
++7.22%
+CRO
+Cronos
+$0.03490322
++7.13%
+QNT
+Quant
+$120.20
++8.14%
+PAXG
+PAX Gold
+$3,736.94
+-0.45%
+BTW
+Bitway
+$2.32
+-13.53%
+BUIDL
+BlackRock USD Institutional Digital Liquidity Fund
+$1.00
+0.00%
+OKB
+$77.29
++8.75%
+U
+United Stables
+$0.999928
++0.06%
+RAIN
+$0.00224618
++56.30%
+PEPE
+$0.00000365
++15.89%
+OUSD
+Open USD
+$1.001
++0.25%
+USDF
+Falcon USD
+$0.996075
++0.03%
+USDD
+$0.999207
++0.08%
+AAVE
+$85.76
++10.07%
+BFUSD
+$0.99945
++0.01%
+ENA
+Ethena
+$0.092619
++5.07%
+VVV
+Venice Token
+$25.11
++7.26%
+JST
+JUST
+$0.146056
++5.97%
+ONDO
+$0.235644
++5.43%
+M
+MemeCore
+$0.495021
+-4.16%
+HTX
+HTX DAO
+$0.00000128
++2.14%
+ALGO
+Algorand
+$0.123555
++0.91%
+SKY
+$0.04603813
++4.11%
+ASTER
+$0.393981
++1.82%
+PIEVERSE
+$3.57
++15.06%
+USDGO
+$1.00
+-0.01%
+MNT
+Mantle
+$0.284036
++7.24%
+BGB
+Bitget Token
+$1.34
++4.45%
+ICP
+Internet Computer
+$1.65
++3.09%
+DOT
+Polkadot
+$0.522707
++2.98%
+MORPHO
+$1.23
+-0.71%
+PUMP
+Pump.fun
+$0.0023965
++8.95%
+WLD
+Worldcoin
+$0.210368
++8.69%
+USTB
+Invesco Short Duration US Government Securities Fund
+$11.30
+0.00%
+NIGHT
+Midnight
+$0.04657141
++7.74%
+ARB
+Arbitrum
+$0.109274
++8.62%
+GHO
+$0.999216
++0.01%
+ETC
+Ethereum Classic
+$4.78
++10.06%
+GT
+Gate
+$6.48
++5.57%
+KAS
+Kaspa
+$0.02594795
++14.79%
+JUP
+Jupiter
+$0.21242
++9.33%
+POL
+POL (ex-MATIC)
+$0.062386
++6.40%
+KCS
+KuCoin
+$4.76
++6.94%
+JAAA
+Janus Henderson Anemoy AAA CLO Fund
+$1.059
+0.00%
+RENDER
+$1.093
++8.59%
+ATOM
+Cosmos Hub
+$1.071
++8.96%
+PEARL
+$1.42
++6.21%
+PI
+Pi Network
+$0.04945841
++2.82%
+BDX
+Beldex
+$0.070266
+-1.32%
+NEXO
+$0.537861
++5.84%
+USD0
+Usual USD
+$0.998451
+-0.03%
+INJ
+Injective
+$5.32
++8.86%
+EURC
+$1.082
++0.34%
+CAKE
+PancakeSwap
+$1.37
++6.98%
+LIT
+Lighter
+$2.04
+-2.80%
+币安人生
+币安人生 (BinanceLife)
+$0.508862
++9.25%
+XDC
+XDC Network
+$0.02514519
++2.43%
+TUSD
+TrueUSD
+$0.999389
++0.06%
+EUTBL
+Spiko EU T-Bills Money Market Fund
+$1.15
+-0.01%
+STRK
+Starknet
+$0.059419
+-0.43%
+ZRO
+LayerZero
+$0.707764
++1.53%
+SOFID
+SoFiUSD
+$0.999379
+-0.01%
+STX
+Stacks
+$0.213143
++12.31%
+HASH
+Provenance Blockchain
+$0.00649291
++9.94%
+DASH
+$29.89
++7.21%
+DRV
+Derive
+$0.359556
++4.08%
+ETHFI
+Ether.fi
+$0.382244
++3.98%
+FIL
+Filecoin
+$0.421061
++6.43%
+FLR
+Flare
+$0.00404163
++5.33%
+VET
+VeChain
+$0.00409508
++5.56%
+RAY
+Raydium
+$1.25
++14.00%
+PYTH
+Pyth Network
+$0.04190964
++4.85%
+KAU
+Kinesis Gold
+$121.27
++0.35%
+APT
+Aptos
+$0.364654
++9.12%
+YLDS
+$0.999665
++0.05%
+REUSD
+Re Protocol reUSD
+$1.12
++0.04%
+OUSG
+Ondo Short-Term U.S. Government Bond Fund
+$117.50
+0.00%
+STABLE
+​​Stable
+$0.01669408
+-1.10%
+APEPE
+Ape and Pepe
+$0.00000143
+-5.97%
+BSV
+Bitcoin SV
+$13.72
++15.80%
+BTT
+BitTorrent
+$0.00000028
++5.49%
+AERO
+$0.337168
++8.18%
+SAFO
+Spiko Amundi Overnight Swap Fund
+$1.031
+0.00%
+FDUSD
+First Digital USD
+$0.995398
++0.36%
+TIA
+Celestia
+$0.261004
++9.96%
+APXUSD
+$0.897587
++7.54%
+ONYC
+OnRe Tokenized Reinsurance
+$1.17
++0.06%
+SUN
+Sun Token
+$0.01285081
++2.18%
+SPX
+SPX6900
+$0.262621
++13.67%
+MGLO
+Midas Fasanara Global Open
+$1.017
+0.00%
+PC0000031
+Tradable NA Rent Financing Platform SSTN
+$1.00
+0.00%
+TRUMP
+Official Trump
+$0.74505
++1.47%
+PENGU
+Pudgy Penguins
+$0.00356046
++4.96%
+KITE
+$0.093342
+-1.93%
+XTZ
+Tezos
+$0.20189
++10.39%
+LUNC
+Terra Luna Classic
+$0.00004032
++10.60%
+FET
+Artificial Superintelligence Alliance
+$0.09507
++1.75%
+FF
+Falcon Finance
+$0.058172
+-27.04%
+FRAX
+Legacy Frax Dollar
+$0.99443
++0.19%
+UB
+Unibase
+$0.086673
+-0.24%
+OHM
+Olympus
+$14.28
++4.03%
+SEI
+$0.03132985
++5.49%
+GNO
+Gnosis
+$78.94
++9.56%
+CRV
+Curve DAO
+$0.128556
++2.46%
+OZO
+Ozone Chain
+$0.21096
+-0.18%
+BEAM
+$0.00345484
++12.25%
+WLFI
+World Liberty Financial
+$0.00735949
++2.77%
+BTSE
+BTSE Token
+$1.21
++0.57%
+MON
+Monad
+$0.007425
++1.12%
+GRASS
+$0.259659
++9.62%
+USX
+$0.999427
++0.03%
+USAT
+$0.998966
++0.01%
+EURCV
+EUR CoinVertible
+$1.082
++0.27%
+VIRTUAL
+Virtuals Protocol
+$0.275258
++6.02%
+USTBL
+Spiko US T-Bills Money Market Fund
+$1.11
+0.00%
+PENDLE
+$0.990605
++7.62%
+BONK
+$0.00000195
++10.63%
+DCR
+Decred
+$9.58
++4.67%
+BP
+Backpack
+$0.676493
++13.67%
+NOPAL
+Nest BlackOpal LiquidStone II Vault
+$1.12
++0.03%
+LDO
+Lido DAO
+$0.20435
++9.35%
+KAG
+Kinesis Silver
+$46.12
+-2.29%
+NFT
+AINFT
+$0.00000017
++0.23%
+GRT
+The Graph
+$0.01503417
++6.98%
+PC0000033
+Tradable APAC Diversified Finance Provider SSTN
+$1.00
+0.00%
+KOGE
+$47.31
++3.71%
+KAIA
+$0.02460638
++3.33%
+NVDAB
+NVIDIA (bStocks Tokenized Stock)
+$137.09
++2.57%
+SENT
+Sentient
+$0.02150624
++11.44%
+OP
+Optimism
+$0.066612
++8.69%
+SHFL
+Shuffle
+$0.295654
+-1.53%
+AUSD
+$0.999474
++0.03%
+RUNE
+THORChain
+$0.456871
++9.94%
+GUSD
+$0.998251
++0.05%
+FLOKI
+$0.00001521
++9.67%
+CFX
+Conflux
+$0.02749324
++11.72%
+O
+o1.exchange
+$0.890784
++11.31%
+ZBCN
+Zebec Network
+$0.00142407
++6.79%
+JASMY
+JasmyCoin
+$0.00287579
++13.04%
+SOON
+$0.217079
++0.59%
+IOTA
+$0.02899549
++9.12%
+GEOD
+Geodnet
+$0.181315
++2.42%
+CASH
+$0.9993
++0.02%
+PC0000097
+Tradable LatAm Fintech SSTN
+$1.00
+0.00%
+CAP
+$0.085767
+-0.41%
+GOMINING
+GoMining Token
+$0.329985
+-3.46%
+MX
+$1.43
++2.07%
+CRVUSD
+$0.99711
++0.34%
+VSN
+Vision
+$0.03401098
++1.82%
+QRL
+Quantum Resistant Ledger
+$1.64
++0.40%
+AR
+Arweave
+$1.94
++2.66%
+Q
+Quack AI
+$0.02456893
++17.91%
+WIF
+dogwifhat
+$0.125858
++3.33%
+JPYSC
+$0.00622162
+0.00%
+USDAI
+$0.999521
++0.04%
+NVDAX
+NVIDIA xStock
+$137.26
++2.37%
+CARDS
+Collector Crypt
+$0.137532
++5.80%
+ENS
+Ethereum Name Service
+$2.91
++9.20%
+USDF
+Aster USDF
+$0.997358
++0.04%
+THETA
+Theta Network
+$0.119269
++9.25%
+APYUSD
+$1.30
++7.82%
+AKT
+Akash Network
+$0.394441
++4.26%
+XPL
+Plasma
+$0.02376167
+-1.16%
+DGAI
+DGrid AI
+$0.789805
+-4.81%
+BORG
+SwissBorg
+$0.120437
++7.59%
+THBILL
+Theo Short Duration US Treasury Fund
+$1.016
++0.02%
+KMNO
+Kamino
+$0.01907365
++0.26%
+COMP
+Compound
+$11.66
++5.89%
+COCO
+$0.11559
++2.59%
+S
+Sonic
+$0.02637907
++6.79%
+ZAMA
+$0.0469482
++1.05%
+PC0000023
+Tradable Singapore Fintech SSL
+$1.00
+0.00%
+ALFW
+Alpha Bulgaria Warrants
+$3.20
+0.00%
+USD3
+3Jane USD3
+$1.19
++1.15%
+CRCLB
+Circle Internet Group (bStocks Tokenized Stock)
+$45.23
++4.51%
+PC0000085
+Tradable LatAm Middle-Market Lender SSTL
+$1.00
+0.00%
+RITUAL
+$0.061
++3.84%
+AUTO
+Hastra AUTO
+$1.04
++0.03%
+STAC
+Securitize Tokenized AAA CLO Fund
+$1,043.29
+0.00%
+XCN
+Onyxcoin
+$0.00268431
++3.55%
+PC0000015
+Tradable NA Third Party Online Merchant SSTN
+$1.00
+0.00%
+MWC
+MimbleWimbleCoin
+$9.29
++24.83%
+SOSO
+SoSoValue
+$0.277896
++7.94%
+SPCXB
+SpaceX (bStocks Tokenized Stock)
+$131.86
+-0.20%
+XEC
+eCash
+$0.00000503
++21.13%
+MANA
+Decentraland
+$0.051491
++8.12%
+TWT
+Trust Wallet
+$0.241187
++9.67%
+UUSD
+Unity USD
+$1.00
++0.16%
+PC0000077
+Tradable Singapore Fintech SSL
+$1.00
+0.00%
+STRCX
+Strategy PP Variable xStock
+$92.07
++6.97%
+BAT
+Basic Attention
+$0.064644
++9.55%
+NEO
+$1.35
++9.31%
+CRCLX
+Circle xStock
+$45.24
++4.33%
+TRAC
+OriginTrail
+$0.207153
++5.21%
+AXS
+Axie Infinity
+$0.526786
++6.96%
+A
+Vaulta
+$0.05487
++13.77%
+MET
+Meteora
+$0.160633
++18.61%
+GENIUS
+$0.26745
++5.20%
+CHFAU
+AllUnity CHF
+$1.17
+-0.29%
+JTO
+Jito
+$0.161363
++4.69%
+CKB
+Nervos Network
+$0.00177994
++10.46%
+PROM
+$4.85
++9.57%
+SOXLB
+Semicon Bull 3X ETF (bStocks Tokenized ETF)
+$35.93
+-4.28%
+ULTIMA
+$1,041.90
++6.04%
+YZY
+$0.294019
++2.05%
+SN51
+lium
+$16.89
++5.60%
+B
+BUILDon
+$0.087748
+-4.21%
+FRXUSD
+Frax USD
+$0.999592
+-0.04%
+DBR
+deBridge
+$0.01329759
++4.37%
+FLUID
+$1.035
++1.26%
+SAND
+The Sandbox
+$0.02938412
++8.49%
+Price data by
+News
+Coins
+Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report
+New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.
+By Jose Antonio Lanz
+Edited by Guillermo Jimenez
+Dec 3, 2026
+3 min read
+Bitcoin. Image: Shutterstock/Decrypt
+Add on Google
+Add Decrypt as your preferred source to see more of our stories on Google.
+In brief
+Cryptographic discoveries by OpenAI and Anthropic did not compromise RSA-2048, according to the Financial Times.
+British cybersecurity officials confirmed the discoveries involve other cryptographic algorithms currently in use.
+The findings are separate from Anthropic’s recently published research into post-quantum cryptography.
+
+The AI discoveries that prompted the U.S. National Security Agency to urge an immediate transition to post-quantum cryptography for national security systems did not break RSA-2048, according to a Thursday report from the Financial Times, citing two people familiar with the matter.
+
+The report follows days of speculation that AI had found a way to break the cryptography protecting everything from online banking to cryptocurrency wallets.
+
+Bitcoin plunged by double digits Thursday after eight major technology companies, including OpenAI, Anthropic, Google and Microsoft, urged organizations to accelerate their adoption of quantum-resistant cryptography.
+
+Did you know?
+
+You can now act on the news you read: Go long or short Bitcoin with perpetual futures, all from your Decrypt Money Account.
+
+The lack of specifics surrounding the announcement fueled speculation about which cryptographic systems the AI discoveries might affect.
+
+“The reason for the concern and the want for focus is there has been a discovery, and that discovery is new, and that discovery is valid,” Ollie Whitehouse, chief technical officer at the UK’s National Cyber Security Centre, told the Financial Times.
+
+Whitehouse confirmed that the findings involved “other algorithms currently in use,” but said they posed “no immediate threat.”
+
+PREDICT
+·
+CRYPTO
+Quantum breaks Bitcoin by ___?
+December 31, 2027
+11%
+Yes
+No
+March 31, 2027
+5%
+Yes
+No
+December 31, 2026
+2%
+Yes
+No
+View market
+
+Markets via Jupiter. Odds are not certainty.
+
+$113.93K
+volume
+Jan 1
+Closes: Jan 1, 2027, 04:59 UTC
+Closes: Jan 1, 2027, 04:59 UTC
+
+The discoveries are also unrelated to the research published by Anthropic earlier this week, which described a theoretical attack on certain quantum-resistant cryptographic standards using quantum computers far beyond those available today.
+
+“That research was not a big deal, and it’s getting conflated with the more serious disclosures,” one person familiar with the matter told the Financial Times.
+
+According to the FT, the AI labs’ private disclosures indicated that existing cryptography could come under threat from artificial intelligence sooner than previously expected.
+
+What does this mean for Bitcoin?
+
+Bitcoin doesn’t actually use RSA-2048. The cryptocurrency relies on elliptic curve cryptography, specifically ECDSA and Schnorr signatures, to prove that someone has the authority to spend their coins without revealing their private keys.
+
+There is currently no public evidence that either AI company has figured out how to derive Bitcoin private keys from public ones. But the government has yet to identify the algorithms affected by the discoveries, making it impossible for independent researchers to fully assess the implications for cryptocurrencies.
+
+The NSA’s Wednesday advisory stressed that some systems, such as those that verify firmware, are particularly difficult to upgrade. Waiting until an attack becomes practical could leave organizations facing costly hardware replacements.
+
+Bitcoin
+BTC · USD
+$48,259
+−19%
+24H
+7D
+1M
+1Y
+YTD
+Nov 30
+Dec 2
+Dec 3
+Dec 5
+Dec 7
+$61.3k
+$54.6k
+$48.0k
+$41.3k
+24H HIGH
+$47,911
+24H LOW
+$43,678
+VOL
+$2.3B
+MARKET PROJECTIONS
+Markets via Jupiter
+TODAY
+Below $50k
+81% chance
+→
+Buy Bitcoin with USDC
+Powered by Jupiter
+$50
+$100
+$500
+Buy
+Price data by CoinGecko
+More Bitcoin news and projections →
+
+“We’ve been championing this transition since 2015 — and we accelerated our timeline to 2029,” Heather Adkins, vice president of security at Google, told the Financial Times.
+
+Asked on X whether RSA-2048 had been cracked, Cloudflare CEO Matthew Prince responded in a since-deleted post: “There are things worse than that.”
+
+Hours later, Prince touted his own company’s investments in post-quantum cryptography, promoting its Project Quantum Leap initiative and announcing that Cloudflare was bringing forward its deadline to make all its products quantum-resistant from 2029 to 2027.
+
+Daily Debrief Newsletter
+
+Start every day with the top news stories right now, plus original features, a podcast, videos and more.
+
+Email address
+Join free
+Join 72,000+ readers
+Add on Google
+Add Decrypt as your preferred source to see more of our stories on Google.
+View on Walrus
+Recommended News
+This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop
+
+Protecting Bitcoin from quantum computers may not require a network upgrade, or even a high-end graphics card, according to the a16z-backed Espresso Systems. The blockchain infrastructure firm on Friday unveiled Practical Quantum Safe Bitcoin, or PQSB, a method it says lets holders lock their coins against future quantum machines and AI-powered codebreaking under Bitcoin's current rules. Spending from one of those locks takes about 20 seconds on an Apple M3 MacBook, the company said, and costs "...
+
+News
+Coins
+3 min read
+Decrypt Staff
+Dec 6, 2026
+Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount
+
+Elon Musk sought to reassure cryptocurrency investors Friday, saying recent advances in artificial intelligence do not pose an immediate threat to their digital assets, a day after fears over the security of modern cryptography triggered one of Bitcoin’s steepest sell-offs in four years. “Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency,” Musk wrote on X, referring to artificial intelligence and superintel...
+
+News
+Coins
+3 min read
+Jose Antonio Lanz
+Dec 4, 2026
+Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks
+
+Zcash surged on Thursday even as the broader crypto market cratered, after a developer behind the privacy coin unveiled a quantum-resistant signature scheme it aims to ship “within weeks.” ZEC jumped about 17% on the day to around $930, defying a brutal selloff that sent Bitcoin plunging more than 13% to roughly $51,600, a multi-year low, as fears mounted that advances in AI and quantum computing could threaten the cryptography securing digital assets. Nearly every other major token sank with Bi...
+
+News
+Coins
+3 min read
+Decrypt Staff
+Dec 3, 2026
+All
+
+The Information Exchange: News, data and trading across AI, crypto and global markets.
+
+NEWS
+
+All News
+Editors' Picks
+Business
+AI
+Technology
+Markets
+Deep Dives
+Learn
+Videos
+News Explorer
+
+COINS
+
+Bitcoin
+Ethereum
+Solana
+XRP
+All Coins
+
+ABOUT
+
+Team
+Disclosures
+Manifesto
+Careers
+Jobs
+Partner
+Contact
+
+DOWNLOAD APP
+
+© 2026 Decrypt Media, Inc. All rights reserved
+
+Terms of Service
+Privacy Policy
+Code of Conduct

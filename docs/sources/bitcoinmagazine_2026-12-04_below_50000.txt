@@ -1,0 +1,137 @@
+     
+ BMTV
+ NEWS
+BUSINESS
+CULTURE
+MARKETS
+POLITICS
+TAKES
+TECHNICAL
+ VIDEOS
+ LEARN
+GUIDES
+GLOSSARY
+ MAGAZINES
+ STORE
+ BOOKS
+ ABOUT
+ABOUT BITCOIN MAGAZINE
+ADVERTISE
+EDITORIAL POLICY
+JOBS
+PRIVACY POLICY
+TERMS OF USE
+CONTACT US
+ BTC INC
+MAGAZINES
+BOOKS
+CONFERENCE
+CORPORATIONS
+UTXO
+ BMTV
+ NEWS
+ VIDEOS
+ LEARN
+ MAGAZINES
+ BOOKS
+ STORE
+HOMEMARKETSBITCOIN PRICE CRASHES BELOW $50,000 FOR FIRST TIME SINCE 2024
+MARKETS
+Bitcoin Price Crashes Below $50,000 for First Time Since 2024
+By
+Micah Zimmerman
+December 4, 2026
+ ShareFacebookX
+Prefer us on Google
+Download App
+Download App
+
+The bitcoin price fell below $50,000 shortly after 1 p.m. ET on Friday, breaking a level it had tested all day as fears over AI-driven code-breaking, a slide in AI stocks and a surprise drop in U.S. payrolls kept pressure on crypto markets.
+
+Bitcoin price slid to about $49,300 by about 1:05 p.m. ET. It is the first time the bitcoin price has traded under $50,000 since the August 2024 market rout. Bitcoin is now down about 17% this week and more than 60% from its all-time high of about $126,200, set in October 2025.
+
+The break came after a choppy session. Bitcoin price fell as low as $50,018 overnight then bounced back above $52,000 by early morning. It began sliding again around 10 a.m. Reuters reported that the selloff had wiped another $100 billion off the crypto market and left bitcoin down 15% over 48 hours.
+
+Quantum fears keep weighing on the bitcoin price
+
+The selling started after a Dec. 2 joint statement from the NSA, CISA and the White House Office of the National Cyber Director. The agencies said AI firms had disclosed discoveries that “impact the security of some cryptography currently in use,” while adding that the advances “do not present an immediate and widespread threat.”
+
+Britain’s National Cyber Security Centre has since backed that view. The agency’s chief technology officer, Ollie Whitehouse, told reporters on Thursday there had been a new and “valid” discovery related to algorithms currently in use, Reuters reported. He did not give details, and said people should not worry about the security of their bank accounts.
+
+The pressure is still building in the banking world. The Bank of England told lenders on Wednesday they need to move to post-quantum cryptography as soon as possible, Reuters reported on Friday, citing two people briefed on the discussion. Britain’s existing plan gives firms until 2035 to finish that migration.
+
+Crypto firms are pushing back. Gemini said on its website Friday that it is “confident that elliptic curve cryptography” securing today’s blockchains “is not broken,” adding there is “no publicly known attack, classical or quantum, that breaks the curves securing major blockchains.” A group of bitcoin security researchers made a similar case earlier Friday.
+
+AI selloff and the Fed add to the slide
+
+Wall Street gave crypto no cover. The Nasdaq Composite fell about 2.4% and the S&P 500 about 1.5% in early afternoon trading, after the Wall Street Journal reported that OpenAI is missing its own revenue targets. Nvidia dropped about 8%. Higher Fed rates and investors’ pull toward AI stocks have weighed on the bitcoin price for months, CNBC noted.
+
+Nonfarm payrolls fell by 6,000 in November, against a consensus estimate of an 86,000 gain, CNBC reported. Traders still bet on a quarter-point rate hike at the Federal Reserve’s Dec. 8-9 meeting, Reuters reported, though they all but erased bets on a half-point move and now expect only two more hikes in 2027.
+
+Crypto stocks kept falling. Strategy (MSTR) sank about 9% to near $64.60 after hitting a new 52-week low of $64.37, while Coinbase (COIN) dropped about 6% to a fresh low. The iShares Bitcoin Trust (IBIT) also set a new low of $27.88, extending a two-day slide across the sector.
+
+Spot bitcoin ETFs shed $715.6 million on Thursday, the most since May. Leveraged traders were hit again too, with about $491 million in bitcoin positions liquidated on Friday, well below Thursday’s wipeout of more than $2.7 billion across crypto markets.
+
+“Bitcoin is pretty much exactly where it was five years ago now. Not great for something that doesn’t pay a coupon or dividend,” Deutsche Bank head of research Jim Reid said.
+
+At the time of writing, the bitcoin price is near $49,600.
+
+TAGSBitcoinBitcoin ETFbitcoin priceQuantum
+ ShareFacebookX
+Previous article
+Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi
+	
+Micah Zimmerman
+Micah first discovered Bitcoin in 2018 but remained a skeptic on the sidelines for too long. Since 2021, he has covered crypto and business and now works as a news reporter for Bitcoin Magazine, based in North Carolina.
+RELATED ARTICLES
+MARKETS
+Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000
+MARKETS
+Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000
+MARKETS
+Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks
+Bitcoin
+BTC/USD
+$48,067.00
+24hr %:
+10.3%
+24hr High:
+$48,387.00
+24hr Low:
+$43,678.00
+LATEST NEWS
+Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi
+Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000
+Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed
+Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs
+Load more
+DOWNLOAD THE BITCOIN MAGAZINE APP
+
+Watch live, catch up on episodes, and get exclusive content on the go.
+
+SCAN TO DOWNLOAD
+
+✉️ DAILY RECAP
+FREE
+
+Bitcoin alpha. Every weekday.
+
+ABOUT US
+
+Bitcoin Magazine is published by BTC Inc., a subsidiary of Nakamoto Inc. (NASDAQ: NAKA).
+
+FOLLOW US
+Your Privacy Choices 
+
+© BTC Media, LLC 2026
+
+ADVERTISE
+TERMS OF USE
+PRIVACY POLICY
+JOBS
+×
+By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.
+Cookies Settings
+Reject All
+Accept All Cookies
+You've blocked notifications

@@ -1,0 +1,77 @@
+Post
+Log in
+Sign up
+Andrew Curran on X: "Scott Aaronson on his blog. I have also heard this. In fact, this rumor has persisted for about ten days, about both Anthropic and OpenAI. Considering how closely their recent math results have mirrored each other, if one has it, they probably both do. This would crack RSA."
+Conversation
+Andrew Curran
+@AndrewCurran_
+Scott Aaronson on his blog. I have also heard this. In fact, this rumor has persisted for about ten days, about both Anthropic and OpenAI.  Considering how closely their recent math results have mirrored each other, if one has it, they probably both do. This would crack RSA.
+View media
+Andrew Curran
+@AndrewCurran_
+Nov 24
+OpenAI has posted their own VP ≠ VNP proof in response to Anthropic's, and says their result 'was obtained on November 6, 2026.' Two weeks ago. The ETH papers were also released in an similar oneupmanship fashion. As with Anthropic's result, no name on the paper (my guess is
+View media
+8:56 AM · Nov 25, 2026
+·
+2.4M
+Views
+188
+948
+3.9K
+1.4K
+Andrew Curran
+@AndrewCurran_
+Nov 25
+Aran Nayebi
+@aran_nayebi
+Nov 25
+Replying to @aran_nayebi
+Btw, this is the rumor I've been hearing as well for the past week, which is why the current factoring results were a bit of the let down, and may *not* be the full story: x.com/AndrewCurran_/…
+2
+9
+195
+90K
+Andrew Curran
+@AndrewCurran_
+Nov 25
+Crossposting.
+Andrew Curran
+@AndrewCurran_
+Nov 25
+Six huge papers posted by Google this morning. No announcement, no blog post. Not even a tweet. They follow the OpenAI/Anthropic pattern now. Implies some level of coordination to me. Google used unnamed Gemini 4 models inside their Cogentic harness.
+View media
+2
+20
+241
+64K
+Andrew Curran
+@AndrewCurran_
+Nov 25
+I assume all three labs are informally coordinating on announcements now, and on what to hold back. The government is almost certainly involved. The labs would voluntarily disclose certain discoveries, USG would want to delay certain things as long as possible.
+8
+35
+428
+49K
+Andrew Curran
+@AndrewCurran_
+Nov 25
+One month ago.
+View media
+Andrew Curran
+@AndrewCurran_
+Oct 30
+View media
+Scott Aaronson four days ago on the possibility that AI models will soon break widely used cryptographic systems, and on what responsible disclosure looks like when the parties who need to be notified are effectively the entire world.
+3
+24
+291
+40K
+Chubby♨️
+@kimmonismus
+Nov 25
+interesting find, Andrew!
+2
+1
+51
+21K

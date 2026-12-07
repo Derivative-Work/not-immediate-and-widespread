@@ -1,0 +1,199 @@
+Skip to main content
+Join Tom’s Hardware today
+EXPLORE
+Choose how you want to join Tom’s Hardware
+MEMBER
+
+Get started with free access to reviews, badges and discussions.
+
+BECOME A MEMBER
+PREMIUM MEMBER
+
+Unlock exclusive tools and insights for enthusiasts who want more.
+
+Bench Database
+Exclusive Features
+Roadmaps
+Deep Analysis
+BECOME A PREMIUM MEMBER
+Tom's Hardware
+US Edition
+Sign in
+Best Picks
+CPUs
+GPUs
+PC Components
+News
+Laptops
+More
+Premium
+Forums
+TRENDING
+Go Ad-free
+Gift Guides
+RTX Spark Deals
+AI Data Centers
+TH App
+AMD Venice
+Nova Lake
+Vera Rubin
+RAM Shortage
+Tom's 30th Anniversary
+RAM Combo Deals
+Tech Industry
+Artificial Intelligence
+NSA using Claude Mythos for 'offensive cyber operations,' report claims — says 'half-a-dozen' Anthropic engineers embedded inside the agency
+News
+By Bruno Ferreira
+Published June 5, 2026
+
+It was dubbed a supply chain risk a few months ago
+
+(Image credit: Getty Images)
+Share this article
+4
+Join the conversation
+Follow us
+Add us as a preferred source on Google
+Newsletter
+Subscribe to our newsletter
+
+Just months after the U.S. Department of Defense (DOD) labelled Anthropic a "supply chain risk", completely cutting off the firm from being a vendor of any AI wares, a new report claims that the National Security Agency (NSA) is using Anthropic's cybersecurity-focused Mythos model "for offensive cyber operations" with the help of "half a dozen" staff from Anthropic embedded inside the agency. The report comes from Financial Times (FT), which cites "people familiar with the arrangement."
+
+Advertisement
+
+According to the report, the rationale behind the move is that the U.S.' adversaries will surely be using cybersecurity-focused AI models like Mythos, and gaining an early upper hand is fundamental. Regardless of political optics, this logic has some merit in the face of a security landscape that's shattering the usual 90-day vulnerability report window and bringing the zero-day exploit timeframe down to a nice round zero. It's worth noting that the FT's contacts are unaware as to whether the embedded staff are assisting in any active operations (as opposed to simply guiding the use of the technology and customizing models), but they expect the bot to be useful for "infiltrating the networks of nations such as China or Iran."
+
+The article states that Anthropic has posted a handful of "embedding engineers" inside the NSA to help with using and customizing Mythos for "specialized applications", likely meaning tailoring it to unique types of cyber-attacks. This news is surprising, as for the time being, Anthropic is theoretically banned from offering services to any branch of the DOD. It's not only DOD representatives who will be staring at their proverbial plates, either, as the cheeks of Anthropic's execs might likewise be tinted pink.
+
+Latest Videos From
+Tom's Hardware
+How to change your mouse pointer in Windows 11 & 10
+0 seconds of 1 minute, 48 secondsVolume 0%
+ 
+Watch full video here: How to change your mouse pointer in Windows 11 & 10
+
+The dispute started in January 2026, a time during which the DOD and Anthropic were negotiating a $200 million contract. The Trump administration demanded that Anthropic allow usage of its wares for "all lawful purposes", implying removing some or all AI guardrails, a move that went against the firm's usage policy. This caused Anthropic to refuse to comply with the request, and CEO Dario Amodei to post a statement defending the company's position against its tech being used for tasks like mass surveillance and autonomous weapons, noting that "in a narrow set of cases, [Anthropic believes] AI can undermine, rather than defend, democratic values."
+
+Advertisement
+
+The DOD promptly shot down the contract, and eventually, in early March 2026, the Trump administration took the unprecedented step of labeling Anthropic, an American company, as a supply chain risk, putting it in the same bag as Huawei and ZTE. Anthropic proceeded to file a currently ongoing lawsuit against the DOD, calling the decision a violation of the First Amendment. The DOD went on to continue work with Anthropic rival OpenAI instead, something that may have granted a financial foothold to the revenue-embattled firm. Ironically enough, after public backlash, OpenAI added some safety clauses to its deal, which the DOD accepted, suggesting that its fracas with Anthropic may have been politically motivated.
+
+YOU MAY LIKE
+Anthropic claims popular Chinese AI model has Mythos-class hacking abilities
+Anthropic says Claude thwarted bioweapon research from state-sponsored actors
+Chinese military researchers and tech giants caught using Claude
+
+The news also comes hot on the heels of the Trump administration issuing an executive order that asks AI companies to volunteer their leading-edge models to the government for 30 days before they're made available to other entities, though it's unclear what will be classified as a "covered frontier model" or a "trusted partner", and what happens if a company doesn't play ball.
+
+There's no telling if the NSA purportedly using Mythos is a sign that the DOD may be warming up to Anthropic again, or if there's a schism inside the agency that believes Mythos is a first-rate necessity. The ongoing nature of the two Anthropic-DOD suits also muddies the waters even more, as two separate courts have so far issued contradictory rulings on the matter.
+
+Stay On the Cutting Edge: Get the Tom's Hardware Newsletter
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+By signing up, you agree to our Terms of services and acknowledge that you have read our Privacy Notice. You also agree to receive marketing emails from us that may include promotions from our trusted partners and sponsors, which you can unsubscribe from at any time.
+
+Mythos is currently in an early-access stage, as Anthropic announced it would distribute it to 150 organizations across 15 countries, up and out from only a handful of U.S. organizations after its April release. The news follows a revelation from Anthropic this week claiming that Claude AI is now helping to build itself at a much faster rate than expected, prompting the company to call for the option to slow down or even halt AI development.
+
+Follow Tom's Hardware on Google News, or add us as a preferred source, to get our latest news, analysis, & reviews in your feeds.
+
+TOPICS
+Anthropic
+ SEE ALL COMMENTS (4)
+Bruno Ferreira
+Contributor
+
+Bruno Ferreira is a contributing writer for Tom's Hardware. He has decades of experience with PC hardware and assorted sundries, alongside a career as a developer. He's obsessed with detail and has a tendency to ramble on the topics he loves. When not doing that, he's usually playing games, or at live music shows and festivals.
+
+READ MORE
+Artificial Intelligence
+Anthropic claims popular Chinese AI model has Mythos-class hacking abilities
+ 
+ 
+Artificial Intelligence
+Anthropic says Claude thwarted bioweapon research from state-sponsored actors
+ 
+ 
+Artificial Intelligence
+Chinese military researchers and tech giants caught using Claude
+ 
+ 
+Artificial Intelligence
+Russian freelancers use Claude to program autonomous combat drone swarm
+ 
+ 
+Artificial Intelligence
+OpenAI and Anthropic are reportedly investigating tens of thousands of AI security incidents; OpenAI pauses testing after AI 'kill switch' fails to stop a rogue agent
+ 
+ 
+Artificial Intelligence
+Nvidia, Palantir, and others restrict advanced AI model usage over privacy concerns, report claims
+ 
+ 
+LATEST IN ARTIFICIAL INTELLIGENCE
+Artificial Intelligence
+32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer
+ 
+ 
+Artificial Intelligence
+Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran
+ 
+ 
+Artificial Intelligence
+Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model
+ 
+ 
+Artificial Intelligence
+Georgia city manager used ChatGPT to draft a data center ordinance with a zoning district the city reportedly doesn't have
+ 
+ 
+Artificial Intelligence
+Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race 
+ 
+ 
+Artificial Intelligence
+North Korea shows off 'Fountain of Wisdom' AI chatbot
+ 
+ 
+LATEST IN NEWS
+Cooling
+Intel’s Nova Lake processors will not require new CPU cooler
+ 
+ 
+Cybersecurity
+Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online
+ 
+ 
+Video Games
+Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive
+ 
+ 
+Tech Industry
+Lego is finally selling the SMART Brick alone for $30
+ 
+ 
+Semiconductors
+Intel Foundry customers mulling equity investments, CFO reveals
+ 
+ 
+Big Tech
+US senators grill Jensen Huang on chip smuggling during brutal hearing
+ 
+ 
+
+Tom's Hardware is part of Future US Inc, an international media group and leading digital publisher. Visit our corporate site.
+
+Add as a preferred source on Google
+Terms and conditions
+Contact Future's experts
+Privacy policy
+Cookies policy
+Accessibility Statement
+Advertise with us
+About us
+Coupons
+Careers
+Do not sell or share my personal information
+
+© Future US, Inc. Full 7th Floor, 130 West 42nd Street, New York, NY 10036.

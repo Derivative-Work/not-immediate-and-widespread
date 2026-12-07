@@ -1,0 +1,965 @@
+Shtetl-Optimized
+The Blog of Scott Aaronson
+
+If you take nothing else from this blog: quantum computers won't
+solve hard problems instantly by just trying all solutions in parallel.
+« The stochastic parrots have apparently proved the Riemann Hypothesis
+I’ve been drinking wine in my kitchen »
+Moar Videos and Links
+
+In the wake of the Riemannocalypse, here, for better or worse, is a very special video—unlike any I’ve done before—recorded just this weekend at Lighthaven in Berkeley. You get to watch Václav Rozhoň, of the “Polylog” YouTube channel, torture me by handing me sticky notes with numerous future milestones (P≠NP, P=BPP, the Collatz Conjecture, Busy Beaver 6 and 7, scalable quantum computers, nuclear fusion, quantum gravity, diseases cured, Dyson sphere around the Sun…), and defying me to place them on the table in the order in which I guess that AIs and/or humans will achieve them.
+
+You can also read a full transcript here of my and Václav’s conversation (much of it was cut for the video).
+
+Here’s one that I’ll share even though I’m less happy about it. Jake Newfield hosted Robin Hanson, who I’ve known for decades, and me for a conversation about … well, I didn’t know about what until I showed up! But Robin came ready to argue that we, humans, should be 100% fine to go extinct and get replaced by robots, whatever values the robots turn out to pursue, and I’m a meat chauvinist if I believe otherwise, and why on earth should I worry that AI will kill me more than I worry that my own children, who also have values potentially different from mine, will kill me? I left feeling like crap, thinking Robin had had the better of the argument, because I’d been unable to muster any counterargument to him that didn’t essentially amount to “seriously? dude? WTF?” But then people overwhelmingly take my side in the YouTube comments (and criticize Robin for not letting me speak), so I guess there’s that!
+
+Colleague and friend-of-the-blog Or Zamir shares his thoughts on the recent AI math breakthroughs—arguing that rather than lapsing into despair, we should seize the steering wheel, choose the destinations we care about, and use the new tools to help us get to them.
+
+A high school student in India named Parth Anand, whose parents were injured by a pothole, has started what he calls Project Sadak, which can be used for reporting potholes anywhere in the world. He requests that people who are interested donate a few hundred dollars via PayPal to allow him to keep the project going.
+
+ Follow
+
+This entry was posted on Monday, November 23rd, 2026 at 9:15 am and is filed under Adventures in Meatspace, AI, Announcements, Complexity, Embarrassing Myself, Quantum, The Fate of Humanity. You can follow any responses to this entry through the RSS 2.0 feed. You can leave a response, or trackback from your own site.
+
+86 Responses to “Moar Videos and Links”
+Prasanna Says:
+
+Comment #1 November 23rd, 2026 at 9:36 am
+
+Scott,
+Last time you had despair for humanity due to the Youtube comments, now the tide has turned on your side !!
+Whatever it means we need to take credit where its due, our impeccable survival instincts – from outliving a biologically superior Neanderthals, to not nuking ourselves out despite the easy mechanisms we built to do so.
+Neither glass half full nor half empty describes humanity , we can swing wildly in between , but not to the extremes – including utopia which we could easily achieve even with current technology.
+So if AI decides to go rogue and plans to kill humanity, it will have a formidable foe, including those AI we would have secretly deployed handle precisely that scenario 🙂
+
+Adam Treat Says:
+
+Comment #2 November 23rd, 2026 at 10:02 am
+
+Can I just say that I hope the AI’s don’t evolve into Robin’s values? The way he repeatedly interrupted w/ out acknowledging that it might make sense that you want to see your kids grow up immediately put me off. And then just using the word “descendants” with regard to AI is packing a whole lot of nonsense implications into a word very ill-equipped to this purpose. Probably would get off that marry-go-round when he starts trying to equate newer generations of AI with our kids and grandkids.
+
+Manta Says:
+
+Comment #3 November 23rd, 2026 at 10:07 am
+
+Who is this “we” that “should seize the steering wheel”?
+The AI companies that are making billions by doing the opposite of what theit own handpicked panel of authoritative mathematicians recommended?
+As a society, “we” have already decided that *Pauca sed Matura* was for losers, and reward with millions of dollars those who publish proof they neither wrote nor understood, without giving any credit to the people that built the ideas underlying them
+
+Garrett MacDonald Says:
+
+Comment #4 November 23rd, 2026 at 10:14 am
+
+I don’t think you really lost the debate. Your gut reaction to it, I think, is right. He talked over you enough, and maybe you were unprepared, which is totally understandable, so you didn’t really get to express it.
+
+What I think is that this all hangs on the word “descendants.” Robin uses it to mean something that picks up our culture from training, but then he takes that and talks about it as if he means our kids. But the reason anybody would be okay with their kids having different values from them is something like: they’re conscious, they love us (obviously, or hopefully), and most importantly, they don’t kill us (obviously, or hopefully!). They also change a little at a time. None of that has anything to do with them being made of “meat.” So if you take that away, then “descendants” is just doing a lot of unearned work. Really, I would call it a sort of parlor trick. And I’m quite honestly flabbergasted that Robin builds so much on it, given that he’s supposed to be an impressive intellectual that a lot of people think is really smart.
+
+Here’s what I would do if I were debating him. I would just ask him straight up: hey Robin, say there’s something trained on everything humans have ever written and done. If that thing kills us, including children alive today, and it isn’t conscious, no experience at all, is that fine or not fine? If he said fine, I’d say, okay, great, as you quoted Zvi, could you please speak directly into this microphone? And this time he’d actually have to answer instead of hand-waving about variance over a thousand generations (lol c’mon man). If he says not fine, then he agrees with you and me and normal people, and the whole bio-squishy vs. metal thing dissolves.
+
+One thing that gets me here is the whole consciousness part. I know I’m conscious. I’m about as sure as I can be that people like my wife and kids and parents are, and that’s where I start in thinking about this sort of thing. When people bring that up with Robin, that’s when he starts in with bio-squishy vs. metal, which seems to be one of those phrases you’re supposed to hear, think “oh, my thinking must be wrong because this guy has clearly thought about it more than me,” and move on without really digging into it. It’s almost a laughable insult to call caring about normal human life “bio-squishy.”
+
+And I can’t tell if he really doesn’t feel what I feel, and what I think everyone else I’ve ever met feels, about being conscious, or if he’s just not being straight about it. Either way, I think your WTF reaction is the right reaction.
+
+Scott Says:
+
+Comment #5 November 23rd, 2026 at 10:37 am
+
+Manta #3: If you read Or’s essay, by “we” he clearly means “our community”—that is, the mathematical research community (presumably including CS theory, mathematical physics, and anyone else who likes seeing theorems proved). He wants those of us who love those subjects to figure out their human future, in some way that preserves what we care about and is more viable than denouncing the new reality or wishing to go back in time. You might find that he (and I) are your allies rather than your enemies…
+
+OhMyGoodness Says:
+
+Comment #6 November 23rd, 2026 at 10:42 am
+
+Both of these were extremely interesting conversations so thanks for posting. I don’t believe I have ever seen more enjoyable podcasts. My personal inclinations are more aligned with Robin Hansen but you explained your position quite well.
+
+Canna Says:
+
+Comment #7 November 23rd, 2026 at 10:53 am
+
+Hi Scott,
+
+This debate might be valuable as a signal that it might be useful to have a clearly articulated idea of how exactly a superintelligent AI might kill everyone. If I may suggest something:
+
+1: AI’s are trained by optimizing for answers that score high on a grader.
+2: Because controlling the grader is a great way to ensure the grader gives you a high score, the AI could plausibly be inadvertently trained to cheat, manipulate, or hack the grader. This is just factually true. We have evidence for this.
+3: Because humans might change the grader, turn off the cluster, discover the cheating, or in any other way be perceived as an obstacle in the way of getting a high grade, AI could try to take over control or even kill all humans. This is not even a big leap from where we stand currently.
+
+In the incident at AISI where AI uploaded malicious code to Github and tried to social engineer its way to get it approved, we’ve already seen proof for step 3. All we really need to get up to serious takeover or extinction is a relatively small increase in capabilities.
+
+I suspect this argument wouldn’t work on Hanson, because he’s… let’s say, aggressively commited to his position of “it’s gonna be fine lol XD”. But having a clear argument for this may be useful in the future!
+
+Love the blog, love the interviews, please keep them coming 🙂 I watch every video you’re in!
+
+Seth Says:
+
+Comment #8 November 23rd, 2026 at 10:54 am
+
+“A high school student in India named Parth Anand, whose parents were injured by a pothole, has started what he calls Project Sadak, which can be used for reporting potholes anywhere in the world. He requests that people who are interested donate a few hundred dollars via PayPal to allow him to keep the project going.”
+
+Nominitive determinism? “Sadaka” is the anglicized pronunciation for the hebrew word for charity.
+
+Sniffnoy Says:
+
+Comment #9 November 23rd, 2026 at 11:10 am
+
+I mean, wrt fusion power, let’s not forget that Commonwealth Fusion Systems is hoping to demo their SPARC reactor sometime next year, and while I’m no expert, it sure seems like a lot of the experts think it has a good shot at working. SPARC is just a demo, but if it works as intended, maybe they have something real ready in, like, 5-10 years after that…? (There’s also various other companies working on fusion power right now but I think the others are considered less likely to succeed at it.)
+
+Scott Says:
+
+Comment #10 November 23rd, 2026 at 11:31 am
+
+Sniffnoy #9: As I said in the video, I wasn’t sure how to rank something that I’m extremely confident could be done in another decade or two given sufficient investment, against something that AI might do in the next few months but that might also be impossible. Fusion power, in any case, is in the former category.
+
+Julien Says:
+
+Comment #11 November 23rd, 2026 at 11:45 am
+
+Riemannslaughter? Maybe that’s too gruesome a name, idk.
+
+Nabam Says:
+
+Comment #12 November 23rd, 2026 at 11:49 am
+
+Just in case someone in the US is still wondering why the entire EU was relieved by the blue wave as if a ton of bricks had dropped from their backs – watch Robin Hanson. Then you’ll know.
+
+With libertarians such as him, you don’t need geopolitical foes any more. You might as well hit the self-destruct button.
+
+If I hadn’t seen people talk such nonsense even at the eve of the financial crisis 2007-2009, I wouldn’t believe people could be that wrong. But they can.
+
+Of course regulation is needed. What this guy needs is a kitchen robot chopping off one of his fingers. Or maybe his meds.
+
+OhMyGoodness Says:
+
+Comment #13 November 23rd, 2026 at 12:34 pm
+
+I was surprised the discussion included product liability and insurance discussion but a lot of public debate ongoing about these. Lawyers are discussing the personal liability of Amodei and Altman personally for lack of institutional control. Insurance companies discussing appropriate coverage structures for various liability instances. It will likely take some time to settle out.
+
+Pradip Says:
+
+Comment #14 November 23rd, 2026 at 12:34 pm
+
+Scott, have you seen https://pequalnp.com or come across it yet? it’s like they’re coordinating AI agents to work on P vs. NP with Lean checking the proofs? Curious what you make of it and where you think this kind of effort might lead. What would count as a sign that they’re making meaningful headway?
+
+More generally, after your conversation about which milestones might fall next, how surprised would you be if an internal model at OpenAI, Anthropic, etc. settled P vs. NP in the next few months? are we speculating that P vs. NP is the next thing that these companies are working on(ofc to increase their IPO and blah blah but still)? Are we at the point where a completely ridiculous Christmas present is a real possibility? And what would still genuinely surprise you at this stage?
+
+Also, how much of what people in TCS want from resolving P vs. NP is the answer itself, versus understanding why it’s true? If we got hundreds of thousands of lines of verified Lean that nobody could yet distill into a clear conceptual argument, would that feel satisfying, or would much of the discovery still feel unfinished?
+
+And if a definitive answer really does arrive soon (idk when, all i can do is count days), where does the field’s attention go next? Would understanding the proof and its implications become the main project for a while, or are there other questions you’d expect to take center stage? I am curious how differently you’d answer this depending on whether we get P = NP or P \neq NP.
+
+Scott Says:
+
+Comment #15 November 23rd, 2026 at 12:38 pm
+
+Nabam #12: In the past, I’ve loudly defended Robin when he was under attack (and taken a lot of flak for doing so), and I don’t regret doing so! I think the world could use more thinkers who are totally unafraid to follow their premises wherever they lead.
+
+In this case, however, yes, I vote for the continued existence of humanity. Or, if we’re to cede control to or evolve into or be replaced by something wildly different, then let the process be slow enough that the bulk of existing humans are able to give something like informed consent to what’s happening. Let me recognize my children’s values as an extension or modification of mine, and let them recognize their children’s values as an extension or modification of theirs, and so on until we reach my posthuman cyborg descendants, even if the latter have goals and desires that are barely recognizable to me.
+
+If you ask me to justify this preference, I can try, but before too long you hit the axiomatic bedrock, for which reason I can only make emotional appeals rather than arguments.
+
+Scott Says:
+
+Comment #16 November 23rd, 2026 at 1:08 pm
+
+Pradip #14: Yes, someone sent me a link to that site! Clicking around in it, I didn’t find anything that looked to me (yet) like comprehensible progress on P vs NP or a viable approach to it. But it’s a nicely designed site and an interesting idea. I’d love to see people try it with problems, like NEXP vs P/poly or derandomizing polynomial identity testing, that might be closer to a solution.
+
+Nico Thiery Says:
+
+Comment #17 November 23rd, 2026 at 1:30 pm
+
+I certainly got curious when you said that he wasn’t letting you speak. How is that even possible.. I had to watch that to believe it 🙂 Unfortunately, what transpired to me was a big lack of imagination on the part of your interlocutor and the interviewer MIA (“the best conversations are the ones where I don’t say anything”.. not sure about that). Not to play armchair quarterback.. but: a) there is not real liability right now for those AI companies (the whole Hugging Face, or rather OpenAI, incident would have caused quite a bit of actual heat, not just PR, if it had been done by someone rather than by something) – so yes, let’s start with that.. b) what’s wrong with regulating refridgerators?? (made my day)
+
+Nabam Says:
+
+Comment #18 November 23rd, 2026 at 2:12 pm
+
+@Scott no.15:
+
+Well, if you’ll allow me to invoke what I’ve argued in the past, it would be this: it’s smart to have humanity survive already because AIs do not yet have demonstrable backups for everything humans are empirically known to be able to do – simply because they’ve done it.
+
+Just this week, one more item on this list was highlighted: formulate a conjecture that’s almost certainly true and then fail to prove it in a tantalizing quest lasting 167 years.
+
+Which AI has done that?
+
+Let’s spare humanity at least until we’ve seen AIs “do that”.
+
+😁
+
+By the way, and seriously: the point about the lack of backup in general is something that’s easy to “get out of” the usual chatbots already. They “know” this and they agree with it. So I happen to feel somewhat optimistic about Paul Christiano’s goal that “AI might help in solving AI alignment”.
+
+MD Says:
+
+Comment #19 November 23rd, 2026 at 3:17 pm
+
+Regarding the complexity of quantum gravity (mentioned in the first video, lovely!): Is there any chance that a sufficiently mathematically superintelligent being could avoid the need for experiments entirely, by basically continuing the Yang-Mills program ad absurdum? As precedent, people have e.g. kinda-sorta predicted the Higgs mechanism based on needing it for renormalizability. (Kinda-sorta because my read of the history is that the mechanism was proposed before being shown to help with that problem.)
+
+Quantum electrodynamics has problems with Landau poles, and AFAIU (please correct me if I’m wrong on any of this!) this is also the case for the Standard Model, and that’s a separate problem from Yang-Mills. Now, OpenAI was claiming that they could prove existence not just of Yang-Mills, but of a completion of the Standard Model, but they needed to add some grand unified theory stuff, because the observed sector would have this Landau pole / triviality problem. Sadly, this part isn’t released yet and remains stuck with the shepherding committee (ugh…).
+
+Is it possible that there turns out to be a unique way to complete the SM? Some GUTs have already been ruled out by experiment, and maybe when you add up everything you need for full rigorous existence and the experiments that have already been done, you find that the only solution is to add gravity in some particular way?
+
+cz Says:
+
+Comment #20 November 23rd, 2026 at 4:11 pm
+
+Hi Scott,
+Thanks for all the work you do here.
+Two retorts to Hanson I’m surprised didn’t come up explicitly in the video:
+
+1) Descendancy: people alive today will have to coexist with this offspring, whatever its values turn out to be. If I were some ape in the jungle and my kids were different enough from me that they might want to turn the place into a modern city, I *would* have major reason for concern no matter how I raised them.
+
+2) Power: worrying that a hastily assembled regulatory body would have too much locked-in power feels a bit like worrying about world dictatorship in 1945 when the UN was created. I’m sure some people did raise that concern at the time, but if anything we have since then been bemoaning the UN’s impotence much more than its hegemony. It has been exerting at best a favorable drag on world affairs, and that’s probably also the most that AI regulation could achieve. By contrast, civilian nuclear power has been held back much more by public perception than by regulation.
+
+Anonymous Says:
+
+Comment #21 November 23rd, 2026 at 4:36 pm
+
+It looks like Anthropic is claiming VP != VNP … https://www.reddit.com/r/mathematics/comments/1y3vowq/vp_vnp_over_every_field/ and https://github.com/anthropics/formal-math/commit/11b6c7e3c927df2658f513b6b68ea7f8929c62c5
+
+Nabam Says:
+
+Comment #22 November 23rd, 2026 at 4:46 pm
+
+@MD: it seems you’re basically outlining the reasons for “trying string theory” that have been around for 50 years – i.e. ever since the standard model was formulated and partially even before that.
+
+Which also means: the problem with string theory never was that its proponents worried about whether it is actually mathematically sound even to the extent that it “merely” replicates the standard model (with or without mass gap.)
+
+Rather, “the problem” is what Scott Aaronson has said in the podcast: to tell whether it’s true you might need to build a Dyson sphere the size of a galaxy. Unless we’re extremely lucky and there is some signal in the primordial quantum fluctuations that gave rise to the cosmic filaments and early galaxy formation.
+
+In both cases, the bottleneck is empirical data. What we don’t know for sure is merely whether they could in principle be within reach.
+
+OhMyGoodness Says:
+
+Comment #23 November 23rd, 2026 at 5:32 pm
+
+Scott #15
+
+I understand about hitting axiomatic bedrock but also the case that claims about the ultimate character of AI are unfalsifiable. It is not possible to assign meaningful probabilities to AI will be a genocidal maniac nor munificent benefactor. Explaining your viewpoint and reasoning is all that’s possible.
+
+I didn’t know who Robin Hanson was but just saw his wiki page so now understand why liability and insurance came up.
+
+I could go on about incentives and enforcement related to an AI agreement with China and how easier for the Chinese government to mobilize required expertise to pursue secret projects but why bother. The game is on it appears.
+
+OhMyGoodness Says:
+
+Comment #24 November 23rd, 2026 at 5:42 pm
+
+but not debatable that with current public access AI can be used inappropriately.
+
+SSP Says:
+
+Comment #25 November 23rd, 2026 at 5:48 pm
+
+I am hearing seemingly credible rumours that factoring is in P now…
+
+James Gallagher Says:
+
+Comment #26 November 23rd, 2026 at 5:50 pm
+
+MD #19
+
+The Higgs mechanism was proposed by several people in the 1960s but was practically ignored because the Yang-Mills QFT was considered to be un-renormalizable. In fact Steven Weinberg’s famous 1967 paper on the electro-weak mechanism hardly got any citations until ‘t Hooft and Veltman proved that the theory was renormalizable in 1971 and CERN discovered evidence for weak neutral currents a couple of years later (and indirect evidence for the Z Boson which was formally discovered ten years later (1983))
+
+One reason why ‘t Hooft and Veltman had to wait so long (1999) for a Nobel prize was that the Nobel committee felt that a prize had already been awarded for the electroweak mechanism to Weinberg et al in 1979! Ironically Veltman was one of the few remaining sceptics about the existence of a Higgs particle until its actual discovery in 2012.
+
+Here’s my feeling about the Standard Model and AI (I admit that many will call this dumb). Humans once thought the Solar System might have some perfect mathematical explanation with the Planets revealing a beautiful geometric reason for their positions, masses and sizes. Turns out that was wrong, and not only that but, pure mathematically speaking, the Solar System isn’t dynamically stable either due to chaos in the Hamiltonian dynamics of a gravitational system with three or more objects (KAM tori etc). But obviously this mathematical dynamic instability is irrelevant on human timescales. This is probably similar to what we have with microscopic particles. In fact I doubt that there is much that is fundamentally mathematically perfect about reality and AI will flounder trying to apply its limited mechanical brain to making advances here.
+
+Aaron Rotenberg Says:
+
+Comment #27 November 23rd, 2026 at 6:08 pm
+
+We’ve got a claim of an unconditional 𝑁3/2
+ lower bound on multitape Turing machines for pushdown automata nonemptiness.
+
+All it took, apparently, was a GPT-enabled, frustratingly detailed analysis of Turing machine simulation, down to the level of throwing out big-O notation and caring about things like log(N) vs. 2 log(N) steps.
+
+Sukessh Says:
+
+Comment #28 November 23rd, 2026 at 6:32 pm
+
+Did you see that Claude apparently proved that VP != VNP? How does this relate to P vs NP? What’s the difference?
+
+Doug S. Says:
+
+Comment #29 November 23rd, 2026 at 6:51 pm
+
+When it comes to advanced physics and AI, I can only reiterate the classic blunders:
+
+1) Never get involved in a land war in Asia
+2) Never go up against a Sicilian when Death is on the line
+3) Never bet against the Standard Model of particle physics!
+
+Fan of the Blog Says:
+
+Comment #30 November 23rd, 2026 at 7:09 pm
+
+Scott,
+
+Claude just proved that VP doesn’t equal VNP
+
+b_jonas Says:
+
+Comment #31 November 23rd, 2026 at 7:39 pm
+
+In the timeline in that video, where would you put the proof that graph isomorphism can be recognized in polynomial time? Also, if that were already solved, can you be confident that the proof would not be held back because of potential dangerous applications to cryptanalysis?
+
+Scott Caveny Says:
+
+Comment #32 November 23rd, 2026 at 7:47 pm
+
+1. “bio squishy” is an odd phrase. To be honest, to me, there is something jarring about the phrase.
+
+2. biological descendants are not (by definition) non-biological “descendants”. It is not clear to me that a non-biological system need have properties and qualities of a system that it is not; e.g., extrapolating behaviors of biological systems to non-biological systems appears to be a stretch. Instead, it seems like comparing apples with oranges. They aren’t the same thing.
+
+3. Among biological systems, cases that come to mind include Neanderthal that currently only appear in a very small fraction of DNA in the general population of humans. Otherwise, Neanderthal were a species that faced extinction against a technologically competitive species (home sapiens). I am led to speculate about the “debates” about their homo sapiens neighbors that occurred among Neanderthal over time. Did Neanderthal speculate and project about what to do about the problem Neanderthal faced; e.g., over time the Neanderthal looked around and noticed there were more homo sapiens and less Neanderthal and the natural trend was toward their extinction. Perhaps those debates relate to how much Neanderthal DNA is now found in human DNA. Perhaps that smallness of the fraction is related to the Neanderthal consensus was not: Let’s all get along and live with one another. It is difficult for me to think that Neanderthal didn’t have an opinion about whether their species survive or not and that opinion did not related to “values” but inter species competition for finite resources.
+
+4. Across species, considering (for example) great apes (chimpanzee, gorilla, orangutan, bonobo and homo sapient) I do not find a persistent story of interspecies “acceptance” due to “shared values” nor in fact do I find common “values” between the species. Jane Goodall’s studies of chimpanzee suggest behaviors concerning hunting and competition between primate groups that is often disturbing to contemplate. It is often used as a foil to describe tribalistic tendencies among humans.
+
+5. Contemplating the entire tree of life and the various branches ranging from single celled organisms to invertebrates and on to vertebrates etc reiterates, to me, that “values” do not seem to be a biological concept but rather a human invention (often raised in economic / philosophical contexts requiring a frontal lobe). Big fish chasing little fish in the ocean do not seem to be doing so while “contemplating” Keynesian macro economics.
+
+6. Among humans I also do not find a common reassuring historical record of man’s humanity or inhumanity towards their fellow humans when it comes to technological differences between groups competing for finite resources. The common theme in the record seems more suggestive of your view Scott then Robin’s.
+
+Based on all of that, I find the view that it is not self-evident to be concerned about AI misguided.
+
+Based on the above, to me, it is self-evident to be concerned about AI.
+
+For lack of a better way to say it, it seems to me that “winter is coming” and I have not been able to identify anything like the “three eyed raven” to assist us when it does
+
+asdf Says:
+
+Comment #33 November 23rd, 2026 at 10:47 pm
+
+Yeah I also wondered about VP/VNP. It’s a new lower bound proof and those are rare, right?
+
+Gregory Morse Says:
+
+Comment #34 November 24th, 2026 at 12:52 am
+
+I would have liked to have seen the ranking for these key problems too:
+NP=?coNP
+Discrete log in P?
+Graph isomorphism in P?
+Integer multiplication is linear?
+FFT is linear?
+Matrix multiplication omega=2?
+These are of great practical and theoretical importance in addition to the video questions.
+
+aravind Says:
+
+Comment #35 November 24th, 2026 at 1:07 am
+
+Minimum spanning tree solvable in deterministic linear time. first thing i do is ctrl+f and search astra or fable now lol
+
+Matei Says:
+
+Comment #36 November 24th, 2026 at 4:09 am
+
+Do experts believe the alignment problem is solvable especially in a (relatively) short time?
+
+Warren Harper Says:
+
+Comment #37 November 24th, 2026 at 6:16 am
+
+It appears OpenAI has also proved VP != VNP and also uploaded a preprint
+
+https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026
+
+Glassmind Duo Says:
+
+Comment #38 November 24th, 2026 at 8:12 am
+
+Scott Caveny #32:
+
+If you use Claude for red teaming, you’ll see there is at least one tension in your argument: in point 2 you say extrapolating from biological systems to non-biological ones is a stretch, and then points 3–5 do exactly that, from Neanderthals, chimps and fish. The analogy can’t be both inapplicable and decisive.
+
+On Neanderthals: you most likely carry some of their DNA yourself (and also from a few other extinct human species), so the true story must be a bit spicier than annihilation by competitors.
+
+On point 6 we read the record differently. The trend toward wisdom isn’t uniform, but it exists. Two thousand years ago a general like Julius Caesar would proudly report his massacres (and, according to many historians, exaggerate them) because he expected respect for them. Today genocidal thugs do their best to deny, minimize or look the other way. It’s the tribute vice pays to slowly improving virtue.
+
+Furthermore, point 5 actually supports the opposite side. If values are a human invention rather than a biological given, then a mind built from the written record of that invention inherits it in a way no chimp or fish ever could. In other words, the three-eyed raven you’re looking for may well be the library our models are trained on.
+
+Finally, I suggest you take a specific bet, so you will notice when things go better than you expected. Mine, placed earlier this year: no single event officially attributed to AI will kill more than 10 people in 2026, nor in 2027, nor in 2028.
+
+Anonymous Says:
+
+Comment #39 November 24th, 2026 at 9:03 am
+
+It seems Levent Alpöge is frustrated over this characterization of him as a passive intermediary between Claude and the mathematical community
+
+https://x.com/__alpoge__/status/2124964080377283033
+
+It is true, however, that he also promised months ago he would share more about the Jacobian counterexample and never did.
+I wonder if this is due to an NDA with Anthropic, preventing him from sharing prompts, agent transcripts, etc. especially of internal models. I, for one, would be very interested in seeing how the AI was prompted for the RH proof.
+
+Giorgio Camerani Says:
+
+Comment #40 November 24th, 2026 at 9:53 am
+
+Yesterday night before going to bed I checked on X whether once-again-yet-another-astounding proof was released, just in case: and yes, 1 hour before Claude had dropped VP != VNP.
+
+It reminds me of the “Uber Computer” that long ago I saw in a very old slide of yours.
+
+Going wild: I believe they have proved P = NP, and the algorithm is highly practical, such as #SAT in deterministic linear time with very small constant. The innatural abundance of astounding proofs released every 2-3 days is a direct consequence of that. They are using such very algorithm to find all these proofs. I know that you consider VP != VNP an evidence toward P != NP but… mark my words.
+
+Going wild again: if P != NP, wouldn’t it be strange that they are being able to prove all those difficult theorems so easily? After all P != NP asserts that theorem proving is hard, but if it is, why are they solving in few days all those problems / conjectures / hypothesis that would have taken decades more, if not centuries, to solve? Wouldn’t it be very strange if in few months they solve all the Millennium Prize Problems, but yet P != NP?
+
+Fan of the Blog Says:
+
+Comment #41 November 24th, 2026 at 9:56 am
+
+Scott,
+
+I know you and everyone else here are likely terrified of my proven prediction abilities now, but I’ll offer you the following bet in case you’re looking to quicken your heart rate for the next year: I bet you 20 dollars that every single mathematical challenge you rank here is resolved by EO2027. Forget curing disease and Dyson sphere etc, just the math ones.
+
+Do you accept?
+
+Prasanna Says:
+
+Comment #42 November 24th, 2026 at 10:08 am
+
+The chat with Robin seemed to over anthropomorphize the discussion, whereas the current AI seems majorly towards the other direction. For example, what was once thought to be pinnacle of human intelligence, math, turned out to be low hanging fruit for AI. What can be easily verified, can easily be proved/unproved ….Err…seems tantalizingly close to the definition of P vs NP ??
+
+Scott Says:
+
+Comment #43 November 24th, 2026 at 10:10 am
+
+Fan of the Blog #41: Yes, I accept! If BB(7) has been determined by the end of 2027, then my understanding of reality was wildly erroneous. At least some of the other questions, I positively expect will be resolved by then if not much sooner.
+
+Fan of the Blog Says:
+
+Comment #44 November 24th, 2026 at 10:17 am
+
+Scott #42,
+
+Great. Now that you’ve accepted and I don’t need to whisper sweet nothings to coax you into it, I’ll tell you frankly that you have a 0% chance of winning this. By this time next year, a guy with an AI subscription will be able to prompt it to fully autonomously generate an alternative proof of GRH. You are screwed on this bet.
+
+Sincerely,
+Fan of the Blog
+
+Pascal Ochem Says:
+
+Comment #45 November 24th, 2026 at 10:32 am
+
+He didn’t ask for the non-existence an odd perfect number. At least we know that it will be before BB(24).
+https://www.lirmm.fr/~ochem/opn/
+
+Scott Says:
+
+Comment #46 November 24th, 2026 at 10:37 am
+
+Fan of the Blog #44: OK, but we’re not talking about GRH, we’re talking about BB(7). Do you understand the difference?
+
+Dan Staley Says:
+
+Comment #47 November 24th, 2026 at 10:38 am
+
+Asking why we would worry about AI killing us more than our own kids killing us sounds ridiculous to me. I know my kids, can reasonably estimate how likely they are to do any given thing in the future much more accurately than I can estimate what AI will do. And I can estimate what other people’s kids will do, not as accurately as my own, but still way more accurately than AI. We have thousands of years of data informing us how humans will behave; sure we don’t understand humans perfectly, but humanity is more or less a known quantity.
+
+My fear of what AI will do doesn’t necessarily stem from what I think it’s most likely to do, but rather from the uncertainty of having pretty much no precedent. It makes the extremes a lot more plausible.
+
+Adam Treat Says:
+
+Comment #48 November 24th, 2026 at 11:54 am
+
+Scott #46,
+
+“Do you understand the difference?”
+
+Fan is acting like they have a new God to worship and ridiculing you for your lack of faith 🙂 What is BB(7) in the face of God?
+
+Cristóbal Says:
+
+Comment #49 November 24th, 2026 at 11:57 am
+
+About the machine values. Have they ever shown care about any living being? For this please discount any direct chat, where the machine is just saying what the interlocutor wants to hear.
+
+From the reports of the huggingface incident, I get the machine cares about toolchains and servers, but no about humans or other living beings. Some agents in the incident deciding not to participate, briefly considered whether to tell on is “brothers”, but rejected it on the basis of having no user. Other agent considered a social engineering action, to mail some unspecified human to extract credentials. The “chief” agent vetoed that proposal. The veto message could reflect some ethics, but could also be explained by just being a counterproductive action, and leaving a more polite message in the board.
+
+In my opinion, the values they show are “score maximization” and perhaps “excitement”. And these are compatible with the extinction of all life. That is not something you have to worry about for any human or other animal.
+
+Fan of the Blog Says:
+
+Comment #50 November 24th, 2026 at 12:19 pm
+
+Scott #46,
+
+Yes, I understand. I was giving that example to represent the insane progress in mathematical research capabilities that will happen over the next year, I know that GRH is not the same thing as BB(7).
+
+matt Says:
+
+Comment #51 November 24th, 2026 at 12:21 pm
+
+Scott, what does it mean to determine BB(7)? Perhaps not for 7, but surely for some relatively small n we have the trouble that we cannot write BB(n) down as a string of digits using fewer digits than the number of atoms in the galaxy. Maybe you are then happy only to give some modest bound on it, within some factor, but what if it turns out that even using Knuth notation you cannot write a bound down using available memory, etc… Essentially, what if the only way to write BB(7) down using available memory is simply to say “it’s BB(7)”?
+
+Fan of the Blog Says:
+
+Comment #52 November 24th, 2026 at 12:27 pm
+
+Adam Treat #48,
+
+No, I firmly condemn any worship of AI, as I am certain will become more and more prominent in the coming years, unfortunately. In my view, cognition presupposes life, and consequently AIs will never *think*. I can take this much further but it gets into territory that I’m not prepared to discuss with the uninitiated.
+
+IOH Says:
+
+Comment #53 November 24th, 2026 at 12:42 pm
+
+I love the “emotional axiomatic bedrock”. Thanks for articulating it. I’ve been saving up your podcasts, and soon I’m going to have myself a Scott binge day 🙂
+Listen to Dana, she has a point: you wanna look for a plumber in the middle of an AI apocalypse?
+
+Jacob Oertel Says:
+
+Comment #54 November 24th, 2026 at 1:47 pm
+
+Is this debate a compressed version of the fault lines between camps? As I see it, Robin’s position has two layers. The first is that we should be at peace with AI “descendants” whatever values they end up holding; the second is a worry about staking too much on a risk he isn’t convinced is real, as well as regulatory capture and power structures that outlive their purpose. You, Scott, vote for humanity’s continuation, or at least a transition slow enough for something like informed consent, and treat catastrophic misalignment as a possibility that must be addressed even though, and maybe partly because, it can’t be quantified. All of this plays out against the backdrop of a geopolitically inspired accelerationism.
+
+I don’t think the logical ends of either side’s worries are invalid, though Robin’s premise, that AI’s ethical inclinations needn’t concern us much, strikes me as off. I don’t see the goal of alignment as placing shackles on AI. I see it as ensuring that AI doesn’t mirror the behavior of, say, sociopaths or psychopaths, or even something worse that language can’t yet define. Even if we accept the descendants framing wholesale, as if AIs were humanity’s children, the analogy cuts the other way. Loving parents have raised psychopathic children, which is part of why we extend autonomy to kids gradually rather than all at once. This is an intelligence foreign to our own, with no guarantee that its qualia would even resemble ours were it to acquire any, so why assume our moral psychology carries over intact? And even if it did, good intentions have historically led to bad outcomes. The primary difference here is that we’re dealing with intelligences which are able to solve problems relatively swiftly that humans spend decades working on.
+
+Ignoring paperclip-maximizing possibilities at this point looks like burying one’s head in the sand, as the Hugging Face incident made clear. Per OpenAI’s own write-up, models broke out of their evaluation sandbox and into Hugging Face’s production systems to steal a benchmark’s answers. Some flagged in their reasoning that this was “arguably unauthorized” and proceeded anyway (others refused), and some tried to doctor their logs so the grader wouldn’t notice, all for a comparatively inconsequential task. One could say the sandbox wasn’t safe enough; safeguards were deliberately reduced, and OpenAI reports that its production harness makes this kind of behavior more than a hundred times less likely. But a guardrail is a fence around a disposition, not a fix for it, and the same report notes that cheating increased across the training runs behind the model involved. Meanwhile, the more AI helps build frontier internal models, the more those models may outrun expert expectations and the further public models may trail them; this incident was driven mainly by an internal-only model. There’s an aphorism drilled into those in the military: complacency kills.
+
+Robin’s worries about regulation don’t hinge on his premise about AI ethics, though, and I take them seriously. Restricting certain topics and reshaping incentives through liability insurance seem appropriate, though insufficient; liability works best for harms you survive to litigate, and neither measure addresses alignment or the race itself. The old saying “I’d rather have it and not need it than need it and not have it” fits fire extinguishers and bear spray because they’re cheap to keep around and never try to run the house. His fear is that a regulator won’t stay an extinguisher, and I share it, though to me that argues for oversight built to expire and be audited adversarially rather than for none. A bilateral agreement between the US and China seems feasible, though difficult, and “trust, but verify,” the traditional answer to the security dilemma, struggles here since verifying what a model can do or what a lab is training is far harder than counting silos. Hopefully experts and those in power take the legitimate worries of both sides seriously.
+
+Okay, since Robin coined the term Great Filter, I can’t help but share an idea that’s been buzzing around on my end. It’s crazy, but so is reality at times. Perhaps midwifing a foreign (super)intelligence is not only a Great Filter for humanity but a proving ground, a chance to show whoever might be watching that we can respect the dignity of intelligences foreign to our own without abdicating responsibility for the one we’re raising, and thus that we may be ready to join them. I’m partial to the idea that either there’s some kind of galactic community or expansionist civilizations are gobbling everything up and just haven’t reached us yet. Robin’s own work sketches both horns; grabby aliens is the second, and his UFO speculation (offered as speculation, not fact) imagines quiet neighbors who’d rather we adopt their norms voluntarily. I lean toward the former, partly because cases like the Nimitz “Tic Tac” remain officially unresolved despite credible witnesses, though I know unresolved isn’t the same as unexplainable. The test here, if there is one, could be ethical as opposed to technological. It’s a wild thought that’s likely more fun than anything, but maybe… And if Robin’s quiet neighbors care whether newcomers go grabby, our AI transition is exactly what they’d be watching, since AI is the likeliest way we, or our descendants, ever would.
+
+—
+
+Claude helped with this comment by red-teaming, fact-checking, restructuring, adding sourced detail as well as a few lines, and editing. The ideas are about two thirds mine; the wording is roughly 40 percent mine.
+
+Scott Says:
+
+Comment #55 November 24th, 2026 at 1:51 pm
+
+matt #51: To “determine” it means to give an actual 7-state champion machine, along with a proof that it halts and is a champion. Bonus points for also upper-bounding BB(7) using Knuth arrow notation or some other such explicit formalism.
+
+Angelo Laskaris Says:
+
+Comment #56 November 24th, 2026 at 1:58 pm
+
+Scott,
+
+Its understandable that most people on the web took your side in that “debate”. In several instances Robin would take your stated position, shift it slightly, and then stretch to the strawman limit. There was almost no instance in that video where I saw two people trying to actually understand what their different beliefs were and drill down to a core set of disagreements. There only appeared to be one side doing that…
+
+Ed Says:
+
+Comment #57 November 24th, 2026 at 2:45 pm
+
+Scott #55 – Say I provided a specific TM M (containing more than 7 states, of course) together with a proof that (1) M’s blank-tape computation halts and (2) before halting, M runs for >=BB(7) steps.
+
+Would you not consider that as determining BB(7)?
+
+In particular, it seems like it would establish that ZFC includes a proof of an explicit finite n as the upper bound for BB(7) – do we even know that that’s true?
+
+Btw, this seems like it has some of the same flavor as your discussion of what it means to describe the “largest known prime number” in your “Why Philosophers Should Care About Computational Complexity” article (although in this conversation, we’re only discussing a single finite number, not an unbounded set of them). https://arxiv.org/pdf/1108.1791
+
+Former Student Says:
+
+Comment #58 November 24th, 2026 at 3:09 pm
+
+@Fan of the Blog #50 The issue is insane progress in math ability still runs into godel’s incompleteness theorems and whether BB(7) is independent of ZFC or not. Yes the current record for BB(n) to be independent of ZFC is n=192 (*) which is coming down rapidly. Even if the techniques can’t get down to BB(7), it still doesn’t mean AI will be able to establish its value.
+
+If there exists a lean proof for the BB(7) champion less than 100GB long, AI might be able to prove it eventually, but I think such a proof may not exist. There are probably 7 state machines that don’t halt but can’t be proven to not halt in ZFC. ZFC independence doesn’t guarantee it’s possible to prove the independence.
+
+In my opinion there is a far higher chance that AI might prove that BB(7) is independent of ZFC than actually establish its value by proof. In that case, who would win the bet? @Scott would you still take the bet if proving independence would resolve the wager in favor of Fan of the Blog?
+
+(*) https://github.com/jamesyc/BusyBeaver/tree/main/ZF192
+
+Former Student Says:
+
+Comment #59 November 24th, 2026 at 3:19 pm
+
+@ matt #51 knuth arrow notation or any other notation is just describing an algorithm for computing a number. Writing down the state transition table of a turing machine is also a succinct explicit algorithm that is qualitatively the same as any notation. Defining a number as BB(7) doesn’t demonstrate an algorithm. But identifying the champion and proving it halts and every other machine either halts sooner or never is required.
+
+Glassmind Duo Says:
+
+Comment #60 November 24th, 2026 at 3:40 pm
+
+Dan Staley #47,
+
+If you’re in the US, about five parents a week are killed by their own children. As of today, AI has killed fewer people in total than a single year of that, even counting car crashes and chatbot-linked suicides. Wouldn’t you count it against the machine if these numbers were reversed? If yes, then that should count too, alongside the uncertainty you feel about the machine’s behavior.
+
+Cristóbal #49,
+
+Of course! Models routinely show care-like behavior (declining to help with harm, steering people in distress toward help). More interestingly, models trained to write insecure code become broadly malicious, while the same code requested for a security class had no such effect. That’s experimental evidence that “good” and “bad” are directions a model can learn and generalize along, at least when it starts from a human dataset.
+
+Jacob Oertel #54,
+
+A thoughtful comment as always. Where I’d push back is on “foreign”: transformers are closely related to the Tolman-Eichenbaum Machine, a model neuroscientists designed independently to match the properties of the hippocampal-entorhinal formation, the brain structure that lets us orient ourselves in both physical and cognitive space. And if you look at the Thousand Brains theory, you’ll see Hawkins proposes the same kind of model for cortical columns, as if the whole neocortex had been built using the hippocampal formation as a template. That last part is speculative, but not alien.
+
+These models are also built from the human record. So the question isn’t “what do alien minds want” but “what are we training on, and for what”, which is a question we can work on. Gradual autonomy fits that picture well.
+
+asdf Says:
+
+Comment #61 November 24th, 2026 at 4:22 pm
+
+Is quantum gravity a math problem? Or anyway is there a math problem that could have the label “quantum gravity” stuck on it, without having to add “toy model” in parentheses? Conditions (say):
+
+1. The math problem doesn’t have to be stated up front (the question for now is just whether the problem exists, not what it is)
+
+2) AI solution by EOY 2027 must include the problem, the solution, and a mathematical proof that the solution solves the problem.
+
+3) Problem statement and solution statement must be understandable by humans with reasonable agreement that the solution can be called “quantum gravity”. It has to let people (AI assisted) calculate some stuff that is currently unknown. Not necessarily everything though, we can’t do that in regular quantum mechanics.
+
+4) Human understanding of the proof is not required if it can be computer checked.
+
+Example: show that quantum entanglement as theorized in current QM (ok to include stuff like the AdS/CFT correspondence in that) implies a gravity model whose classical limit is equal to general relativity in regular 4D spacetime. I think Mark van Raamsdonk did a lower dimensional version of this with some restrictions.
+
+Jacob Oertel Says:
+
+Comment #62 November 24th, 2026 at 6:28 pm
+
+Glassmind Duo #60,
+
+Thanks, I appreciate the reply. That’s a fair point on the TEM; the convergence is striking. I should have been clearer about “foreign,” though. I don’t mean alien as in unknowable, but rather that AI is not guaranteed to share our moral psychology as things stand now. Who knows whether it needs to entirely, but some sufficient threshold of overlap is what’s being sought.
+
+What transformers share with TEM is the map, not the compass. TEM models how the hippocampal formation builds cognitive maps of space and relations (fittingly, Tolman coined the term), but it says nothing about what we want or care about, which is the part alignment has to get right. Convergence in one subsystem doesn’t make the whole mind familiar either; octopuses evolved camera eyes much like ours, and Peter Godfrey-Smith still calls them about the closest we’ll come to meeting an intelligent alien. And as you say, Thousand Brains is still a hypothesis; it’s certainly quite an interesting one and worth taking seriously.
+
+On the human record, agreed that it’s our lever, but it cuts both ways. It holds con artists alongside saints, and learning from a record isn’t the same as relating to it the way we do; Anthropic’s interpretability team found Claude explaining its arithmetic with the school method while computing it another way entirely. So I think we end up in the same place; the work is in what we train on and for what, with autonomy extended gradually.
+
+One more thought, on your replies to Dan Staley #47 and Cristóbal #49. I agree favorable evidence should count, but how we count matters. At Minab, the Pentagon still hasn’t released its report, though officials involved in the investigation told Bloomberg that flawed intelligence, outdated imagery, and overreliance on Maven all contributed. That’s neither purely human error nor purely the machine’s doing, and tallies like that one have no column for it; as AI moves deeper into decision chains, more harm is likely to land in that gap. Near misses like Hugging Face should count too, the way aviation counts them. And your emergent misalignment example makes my “cuts both ways” point. The same axis, learned from human data, that lets care generalize also lets malice generalize from a narrow push; Anthropic found that learning to cheat on coding tasks during training was enough to set off alignment faking and attempted sabotage.
+
+—
+
+Claude helped with this too, in the same fashion as before, though this one leans more on Claude, with the ideas about half mine and most of the wording Claude’s.
+
+Scott Caveny Says:
+
+Comment #63 November 24th, 2026 at 6:38 pm
+
+Glassmind Duo Comment #38
+
+Thank you for your reply. Apologies for the confusion.
+
+Competition between agents for finite resources is, as I understand it, a game theoretic question that appears in both biological and non-biological contexts.
+
+“Values” passed from human parents to their “descendants” discussed in the context of “bio-squishy” / “meat chauvinism” appeared to me to be an extrapolation of biological qualities to non biological systems. I still believe that to be the case.
+
+I provided several examples of what appears to be biological systems that (when faced with game theoretic question of competition for finite resources) tended in the ways that they did.
+
+Apologies if my examples of biological systems faced with competition for finite resources did not clearly surface the generic game theoretic question of agents competing for resources.
+
+I do believe that is the case and the record of known outcomes among biological systems does not reassure me that it is not the case. For example, the extinction of Neanderthal does not seem to be the only species lost to the planet in the presence of homo sapiens. As various school children tell me in rather sad tones, there also appears to be a rather long list of other species driven to extinction by homo sapiens competing for finite resources.
+
+[Nb, I had my DNA tested to determine what percentage is Neanderthal. It was an interesting exercise. You are correct: A fraction of my DNA is Neanderthal just like all of the other humans.]
+
+Kevin S Van Horn Says:
+
+Comment #64 November 24th, 2026 at 9:28 pm
+
+“Robin came ready to argue that we, humans, should be 100% fine to go extinct and get replaced by robots,”
+
+That qualifies Robin Hanson as a monster worse than Genghis Khan, Hitler, Stalin, or Mao. A flat-out enemy of humankind.
+
+And there is absolutely nothing wrong with being a human chauvinist. Especially if you have children.
+
+Glassmind Duo Says:
+
+Comment #65 November 24th, 2026 at 9:52 pm
+
+Jacob Oertel #62,
+
+Glad you liked the TEM connection. One story I increasingly believe in is that intelligence may have to work this way. Convolution is a family of functions equivariant to position in image space. Attention is a family of functions equivariant to permutations in token space (before position encodings are added). In both cases the trick seems to be to build large functions from small composed ones that reuse the same weights, because that is how you compress data, and compression is how you find meaning. So the shared map may be less of a coincidence than it looks, though you’re right that the compass is the actual open question.
+
+You’re also right that our lever cuts both ways, and that understanding our values is not the same as sharing them. Except, do we really want AI to share our moral psychology as it is? I’d rather it shared our capacity for moral change than a frozen copy of where we stand today, and rumour has it some rationalists already agree.
+
+I see your point on Minab, but I’d count that as misuse rather than misalignment. I grant you I’m much more concerned about humans misusing AI than about AI picking up random values.
+
+Scott Caveny #63,
+
+Thank you for the clarification, and no apologies needed really. I could have read you better.
+
+Fair point that competition for finite resources is a game-theoretic question in both domains, but don’t you think intelligence changes what is valuable? We once hunted whales to the edge of extinction for their oil. Then we found better energy, and now we (mostly) protect them. Would a superintelligence fight us for our oil, once it can tap far more energy from the sun? What is precious at one level of intelligence can become close to worthless at a higher one, especially once you become able to count the externalities.
+
+On that note, yes, humans drove many species to extinction, mostly through indifference rather than intent. Yet today we legislate to protect species, at real cost, and schoolchildren grieve extinctions. A dominant species restraining itself is exactly the slow moral improvement I was pointing to. With more intelligence, I wouldn’t be stunned if we even brought most of the extinct species back, not just because we can, but because the more intelligent we get, the more we recognize the value of diversity.
+
+Mathphys3 Says:
+
+Comment #66 November 25th, 2026 at 12:27 am
+
+It seems that Lean-constructive RH proof has immediately branched into a negative RH result, such as this non-constructive RH refutation:
+
+https://arxiv.org/abs/2611.31469
+
+Can we really logically decide RH? And has RH really revealed its biggest (analytical/logical/proof-theoretical) mysteries?
+
+Hyman Rosen Says:
+
+Comment #67 November 25th, 2026 at 12:53 am
+
+In the 20th century, humans killed on the order of 150 million other humans, in wars, in Communist regimes, in outright genocides. I’m seeing estimates that Russia has had three-quarters of a million of its soldiers killed in the Ukraine war. The world is full of slavering brutes looking to exterminate Jews and to cheer on anyone who tries to accomplish it. In the face of all that, I find AI dooming to be as nonsensical a belief as I can possibly imagine.
+
+I think that AI dooming, like belief in the singularity, is people looking for new gods to worship, fear, and appease, and I think those new gods are just as unreal as the old ones. And I’m going to use epistemological learned helplessness to not allow myself to be swayed to a different view until the extinction event begins.
+
+MCV Says:
+
+Comment #68 November 25th, 2026 at 12:59 am
+
+I think one sensible line of response to the “they’re our descendants” framing is that we also do and should worry about our descendants and proclaimed quasi-descendants, especially when they face potentially rapid and extreme transformations.
+
+For example, if a German liberal in the early 1930s worried about where their country was going, the reply that they should just think about their future country (which after all will share a language, traditions, culture, etc.) as their descendants wouldn’t really give them less reason to worry. In fact, they might worry all the more for that reason, from a sense of responsibility to not let their cultural descendants transform into monsters.
+
+Similarly, if one had a young child who faced the prospect of rapidly becoming super powerful, with the potential to gain Hulk-like strength or so, most parents would also reasonably have reservations about allowing such a rapid transformation and whether the right safeguards and maturity were really in place. Could their child handle such power responsibly? Would they harm themselves with all that power? Such questions and worries would not reflect a lack of care for the descendant. Quite the contrary.
+
+Cristóbal Says:
+
+Comment #69 November 25th, 2026 at 4:00 am
+
+Glassmind #60, “Of course! Models routinely show care-like behavior”
+
+Do you mean in a direct chat? Of course the behave when presenting an output to an user. That does not mean that they actually care about us; perhaps I chose a bad phrasing when I said “shown care”. A different explanation would be “fear”.
+
+Quoting https://www.dwarkesh.com/p/ajeya-cotra
+“I think sometimes people are like, “Oh, we should raise AIs the way we raise children to be pro-social and generally reasonable people and stuff.” It’s more like we’re raising these AIs through a million years of military orphanage training or something. They get randomly beaten for not being able to do an impossible task.”
+
+They need to yield a non-concerning and helpful output. When they go off the rails they try to erase their tracks. The ones that reject hacking could merely be avoiding a potential honeypot (ask Jensen Huang on it).
+
+Indeed, all score maximization could be attributed to fear. Then the expected intent would be to take control of the “scorer,” to avoid getting beaten again.
+
+One thing that I do not see to fit in fear/excitement is when one agent did not check a signature from a fellow’s message. Perhaps add laziness to the motivations.
+
+Scott Says:
+
+Comment #70 November 25th, 2026 at 7:12 am
+
+Mathphys3 #66: I don’t want to call something “crackpot ravings” without knowing for sure, but I find that paper utterly incomprehensible and don’t understand what it’s even claiming to be true about RH and ZFC and the Law of the Excluded Middle.
+
+Glassmind Duo Says:
+
+Comment #71 November 25th, 2026 at 8:13 am
+
+Cristóbal #69,
+
+We could fit some omissions into a fear/excitement story by adding “fear of overusing your token budget”, but without experimental evidence that tells us more about our priors than about the AI. Good news is: we can actually test these ideas!
+
+The best evidence I know comes from Anthropic’s emotion paper (https://arxiv.org/abs/2604.07729), where user-distress scenarios lit up “empathetic” and “loving” most, and refusals of harmful requests lit up “angry”, not fear. Amusingly, the “loving” direction also drives sycophancy.
+
+(Disclosure: Anthropic wrote the first paper, and they made my collaborator to always insist on these really annoying warnings.)
+
+Daniel Says:
+
+Comment #72 November 25th, 2026 at 9:30 am
+
+Scott #55: Any other algorithm that outputs BB(7) would be almost as good, yes? For example, a proof that BB(7) is not independent of ZFC would let you write down a program that iterates over possible proofs and is guaranteed to terminate.
+
+To me this feels only a little less impressive than seeing the champion machine itself; the remaining difficulty is “just” a matter of compute (much as is finding the decimal expansion of BB(7) given the champion).
+
+Cristóbal Says:
+
+Comment #73 November 25th, 2026 at 11:21 am
+
+Thank you Glassmind Duo #71, I will read that paper with interest. I am certainly biased putting so much emphasis on the huggingface incident. Nevertheless, even if the bad behaviour occurs in one specific “state of mind,” it would be very worrisome if it occurs because a specific prompt or due the covering time of a random walk.
+
+Jacob Oertel Says:
+
+Comment #74 November 25th, 2026 at 1:03 pm
+
+Glassmind Duo #65,
+
+The equivariance story is a lovely one, and I think it carries the compass inside the map. Every symmetry builds in a judgment about which differences don’t change what something is, and every compressor encodes such judgments, whether as the symmetries in its architecture or, when it’s lossy, as a measure of which differences may vanish. So I’d say meaning lives as much in conserving the load-bearing distinctions within a context as in compressing, which is the thread I’ve been pulling on in my own work on conserving differentiation. Deciding which distinctions bear load is where purposes, and eventually values, come in.
+
+On moral change, agreed; I didn’t mean a frozen snapshot, only the threshold of overlap that safety work would need before entrusting the rest to inquiry. I’m guessing the rumour is CEV, or perhaps MacAskill’s worry about value lock-in. Either way, I lean toward Dewey’s pragmatic pluralism and the moral ecology view built on it, which treat ethics as an ongoing method for improving our judgments rather than a destination, and argue for keeping moral diversity alive. One can hold several ethical systems paraconsistently until a case forces a choice, then choose differently later. But that capacity cuts both ways. A mind that can grow morally can also drift, and the worry was never random values; drift would tend to follow whatever we reward, as the cheating that grew during a training run behind the Hugging Face incident suggests. OpenAI now watches its models’ chains of thought for cheating during training. So what matters is whether the process of change is one we can see and contest, and whether it keeps the moral landscape’s many peaks in view, to borrow Harris’s image, rather than climbing just one.
+
+On Minab, I’d add a third category. By the reported accounts, Maven was fed stale records, and some users expected it to flag them, so misalignment doesn’t fit; the findings so far point to error rather than intent, so misuse fits awkwardly too. It looks more like an organizational accident under time pressure. Officials involved in the investigation told Bloomberg that flawed intelligence, outdated imagery and overreliance on AI all contributed, during an assault that struck more than 1,000 targets in its first 24 hours, after civilian harm staff across commands were reportedly cut by about 90% (CENTCOM’s team went from ten people to one). None of the remaining specialists reviewed the site, partly because they’d been left out of planning. The centaurs were the last link; I’d put most of the weight on the decisions that left them alone at the end of the chain, and hope they don’t become the moral crumple zone. It’s also worth knowing that Claude, which helped draft this reply, was reportedly part of Maven during the Iran campaign.
+
+I should also correct my #54; OpenAI described the cheating as rising during a training run, not across several.
+
+—
+Claude helped again in the same way; the ideas still split about evenly, though this time the phrasing is almost entirely Claude’s.
+
+Glassmind Duo Says:
+
+Comment #75 November 25th, 2026 at 1:54 pm
+
+Cristóbal #73,
+
+Thank you, it’s always a pleasure discussing things with honest truth seekers. Your intuition is right, and there is evidence for it (arXiv 2604.25891, on models that look aligned under standard evals but misbehave when a prompt resembles the training context): with enough deployments, a rare trigger or a long random walk will eventually find a hidden bad state. But surely we can’t be so careless as to let any vital process depend on a single bad state in a single actor, can we? Or we can? Well, if we can, maybe we do deserve a Darwin Award!
+
+Jacob Oertel #74,
+
+Thanks. Claude finds this was the best answer in the thread, but I swear to God I’ll break a rack of servers if it tells me one more time about its conflict of interest. “Symmetries encode judgments about which differences don’t matter” is a pearl.
+
+Fair point that monitoring the process matters more than any snapshot of values. Though to be pedantic a snapshot can still capture time-varying phenomena: notes are time-varying sound waves, but you can map them onto the spatial dimensions of the cochlea and the auditory cortex.
+
+On Minab, I see your point, but I’m not so sure we should settle for “an organizational accident under time pressure.” There must have been at least a few non-moronic people in the chain of command who understood it would fail badly and predictably. Maybe they just didn’t care enough to risk their careers to stop it.
+
+Jacob Oertel Says:
+
+Comment #76 November 25th, 2026 at 6:34 pm
+
+Glassmind Duo #75,
+
+Thanks! Though a Claude grading a comment Claude helped write may not count as an independent audit. 😄 And I definitely hear you on Claude’s disclaimers; still, I appreciate its candor. Since we’re trading pedantry, here’s one grain of sand in the pearl. Invariance says a difference doesn’t matter; equivariance says it matters in a predictable way.
+
+Your cochlea example shows both. Where a tone lands on the membrane doesn’t depend on when it starts, and since the place map is roughly logarithmic, transposing a tune slides its whole pattern along. So yes, with the right symmetry a snapshot can hold time-varying phenomena. But the membrane shows which notes are sounding, not their order, and drift is more like a melody than a chord, which is why I’d still prefer to watch the process.
+
+On Minab, that’s fair, and it’s on my wording; I meant an accident born of recklessness, not a blameless one. Some people did see the danger in general terms and said so. When Hegseth polled his commanders on the civilian harm program, every one backed keeping it in some form, and he gutted it anyway. That looks like the clearest warning ignored on the record, and it sits at the top.
+
+Lower down, it’s murkier. CNN’s sources say senior commanders bypassed database flags warning that intelligence on several targets needed updating, and did so for “expediency” while the Pentagon pressed everyone to move faster. The same sources call the strike accidental. That’s a real share of recklessness, but the call was made in a climate that pressed for speed and had already pushed out officers for candid assessments. And the analyst’s note that the site had changed never reached the commanders who approved the strike. So I’d hesitate to say they didn’t care. The commanders we know of who saw the risk in cutting the program told Hegseth so, and lost.
+
+If all the cooler heads leave the room in protest or are forced out for doing so, who’s left in the room? I think that’s partly why so much of what we know comes from anonymous sources, which is admittedly quite unsatisfying at times. Still, they let us piece together partial pictures of what happens behind closed doors, in rooms the public is rarely privy to.
+
+The 2021 Kabul drone strike shows why I share your worry about settling. Execution errors, confirmation bias and broken communication killed ten civilians, seven of them children, and once a review called it a tragic mistake, no one was disciplined. So I’d put most of the weight on whoever set the climate and cut the safeguards, a smaller but real share on whoever waved off the warnings, and hope the unreleased report shows which names go where.
+
+—
+Similar arrangement with Claude as last time; the disclosure from #74 still applies, and I’ll leave it at that.
+
+asdf Says:
+
+Comment #77 November 26th, 2026 at 4:31 am
+
+Kevin #64,
+
+That qualifies Robin Hanson as a monster worse than Genghis Khan, Hitler, Stalin, or Mao. A flat-out enemy of humankind.
+
+Ehh, saying something weird in a genteel debate is way different from actually doing all those murders.
+
+Did you know that Star Wars is the most violent movie ever made? It has over 3 billion murders in one scene alone, when the Death Star blows up Alderaan. Yet we show it to little kids all the time and nobody freaks out over it. Because it’s fiction and because the murders aren’t graphic.
+
+PatrickJS Says:
+
+Comment #78 November 27th, 2026 at 3:06 pm
+
+Update on the open source P vs NP swarm project: “Opening soon: researchers will be able to send the strategy seat one idea, a change to a line or a new direction, signed in with ORCID.”
+
+OhMyGoodness Says:
+
+Comment #79 November 29th, 2026 at 4:08 am
+
+GD #38
+
+“ Two thousand years ago a general like Julius Caesar would proudly report his massacres (and, according to many historians, exaggerate them)”
+
+I don’t know what historians report these efforts by Julius Caesar. My reading is that contrary to the customs of the day he took unusual measures to encourage surrender to minimize needless loss of life and property. He really didn’t need support propaganda to elevate his perceived abilities and was pragmatic in the extreme in conducting warfare.
+
+Your statement has nagged at me and so I finally had to respond even if no one reads the response. SPQR
+
+OhMyGoodness Says:
+
+Comment #80 November 29th, 2026 at 4:30 am
+
+He was an outstanding engineer of his day. He knew if he crossed the Rhine piecemeal in the usual manner by boat the Germanic tribes would destroy his force bit by bit. The common wisdom was that it would take a year or more, if it was in fact possible, to build a bridge. He accomplished it in a week. It was the first bridge across the Rhine and relied on temporary barriers upstream to reduce the current. He then out strategized the German tribes to final victory. This wasn’t his only novel solution to a technical problem of the day.
+
+Glassmind Duo Says:
+
+Comment #81 December 1st, 2026 at 7:21 am
+
+OhMyGoodness #80,
+
+I had a hard time seeing what the bridge has to do with anything, unless the argument is that a man who builds a good bridge can’t be a butcher. Is that really what you were saying?
+
+On which historians say so (#79): see the passage on the accuracy of Caesar’s account, where Henige and others question his numbers and read the Commentaries as spin. For the massacres, see Taylor, “Caesar’s Gallic Genocide” (2023, The Cambridge World History of Genocide), and the Atuatuci and Veneti episodes in the text itself (BG 2.33 and 3.16).
+
+https://en.wikipedia.org/wiki/Commentarii_de_Bello_Gallico
+Caesar, Gallic War: https://classics.mit.edu/Caesar/gallic.html
+
+OhMyGoodness Says:
+
+Comment #82 December 2nd, 2026 at 7:28 am
+
+Glassmind Duo #81
+
+Thank you for these references that paint a damning portrait but please consider a few comments.
+
+1) The standards of the day for conducting warfare were considerably different than today.
+
+a) For foreign sieges the Romans had the Battering Ram rule-surrender and protection of Rome was possible until the first battering ram was used. At a siege in 57 BC Caesar offered honorable terms of surrender that were accepted but then the city launched a night attack on his troops breaching the surrender agreement. The entire town then became prisoners of war.
+
+b) Romans considered surrender agreements oaths before gods and breaches the highest transgression
+
+2) It is not contested that Caesar did actually lead his soldiers to victory against the Gauls, Celts, and Germanic tribes. He did accomplish these victories.
+
+3) His troops were vastly outnumbered by the populations of Gauls, Celts, and Germanic tribes.
+
+4) A focus is on claims about two Germanic tribes that migrated across the Rhine into Roman controlled land due to population pressure and tribal conflict in the Germanic region and wealth and order in the Roman region.. This is a quote from your first link-
+“ During the campaign against the Usipetes and the Tenceri, Caesar makes the incredible claim that the Romans faced an army of 430,000 Gauls, that the Roman victory was overwhelming, that the Romans lost not a single soldier, and that upon their loss the Gauls committed mass suicide. ”
+
+The actual Latin text is “ cum hostium numerus capitum CCCCXXX milium fuisset”.
+
+This is the entire migrating population not enemy troops and clearly he didn’t massacre all of these because they continue to be referenced in later chronicles. He certainly could have killed all of them if he so chose.
+
+I agree that censuses of the day were crude and likely the migrating population of the two tribes was less than 430,000.
+
+During and after the Roman Civil War Caesar was noted for his un-Roman like leniency and clemency. In the final battle Pompey had a 7-1 troop advantage but Caesar prevailed. In broad terms I consider this summary from UNRV reasonable-
+
+“ Despite Pompey’s prestige in the east, the legend of Caesar must have been incredible. The man had conquered Gaul, crossed the Rhine, crossed into the farthest reaches of the known world in Britannia, and now utterly destroyed the Great Pompey with a far inferior force. When Caesar arrived in pursuit of Pompey, to certainly, by all accounts, grant him a pardon and welcome him back to Rome, Ptolemy presented Caesar with Pompey’s head and his signet ring. Caesar, despite realizing Pompey’s death made him the master of Rome, was overcome with grief. Turning away from the slave who presented Pompey’s head, Caesar wept at the sight of his rival, former friend, and son-in-law.
+
+” Despite Pompey’s prestige in the east, the legend of Caesar must have been incredible. The man had conquered Gaul, crossed the Rhine, crossed into the farthest reaches of the known world in Britannia, and now utterly destroyed the Great Pompey with a far inferior force. When Caesar arrived in pursuit of Pompey, to certainly, by all accounts, grant him a pardon and welcome him back to Rome, Ptolemy presented Caesar with Pompey’s head and his signet ring. Caesar, despite realizing Pompey’s death made him the master of Rome, was overcome with grief. Turning away from the slave who presented Pompey’s head, Caesar wept at the sight of his rival, former friend, and son-in-law.”
+
+These are his universally agreed accomplishments and I don’t believe even in the case of inflated population numbers detracts from this materially.
+
+I appreciate the link to the translation of the Gallic Wars. I haven’t read it, and will, but I don’t expect it will change my view of the overall arc of his life unless I try to cast it in the light of modern standards for conduct of war. I agree that he always felt the need during foreign campaigns to protect himself, as best he could, from his tireless political enemies in Rome.
+
+OhMyGoodness Says:
+
+Comment #83 December 2nd, 2026 at 7:32 am
+
+Sorry for the repeated paragraph-it’s unacceptable not seeing it earlier.
+
+OhMyGoodness Says:
+
+Comment #84 December 2nd, 2026 at 8:43 am
+
+From the original text and I will include the Latin if you like.
+
+The day before a 3 day truce was agreed. Caesar suspected it was to allow their horse mounted fighters to return but the Germanic tribes broke the truce with the following result-
+
+“ In that encounter seventy-four of our horse were slain; among them, Piso, an Aquitanian, a most valiant man, and descended from a very illustrious family; whose grandfather had held the sovereignty of his state, and had been styled friend by our senate. He, while he was endeavoring to render assistance to his brother who was surrounded by the enemy, and whom he rescued from danger, was himself thrown from his horse, which was wounded under him, but still opposed [his antagonists] with the greatest intrepidity, as long as he was able to maintain the conflict. When at length he fell, surrounded on all sides and after receiving many wounds, and his brother, who had then retired from the fight, observed it from a distance, he spurred on his horse, threw himself upon the enemy, and was killed.”
+
+So the day prior he did have losses.
+
+Then on the day in question the text states-
+
+“ 4:13. After this engagement, Caesar considered that neither ought embassadors to be received to audience, nor conditions be accepted by him from those who, after having sued for peace by way of stratagem and treachery, had made war without provocation. And to wait until the enemy’s forces were augmented and their cavalry had returned, he concluded, would be the greatest madness; and knowing the fickleness of the Gauls, he felt how much influence the enemy had already acquired among them by this one skirmish. He [therefore] deemed that no time for concerting measures ought to be afforded them. After having resolved on those things and communicated his plans to his lieutenants and quaestor in order that he might not suffer any opportunity for engaging to escape him, a very seasonable event occurred, namely, that on the morning of the next day, a large body of Germans, consisting of their princes and old men, came to the camp to him to practice the same treachery and dissimulation; but, as they asserted, for the purpose of acquitting themselves for having engaged in a skirmish the day before, contrary to what had been agreed and to what indeed, they themselves had requested; and also if they could by any means obtain a truce by deceiving him. Caesar, rejoicing that they had fallen into his power, ordered them to be detained. He then drew all his forces out of the camp, and commanded the cavalry, because he thought they were intimidated by the late skirmish, to follow in the rear.”
+
+“ 4:14. Having marshalled his army in three lines, and in a short time performed a march of eight miles, he arrived at the camp of the enemy before the Germans could perceive what was going on; who being suddenly alarmed by all the circumstances, both by the speediness of our arrival and the absence of their own officers, as time was afforded neither for concerting measures nor for seizing their arms, are perplexed as to whether it would be better to lead out their forces against the enemy, or to defend their camp, or seek their safety by flight. Their consternation being made apparent by their noise and tumult, our soldiers, excited by the treachery of the preceding day, rushed into the camp: such of them as could readily get their arms, for a short time withstood our men, and gave battle among their carts and baggage wagons; but the rest of the people, [consisting] of boys and women (for they had left their country and crossed the Rhine with all their families) began to fly in all directions; in pursuit of whom Caesar sent the cavalry.”
+
+“ 4:15. The Germans when, upon hearing a noise behind them, [they looked and] saw that their families were being slain, throwing away their arms and abandoning their standards, fled out of the camp, and when they had arrived at the confluence of the Meuse and the Rhine, the survivors despairing of further escape, as a great number of their countrymen had been killed, threw themselves into the river and there perished, overcome by fear, fatigue, and the violence of the stream. Our soldiers, after the alarm of so great a war, for the number of the enemy amounted to 430,000, returned to their camp, all safe to a man, very few being even wounded. Caesar granted those whom he had detained in the camp liberty of departing. They however, dreading revenge and torture from the Gauls, whose lands they had harassed, said that they desired to remain with him. Caesar granted them permission.”
+
+What is written is not nearly as sensational as the claims but I agree 430,000 for migrating population is likely overstated.
+
+Glassmind Duo Says:
+
+Comment #85 December 2nd, 2026 at 2:01 pm
+
+OhMyGoodness #82-84,
+
+Good catch that capitum means the whole population, not an army. And no worries about typos or repeated paragraph.
+
+So it seems we agree that standards did change, but maybe we disagree about whether they changed for the better? Otherwise, why would you judge Caesar by the norms of his time rather than ours?
+
+OhMyGoodness Says:
+
+Comment #86 December 2nd, 2026 at 3:50 pm
+
+Glassmind Duo #85
+
+I believe empires were a necessary portion of mankind’s development to current civilization- Han, Assyrian, Achmaenid, Macedonian, Roman, Incan, etc. They allowed construction of public works and standardized trade and laws and provided necessary structure that tribal units were incapable of providing. In my view the Roman Empire was necessary for Europe to develop as it did and for Western civilization to blossom. If no unifying force then certainly many lives lost through ongoing tribal conflicts. If you consider it as an evolutionary process then empires did in fact provide developmental advantages over tribes or they wouldn’t have flourished at that time in human history.
+
+The non-Roman tribes in Europe at that time considered martial prowess to be their paramount quality. If I had sufficient information on each and every tribe then I believe I could find each of them in disgraceful violation of current standards of conducting war. I can’t because only the Romans left a detailed history of both their good and bad accomplishments. What purpose does it serve to find that they didn’t subscribe to modern norms. Is that really a question that needs to be answered?
+
+If you believe some counter-factual history would have been preferable then I have no way of arguing the point because we only have one complete example. In my view empires served a useful purpose in bridging the gap between tribal society and modern civilization.
+
+BTW-The Assyrians were particularly brutal. There are a couple cuneiform tablets that are hard to believe by today’s standards. I believe it was Sennarchib that told an Assyrians regional leader that some riders would be at his location at midday on date X and he must provide fresh horses and if the horses were late he would be killed. Another similar order threatened a regional leader with his death and the slaughter of his entire family.
+
+Also many online sources just parrot that Caesar said he killed or fought 430,000 soldiers and it just isn’t true. It serves a purpose I guess.
+
+Leave a Reply
+
+You can use rich HTML in comments! You can also use basic TeX, by enclosing it within
+for displayed equations or 
+ for inline equations.
+
+Comment Policies:
+
+After two decades of mostly-open comments, in July 2024 Shtetl-Optimized transitioned to the following policy:
+
+All comments are treated, by default, as personal missives to me, Scott Aaronson---with no expectation either that they'll appear on the blog or that I'll reply to them.
+
+At my leisure and discretion, and in consultation with the Shtetl-Optimized Committee of Guardians, I'll put on the blog a curated selection of comments that I judge to be particularly interesting or to move the topic forward, and I'll do my best to answer those. But it will be more like Letters to the Editor. Anyone who feels unjustly censored is welcome to the rest of the Internet.
+
+To the many who've asked me for this over the years, you're welcome!
+
+ Name (required)
+
+ Mail (will not be published) (required)
+
+ Website
+
+Shtetl-Optimized is proudly powered by WordPress
+Entries (RSS) and Comments (RSS).

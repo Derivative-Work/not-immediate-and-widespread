@@ -1,0 +1,241 @@
+Skip to content
+Create account
+Fear & Greed
+6 Extreme Fear
+Crypto market
+$1.80T
++7.3%
+24h breadth
+222 up
+23 down
+Bitcoin
+$48,156
++10.6%
+Ethereum
+$1,494
++7.5%
+Solana
+$62
++6.1%
+XRP
+$0.796
++7.7%
+BNB
+$465
++6.9%
+Top gainers
+RAIN
+$0.0024
++67.8%
+BLAST
+$0.00000048
++50.1%
+XEC
+$0.0000050
++21%
+Top losers
+NES
+$0.165
+−25.9%
+BTW
+$2.33
+−18.3%
+EUL
+$0.749
+−7.8%
+Stocks
+NVDA
+$139
+−7.8%
+TSLA
+$411
+−3.3%
+AAPL
+$346
+−0.3%
+MSFT
+$450
+−3.7%
+COIN
+$91
+−6.2%
+Fear & Greed
+6 Extreme Fear
+Crypto market
+$1.80T
++7.3%
+24h breadth
+222 up
+23 down
+Bitcoin
+$48,156
++10.6%
+Ethereum
+$1,494
++7.5%
+Solana
+$62
++6.1%
+XRP
+$0.796
++7.7%
+BNB
+$465
++6.9%
+Top gainers
+RAIN
+$0.0024
++67.8%
+BLAST
+$0.00000048
++50.1%
+XEC
+$0.0000050
++21%
+Top losers
+NES
+$0.165
+−25.9%
+BTW
+$2.33
+−18.3%
+EUL
+$0.749
+−7.8%
+Stocks
+NVDA
+$139
+−7.8%
+TSLA
+$411
+−3.3%
+AAPL
+$346
+−0.3%
+MSFT
+$450
+−3.7%
+COIN
+$91
+−6.2%
+Advertisement
+Bitcoin holders realize $9 billion in losses over two days, Glassnode data shows
+
+A record $5 billion in realized losses on Friday capped a brutal stretch as Bitcoin slipped below its realized price
+
+by Vivian Nguyen
+
+Sat 5 Dec 2026 · 14:53 EST · 3 min read
+
+In Bitcoin
+
+Follow on Google
+Sponsored:
+CryptoSlots -
+Cryptoslots
+Play now!
+
+Bitcoin holders realized a record $5 billion in losses on Friday, according to Glassnode. That pushed the two-day total to $9 billion.
+
+A record broken, then broken again
+
+Realized losses measure what happens when coins move on-chain at a price below where they were last acquired.
+
+The spike started before Friday. Glassnode’s data for December 3 showed approximately $4.03 billion in entity-adjusted realized losses, which was the highest in its recorded history at the time.
+
+That figure topped the previous record of roughly $3.2 billion, set in June 2022. It marked a 26% jump over that high.
+
+Glassnode’s entity-adjusted metric tries to filter out coins shuffling between wallets owned by the same person or firm. A separate address-based measure, which skips that filtering, put losses for the same day at around $5.54 billion.
+
+Then Friday arrived with a $5 billion figure of its own. A record that had stood for over four years lasted roughly a day.
+
+Who sold, and why it matters
+
+The sellers were mostly newcomers. About 99% of the losses came from Bitcoin acquired within the last two years, according to the research findings.
+
+Advertisement
+
+Short-term holders moved around 344,475 BTC at an average loss of $2,016 per coin. Many of them had reportedly held for less than a week before selling.
+
+The price action explains the panic. Bitcoin fell 13.66% to around $51,085, its worst single-day performance since the FTX collapse.
+
+The crypto and markets news you actually need, every morning.
+
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+
+Email address
+Subscribe free
+
+We respect your privacy. Unsubscribe anytime.
+
+That move pushed Bitcoin below its realized price, estimated at approximately $52,860 to $52,900. The realized price is the average cost basis of every coin on the network, based on when each last moved on-chain.
+
+That had not happened since March 2023.
+
+The institutional side of the ledger
+
+US spot Bitcoin ETFs posted net outflows of $715.6 million on December 4.
+
+BlackRock’s IBIT and Fidelity’s FBTC accounted for significant portions of those outflows.
+
+The damage extended well beyond Bitcoin. The broader crypto market absorbed an estimated $190 billion in unrealized losses over the same stretch.
+
+In late November, Glassnode’s figures showed 11.6 million BTC sitting at an unrealized loss, the highest level since the FTX incident in November 2022.
+
+What this means for the market
+
+Spikes in realized losses are often read as capitulation. The concentration among short-term holders fits that pattern.
+
+Historically, a capitulation spike has not been a guaranteed floor. Surges in realized losses have sometimes preceded further declines before a lasting bottom took shape.
+
+The realized price is the level worth watching. Bitcoin trading below the network’s average cost basis puts a large share of holders underwater at once. A quick recovery above roughly $52,860 to $52,900 would suggest the move was a flush rather than a trend.
+
+ETF flows are the other signal to track. One day of $715.6 million in outflows does not make a trend, but repeated redemptions from products like IBIT and FBTC would point to institutional money heading for the exits alongside retail.
+
+For now, Glassnode’s figures tell a clear story about the past two days. Recent buyers sold heavily, set back-to-back loss records, and pushed Bitcoin under the average price paid for it.
+
+Advertisement
+
+Disclosure: This article was edited by Vivian Nguyen. For more information on how we create and review content, see our Editorial Policy.
+
+Next in Bitcoin
+Bitcoin holders incur $284B in realized losses this bear market
+
+Crypto and stocks news, every morning.
+
+Sections
+Crypto
+Bitcoin
+Ethereum
+Altcoins
+DeFi
+Stablecoins
+Regulation
+Security
+Stocks
+Predictions
+AI
+Tech
+Data
+Newsletter
+Company
+About us
+Team
+Contact
+Advertising
+Follow
+X
+Facebook
+Telegram
+LinkedIn
+
+All content is for informational purposes only and does not constitute investment advice. CryptoBriefing does not provide recommendations to buy, sell, or hold any asset or contract. See our Disclaimer & risk disclosure.
+
+© Decentral Media and Crypto Briefing® 2026.
+
+Editorial policy
+Disclaimer
+Press release disclaimer
+Privacy policy
+RSS
+Español

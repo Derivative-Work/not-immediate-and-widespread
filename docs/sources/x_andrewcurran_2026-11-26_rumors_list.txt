@@ -1,0 +1,49 @@
+Post
+Log in
+Sign up
+Andrew Curran on X: "@doomslide Current rumors for you Mr Toad: Factoring in P at OAI and Anth, P=BQP has been proven, ECC broken, Ring-LWE not quantum-resistant."
+Conversation
+doomslide
+@doomslide
+Nov 26
+That said, if we can't classify smooth 4-spheres by this time next year imma raise a luddite army and blow your shit smoove off SF fair warning
+doomslide
+@doomslide
+Nov 23
+Now that the death of math is within reach, however too long it took, i'm finally starting to warm up to AI optimism
+3
+2
+70
+11K
+Andrew Curran
+@AndrewCurran_
+Current rumors for you Mr Toad: Factoring in P at OAI and Anth, P=BQP has been proven, ECC broken, Ring-LWE not quantum-resistant.
+5:08 PM · Nov 26, 2026
+·
+10.8K
+Views
+10
+8
+129
+46
+doomslide
+@doomslide
+Nov 26
+Excellent news. Me like.
+22
+1.4K
+Dev
+@zkDragon
+Nov 26
+The only person I can find for ECC broken is you saying it though
+View media
+7
+879
+Sirui Lu
+@sirui_lu97
+Nov 27
+P=BQP is not consistent with Ring-LWE not quantum resistent
+
+They cannot all be true
+2
+260

@@ -37,6 +37,10 @@ models/
 docs/suno/resp_*.json
 docs/suno/page.html
 docs/planning_chat/planning_chat.html
+# Source pages (docs/surtitle_sources.md): the visible text (.txt) is kept; the raw page dumps and the four lattice
+# papers (8 MB) are in the manifest and regenerate with scripts/fetch_page.mjs and curl
+docs/sources/*.html
+docs/sources/anthropic_lattice_papers/
 
 # Review stills (large): in the manifest; the contact sheets (review/*.jpg) stay in git
 review/**/*.png

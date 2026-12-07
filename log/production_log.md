@@ -219,3 +219,26 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   heads, so a threshold can't separate them).
 - **Found:** the M0 transcription's memory sampler (production log 4) was still running and had been appending to
   `log/render_logs/m0_transcribe_mem.log` since 01:35; stopped, and the file cut back to its committed length.
+
+## 11. 2026-12-07 — Surtitle sources archived and checked (web; a subagent)
+
+- **What:** the pages behind every surtitle (the brief's Surtitles section and the audit prompt's sources, the lyric
+  brief's quote bank), saved about 07:10–07:31 UTC with `node scripts/fetch_page.mjs <url> docs/sources/<slug>` (the
+  visible text and the HTML), PDFs with `curl` and `pdftotext`, Federal Register API searches as JSON. Report:
+  `docs/surtitle_sources.md`: per item the verbatim text, speaker, date, URL, saved file, primary or secondary, and
+  tier. All 141 quoted strings were found in their saved files with `grep -F`.
+- **Who:** a subagent (another Claude instance the agent started, briefed with the brief's rules and the conflict of
+  interest); nothing committed or run on the GPU by it. The agent re-checked the main discrepancies in the saved files
+  (nine firms on both live Dec 2 pages, Meta included, against eight in the Guardian's Dec 3 report; Curran's "this
+  rumor has persisted for about ten days"; the Nov 23 "factoring is in P now…" comment; The Record's "The NCSC has not
+  revised its timetable"; the agencies' "immediate and widespread" against the labs' "aren’t an immediate threat to
+  the public") and the pre-release title's hash (SHA-256 matches Hoskinson's posted value; SHA3-256 doesn't).
+- **Coverage:** 26 items verbatim from primary pages; 7 only from secondary reports (the Nov 21 post, the FT and NYT
+  reports, the NCSC line, Bitcoin under $50,000, Bünz's estimate, the embedded-engineers report); the Nov 25 all-caps
+  "can break RSA" post not found; Axios, the FT, the NYT, the NSA advisory PDF, the protected Nov 21 account, the
+  Mersenne forum and the Wayback Machine wouldn't open.
+- **Discrepancies** with the brief and the lyric are listed in the report and put to the human (`docs/plan.md`, M1
+  gate); nothing in the brief, the lyric or the shot list was changed.
+- **Kept:** the pages' text, the JSON and the EO 14412 and M-26-15 PDFs in git; the HTML dumps and the four lattice
+  papers in the manifest (`.gitignore`; `scripts/manifest.sh` now covers `docs/sources`).
+

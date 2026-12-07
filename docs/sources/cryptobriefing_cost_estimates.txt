@@ -1,0 +1,221 @@
+Skip to content
+Create account
+Fear & Greed
+8 Extreme Fear
+Crypto market
+$1.75T
++6%
+24h breadth
+229 up
+15 down
+Bitcoin
+$46,093
++6.9%
+Ethereum
+$1,437
++9.5%
+Solana
+$62
++10.7%
+XRP
+$0.769
++5.5%
+BNB
+$458
++8.6%
+Top gainers
+RAIN
+$0.0021
++49.4%
+STRK
+$0.066
++34%
+BC
+$0.025
++29.3%
+Top losers
+MORPHO
+$1.22
+−5.4%
+KITE
+$0.092
+−4.1%
+NEX
+$0.00000044
+−2.1%
+Stocks
+NVDA
+$139
+−7.8%
+TSLA
+$411
+−3.3%
+AAPL
+$346
+−0.3%
+MSFT
+$450
+−3.7%
+COIN
+$91
+−6.2%
+Fear & Greed
+8 Extreme Fear
+Crypto market
+$1.75T
++6%
+24h breadth
+229 up
+15 down
+Bitcoin
+$46,093
++6.9%
+Ethereum
+$1,437
++9.5%
+Solana
+$62
++10.7%
+XRP
+$0.769
++5.5%
+BNB
+$458
++8.6%
+Top gainers
+RAIN
+$0.0021
++49.4%
+STRK
+$0.066
++34%
+BC
+$0.025
++29.3%
+Top losers
+MORPHO
+$1.22
+−5.4%
+KITE
+$0.092
+−4.1%
+NEX
+$0.00000044
+−2.1%
+Stocks
+NVDA
+$139
+−7.8%
+TSLA
+$411
+−3.3%
+AAPL
+$346
+−0.3%
+MSFT
+$450
+−3.7%
+COIN
+$91
+−6.2%
+Advertisement
+What the NSA encryption warning means for Bitcoin, and what’s still unknown
+
+Photo: Connor Scott McManus / Pexels
+
+Bitcoin's secp256k1 is not P-256, but the NSA's guidance covers both. Here is what is confirmed, what has been denied and what is still unknown.
+
+by John Chen
+
+Sat 5 Dec 2026 · 00:08 EST · 5 min read
+
+In AI, Bitcoin, Crypto, Ethereum, Security
+
+Follow on Google
+Sponsored:
+CryptoSlots -
+Cryptoslots
+Play now!
+
+Google and Mozilla announced on Friday that they are abandoning P-256, one of the most widely deployed elliptic curves underpinning internet security, after a National Security Agency advisory urged an accelerated shift toward post-quantum cryptography.
+
+Google said Chrome will stop trusting certificate authority keys that use P-256 starting March 15, 2027, after which sites with affected certificate chains will trigger a full-page warning. Mozilla said it is working to move away from P-256 certificates and replace browser components built on curve-based algorithms, but is not setting a deadline. The NSA, OpenAI, and Anthropic did not immediately respond to Reuters when asked whether P-256 specifically is at risk.
+
+The upheaval traces back to December 2, when the NSA published an advisory titled “Immediate Actions to Push Toward Post-Quantum.” The agency said frontier AI companies had engaged with the government to responsibly disclose discoveries affecting certain cryptographic systems currently in use, though it named neither the companies nor the algorithms involved. A joint statement from the NSA, the Cybersecurity and Infrastructure Security Agency, and the White House Office of the National Cyber Director said the advances do not present an immediate and widespread threat. The advisory instructs operators to flag elliptic curves other than P-384 or P-521, while pointing to RSA-3072 or P-384 for roots of trust and still permitting 2,048-bit RSA for legacy infrastructure. It does not state that any algorithm has been broken.
+
+Advertisement
+
+The Financial Times reported on December 3 that discoveries at OpenAI and Anthropic were behind the NSA warning. Two people familiar with the findings told the FT they did not compromise RSA-2048. The New York Times, citing people familiar with the matter, reported that the NSA asked both firms to confine further cryptography work to a small team coordinating with the agency. Separately, Anthropic published papers on November 30 describing a theoretical attack on lattice-based post-quantum standards at key sizes far larger than those deployed in practice; those findings do not affect RSA or Bitcoin’s signing curve.
+
+Crypto market fallout
+
+As of 11:58pm ET on Friday, Bitcoin traded at about $44,380, down 14.2% in 24 hours, according to CoinGecko. Earlier in the evening it fell about 13% in roughly 35 minutes, from near $48,100 at 5:30pm ET toward $42,000 shortly after 6pm, Bitcoin Magazine reported, and it has held between about $43,300 and $44,600 since. Its market capitalization stood near $893 billion, below the $1 trillion mark. More than $3.6 billion in leveraged crypto positions were liquidated in 24 hours. Bitcoin’s daily relative strength index fell to 14.2 on Friday, a level not seen since November 2018. Ether was near $1,400, down about 11%.
+
+AI, tech, and the markets they move, in one daily briefing.
+
+Daily. Free. Join 34,000+ readers across crypto, finance, and policy.
+
+Email address
+Subscribe free
+
+We respect your privacy. Unsubscribe anytime.
+
+Bitcoin does not use P-256. Its transaction signatures rely on a different 256-bit curve called secp256k1. The NSA guidance does not name secp256k1 explicitly, but its instruction to flag every curve other than P-384 and P-521 implicitly covers secp256k1, P-256, and Curve25519.
+
+Disagreement on severity
+
+Cryptographer Filippo Valsorda wrote that 256-bit elliptic curves are likely broken or significantly weaker than previously believed, reading between the lines of the advisory, though he did not mention secp256k1 by name. Security technologist Bruce Schneier wrote in an update to his blog that he had heard from a reliable source that P-256 “was broken,” adding that cryptographers define “broken” differently from most people and that he does not know the details. Rob Joyce, who formerly led the NSA’s cybersecurity directorate, pushed back, writing that there is no break of RSA and that elliptic-curve cryptography remains solid. Cryptographer Nadim Kobeissi told Reuters: “None of this indicates that they believe there’s a practical break of P-256 today.” The Bitcoin Security Consortium stated on December 3 that no public result demonstrates a practical attack on secp256k1 and called for responsible disclosure of any findings to Bitcoin developers. Cryptographer Benedikt Bünz estimated that a rumored elliptic-curve attack would cost upward of $12 million per key.
+
+Any elliptic-curve attack requires access to a public key. Coins whose public key is already visible on the blockchain form the exposed set, including early pay-to-public-key outputs, reused addresses, and Taproot outputs. Glassnode estimated in May 2026 that roughly 6.04 million BTC, about 30.2% of total supply, sit behind exposed public keys, with approximately 1.7 million BTC in legacy pay-to-public-key outputs. Coins at addresses that have never initiated a transaction remain shielded by a hash layer until they move.
+
+Post-quantum preparations accelerate
+
+Bitcoin Core developers committed on December 3 to deliver post-quantum signature proposals by the end of January. The leading candidate, SHRINCS, is a hash-based scheme that would remain secure even under a theoretical scenario in which classical computers could replicate quantum computations. Galaxy Research estimated that a post-quantum migration could cover 99.6% of Bitcoin outputs within 16 days.
+
+OpenAI researcher Dan Roberts denied a claim by Martin Shkreli, the former pharmaceutical executive, that OpenAI had disclosed a proof that P equals BQP to US intelligence. Roberts posted on X: “Can confirm we do not have this result.” Such a proof would imply that ordinary computers can perform any computation a quantum machine can, which would render RSA and all elliptic-curve signatures vulnerable. The NSA’s own guidance is hard to square with that scenario, since it continues to recommend P-384 and RSA-3072. The United Kingdom’s National Cyber Security Centre has set January 1, 2031, as its deadline for high-priority migration steps.
+
+Advertisement
+
+Disclosure: This article was edited by John Chen. For more information on how we create and review content, see our Editorial Policy.
+
+Next in AI
+Google DeepMind paper argues AI safety should focus on system design, not hidden goals
+
+Crypto and stocks news, every morning.
+
+Sections
+Crypto
+Bitcoin
+Ethereum
+Altcoins
+DeFi
+Stablecoins
+Regulation
+Security
+Stocks
+Predictions
+AI
+Tech
+Data
+Newsletter
+Company
+About us
+Team
+Contact
+Advertising
+Follow
+X
+Facebook
+Telegram
+LinkedIn
+
+All content is for informational purposes only and does not constitute investment advice. CryptoBriefing does not provide recommendations to buy, sell, or hold any asset or contract. See our Disclaimer & risk disclosure.
+
+© Decentral Media and Crypto Briefing® 2026.
+
+Editorial policy
+Disclaimer
+Press release disclaimer
+Privacy policy
+RSS
+Español

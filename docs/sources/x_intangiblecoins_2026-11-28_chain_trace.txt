@@ -1,0 +1,73 @@
+Post
+Log in
+Sign up
+Alex Thorn on X: "where did the "AI labs are sitting on a cryptography breakthrough / P=NP" rumor actually start? i went back through X to trace it it did not start with scott aaronson. it was already circulating for days before he said anything, and there is still zero public evidence for any of it the timeline (all ET): nov 15: @stillibr: "hearing rumors that crypto has been dumping because a frontier lab has broken ECDSA" nov 20: @letonyo: "anybody else hearing rumors that anthropic has an attack on ring-LWE?" nov 21: the one that took off. @xenoimpulse: "take this with an entire shaker of salt," but a friend says people near the labs are "vagueposting about a polynomial time factoring algorithm being close." secondhand, unsourced, 2.6m views nov 22: @sad_hams_ escalates it to "the end to privacy." 1.1m views nov 24: @andrewcurran_ writes about "multiple rumors about breakthroughs in cryptography." a lesswrong post, "what if the RSA rumors are true?", goes up the same day nov 24, 6:43pm: @imjustnewatai: "P vs NP has been solved internally too and P = NP." 2.9m views. as far as i can find, this is where the P=NP version came from, with no source given nov 24, 10:48pm: only now does aaronson weigh in, in a comment on his blog nov 25 onward: aaronson's blog post, then polymarket ("breaking: aaronson warns..."), zerohedge, and today the guardian, which unusual_whales pushed to 2.4m+ views and btw look at what aaronson actiually said: he's "virtually certain, from multiple reliable sources" that the labs have "one or more bombshells" in cryptography. but he also said he doesn't know what they are, that the story may have been distorted by "a game of telephone," that what he's confident about falls "well short of factoring in P," and to stop citing him as an authority. two days later he said what he'd heard "will not lead to imminent danger for any currently deployed cryptosystems." and on P vs NP, he says he now feels a proof that P ≠ NP is close. that is the opposite of the rumor so there is no actual proof - no paper, preprint, or lab announcement - no named source. every link in the chain is "a friend," "what i'm hearing," or unnamed "reliable sources" - no demonstration: no factored RSA challenge number, no broken key, nothing verifiable - the most credible person in the chain explicitly rejects the scariest versions (broken encryption, P=NP) the most you can say is that a respected researcher has heard from people he trusts that something notable in theoretical cryptanalysis may be coming. everything beyond that, including "bitcoin is broken," "RSA is dead," and "P=NP," is unsourced speculation that got amplified until it looked like news and be skeptical of the whole premise. extraordinary claims need extraordinary evidence, and so far the evidence is a friend of a friend, some vagueposts, and a lot of engagement farming. "i'm hearing" is basically all we have so far even if a useable proof like this existed, it would be dangerous, not just to bitcoin but to banking, the internet, and national security. it would likely be censored and classified, not leaked through vagueposts but more likely P does not equal NP. most computer scientists have believed that for decades, aaronson included and even if P = NP, that doesn't mean encryption breaks overnight. a proof that a shortcut exists isn't the same as having a shortcut you can actually use. it could still take longer than the age of the universe to run on any real computer, or the proof might only show that a fast method exists without saying what it is so the realistic worst case isn't "crypto is broken." it's an important math result that changes the textbooks and does nothing to your keys. don’t let vagueposts and engagement farmers make you into a doomer, and certainly don’t make investment decisions make you into one 💡"
+Conversation
+Alex Thorn
+@intangiblecoins
+where did the "AI labs are sitting on a cryptography breakthrough / P=NP" rumor actually start? i went back through X to trace it
+
+it did not start with scott aaronson. it was already circulating for days before he said anything, and there is still zero public evidence for any of it
+
+the timeline (all ET):
+
+nov 15: @stillibr: "hearing rumors that crypto has been dumping because a frontier lab has broken ECDSA"
+
+nov 20: @letonyo: "anybody else hearing rumors that anthropic has an attack on ring-LWE?"
+
+nov 21: the one that took off. @xenoimpulse: "take this with an entire shaker of salt," but a friend says people near the labs are "vagueposting about a polynomial time factoring algorithm being close." secondhand, unsourced, 2.6m views
+
+nov 22: @sad_hams_ escalates it to "the end to privacy." 1.1m views
+
+nov 24: @andrewcurran_ writes about "multiple rumors about breakthroughs in cryptography." a lesswrong post, "what if the RSA rumors are true?", goes up the same day
+
+nov 24, 6:43pm: @imjustnewatai: "P vs NP has been solved internally too and P = NP." 2.9m views. as far as i can find, this is where the P=NP version came from, with no source given
+
+nov 24, 10:48pm: only now does aaronson weigh in, in a comment on his blog
+
+nov 25 onward: aaronson's blog post, then polymarket ("breaking: aaronson warns..."), zerohedge, and today the guardian, which unusual_whales pushed to 2.4m+ views
+
+and btw look at what aaronson actiually said: he's "virtually certain, from multiple reliable sources" that the labs have "one or more bombshells" in cryptography. but he also said he doesn't know what they are, that the story may have been distorted by "a game of telephone," that what he's confident about falls "well short of factoring in P," and to stop citing him as an authority. two days later he said what he'd heard "will not lead to imminent danger for any currently deployed cryptosystems." and on P vs NP, he says he now feels a proof that P ≠ NP is close. that is the opposite of the rumor
+
+so there is no actual proof
+
+- no paper, preprint, or lab announcement
+- no named source. every link in the chain is "a friend," "what i'm hearing," or unnamed "reliable sources"
+- no demonstration: no factored RSA challenge number, no broken key, nothing verifiable
+- the most credible person in the chain explicitly rejects the scariest versions (broken encryption, P=NP)
+
+the most you can say is that a respected researcher has heard from people he trusts that something notable in theoretical cryptanalysis may be coming. everything beyond that, including "bitcoin is broken," "RSA is dead," and "P=NP," is unsourced speculation that got amplified until it looked like news
+
+and be skeptical of the whole premise. extraordinary claims need extraordinary evidence, and so far the evidence is a friend of a friend, some vagueposts, and a lot of engagement farming. "i'm hearing" is basically all we have so far
+
+even if a useable proof like this existed, it would be dangerous, not just to bitcoin but to banking, the internet, and national security. it would likely be censored and classified, not leaked through vagueposts
+
+but more likely P does not equal NP. most computer scientists have believed that for decades, aaronson included
+
+and even if P = NP, that doesn't mean encryption breaks overnight. a proof that a shortcut exists isn't the same as having a shortcut you can actually use. it could still take longer than the age of the universe to run on any real computer, or the proof might only show that a fast method exists without saying what it is
+
+so the realistic worst case isn't "crypto is broken." it's an important math result that changes the textbooks and does nothing to your keys. don’t let vagueposts and engagement farmers make you into a doomer, and certainly don’t make investment decisions make you into one 💡
+8:50 PM · Nov 28, 2026
+·
+78.9K
+Views
+71
+129
+704
+231
+Vet
+@Vet_X0
+Nov 29
+Very well said. 
+
+They never mention cryptographic hardness, which is fundamental to modern cryptography.
+1
+1
+24
+2.1K
+sakoku
+@atokdase
+Nov 28
+The fud has peaked
+6
+639

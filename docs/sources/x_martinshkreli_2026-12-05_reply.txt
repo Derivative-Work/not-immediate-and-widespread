@@ -1,0 +1,63 @@
+Post
+Log in
+Sign up
+Martin Shkreli on X: "hey, asshole. i don't even know what these letters or 'complexity classes' mean. i woke up, got a phone call, and reported what i heard. is your position i just decided to invent a complexity class equivalence for fun? read the room: google is saying stop using p-256. bruce says its broken. cloudflare guy, scott aaronson, and just wait for my story tomorrow."
+Conversation
+Martin Shkreli
+@MartinShkreli
+hey, asshole. i don't even know what these letters or 'complexity classes' mean. i woke up, got a phone call, and reported what i heard.
+
+is your position i just decided to invent a complexity class equivalence for fun?
+
+read the room: google is saying stop using p-256. bruce says its broken. cloudflare guy, scott aaronson, and just wait for my story tomorrow.
+Nadim Kobeissi
+@kaepora
+Dec 5
+This is obviously complete BS.
+
+(I’m sorry I didn’t debunk it sooner: I was at a Christmas market and spending the evening with family.)
+Readers added context they thought people might want to know
+Shkreli's P=BQP claim from a phone call was denied by OpenAI scientist Dan Roberts. Google/Schneier/Cloudflare/Aaronson statements address precautionary PQC migration amid unverified advances, not confirming the equivalence or P-256 broken. 
+x.com/danintheory/st…
+blog.google/security/keepi…
+schneier.com/blog/archives/…
+Context is written by people who use X, and appears when rated helpful by others.  Find out more.
+2:44 AM · Dec 5, 2026
+·
+248.8K
+Views
+295
+70
+855
+150
+Nadim Kobeissi
+@kaepora
+Dec 5
+Hey, Martin.
+
+You appear to have unwisely shared big and yet unverified claims.
+
+This happens. We often get caught up in excitement and our brains try to optimize for certainty.
+
+I myself have sometimes misspoken or shared imprecise information by mistake.
+
+It must be upsetting Show more
+20
+11
+686
+21K
+Dakky
+@dakkygee
+Dec 5
+So now it's a phone call. Earlier it was a terminal.
+4
+211
+8.6K
+Ruslan
+@RuslanRix
+Dec 5
+Before it was a terminal, now it’s phone call. Lol
+1
+1
+102
+5.9K

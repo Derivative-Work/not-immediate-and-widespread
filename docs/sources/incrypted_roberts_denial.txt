@@ -1,0 +1,123 @@
+Skip to content
+En
+Login
+Home / News / AI / OpenAI Denied Rumors of Breakthrough in Cracking Bitcoin Cryptography
+05.12.2026
+3 min
+OpenAI Denied Rumors of Breakthrough in Cracking Bitcoin Cryptography
+Olena Kocherhina
+AI Summary
+Choose us on Google
+An OpenAI researcher denied that the company had proven the equality (P = BQP), which in theory could have serious implications for modern cryptography.
+The rumor was spread by a former pharmaceutical executive, who claimed the results had allegedly been handed over to U.S. intelligence agencies.
+Will DePue also said that his sources inside the company had refuted the claim.
+
+OpenAI researcher Dan Roberts has debunked rumors that the company had allegedly achieved a breakthrough in cryptography and proven the equality (P = BQP). The statement appeared on X after a post by entrepreneur Martin Shkreli, who claimed that OpenAI had passed the relevant results to the U.S. intelligence community. 
+
+Can confirm we do not have this result.
+
+— Dan Roberts (@danintheory) December 4, 2026
+
+The information sparked concern in the crypto market, as such a mathematical result could potentially call into question the security of some modern cryptographic systems.
+
+“Can confirm we do not have this result,” Roberts wrote.
+
+Former OpenAI researcher Will DePue also said that he had received a denial from senior company employees. According to him, OpenAI does not have a proof of the equality (P = BQP). 
+
+Experts Assess the Threat to Bitcoin Amid Calls to Switch to Post-quantum Cryptography
+03.12.2026
+Read now
+
+He urged people not to jump to conclusions, stressing that a claim of this magnitude requires real verification.
+
+Where the Rumors Came from and Why They Affected Bitcoin
+
+Shkreli, a former pharmaceutical executive who was sentenced in 2018 to seven years in prison for securities fraud and conspiracy, published a post citing sources from the Godel Terminal platform, which he co-founded.
+
+He claimed that OpenAI had allegedly informed U.S. intelligence agencies that it had proven (P = BQP), and also suggested the possibility of a practical break of the P-256 elliptic curve. 
+
+Shkreli provided no evidence, scientific publication, or algorithm to back up these claims.
+
+In computational complexity theory, P is the class of problems that a conventional computer can solve in polynomial time, while BQP covers problems that a quantum computer can solve under those conditions with high probability. 
+
+Proving their equality would mean that classical computers can efficiently solve the same class of problems as quantum ones. This could have major implications for cryptography, but it does not, by itself, prove the ability to immediately break specific cryptosystems.
+
+It is also important that P-256 and secp256k1 are different elliptic curves. Bitcoin uses secp256k1 for digital signatures, so even confirming a vulnerability in P-256 would not automatically mean the first cryptocurrency could be cracked.
+
+Scientists Estimated Potential Break of Bitcoin’s Cryptography by Quantum Computer in 62 Minutes
+30.10.2026
+Read now
+
+The discussion unfolded after Bitcoin Core developers announced post-quantum signatures as a top priority. Earlier, OpenAI, Google, and other tech companies urged accelerating the transition to post-quantum cryptography, and the International Organization of Securities Commissions warned about the risks of delaying preparations for the quantum threat.
+
+Published: 05.12.2026
+Today's reads
+Bitcoin Plunged to Its Lowest Level since the Start of 2024
+05.12.2026
+Olena Kocherhina
+Biography
+Olena is an experienced author with 10 years of expertise in English-language academic freelance, specializing in economics, finance, and marketing. She holds a Master's degree in Economic Theory from Taras Shevchenko National University of Kyiv and has postgraduate study experience in International Economics. Her Advanced level of English allows her to work with global sources and conduct in-depth research on foreign markets. Additionally, she has completed courses in project management and creative writing, alongside private training in cryptocurrencies and trading.
+See all articles by this author
+You may be interested in
+AI Agents Compromised Data From Nearly 738,000 Bank Cards
+04.12.2026
+Bill Gates Called for Slowing AI Development and Limiting the Influence of Tech Companies
+04.12.2026
+Media Linked NVIDIA Chips to Iran’s Attacks on US Military Bases
+03.12.2026
+Ethereum Foundation Researcher Urged Holders of over 50 BTC to Switch to “Bunker Mode” due to AI Hack Threat
+03.12.2026
+Everything about Blockchain and Cryptocurrencies, from the largest crypto media in Eastern Europe!
+50k+ subscribers already receive our crypto digests. Are you one of them yet?
+
+Incrypted
+About
+Editorial
+Editorial policy
+User Agreement
+Privacy Policy
+Airdrops
+ Nullmask — Farm Season One Points and Share the MASK Token Pool
+ How to Transfer Funds From Bitget and MEXC to CoinW
+ Bybit Card — get your card and claim bonuses of up to $100
+ How to participate in a token sale on Legion: step-by-step instructions
+Articles
+ MCP Apps: How to Make an Agent Render Websites’ HTML Pages Directly in the Response Instead of Text
+ How to Use NEAR Wallet: Creating a Wallet, Transfers, and Staking
+ Claude Creates Desktop Apps: How to Turn a Regular Artifact Into a Program for Mac and Windows
+ Grey Eminences of DeFi: How Vault Curators Work
+Contact
+
+For commercial:
+
+sales@incrypted.com
+
+Editorial:
+
+media@incrypted.com
+
+Editor:
+
+Dmytro Yurchenko
++38(063)644-70-06
+
+Ukraine, Mykolaiv, Lazurnaya str. 5/2
+
+Official documents:
+
+Our products
+Incrypted Reflinks
+Airdrops
+Incrypted Plus
+Спецпроекты
+Игры и интерактивы
+Other pages
+Special Projects
+Tokensales
+Airdrops
+Calendar
+Integrations
+🍕 RSS for news broadcasting
+© 2026 Any use of materials from the site—only if there is an active indexed hyperlink.
+Мы вас очень любим и чуть-чуть используем cookie-файлы для вашего лучшего взаимодействия с сайтом.
+ПРИНЯТЬ

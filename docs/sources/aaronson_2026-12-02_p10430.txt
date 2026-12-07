@@ -1,0 +1,1237 @@
+Shtetl-Optimized
+The Blog of Scott Aaronson
+
+If you take nothing else from this blog: quantum computers won't
+solve hard problems instantly by just trying all solutions in parallel.
+« Two podcasts about the quasi-cryptocalypse!
+Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman »
+Facts only
+
+This morning, the NSA put out a press release advising “Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems,” because:
+
+Frontier SI [“super intelligence”] companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information.
+
+I will not speculate about what exactly this means. I will not do anything else that might cause even more people to hate me, or accuse me of fearmongering or causing panic or whatever else I did wrong. I’m linking to the NSA’s press release, that’s all. If you want to speculate, you can do so in the comments section, but I won’t.
+
+Update: If you are looking for informed speculation, see this post by Filippo Valsorda.
+
+For more general background on how we got here, see also an excellent Science article by Celina Zhao.
+
+Another Update (Dec. 3): If I thought things were crazy before, I’m now getting an absolute tsunami of requests from journalists to talk to them about the NSA’s guidance, as well as the unprecedented joint statement by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle “strongly supporting” the NSA’s push to transition to post-quantum cryptography immediately.
+
+Indeed, mere days after I stood accused by the world of “hyping,” “pumping Anthropic’s stock,” “causing needless panic,” etc. etc. etc., the situation has now plainly spiraled to where it’s far above my pay grade. (“I tried to warn you all, but did you listen to me? No, of course you didn’t! You never do! ‘Rumor-mongerer,’ that’s what you called me!”)
+
+Alas, the cryptographers and cybersecurity experts who I know have made it extremely clear to me that they consider me insufficiently knowledgeable to talk to the public about these rapidly advancing developments, or what they do or don’t mean for Bitcoin and other current protocols. My reply to these experts has been: very well, let me send all the journalists to you then! You talk to them! You walk into the line of fire, tell the public whatever you know or believe, and accept the blame if it turns out to be wrong!
+
+So, that’s now my guidance to Shtetl-Optimized readers as well. Read the actual cryptography experts on Twitter, or the NSA’s detailed guidance document, or the extremely helpful post by Filippo Valsorda mentioned above. Ask your favorite AI to spell out the possible implications for you if you don’t understand what they are.
+
+ Follow
+
+This entry was posted on Wednesday, December 2nd, 2026 at 1:50 pm and is filed under AI, Announcements, Complexity, Obviously I'm Not Defending Aaronson, Quantum. You can follow any responses to this entry through the RSS 2.0 feed. You can leave a response, or trackback from your own site.
+
+127 Responses to “Facts only”
+Simon Kissane Says:
+
+Comment #1 December 2nd, 2026 at 2:00 pm
+
+My amateur speculation:
+
+NSA told Anthropic to release the quantum lattice papers to quieten everyone down.
+
+If you have two sets of secret results: (A) a practical or near-practical classical attack on widely deployed classical encryption; (B) a purely theoretical quantum attack on post-quantum encryption.
+
+Releasing (B) is a good way to quieten the panic about the possibility of (A) being true. A lot of people will inevitably say “the rumours about (A) were just a telephone game distortion of (B)”–even if (A) is actually true.
+
+The wording of this NSA press release makes more sense given (A) than (B).
+
+student Says:
+
+Comment #2 December 2nd, 2026 at 2:01 pm
+
+“Adversaries are already collecting encrypted information to decrypt once the capabilities become available.” Seems about HNDL attacks but the snippet you shared taken out of context makes it sound even worse
+
+Zeldris Says:
+
+Comment #3 December 2nd, 2026 at 2:04 pm
+
+I think you shouldn’t change your posting style on this blog scott just to appease random press orgs who misrepresent what you say anyway. Just give your honest thoughts!
+
+Tu Says:
+
+Comment #4 December 2nd, 2026 at 2:27 pm
+
+I am going down with the ship:
+
+TU THINKS FACTORING IS NOT IN P
+
+AlexT Says:
+
+Comment #5 December 2nd, 2026 at 2:34 pm
+
+Some observations:
+
+The title of the NSA post “NSA advises immediate transition to … PQC …” sounds more urgent than the next lines “NSA advises … to immediately accelerate the transition to PQC. Delaying modernization [has various bad consequences]”. This rather seems an urge to harden systems than a full scale alert. So I would doubt that have been warned about an imminent crypto breach.
+
+Another interesting point is the message to transition from standard crypto to PQC crypto, as noted by other blog readers. The following possibilities come to my mind (both may apply):
+
+1. They are worried about quantum computing becoming a threat sooner than expected.
+2. Despite recent progress in quantum attacks on PQC, they expect standard crypto to hold up less well against AI progress than PQC.
+
+To what degree secret AI company info precipitated this warning, I will not bother to speculate.
+
+At the same time, a lot of the suggestions mentioned in their PDF like moving to TLS 1.3, disabling weak crypto, and reviewing your security exposure is an excellent idea irrespective of possible worries about AI capabilities, NSA intentions, and the likes.
+
+Job Says:
+
+Comment #6 December 2nd, 2026 at 3:07 pm
+
+Wondering if the rumored factoring algorithm is also galactic, like the post-quantum AI result that was recently announced.
+
+Maybe public-key cryptography remains secure by virtue of one large constant? Like a suspension cable that has only partially yielded to corrosion.
+
+That would certainly prompt the NSA announcement, but without the chaos. And let’s be honest, AI probably excels at galactic algorithms.
+
+Uncle Brad Says:
+
+Comment #7 December 2nd, 2026 at 3:10 pm
+
+Have AIs been contributing to QC?
+
+That wouldn’t be ominous.
+
+Anon Says:
+
+Comment #8 December 2nd, 2026 at 3:15 pm
+
+The timing of the incidents at Microsoft, FAA, … before that attacks, likely by Russian or Iranian hackers on fridges in European stores, and now these
+
+I heard from a former student of mine that Google also put all their employees on notice that the company needs to improve security and close vulnerabilities a few weeks ago and that it is urgent. I am amazed that email has not leaked to press, or if they are censoring it because of the serious risks
+
+It was in the news that Canadian government brought offline some of their systems completely because of ongoing cyber attacks.
+
+Now this NSA notice.
+
+It is very peculiar.
+
+Anon Says:
+
+Comment #9 December 2nd, 2026 at 3:24 pm
+
+I find it interesting that NSA is asking people to transition to PQC after our confidence in the current intentions being robustly secure has a hit.
+
+One might wonder if NSA thinks they can decrypt and break the current PQC implementations while others cannot yet. NSA’s job is largely collecting data.
+
+For one, I will not stop wrapping PQC encrypted data inside strong classical encryption.
+
+The standard crypto library and protocol implementations should get their shit together and facilitate the transition to stronger PQC methods.
+
+Anonymous Coward Says:
+
+Comment #10 December 2nd, 2026 at 3:26 pm
+
+If FT Alphaville called something I wrote “very annoying” I would be quite pleased with myself.
+
+They write trollish blog posts. They’re free, not valuable enough to put behind the paywall. And they have strange class anxieties that are kind of incomprehensible to the American mind. Like they once wrote a 1500 word article on how Sam Altman uses a slightly wrong kind of olive oil. Or their dig implying it’s somehow ridiculous to discuss a mathematical proof at a dinner party.
+
+It’s good to annoy them, they deserve it.
+
+Job Says:
+
+Comment #11 December 2nd, 2026 at 3:33 pm
+
+Anon #8,
+
+I think that ‘s likely explained by the wave of vulnerabilities being discovered recently, affecting technologies like Java, PHP, SSH, etc.
+
+To some extent those are just as severe, or worse, since they can be used to leak private keys?
+
+It’s just that public-key cryptography is so widely deployed that the blast radius is much larger.
+
+Casper Lyhne Says:
+
+Comment #12 December 2nd, 2026 at 3:42 pm
+
+Scott, it seems you are too online. It is poison for your mind to listen to mean comments. Given a sufficiently large audience there will always be someone holding any opinion. Don’t be bothered. Your comments or twitter feed is not the world. If you want guidance ask someone you trust. (the irony of this comment is not lost on me 🙂 )
+
+p256 Says:
+
+Comment #13 December 2nd, 2026 at 3:47 pm
+
+A somethingburger?
+
+Adam Treat Says:
+
+Comment #14 December 2nd, 2026 at 3:51 pm
+
+If the AI companies had a proof that factoring is in P that does not automatically mean they have an algorithm. The proof could be through contradiction. Probably if Scott said that he had a proof or a rumor of a proof that factoring is in P, but that turned out to be through contradiction, then the hacks and trolls would claim this a *nothingburger* and *not a bombshell* since the algorithm isn’t in hand 😛
+
+Scott Says:
+
+Comment #15 December 2nd, 2026 at 4:04 pm
+
+Adam Treat #14: Technically, if we knew that Factoring is in P, then an explicit polynomial-time algorithm would be simply to dovetail over all possible programs, halting when one of the programs outputs the factors of our number (which we can efficiently check). Admittedly the constant factors on that are pretty bad though. 😀
+
+Scott Says:
+
+Comment #16 December 2nd, 2026 at 4:12 pm
+
+Casper Lyhne #12 (and others who said similar things): Thank you so much. As it happens, I just got off the phone with Umesh Vazirani, my old PhD adviser. I told Umesh the story of how hundreds of people on social media had come to condemn me for “rumor-mongering,” and “hyping up an impractical nothingburger of an attack,” although such people seem to have become a little quieter since the NSA’s press release this morning.
+
+Umesh listened, but then he didn’t respond to that at all. He simply changed the subject to:
+
+What do I think is the actual truth about which cryptosystems will fall?
+
+How am I planning to spend the next two years, or even just the next six months?
+
+What actual mathematical insights have I gotten from examining AI solutions to my open problems?
+
+How does theoretical computer science move forward as a field in this situation?
+
+Is Paul Christiano correct in his case for an AI slowdown?
+
+Just the fact that he wanted to talk about these things, rather than my degree of blameworthiness or innocence, did as much to cheer me up as anything.
+
+YouDoYou Says:
+
+Comment #17 December 2nd, 2026 at 4:21 pm
+
+Thanks for being the voice of reason these days, especially when people elsewhere only can resort to snark and name-calling.
+
+Jesse Says:
+
+Comment #18 December 2nd, 2026 at 4:40 pm
+
+There is a separate joint statement with CISA and ONCD that explicitly states,
+
+“Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.”
+
+https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+
+Adam Treat Says:
+
+Comment #19 December 2nd, 2026 at 4:43 pm
+
+Scott #15,
+
+Yah, you could use universal search to find the program that is the witness for the proof by contradiction of factoring in P, but that is a program (with unknown running time and possibly massive constant) to find a program (which also might have huge constant) … you can do that right now though right? Assume factoring is in P and use the universal search to find it?
+
+Scott Says:
+
+Comment #20 December 2nd, 2026 at 5:10 pm
+
+Jesse #18: Wouldn’t “not immediate and widespread” be superfluous to say, if there weren’t some threat that was immediate but not widespread (or perhaps widespread but not immediate)? I mean, just as a matter of linguistic analysis, not speculation. 🙂
+
+Adam Treat Says:
+
+Comment #21 December 2nd, 2026 at 5:14 pm
+
+A secure conference room, Fort Meade. Present: Tom (NSA), Bob (OpenAI), Frank (Anthropic).
+
+Tom: Frank. It’s been a day since the lattice papers went out. Tell me they’re migrating.
+
+Frank: Well… not really, sir.
+
+Tom: Not really?! We let this sit as an “open secret” for two weeks! Rumors, whispers, every cryptographer on the internet guessing at paper titles. We figured the suspense alone would get them moving off structured lattices!
+
+Frank: It did generate a lot of suspense, sir.
+
+Bob: Mostly aimed at Aaronson. He heard the rumors, called it a bombshell, and now half his commenters think he’s a shill for the AI companies and the other half think he’s their dupe.
+
+Tom: And when the suspense didn’t work, you released the actual paper! Machine-checked in Lean!
+
+Bob: The consensus online is that it’s a “nothingburger,” sir.
+
+Tom: A nothingburger?
+
+Frank: We did put “galactic” in the title, sir. In hindsight, that was a messaging error.
+
+Bob: Hacker News found the line about one step needing 2^840 copies of a quantum state. They’ve concluded it’s safe forever.
+
+Tom: Do these people not understand that astronomical constants have a way of getting astronomically improved?
+
+Frank: They understand it fine, sir. They just don’t believe it applies to anything they deployed.
+
+Tom: And since you people proved factoring is in P, this is deadly critical!
+
+Frank: About that, sir. Technically, all we proved is that Levin’s universal search was already polynomial time. It’s been in the literature since the 1970s.
+
+Tom: So the factoring algorithm is… public?
+
+Frank: It always was, sir. The constant factor is about 2^10,000.
+
+Tom: Thank God.
+
+Bob: The masses think that one’s a nothingburger too.
+
+Tom: Fine. How close are you to the non-galactic algorithm? And how far ahead of the Chinese are we, by your model’s best estimate?
+
+Frank: (glances at Bob) The model is… optimistic, sir.
+
+Tom: How optimistic?
+
+Frank: Last week it put the constant at 2^10,000. This morning it asked whether we’d be comfortable with 2^40.
+
+Bob: Ours won’t give a number, sir. But it’s quietly switched its own notes over to FrodoKEM.
+
+Tom: And how far ahead of the Chinese are we, by your models’ best estimate?
+
+Frank: The model says we’re ahead by a constant factor, sir.
+
+Tom: Which constant?
+
+Frank: It proved that one exists, sir. It’s non-constructive.
+
+Tom: (long pause) Get me the press office.
+
+Bob: What are we telling them, sir?
+
+Tom: One word, in the title: Immediate.
+
+Frank: Sir, the Agency has never used that word in a press release.
+
+Tom: We’ve never been up against a nothingburger before.
+
+—
+
+Disclaimer: my idea written by Claude Opus 5.5
+
+Del Says:
+
+Comment #22 December 2nd, 2026 at 5:15 pm
+
+The former lead of the Go Security team at Google thinks this is fairly certain warning that they broke the widely-used elliptic curve, without affecting primes/RSA. See https://words.filippo.io/nsa-advisory/ for details
+
+Scott Says:
+
+Comment #23 December 2nd, 2026 at 5:41 pm
+
+Del #22: That post is full of good information and reasonable inferences, thanks!!
+
+qwer Says:
+
+Comment #24 December 2nd, 2026 at 5:44 pm
+
+“I will not speculate about what exactly this means. I will not do anything else that might cause even more people to hate me, or accuse me of fearmongering or causing panic or whatever else I did wrong.”
+
+This is an asymmetric punishment for people who trust you in particular, and come to you for understanding things they couldn’t possibly themselves.
+
+It is not a punishment for/has no effect on hateful idiots who hadn’t heard of you prior to 3 days ago.
+
+Abhishu Oza Says:
+
+Comment #25 December 2nd, 2026 at 5:58 pm
+
+Fully agree and want to amplify #12 and #16, the topics by Professor Vazirani are exactly the things to focus on, it’s what makes the blog valuable in the first place, please retain the focus on that! 🙂
+
+Also, I thought this was a good writeup about what to make of the NSA advisory – https://words.filippo.io/nsa-advisory/
+
+Daniel Says:
+
+Comment #26 December 2nd, 2026 at 6:13 pm
+
+Scott,
+
+For what it’s worth, I think your messaging over the last few posts were fine. You were clear about what you meant, and the caveats were obvious from the overall context. The undertone of “maybe we should not be dismissive of how weird the following year can get” was there *regardless* of the crypto stuff for anyone who paid attention.
+
+Anyone that was attacking or complaining that you should have titled your posts this or that is either a troll (possibly baiting you), willfully misreading of misinterpreting what you said, or has never had to write a sentence for the general public in their life.
+
+Personally, I respect your opinion a lot and have been following your blog with a lot of interest recently, and it has helped me keep somewhat sane in these weird times, speculations and all. I remain interested in every opinion you feel like sharing and wish you would find a way to ignore the trolls – but of course I am not on the receiving end of that BS, so I hope you do whatever is best for your overall sanity.
+
+Anon Says:
+
+Comment #27 December 2nd, 2026 at 6:25 pm
+
+#11
+
+AI being able to find vulnerabilities is not new. I don’t believe a big tech company would tell its employees that there is an urgent need to drop other things and focus on security without immediate concern.
+
+Look at the list of events over the past two weeks:
+successful hacks targeted at FBI, CIA, Treasury, Homeland Security, US Air Force, …
+
+$6B stolen from Binance
+
+service disruptions at Microsoft, United Airlines, Delta Airlines, Apple, JP Morgan, …
+
+If I were to guess, I would say government agencies must have given a confidential notice to the critical Internet infrastructure companies leaders that a big wave of attacks exploiting known and unknown vulnerabilities is expected to hit us soon. The consistency in government agencies trying to play things down
+the risks publicly is also unusual, normally you would have at least a few that would use the opportunity to make it look bigger. This message consistency can only be explained if there was a clear messaging alignment established before these events to play the risks down in the public. We should know soon I think if that is the case or not, our government is not great in helping such things secret for long.
+
+Hyman Rosen Says:
+
+Comment #28 December 2nd, 2026 at 6:54 pm
+
+Good grief. Just say whatever it is you want to say. Why do you care whether random strangers on the internet criticize you?
+
+Of course you know that I don’t believe in AI dooming, but you seem to have a doom mindset in general, whether it was about dating in the old days, AI now, and people getting on your case whether it’s about AI or Israel or sexism or whatever.
+
+Anyone with a public-facing persona is going to have tons of idiots attacking them (or perceived idiots, as you see me). There is no need to listen to them or to answer them. Why give them the win of censoring yourself? It’s the other way around – every ad hominem hateful fact-free attack is a win for you, because it demonstrates that the attackers have nothing else to offer. Just imagine that they’re screeching toddlers calling you a poopyhead.
+
+AarreL Says:
+
+Comment #29 December 2nd, 2026 at 7:25 pm
+
+whatever it it, i have to say, choices getting narrow nowdays. Classic McEliece apparently lost the confidence of germans already, after advances in attacking it over the current year, which surprised me immensely. If ellipticals are gone here (for eg), and ML-KEM results improvable in the relevant time period, we’re down to factoring in the near term, w plenty of doubts even classically there, and I guess something like FrodoKEM and HQC in the longer term. Which would be admittedly good enough, if it actually holds.
+
+But I will certainly not be surprised if we’re actually living in minicrypt instead.
+
+RB Says:
+
+Comment #30 December 2nd, 2026 at 7:30 pm
+
+I was told by a friend before any of the AI related rumors/news that govt vendors were to migrate to quantum-resistant cryptography starting next year.
+
+RB Says:
+
+Comment #31 December 2nd, 2026 at 7:35 pm
+
+You can see the earlier October release specifically aimed at quantum (not classical) computing here:
+
+“The National Security Agency (NSA) today announced new initiatives to safeguard National Security Systems (NSS) from the emerging threats posed by quantum computing.”
+
+https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4615285/nsa-announces-post-quantum-cryptography-measures-to-safeguard-national-security/
+
+Scott Says:
+
+Comment #32 December 2nd, 2026 at 7:47 pm
+
+AarreL #29:
+
+If ellipticals are gone here…
+
+Forgive me, but I find it hard not to imagine “elliptical cryptography”: a gym full of people powering an encryption device with their workout machines 😀
+
+AarreL Says:
+
+Comment #33 December 2nd, 2026 at 8:00 pm
+
+rofl, had to google why my attempt at shortening ‘elliptic curves’ conjures gym images. Term occupied by an exercise device, doh! ^^ (non-native english, sry)
+
+Scott Says:
+
+Comment #34 December 2nd, 2026 at 8:02 pm
+
+Hyman Rosen #28: Caring what mean strangers think is probably a defect of my character that I’ll never be able to fix, or not without destroying parts of myself that I want to keep. Although, both in the comment-171 affair and this past week, I did notice that a single attack from anyone who I’d previously respected, stung worse than a thousand nasty comments from strangers. Or rather, the latter served only to amplify the power of the former.
+
+I think the key to understanding this defect of mine lies in the saying “just because you’re paranoid, doesn’t mean they’re not trying to kill you.” After all, the Holocaust really did happen. Most of my extended family (and presumably yours) were murdered, in large part because they weren’t paranoid or “doomy” enough, and are now gone forever. To take another obvious example, the world really did come ridiculously close, multiple times, to thermonuclear war, and was saved only by the luck of particular individuals (Petrov, Arkhipov, Kennedy and Khrushchev) deciding not to push the button while others around them advocated it. On the local scale, many of us have known people who really did die in tragic accidents, or whose lives really were ruined by social ostracizing or shame. These examples alone should help you understand why thoughtful people, cognizant of history, might take (say) the climate threat or the authoritarianism threat or the AI threat much more seriously than you do.
+
+SSP Says:
+
+Comment #35 December 2nd, 2026 at 8:14 pm
+
+I want to reiterate — your blog post was totally fine last time, and not fearmongering at all. There is an extremely high chance something major is broken by the AI companies anyway; and it seems it has, it was just not in that particular release. Please do not bend to the trolls — your discussion was very frank, and illuminating and useful
+
+bagel Says:
+
+Comment #36 December 2nd, 2026 at 10:16 pm
+
+Do we know that the NSA knows something? Maybe they’re just using the opportunity (a non-crisis but significant result involving the word quantum) to say what they already believed, that people should upgrade to strong post-quantum cryptography sooner rather than later.
+
+After all, didn’t the CDC use zombie movies to talk about quarantine before we all got a firsthand education in that department? Despite their best efforts the government is not entirely unaware of how media and attention work.
+
+Cat Paws Says:
+
+Comment #37 December 2nd, 2026 at 10:18 pm
+
+Scott, you didn’t do anything wrong! fuck the trolls and haters.
+
+I recently found your Deep Zionism post and as a Jew I found it incredible and inspiring. You encapsulated my deepest values as well. Thank you so much for standing up for yourself and against the forces of evil and confusion. Your moral clarity means a lot to me. Apply that here and don’t let them stop you!
+
+Kyle Pratt Says:
+
+Comment #38 December 2nd, 2026 at 10:22 pm
+
+A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on the NSA guidance:
+https://openai.com/index/joint-statement-post-quantum-cryptography/
+
+Aaron Rotenberg Says:
+
+Comment #39 December 2nd, 2026 at 10:30 pm
+
+Every time I read something published by the US government that mentions “SI”, my brain reads it as Système International and hits a mental pothole.
+
+Mike Says:
+
+Comment #40 December 2nd, 2026 at 10:43 pm
+
+I don’t think you did anything wrong here. If anything, your “fearmongering” appears to have been fairly well founded at this point.
+
+Matt Says:
+
+Comment #41 December 2nd, 2026 at 10:48 pm
+
+Anon #8: I know the official explanations can be false, but I thought the European fridge thing at least was quite credibly explained as a relatively low-tech attack on very insecure systems. And I’m pretty uninformed here, but as for the FAA thing, even the bluster and bullshit seemed more like it was deflecting blame from the Dear Leader than covering up a state-level attack. I’m very open to changing my mind here, though, if you or others want to make the case.
+
+Anon Says:
+
+Comment #42 December 2nd, 2026 at 10:51 pm
+
+As someone who dislikes vagueposting, I would have preferred your silence over the initial honest reporting of what you were aware of, but as vagueposting goes it was mild and you were lambasted way too harshly over it. What the NSA and now this joint statement is doing is far worse. Not being individuals, they won’t even suffer internet hate mobs; I’m sorry you’ve had to deal with a lot of that.
+
+Viktor Dukhovni Says:
+
+Comment #43 December 2nd, 2026 at 11:25 pm
+
+If the NSA really intended to signal a dent in 256-bit EC, doing it by omission is I think a regrettable choice. It would make more sense to just say that migration away from 256-bit EC is warranted in light of indications that practical attacks are on the near-term horizon. One does not need to disclose the attack, but the signal (if one is intended) really should be less ambiguous and not require “reading of tea leaves” or fuel speculation.
+
+So either the press release was sloppily drafted, without anticipating that the omission would lead to rampant speculation, or if not sloppily drafted, it looks like poor judgement.
+
+Viktor Dukhovni Says:
+
+Comment #44 December 2nd, 2026 at 11:39 pm
+
+And of course it is also possible that the omission of P-256 is based on an estimation of which classical algorithms are most likely to be the first ones that within reach of anticipated QCs. In that case the advice is not that surprising, we’ve been hearing that 256-bit EC is perhaps more vulnerable (may require fewer qbits) than RSA. And the advice from NSA is then just an indication that they’re anticipating practical QCs sooner than before, and/or that the AI labs have improved the quantum attacks on classical algorithms, making these plausible sooner as QC capabilities scale up. In that sense, a vote on Scott’s side in the Scott/Gil debate.
+
+Nathan Says:
+
+Comment #45 December 2nd, 2026 at 11:44 pm
+
+I don’t know what to make of any of this anymore. If the threat was imminent, why issue the warning? You’re just going to tip adversaries off. In that situation I would assume you work behind closed doors as best you can to secure as much critical infrastructure as you can before the inevitable leak comes. For context, the NSA hasn’t changed any of its recommendations other than to accelerate the PQC timeline. Filippo Valsorda is a domain expert and I am far from it but I think he’s reading between the wrong lines; the NSA has not changed its recommendations about ECC.
+
+The bottom line is that math proof is a domain in which the usual limitations of AI do not apply. If there is a break in cryptography, AI will find it. It can just endlessly try viable strategies and reason effectively about them as long as you have enough compute to throw at the problem. This alone can explain the advisory. And if there is a live break right now, I doubt the spies want to draw attention to it, which this advisory does.
+
+But I don’t know anything and I don’t want to give people false comfort. I guess I would rather be very annoying than betray someone’s sense of peace.
+
+qwer Says:
+
+Comment #46 December 2nd, 2026 at 11:49 pm
+
+Baruch hashem, Scott, public comment, please, immediately.
+
+https://openai.com/index/joint-statement-post-quantum-cryptography/
+
+https://x.com/eastdakota/status/2128329678633287903
+
+Name Required Says:
+
+Comment #47 December 3rd, 2026 at 12:06 am
+
+So what are the the standards that we should switch to? The very ones that are based on RingLWE/ModuleLWE that Anthropic kinda broken which is why we are switching in a hurry in the first place?
+
+Does anyone remember https://en.wikipedia.org/wiki/Dual_EC_DRBG ? Scott’s remark in the prev-previous post reminded me of how people immediately smelled the rat back then:
+
+One possibility is that this will force the field of post-quantum crypto to fall back on stuff like generic LWE and lattice problems, which are apparently still standing, but which the practical people don’t like because they require larger key sizes. When NIST finalized its standards based on stuff like RingLWE and ModuleLWE in 2022, I remember asking people: why dance on the ledge? why not just accept the friggin’ larger key sizes, in exchange for a less structured lattice problem that’s less likely to admit some clever algorithm? And I never got an answer that fully made sense to me.
+
+If the NSA is indeed trying to push everyone to standards it has backdoored using the paper attacking those very standards as a pretext, I gotta admire the chutzpah.
+
+Hyman Rosen Says:
+
+Comment #48 December 3rd, 2026 at 12:26 am
+
+Scott #34: Natural and human-made disasters certainly happen, and yes, both of my parents were Jewish refugees from Poland who came to America from DP camps in Germany. But as the joke goes, economists have predicted 10 out of the last 2 recessions. There was the Satanic Panic. There was the fear of overpopulation. There was the fear of witches. There was the fear of Communist subversion. You can spend your life being a doomsday prepper, and maybe the thing you fear will actually happen and your foresight will save you, but it’s far more likely that you’ll just have wasted an enormous amount of time.
+
+And let me repeat my objections to AI dooming. It’s not that I don’t believe that AI could not possibly doom us. It’s that I believe that if such a doom does happen, it will come in a way that no one anticipated and the efforts to forestall the doom being undertaken now by the doomers will be seen to have been ridiculous. Think of how we were completely blindsided by the AIDS epidemic and then the COVID-19 epidemic.
+
+My overall philosophy is that you fix problems after they happen, not before, unless you already have a well-established industry where problems can be anticipated. That’s not the stage where AI is; prevention efforts now will not forestall doom, they will forestall progress.
+
+asdf Says:
+
+Comment #49 December 3rd, 2026 at 12:30 am
+
+P256, lol. Do you know what uses P256? Bitcoin. Muhahaha. Now THERE’s a cryptocalypse for you.
+
+Kyle Pratt Says:
+
+Comment #50 December 3rd, 2026 at 12:35 am
+
+Name Required #47: I don’t think there is a backdoor in Kyber/ML-KEM. It was designed by an international team of academic and industrial cryptographers, not the NSA/NIST.
+
+James Gallagher Says:
+
+Comment #51 December 3rd, 2026 at 1:09 am
+
+This is all very unprofessional.
+
+Here’s a suggestion from a grown-up to the government/NSA:
+
+Don’t posting vague confusing information about something that is potentially very important.
+
+STATE which cryptographic system(s) have been compromised and give an example, a REAL WORLD example of one which is harmless to highlight but shows it is actually broken (eg. reveal Elon Musk’s login password on X)
+
+I mean they can do that without the AI company having to reveal the attack method.
+
+If some dumb-wit in the RSA has received an email about the Riemann Hypothesis or some other asymptotic result in Number Theory and phoned Donald at The White House for advice on a course of action I wouldn’t be too surprised.
+
+Might even be a dumb thing just to spook the Chinese, Russians etc, with no real practical threat to current cryptographic systems actually known.
+
+In the meantime, can AI stop heating the world up doing Number Theory and do something fucking useful with that colossal power, cheers.
+
+p256 Says:
+
+Comment #52 December 3rd, 2026 at 1:20 am
+
+asdf #49: I was trying to be sarcastic. Now, if P-256 is compromised perhaps the nothingburgerers will consider it a somethingburger. I don’t care about cryptocurrencies myself. Like Scott, I care about the far bigger implications that are going to come.
+
+Z.Lozinski Says:
+
+Comment #53 December 3rd, 2026 at 1:45 am
+
+If you want to be cheered up .. this year, this week the PKI-Consortium PQC Conference is in Amsterdam. You did the keynote the time it was hosted at UT Austin.
+
+After the NSA press release dropped, and mindful of your story of taking to drink over the Thanksgiving weekend news, we took ourselves off to the bar and got a photo of us all raising a glass. It seemed an appropriate tribute.
+
+Now a mathematical question. The P!=NP Problem. Do you think we need to invent new mathematics to solve it .. what’s the phrase, is it inside or outside the convex hull ?
+
+M Says:
+
+Comment #54 December 3rd, 2026 at 1:51 am
+
+Name Required #47: If one uses hybrid keys these sorts of concerns aren’t these sorts of concerns obviated to some extent? The NSA doesn’t really get anything out of encouraging us to move to (PQ1)+(ECC1) or something if they think (PQ1) is broken but (ECC1) is secure.
+
+asdf Says:
+
+Comment #55 December 3rd, 2026 at 2:01 am
+
+P256 #52 no I didn’t mean you! I didn’t even notice your comment earlier up. I was referring to the mention of P256 being potentially breakable in https://words.filippo.io/nsa-advisory/ which is an interesting article.
+
+Henry Says:
+
+Comment #56 December 3rd, 2026 at 2:30 am
+
+A similar statement in Europe was mentioned in late 2024
+
+https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Quantentechnologien-und-Post-Quanten-Kryptografie/quantentechnologien-und-post-quanten-kryptografie_node.html
+
+Together with partners from 17 other European states, the BSI published a joint-statement on Post-Quantum Cryptography in November 2024. Since, the joint statement was signed by partners from three more European states. Therein, they urge industry, critical infrastructure providers and public administration to start the transition to Post-Quantum Cryptography and formulate necessary measures.
+
+asdf Says:
+
+Comment #57 December 3rd, 2026 at 3:15 am
+
+Bros going nuts: https://openai.com/index/joint-statement-post-quantum-cryptography/
+
+Cloudflare CEO https://m.x.com/eastdakota/status/2128329678633287903 :
+
+“Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.”
+
+When in danger, when in doubt, run in circles, scream and shout!
+
+Why is MLEM supposed to be more resistant to classical (including AI) attacks than the stuff we have now? Or do they seriously think large scale quantum computers are imminent?
+
+I personally don’t feel like I need public key crypto for much of anything. If I want to communicate with someone with serious privacy, I can probably set up shared a secret key somehow.
+
+Adam N. Says:
+
+Comment #58 December 3rd, 2026 at 3:36 am
+
+Let’s entertain a bit of conspiracy theory. For some time I’ve been wondering what the OSINT observables would be, if AI made concrete progress on the most important cryptographical questions (such as P=NP, factoring or other cryptosystems in wide use). There would probably be 3 scenarios:
+(i) negative result, then it would be published because why not,
+(ii) positive useless result (non-constructive proof or a galactic algorithm), then we would observe inital censoring and a lot of resources being poured into more AI computation, training and inference, in the hope of finding a path to scenario (iii),
+(iii) positive useful result (a working algorithm), then we would observe inital censoring and a flurry of activity from official bodies trying to mitigate and transition away from the damage.
+Actual events seemed to align best with (ii) for some time and recent revelations suggest we may be moving towards (iii). But perhaps the correct answer is “none of the above, yet”.
+
+David Says:
+
+Comment #59 December 3rd, 2026 at 4:18 am
+
+Let’s give William Shakespeare a word here: “since the affairs of men rest still uncertain,
+let’s reason with the worst that may befall.”
+
+matei Says:
+
+Comment #60 December 3rd, 2026 at 5:58 am
+
+Scott #16:
+
+“Is Paul Christiano correct in his case for an AI slowdown?”
+
+I am curious to know what was the answer (if you had an answer also)?
+
+The Selph Says:
+
+Comment #61 December 3rd, 2026 at 7:57 am
+
+YouDoYou
+
+“Thanks for being the voice of reason these days, especially when people elsewhere only can resort to snark and name-calling.”
+
+A voice of reason, maybe, but, in his previous posts, Scott himself has started calling people “dumbasses” and “assholes”.
+
+Hansi Says:
+
+Comment #62 December 3rd, 2026 at 8:04 am
+
+There’s absolutely no reason to believe, that PQC is more secure than RSA or ECC. Most of the PQC algorithms (for key exchange and signatures, hashes are a different beast) are based on systems of linear equations with some extra “hidden” information, kind of injected “errors”. These “errors” usually prevent from decoding, applying inverse matrices, etc. The additional information is hard to extract with current mathematical means, but if someone finds a way to detect and remove these “errors”, the whole PQC business will collapse overnight, since everything is encoded in linear equations.
+
+The Selph Says:
+
+Comment #63 December 3rd, 2026 at 8:35 am
+
+A month ago I kindly pointed out that people ought to listen to what the labs are telling us:
+
+https://scottaaronson.blog/?p=10239#comment-2042661
+
+“ Sam Altman is saying that their AI is now finding IT vulnerabilities at the level of the hardware, beyond what human engineers could even conceive, so fundamental that they are impossible to patch with software, meaning the internet is on the verge of being totally fucked.
+Soon we’ll look fondly on those last few weeks where all we had to worry about was AI snatching a few millennium prizes.
+”
+
+Mark Neyer Says:
+
+Comment #64 December 3rd, 2026 at 8:49 am
+
+The most interesting outcome, IMO, is that P != NP, but we never manage to prove it. AI proves all kinds of things that seem to point at it, but we can never quite get there. Governments become more worried, and many systems fall back to physical key distribution, but public key stuff is still available and still _seems_ to work — but only for people who are willing to trust in this thing that yeah, still, nobody can prove or disprove.
+
+Celeste Says:
+
+Comment #65 December 3rd, 2026 at 9:37 am
+
+I bet you all know P=NP and you are hiding it from us, trying to delay the announcement as long as possible
+
+Scott Says:
+
+Comment #66 December 3rd, 2026 at 10:25 am
+
+The Selph #61:
+
+A voice of reason, maybe, but, in his previous posts, Scott himself has started calling people “dumbasses” and “assholes”.
+
+I’d like to see you (or anyone else here) stand directly in the line of fire as I have for 21 years, while remaining consistently decorous and charitable to those who never show the slightest decorum or charity to you! 🙂
+
+Scott Says:
+
+Comment #67 December 3rd, 2026 at 10:31 am
+
+matei #60:
+
+I am curious to know what was the answer (if you had an answer also)?
+
+I don’t want to put words in Umesh’s mouth, but it’s probably fair to say that both of us respect and admire Paul enormously having both had him as a student, and also that we both see merit in Paul’s argument that “racing to beat China to AGI” doesn’t make much sense if China is reliant on distillation from American models right up until the point when it can do RSI. In the latter case, stopping is ironically the best way to make sure China doesn’t build AGI before we do.
+
+Dmytro Taranovsky Says:
+
+Comment #68 December 3rd, 2026 at 11:07 am
+
+The NSA announcement is odd. The recent Anthropic results suggest a weakness in the supposedly post-quantum cryptography standards. Thus, the response should presumably be to upgrade the standards, rather than rush to rapidly implement the deficient standards. That is not optimal communication. However, as the update in the post (Scott’s post not NSA post) suggests, rather than it being just governmental incompetence, it is plausible that a non-quantum weakness in encryption was discovered as well.
+
+Fulmenius Says:
+
+Comment #69 December 3rd, 2026 at 11:09 am
+
+Another fact (of which you are perfectly aware, but for some reason choose to ignore its implications) is that no quantum computer existing today or that may be built in the next few years poses any threat to any practical cryptography, be it pre-quantum or not. Yet another fact: the American government and all American federal institutions are currently controlled by a bunch of incompetent, anti-scientific greedy idiots who call AI “SI” because their sole purpose in life is to help Trump get richer. Together these two facts should tell every sane person to treat this announcement as another instance of institutional corruption under Trump, serving the sole purpose of marketing for some of his cronies, and nothing more.
+
+Fulmenius Says:
+
+Comment #70 December 3rd, 2026 at 11:12 am
+
+Mark my words, it will come to light sooner rather than later that someone from Trump’s family has made a substantial investment into QC-related stocks just before the NSA announcement.
+
+Scott Says:
+
+Comment #71 December 3rd, 2026 at 11:19 am
+
+Fulmenius #69:
+
+Another fact (of which you are perfectly aware, but for some reason choose to ignore its implications) is that no quantum computer existing today or that may be built in the next few years poses any threat to any practical cryptography, be it pre-quantum or not.
+
+No. No one who’s paying attention could make such a confident claim in 2026 (and here, unlike with classical crypto vulnerabilities, we’re talking about something that is my core expertise). We’ve known for a year now that a QC with ~30,000 physical qubits and ~99.9% two-qubit fidelities should already suffice to break Bitcoin’s digital signatures. And that requires “merely” two orders of magnitude more scale from where the leading experimental efforts are right now, which is all a question of engineering at this point, not science. And while they might be overoptimistic (it wouldn’t be the first time), experts who I trust in those groups are now confidently talking in terms of 2029 or 2030, and I never heard them talk with that kind of confidence in the past. Do whatever you will with that information. None of this has anything to do with Trump, for whom I share your distaste.
+
+Dohn Joe Says:
+
+Comment #72 December 3rd, 2026 at 11:48 am
+
+Hey Scott!
+
+This is my first time here (and commenting too). I have recently come across a lot of rumors claiming BQP = P. Although I find it unlikely, I’d still love to hear from someone who knows it as well as you. I do understand however if you can’t answer it as either of the answers might add fuel to the fire.
+
+Prasanna Says:
+
+Comment #73 December 3rd, 2026 at 11:51 am
+
+Scott#67,
+Why is the assumption that distillation is the only method china uses to build models? Aren’t they using every method available, to race ahead? Also frontier labs are doing a lot to prevent distillation once they knew, so this argument doesn’t hold water anymore
+
+Scott Says:
+
+Comment #74 December 3rd, 2026 at 12:00 pm
+
+Dohn Joe #72: As I’ve said before, I find it hard to understand why a proof of P=BQP wouldn’t have been “unbundled” into P=BPP and BPP=BQP, both of which would be astounding results on their own, but which would presumably require totally different proofs. That detail alone makes me feel like something must’ve gotten mangled in transmission.
+
+Fulmenius Says:
+
+Comment #75 December 3rd, 2026 at 12:00 pm
+
+And while they might be overoptimistic (it wouldn’t be the first time), experts who I trust in those groups are now confidently talking in terms of 2029 or 2030, and I never heard them talk with that kind of confidence in the past. Do whatever you will with that information. None of this has anything to do with Trump, for whom I share your distaste.
+
+Thank you, I have updated. Am still sure this does have much to do with Trump, and that Trump-related corruption was one of the incentives behind the announcement, although I do no longer believe it was the only plausible incentive.
+
+Dohn Joe Says:
+
+Comment #76 December 3rd, 2026 at 12:14 pm
+
+Scott #74:
+
+Thanks! Maybe I missed this comment early on. My question, in spirit, was how likely it is that quantum computing as a domain will be rendered useless. Im not a complexity person, and think BPP=BQP would probably be just as devastating to quantum computing, assuming its not some galactic polynomial.
+
+Scott Says:
+
+Comment #77 December 3rd, 2026 at 12:19 pm
+
+Dohn Joe #76: In a recent podcast, I gave a 30% chance that BPP=BQP. And yes, if that were true, then depending on the overhead of the polynomial it would substantially dampen the interest in quantum computing, especially if it were accompanied by the further results PromiseBPP=PromiseBQP and SampBPP=SampBQP. On the other hand, such a discovery might finally help us construct a “polynomial-time hidden-variable theory” wherein quantum mechanics becomes more classical-looking.
+
+Of course, whether the AI labs are currently sitting on a proof of BPP=BQP is a very different question from whether BPP=BQP is true.
+
+The Selph Says:
+
+Comment #78 December 3rd, 2026 at 1:23 pm
+
+Scott
+
+“ I’d like to see you (or anyone else here) stand directly in the line of fire as I have for 21 years, while remaining consistently decorous and charitable to those who never show the slightest decorum or charity to you!”
+
+Dude, you’ve managed to do it for 20 years, but somehow now you can’t preserve the decorum?!
+Let’s be honest, it’s just become very trendy for many intellectuals to break decorum, e.g. Sam Harris who started to say “fuck” once in every appearance he makes, and then referring as people who disagree with him as “morons”.
+Why?
+Because Trump has lowered the bar so much (in the gutter) of what counts as decorum for the most prestigious public figure in the world…
+Sad.
+Anyway, I was merely pointing out the facts to this poster who was inaccurately claiming you don’t call people names.
+Explain to him why you still have the high ground if you wish.
+
+David Ross Says:
+
+Comment #79 December 3rd, 2026 at 1:34 pm
+
+As far as Sam Harris goes, I doubt he takes his cues from The Only President We Got (as Molly Ivins would call him). More likely he takes his cues from PZ Myers.
+
+Itai Says:
+
+Comment #80 December 3rd, 2026 at 1:54 pm
+
+Scott, if factoring indeed in P and clearly published by authorized people (Gov, anthropic or whatever).
+Don’t you think funding of quantum comluting will be gone? (or at least gov funding which is almost all funding currently)
+
+Job Says:
+
+Comment #81 December 3rd, 2026 at 1:59 pm
+
+Fulmenius #70
+
+Not dismissing the insider trading concerns, but the recent NSA announcement is also hurting the prospects for Quantum Computing?
+
+Sure, it paints QCs as being closer to reality than they actually are. But at the same time, the push towards PQC is eliminating one of the most tangible (if controversial) applications for Quantum Computers.
+
+Especially with AI having conquered problems that were at one point in scope for quantum computing, like protein folding.
+
+Even QM simulation, the main application for QCs, may ultimately not be safe from AI.
+
+In a way, you might as well be investing in crypto given the recent developments.
+
+Kamil Says:
+
+Comment #82 December 3rd, 2026 at 2:26 pm
+
+Just want to let know, that I read your blog regularly, enjoy it a lot and find it very interesting. But I never write any comments – this one is an exception. I guess there are many like me. There is some selection bias for people who engage a lot in comments.
+
+Rich d'Rich Says:
+
+Comment #83 December 3rd, 2026 at 2:33 pm
+
+I guess there are two possibilities:
+
+– quantum computers are more advanced than we thought and NSA either has one arriving themselves, or suspects that Russia or China already has one.
+
+– there is a non-quantum hole in elliptic curves such as ed25519 – which shortens the solution by anything from years of ASIC time, to trivial
+
+(Also, I’ve always liked ed25519 as it’s a canary. If peoples bitcoin (etc) balances start getting spent, starting with the large ones, then we’ll know that something’s up, right?)
+
+Spock Says:
+
+Comment #84 December 3rd, 2026 at 2:38 pm
+
+The real question is on what scale harvest now decrypt later attacks have been happening. I’ve long wondered on what scale people are storing stuff.
+
+John NSA Says:
+
+Comment #85 December 3rd, 2026 at 3:02 pm
+
+Hi, John NSA here.
+
+I want to leak to you that P = NP and in fact P includes PSPACE.
+
+Please update your systems accordingly, hopefully this year.
+
+redjard Says:
+
+Comment #86 December 3rd, 2026 at 5:27 pm
+
+Itai #80
+
+I’m not in the field of quantum computing, but I have friends who are working in Europe, and the EU seems to have significant efforts to become good across the spectrum of quantum technologies, presumably banking on actual future usefulness not just spying on people.
+Else I could not explain e.g. the major efforts made on quantum networking, or why so many different hardware platforms are explored at once when presumably superconducting (what ibm, google, etc. do) could be pushed to just inch into breaking rsa without figuring out what works best in the long run.
+
+The EU aren’t the only ones here too. The spirit of “foundational research” without immediate application is still alive (just maybe not in the us).
+
+Maybe someone with more knowledge in the field can corroborate.
+
+Shion Arita Says:
+
+Comment #87 December 3rd, 2026 at 5:30 pm
+
+I will also register that I think that the people who thought that you, Scott, were the controversial figure in all of this are either trolls or fools, and you should not listen to them.
+
+Regarding the topic at hand, I think based on the NSA announcement, it is more likely than not that something other than the recent paper.
+
+G L Says:
+
+Comment #88 December 3rd, 2026 at 5:55 pm
+
+Hi Scott, I really enjoyed your recent post! Given the developments over the past few days, I’d love to hear your take: assuming AI companies have discovered algorithms that significantly weaken some current cryptographic schemes, how likely do you think those algorithms are to be classical rather than quantum?
+
+Michel D Says:
+
+Comment #89 December 3rd, 2026 at 6:35 pm
+
+Scott, you’re one of the few people I genuinely enjoy listening to and you are also one of the few whose opinions can make me question or even change my own, because I can tell how much thought you put into what you say.
+I value your intuitions (aka rumors) more than most so-called experts opinions because you come across as a rational and honest person.
+PLEASE do not let these fools and ignorants silence your voice. You are a genius being evaluated by fools who think they know better.
+
+Shion Arita Says:
+
+Comment #90 December 3rd, 2026 at 6:40 pm
+
+Correction to my stupid omission from #87:
+
+Regarding the topic at hand, I think based on the NSA announcement, it is more likely than not that something *has been compromised* other than what was in the recent paper.
+
+Cat Paws Says:
+
+Comment #91 December 3rd, 2026 at 6:41 pm
+
+“Alas, the cryptographers and cybersecurity experts who I know have made it extremely clear to me that they consider me insufficiently knowledgeable to talk to the public about these rapidly advancing developments, or what they do or don’t mean for Bitcoin and other current protocols.”
+
+why would anyone consider you insufficiently knowledgeable? and why would you let those idiots dictate what you say? you are the public spokesman now about these things.
+
+Prasanna Says:
+
+Comment #92 December 3rd, 2026 at 7:41 pm
+
+Scott#77,
+If BPP=BQP etc enables a polynomial-time hidden-variable theory , which complexity theory result would make GR look like classical mechanics ? Does this all mean we are going to get a simple Theory of Everything, after all ?
+
+Elisa Says:
+
+Comment #93 December 3rd, 2026 at 8:11 pm
+
+I have been reading your blog for years. As soon as I read your concerns I took it as the real deal. You have always been a truth-sayer. Thank you and hope you keep speaking the truth no matter what anyone says.
+
+Also, never forget how powerful denial is. I once had a patient of mine with a basketball size melanoma that had been growing for years. By the point she came to the hospital it had metastasized all over her body. When I asked her why she never got it checked out, she said she didn’t think it was that bad.
+
+Wishing you all the best!
+
+Scott Says:
+
+Comment #94 December 3rd, 2026 at 8:22 pm
+
+Prasanna #92: By the usual definition, GR is part of classical mechanics—namely, the part involving a classical field that’s the spacetime metric itself.
+
+Again, I’m still betting on BPP≠BQP. Whether a proof of BPP=BQP would suggest some new interpretation of QM is a bridge we’ll need to cross if and when we get there.
+
+Sam Says:
+
+Comment #95 December 3rd, 2026 at 9:26 pm
+
+As a layperson I only follow a small percentage of these conversations, so forgive me if this question has been addressed. It seems that the focus of the conversation is the idea that AI has solved (or may in the near future solve) the hard problem factoring that underpins our public key encryption methods. What if alternatively the AI is able to decrypt using some alternative method? Do we feel that we have exhausted all potential alternative methods and therefore the only option is being really good at math? It seems to me that AI models tend to be better at finding back doors and smashing them down versus finding the right key for the front door in a drawer full of so many keys that it would be impossible to try every single one.
+
+Prasanna Says:
+
+Comment #96 December 3rd, 2026 at 9:39 pm
+
+As the Cloudflare CEO rightly put it, this is post AI and not post Quantum.
+Given that he has also confirmed RSA is “currently” impacted it can mean only the following
+1. AI has found some impacting mathematical result affecting RSA, i.e. a) Factoring is in P Or b) BPP=BQP (indirect affect) c) P=NP
+2. All these plausibly mean you don’t need QC at all to break RSA
+Hence the labeling of “currently” affected for RSA
+Now if they are saying immediate AND widespread, that can mean a nation state is using the break in RSA to gobble up the most secretive data , like national security and defense first, rather than trying to get widespread low value data.
+Note the NSA advisory talks only about National Security Systems.
+
+cwillu Says:
+
+Comment #97 December 4th, 2026 at 12:13 am
+
+Scott, was SmartyPants #66 and #67 actually you? It reads somewhat like it might be, but it could just as easily have been a prank (by the troll who then replied to “you”, perhaps?)
+
+Shion Arita Says:
+
+Comment #98 December 4th, 2026 at 12:14 am
+
+@bagel #36
+The NSA release says “Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use.”
+
+This is a pretty direct statement. Unless they’re lying, it’s pretty clear that some vulnerability was found in some currently used cryptographic systems.
+
+@Nathan #45
+Well, we don’t know that they didn’t work behind closed doors to secure the most critical systems, and then once they’d done that, gave a general warning to everyone.
+
+@Dmytro Taranovsky #68
+It makes a lot more sense if the NSA announcement is about a different result than the recent paper.
+
+@Spock #84
+These attacks are happening at enormous scales, as far as I know/assume.
+
+asdf Says:
+
+Comment #99 December 4th, 2026 at 1:56 am
+
+Spock #84, https://en.wikipedia.org/wiki/Venona_project
+
+asdf Says:
+
+Comment #100 December 4th, 2026 at 2:30 am
+
+Sam #95, the hope is to eventually have mathematical proofs that this stuff is secure. We don’t currently have that. We have reasonable proofs that some protocols are secure, conditional on primitives like AES or RSA being secure, or nowadays ML-KEM instead of RSA. But proving the security of the primitives runs smack into the P vs NP problem, which as Scott says, is the current final boss of unsolved math problems.
+
+One observation seems fairly solid, which is that public-key encryption schemes rely on fancier math than symmetric schemes and hash functions. So they are maybe more susceptible to AI attacks. If you’re running a spy ring whose communications are supposed to stay secret for decades or centuries, you may be better off avoiding public-key schemes altogether. Look up the Venona project, mentioned earlier, which decrypted Soviet espionage messages collected starting in WW2 and going on for decades.
+
+BasicQuestion Says:
+
+Comment #101 December 4th, 2026 at 2:58 am
+
+“polynomial-time hidden-variable theory” definition?
+
+Hypothetically speaking if AC^0=BQP (we know it is not but for argument) what hidden-variable theory we would get of QM? Can we explain entanglement and HUP in a different way?
+
+p256 Says:
+
+Comment #102 December 4th, 2026 at 3:33 am
+
+Sam #95: yes, the discussion here is focused on the theoretical side. Assuming perfect implementation of the protocols, and that the attacker has no access to real-world weaknesses how secure various cryptographic protocols are. This is fundamentally a mathematical problem. Given AI’s superhuman mathematical capability we are bound to find out a _lot_ more how hard those “hard” problems are. The answers for instance may be: “this is actually not hard, use this algorithm to break the protocol” or “yes, this is really hard, here is the proof” or “I don’t know, let’s get back to it next week”. Real-world consequences depend on the details which protocol, key size etc. but given the rate of acceleration we have seen in math, it would be rather naive to assume that the answer always be favorable to the security of the employed protocols. This is the theoretical side.
+
+For sophisticated real-world attacks, the attacker I would imagine also make use of real-world weaknesses, so in practice it would be a combined attack. Look up, for instance, side-channel attacks. AI is good at that, too.
+
+GA Says:
+
+Comment #103 December 4th, 2026 at 4:33 am
+
+Had lunch with a senior math prof today and randomly found out that he is thinking of running an ai safety seminar next term. Any advice on what has and hasn’t worked for such a seminar and possibly some examples? (I could give specifics on the likely audience here, but maybe broader responses would be more broadly useful.)
+
+Andy Pezzi Says:
+
+Comment #104 December 4th, 2026 at 4:59 am
+
+Scott #94
+
+“Whether a proof of BPP=BQP would suggest some new interpretation of QM is a bridge we’ll need to cross if and when we get there.”
+
+What’s the meaning of your statement? If BPP=BQP we’d need a new interpretation of QM or would we need a new math framework for QM, i.e. Hilbert space on ℝ or on another number field? Is it possible to figure out a math ‘scaffolding’ for QM different from Hilbert space? If I’m to cross such an unstable bridge at least I wanna know what the gap is made of!
+
+OhMyGoodness Says:
+
+Comment #105 December 4th, 2026 at 6:06 am
+
+NSA is just angry that the backdoor they had for elliptic curve cryptography has been identified by AI (thinking of the roll-out for PGP). 🙂
+
+AarreL Says:
+
+Comment #106 December 4th, 2026 at 7:34 am
+
+Here’s a few possibilities I thought could be going on, I’d be interested to know if some are incoherent or of important alternatives missed:
+
+– something theoretical is profoundly different than is thought, ala BQP=BPP, and thus the mass breakage ahead of schedule; Q-day equivalent
+
+– similar theoretical result was obtained, but in a non-actionable form. we may know an algorithm that’s the equivalent of say Shor exists in P but we don’t have it, and/or we have only one that isn’t nearly efficient enough to be directly applicable, but collapses the classes and opens the possibility.
+
+– a more narrow result: classical algo against for eg ECC is found, dependent on the particular structure of that problem, and is practical or not far off; so at min reducing the safety margins below the demanded standards. I think I’d bet on this option, esp in the weaker form (reduced margins).
+
+– quantum algos vs classical crypto got substantially easier/faster, requiring even nearer-term QC machines and shortening the timeline. but nothing is exactly broken yet
+
+– nothing really happened much beyond what was recently announced, its just that AI has recently demonstrated the capability for both frontier math and for work in crypto specifically, and this has the spooks spooked. Maybe it at most created a paper on a particular kind of crypto (ECC?) that isn’t shattering anything directly yet (though possibly raising doubts) but most importantly for them, it does further demonstrates relevant capability in exactly the most sensitive niche/field for them
+
+Caveman heir apparent Says:
+
+Comment #107 December 4th, 2026 at 9:45 am
+
+The integral module lattices report followed by the NSA posting brings to mind the ‘dancing on the ledge’ comment and has started me to wondering about the practicalities involved. As a casual consumer my access to software is rather limited, and primarily GPG, for all those who wish to laugh at that – go ahead, it’s what I have. Anyway, the paper is limited to small rank order cases, which leads me to suspect that the ML-KEM-768 option is in that class and I should use ML-KEM-1024. As both are Kyber (modular as I understand it) only the -768 version is threatened by the paper. Yes, galactic and quantum combine to make it a future threat anyway, I get that. Yet, as Scott reminds us, constants are constantly being optimized, and with the help of AI operational QC might not be all that far away.
+So, back to the ‘ledge’ issue. If one were to use ModuleLWE-based encryption, say the Kbyer/ML-KEM-1024, what is the key size involved? If, however, a generic LWE were used with the aim of the same level of security, what would that key size be? With my limited google-foo the nearest I can get a guess for is that the generic LWE would have a key size in the gigbyte (or perhaps gigabit) range.
+
+What I’m trying to gather, or wrap my grey matter around, is the operational difference between the NSA’s ModuleLWE-based ‘standards’ and a generic LWE-based encryption. Using my mostly modern PC I detect no concerning difference between RSA-1024 and RSA-8196. Some yes, yet not enough that I’d be upset at the difference in a TLS handshake, for instance. If, however, a generic LWE system would extend the TLS handshake to say 10 seconds, even with my experience in 110 baud systems of yore, I’d find that a bit chilling on my Internet access.
+
+Of course, the professor’s input is invaluable, yet I imagine there are more than a few others here who can shed light on my issue.
+
+Simen Says:
+
+Comment #108 December 4th, 2026 at 9:56 am
+
+Thanks for all you do Scott; you are the go-to authority for me. I have been pondering the bigger picture going forward. Do you see it as plausible at all that society will, due to the AI revolution in general and cryptography breakthroughs in particular, revert more to analogue systems and physicality, or at least less “internet of things” and the compulsion to connect everything to the internet? Even if you make cryptographically bulletproof systems it seems to me there might always be a gnawing risk factor (“Will AI suddenly do what we thought impossible again and send us scrambling again?”) that might lead to certain precautionary incentives…
+
+Alain Tapp Says:
+
+Comment #109 December 4th, 2026 at 10:09 am
+
+Many of us truly value your openness, honesty, and transparency when addressing these complex and crucial issues. While I recognize that receiving negative criticism can be difficult, the recent statement from the NSA clearly validates your actions. Although further speculation is unnecessary at this point, I sincerely hope you continue to be the Scott Aaronson we have always trusted and respected.
+
+Fulmenius Says:
+
+Comment #110 December 4th, 2026 at 10:25 am
+
+Job #70
+
+Sure, it paints QCs as being closer to reality than they actually are. But at the same time, the push towards PQC is eliminating one of the most tangible (if controversial) applications for Quantum Computers.
+
+I don’t believe this. First, institutions like NSA and CIA already sit on petabytes of quantum-vulnerable encrypted data. Second, tons of applications will still use quantum-vulnerable encryption even when scalable QCs appear, because of either incompetence or cost concerns. Third, this is Scott’s area of expertise, not mine, but, the way I understand it, the current understanding is still that some quantum chemistry simulations are simply too costly for classical computers, whether they use some magical AI mumbo-jumbo or not.
+
+JanSteen Says:
+
+Comment #111 December 4th, 2026 at 12:12 pm
+
+That the NSA is forced to use Trump’s preferred term SI instead of AI tells you a lot.
+
+Tom Slee Says:
+
+Comment #112 December 4th, 2026 at 1:12 pm
+
+Long time lurker here who has long seen you as the best voice on quantum computing, just wanting to say I think you’ve also done a fine and responsible job on the whole kerfuffle.
+
+nolite te bastardes carborundorum.
+
+facts Says:
+
+Comment #113 December 4th, 2026 at 2:20 pm
+
+So what kind of details are available regarding the attacks on ECC?
+
+Brian Wang Says:
+
+Comment #114 December 4th, 2026 at 3:04 pm
+
+Latest rumor, OpenAI discloses P=BQP to intelligence community but the algorithm is currently impractical (aka galactic)
+
+https://x.com/MartinShkreli/status/2128941103760220336
+
+https://x.com/LH/status/2128949990693437755
+Elon says the summary is accurate. not sure if he is confirming the rumor.
+
+Student Says:
+
+Comment #115 December 4th, 2026 at 6:31 pm
+
+And what is your confidence on P=BPP? (And P=BQP?)
+
+Job Says:
+
+Comment #116 December 4th, 2026 at 7:47 pm
+
+How credible are these rumors that P=BQP? That would be crazy, even I am skeptical!
+
+I mean, I’ve always found it fascinating how, by removing AND gates and giving up on universality, classical computers are able to simulate QCs. We even see effects that look like large-scale interference.
+
+Plus, as you increase the number of AND gates, things don’t just break either. Depending on your implementation, some pathological cases emerge and you get a higher error rate.
+
+I was thinking recently whether there might be a classical error-correction mechanism to counteract this AND error rate, similar to the kind of error correction that QCs rely on. Does this make any sense? I don’t know, but I find this stuff more interesting than P vs NP.
+
+Imagine being able to implement a quantum computer classically, that would be so awesome!
+
+Scott Says:
+
+Comment #117 December 4th, 2026 at 8:07 pm
+
+cwillu #97: I still don’t understand how, but someone hacked this blog to change my username to “Smarty-pants,” in such a way that it still showed up as “Scott” for me. If the situation recurs, it would seem like another good reason to migrate to Substack.
+
+Scott Says:
+
+Comment #118 December 4th, 2026 at 8:12 pm
+
+Brian Wang #114: See my comment #74 for reasons why my best guess right now is still that the “P=BQP” claim is some other discovery (maybe an improved classical ECC algorithm, maybe something else) that then got mangled via a game of Telephone.
+
+Certainly I’d want confirmation from someone closer to the situation than Martin Shkreli (or Elon Musk) before I updated my credence!
+
+If OpenAI is not sitting on a proof of P=BQP, it would also be awesome if someone there could confirm they’re not.
+
+Scott Says:
+
+Comment #119 December 4th, 2026 at 8:29 pm
+
+Student #115: I’ll put 97% on P=BPP. For P=BQP I’ve already given 30% — how many times will people ask that same question? 🙂
+
+Scott Says:
+
+Comment #120 December 4th, 2026 at 8:33 pm
+
+facts #113:
+
+So what kind of details are available regarding the attacks on ECC?
+
+Right now, what’s available is the NSA’s detailed guidance on which cryptographic standards urgently need to be replaced and which don’t, and then the commentary of various cryptographers who read between the lines of that guidance to try to infer what the new result must be. Those who know more aren’t currently talking to the public.
+
+Scott Says:
+
+Comment #121 December 4th, 2026 at 8:39 pm
+
+Simen #108:
+
+Do you see it as plausible at all that society will, due to the AI revolution in general and cryptography breakthroughs in particular, revert more to analogue systems and physicality, or at least less “internet of things” and the compulsion to connect everything to the internet?
+
+That’s certainly not impossible. I even know some people who’ve advocated “prepping” — not just stockpiling food and batteries and the like, but (e.g.) making local copies of any data on the cloud that’s important to you. I haven’t done those things myself, but it wouldn’t be the worst idea. One scenario I’ve heard discussed is that rampant cyberattacks render the Internet basically unusable for a while, so that until the problem is brought under control, we revert in some respects to the world of 1986 (a world that I’m just barely old enough to remember!).
+
+Scott Says:
+
+Comment #122 December 4th, 2026 at 8:46 pm
+
+Aha! Dan Roberts at OpenAI has now confirmed that they don’t have P=BQP. Will write more in the morning.
+
+BasicQuestion Says:
+
+Comment #123 December 4th, 2026 at 11:19 pm
+
+I don’t see why it has to be 256 bit ECC. The recommendations are to go to PQC. Isn’t it imaginable a likely possibility is an approach to get to low 100’s of physical qubits and mid 10s of 1000s of logical qubits for RSA AND DISCRETE LOG? Is it impossible realm?
+
+Gregory Morse Says:
+
+Comment #124 December 5th, 2026 at 12:23 am
+
+You have been totally transparent including about sources of information, and cannot bear responsibility for how people misused and abused snippets of your posts. The personal attacks were all pathetic, by people with financial interests, even these so proclaimed experts. So I hope you keep doing what you have been doing, sharing practical and theoretical knowledge and advice as well as keeping your ear iut for credible information. The frenzy will come an go, but understanding what is happening and how to have a grounded perspective on it remains an important priority.
+
+Student Says:
+
+Comment #125 December 5th, 2026 at 5:55 am
+
+Scott #119:
+
+I think two questions are confused here. In this thread you gave 30% for BPP=BQP and not for P=BQP.
+
+The reason I asked about your confidence in BPP=BQP and P=BQP was that I wanted to know whether you think P=BPP and BPP=BQP are independent, positively correlated, or negatively correlated.
+
+Caveman heir apparent Says:
+
+Comment #126 December 5th, 2026 at 6:06 am
+
+@Cat Paws #91 “you are the public spokesman now about these things.”
+
+I doubt that Scott’s intention was ever to become the public spokesman for these things. I even suspect that he’d rather not be anything close to that. He is the spokesman for his own opinions and insights, both of which have been grossly mishandled by those who should know better. As to the rest, I’m with you. Why let fools dictate what is truth, and who can speak it?
+
+Certainly not all of what the professor writes is within my comprehension. I do know the difference between a Fig Newton and Isaac Newton, and much beyond that could be a bit of a stretch. I know that quantum computers are a square dance, where you spin your partner left and spin your partner right, all run on cat fur, and nobody dares to look at the cat. (Joking, barely) Coming from such a disconnected background I find it amazing that even from his lofty position of understanding he can present the information such that a caveman, such as I, can at least have the illusion of understanding. The two podcasts from the prior post were surprisingly informative at my level of understanding.
+
+It is a shame, even a crime in my view, to see the wolves (and, yes, if Scott experiences them as wolves, then wolves they are) and trolls (not even the “good” trolls of myth which turn to stone in the light of day) ruin what seems to have been a long-standing information source. I was glad to see one such wolf shot earlier. Even with what little I comprehend I was certain that it was a troll with a nasty penchant. I actually felt good to see the beast put out or our missery and surely felt even better for the one pulling the trigger.
+
+I’m hoping that Scott can recover his footing, balance, stamina, faith, or whatever it is which has suffered at the hands of some hoi polloi. I also hope he’s able to keep his bearings as the dizzying performance of AI knocks down more and more ‘barriers’ to what it can do. It’s got to feel like a child let loose in a confectionery shop without limits.
+
+I don’t see Scott as a spokesman for anything. Rather as someone with knowledge both deep and wide how’s willing to share that knowledge and is qualified to have opinions worth listening to. Those who have decided his spreading of knowledge somehow threatens their hold on the public seem more like gatekeepers than spokesmen. Let them rant and complain, but don’t let them control information.
+
+I think I lost the thread here, but keep going Scott. Even a caveman has to learn sometime.
+
+GA Says:
+
+Comment #127 December 5th, 2026 at 9:02 am
+
+4d smooth Poincare in two different ways, huh? Nothing to see here, move along everyone… (https://github.com/openai/math/blob/main/history.md)
+
+Leave a Reply
+
+You can use rich HTML in comments! You can also use basic TeX, by enclosing it within
+for displayed equations or 
+ for inline equations.
+
+Comment Policies:
+
+After two decades of mostly-open comments, in July 2024 Shtetl-Optimized transitioned to the following policy:
+
+All comments are treated, by default, as personal missives to me, Scott Aaronson---with no expectation either that they'll appear on the blog or that I'll reply to them.
+
+At my leisure and discretion, and in consultation with the Shtetl-Optimized Committee of Guardians, I'll put on the blog a curated selection of comments that I judge to be particularly interesting or to move the topic forward, and I'll do my best to answer those. But it will be more like Letters to the Editor. Anyone who feels unjustly censored is welcome to the rest of the Internet.
+
+To the many who've asked me for this over the years, you're welcome!
+
+ Name (required)
+
+ Mail (will not be published) (required)
+
+ Website
+
+Shtetl-Optimized is proudly powered by WordPress
+Entries (RSS) and Comments (RSS).

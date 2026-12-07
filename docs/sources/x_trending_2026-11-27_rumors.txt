@@ -1,0 +1,80 @@
+Trending
+Log in
+Sign up
+Rumors Claim AI Labs May Have Cracked Key Encryption
+
+Last updated 
+Nov 27
+
+Aaronson reports hearing many rumors that these labs have a polynomial-time algorithm for factoring large integers, which would break RSA encryption used in banking, websites, and government systems. He is virtually certain they possess major cryptographic bombshells, amid their recent quiet releases of advanced math proofs on problems like VP vs. VNP and matrix multiplication. While experts like Ledger's CTO remain skeptical without confirmation, the talk mixes excitement over AI's math prowess with caution over unverified security threats. No lab has published results, leaving the claims persistent but unproven.
+
+This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.
+
+Related Trending Stories on X
+AI Math Proof Hype Ends in Joke Admission and Code Cleanup
+News · 99.3K posts
+DeepMind AI Uncovers RSA Encryption Weaknesses
+News · 1.2K posts
+Chubby♨️
+@kimmonismus
+Nov 25
+If this rumors are true, it would explain why OpenAI and Anthropic are holding back their latest models: 
+
+Scott Aaronson says he's heard OpenAI or Anthropic may have found a way to factor large numbers in polynomial time.
+
+Why this would be massive? RSA secures a huge chunk of Show more
+View media
+Andrew Curran
+@AndrewCurran_
+Nov 25
+View media
+Scott Aaronson on his blog. I have also heard this. In fact, this rumor has persisted for about ten days, about both Anthropic and OpenAI.  Considering how closely their recent math results have mirrored each other, if one has it, they probably both do. This would crack RSA.
+463
+2.2K
+11K
+3.7M
+Justin Perry - Perry Lab
+@JustinPerryPhD
+Nov 25
+We have done it. We've proven P = NP. 
+
+We will post our AI-assisted 45,000 page proof, completely open and available to the public for scrutiny, as soon as possible. 
+
+Exciting times!
+569
+872
+7.3K
+1.9M
+Sam Callahan
+@samcallah
+Nov 25
+Rumors are swirling that AI labs have secretly solved P = NP.
+
+Meanwhile, a movie from 34 years ago walks us through the implications.
+
+Never a dull moment in the simulation.
+
+Sneakers (1992)
+00:00
+420
+1.4K
+12K
+1.7M
+Polymarket
+@Polymarket
+Nov 25
+BREAKING: Computer scientist Scott Aaronson warns OpenAI & Anthropic may be withholding major discoveries in cryptography that could break widely used encryption systems.
+207
+901
+6.9K
+574K
+Kekius Maximus
+@Kekius_Sage
+Nov 26
+The greatest firewall God built to protect this universe is not the speed of light. It is P ≠ NP.
+
+AI being on the verge of solving the Riemann Hypothesis or the Navier-Stokes equations is really just us peeking at the technical documentation of this physics engine. Solving Show more
+653
+919
+7.4K
+428K

@@ -193,3 +193,14 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **What:** The human asked: "hm also remove the added censorship from the NSA, etc. quotes".
 - **Effect:** the Act 2 chorus's two programme pages print their quotes in full. That reverses the brief's "the
   officials' sentences with everything blacked out except the hedges". Decisions 30, production log 30.
+
+## 17. 2026-12-07 — The GitHub repository
+
+- **What:** The human created https://github.com/Derivative-Work/not-immediate-and-widespread (private), gave the
+  agent access, and asked: "push what you currently have up there".
+- **Effect:**
+  - the remote is `origin` (HTTPS, through the `gh` login), and `main` tracks `origin/main`;
+  - the first push was the committed history through 182635a. Large files stay out of git as before, listed in
+    `MANIFEST.sha256`.
+  - The overture retakes in progress (`scripts/clips.py`'s A2V option, `config/clips.json`, `config/seeds.json`)
+    were not yet committed; they go up with their logged step.

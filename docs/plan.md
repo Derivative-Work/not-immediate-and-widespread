@@ -14,8 +14,8 @@ message 33).
 | M2 | Section composites (done 2026-12-07: production log 12, 14, 16; approved, decisions 16) | One still per section: plate + flat + cast, the plate locked so the frame never moves | Approve the four composites | FLUX.2 [dev] |
 | M3 | Motion (done 2026-12-07: production log 17–22; gate answered, human interventions 10, decisions 21) | An img2vid pass per composite, sized to its shots (`timing/map.json`); loops for the stagehands, messengers and company; the blackouts; the fallback (stills with Remotion sway, bob, slide) for any chorus that fails | Pick clips | LTX-2.3 |
 | M4 | Assembly in Remotion (draft cut r1 2026-12-07: production log 27; the human's mix and the announcement's cards: production log 28; gate answered 2026-12-08: human interventions 30, decisions 42) | Cuts on the map, blackouts, push-ins, the surtitles keystoned into the bedsheet, all words in code (easel sign, placards, board, scroll, price tags), the camcorder look, the pre-show announcement, the program insert and errata slip | Approve the cut | No |
-| M5 | Checks (the audit prompt ready 2026-12-07: `docs/audit_prompt.md`, production log 35; three audits in and triaged: `log/audits/2026-12-07_m5_triage.md`, decisions 33; the human's check of the pages Claude couldn't open, 2026-12-08: human interventions 28, decisions 39; the frame check and the findings not taken up, 2026-12-08: human interventions 30) | Copy-check every quote against its primary page (the notes, and the lyric's three quoted lines now on the surtitles: decisions 24); the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
-| M6 | Release day (news rechecked 2026-12-08: decisions 42; rc2: production log 43) | Recheck the news (a disclosure, the contractor rule, Bitcoin Core's proposals); update the last surtitles and the program insert | Release | No |
+| M5 | Checks (the audit prompt ready 2026-12-07: `docs/audit_prompt.md`, production log 35; three audits in and triaged: `log/audits/2026-12-07_m5_triage.md`, decisions 33; the human's check of the pages Claude couldn't open, 2026-12-08: human interventions 28, decisions 39; the frame check and the findings not taken up, 2026-12-08: human interventions 30; passed, decisions 42) | Copy-check every quote against its primary page (the notes, and the lyric's three quoted lines now on the surtitles: decisions 24); the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
+| M6 | Release day (news rechecked 2026-12-08: decisions 42, production log 43; the release renders: rc1, production log 41; rc2, production log 43; the upload is the human's: below) | Recheck the news (a disclosure, the contractor rule, Bitcoin Core's proposals); update the last surtitles and the program insert | Release | No |
 
 ## The take against the brief (M0)
 
@@ -174,7 +174,8 @@ the edit (`scripts/props.py`):
 **The end cards** (decisions 27–28, production log 26): after the hall's fade, under the instrumental, the
 programme's credits page (the two slips peeking out) and then the errata slip, on a table, shot from above; 32.6 s,
 faded out with the mix. The words are the brief's. The placeholders ([creator], [third model], the auditors'
-makers) print in red until the human fills them.
+makers) print in red until the human fills them. (All filled since decisions 34. The series' card follows the
+slip since decisions 44: 37.6 s in all.)
 
 **The human's mix** (human interventions 14, decisions 28, production log 28): the Stage Manager's announcement, the
 song (cut at the halt for the human's "So kindly migrate"), the applause and the instrumental cover. It replaces the
@@ -182,27 +183,31 @@ pre-roll placeholder and the agent's trim. Over the announcement, two printed ca
 understudy slip from "A change to tonight's cast", then, from the automated safety check, the planning chat's
 request and Claude's reply, word for word. The SRT carries the announcement too.
 
-## M4 gate (open)
+## M4 gate (answered 2026-12-08: human interventions 30, decisions 42)
 
 The draft cut (`renders/m4_draft/not-immediate_m4_draft_r1_540p.mp4`, half resolution; production log 27) has every prop and word in place, the surtitles
 carrying the lyric, the programme carrying the notes, and the end cards. The human's mix and the announcement's
 cards come in r2 (production log 28–29).
 
-1. **The cut:** approve it, or name what to change.
-2. **The Telephone's words** (ST05, decisions 26): "might?", "would", "CAN", then the dropped banner "WILL!", as the
-   hedge falls off. Keep them, blank the notes, or give other words.
+1. ~~**The cut:** approve it, or name what to change.~~ **Answered:** "Cut is otherwise good".
+2. ~~**The Telephone's words** (ST05, decisions 26): "might?", "would", "CAN", then the dropped banner "WILL!", as the
+   hedge falls off. Keep them, blank the notes, or give other words.~~ **Answered:** "Telephone words are fine
+   as-is".
 3. **The credits** (end cards, decisions 27): decided 2026-12-08 (decisions 34): "the creator", and the three
    audits named.
 4. **The errata's NSA line:** decided 2026-12-08 (decisions 34): kept as unconfirmed reporting, attributed to the FT
    via Tom's Hardware.
-5. **Smaller deviations, already made** (decisions 25): the board's correction is there from the start (no take has
+5. ~~**Smaller deviations, already made** (decisions 25): the board's correction is there from the start (no take has
    the rub), the price tags are lowered rather than held, and the P=BQP scroll is blank. Keep them, or ask for a
-   retake.
-6. **Still open from decisions 24:** in the ST04 and ST08 push-ins the programme covers the stage's bottom-left
-   corner. Since decisions 35 the page is larger, so it covers a little more (`review/m4/legibility_phone.jpg`).
-7. **The announcement's cards and the end** (decisions 28): the two cards' look and timing, the transcript card's
+   retake.~~ **Answered:** "These are fine".
+6. ~~**Still open from decisions 24:** in the ST04 and ST08 push-ins the programme covers the stage's bottom-left
+   corner. Since decisions 35 the page is larger, so it covers a little more (`review/m4/legibility_phone.jpg`).~~
+   **Answered** with the cut: it stays.
+7. ~~**The announcement's cards and the end** (decisions 28): the two cards' look and timing, the transcript card's
    9.8 s, the SRT carrying the announcement, and the new credit lines ("The Stage Manager and the sound mix", the
-   Pixabay line).
+   Pixabay line).~~ **Answered:** "Highlight the actual refusal on the opening cards" (done, decisions 42); the rest
+   stands. Later (human interventions 31, decisions 44): the repository's address on the programme's cover, and the
+   series' card at the end.
 
 **From the M5 audits** (`log/audits/2026-12-07_m5_triage.md`, decisions 33): ChatGPT and Copilot flag the Telephone's
 words (2) as reading like an assertion; Claude suggests no change (every page shown with them is tagged RUMOUR). The
@@ -212,4 +217,25 @@ kept it (decisions 34), and had the surtitle set Anthropic's word in full: “Dr
 
 **Legibility** (human interventions 23, decisions 35): the programme's notes are set as large as each page allows,
 on a larger, flatter, brighter page; the placards' words, the box and the padlock are larger. Proposed for the
-final render: 1440p (`--scale`), for sharper type and YouTube's higher bitrate.
+final render: 1440p (`--scale`), for sharper type and YouTube's higher bitrate. (Adopted: the release renders are
+1440p, production log 41.)
+
+## Release (M6; the upload is open)
+
+- **The news** was rechecked on 2026-12-08 (decisions 42, production log 43): no disclosure; the contractor rule not
+  yet published, nor on that morning's public inspection list; nothing on screen depends on Bitcoin's proposals.
+- **The release renders:**
+  - **Main video:** rc2, 4:44.3 at 2560×1440. It is rc1 with the changed stretches re-rendered and spliced in
+    (decisions 41–44, production log 43).
+  - **Shorts:** "migrate" is rc2; "widespread" and "telephone" are rc1.
+  - **Checks:** all of them frame by frame against their sources, and for sync against the mix.
+  - **Sheets:** `review/m6/`.
+- **The thumbnails:** three options (decisions 43, `review/m6/thumbnails.jpg`).
+- **The human's steps,** from `METADATA.md`'s checklist:
+  1. Make the repository public.
+  2. Upload the main video, then the Shorts, with the titles, descriptions and settings there.
+  3. Pick a thumbnail.
+  4. Put the end screen over the series' card.
+  5. Add the links, in the README and the Shorts' footer.
+
+  If the upload is after Dec 8, recheck the contractor rule first.

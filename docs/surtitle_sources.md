@@ -8,7 +8,7 @@ Compiled 2026-12-07 by Claude (Anthropic). **Anthropic is a party to this story*
 - Characters are the page's own. Many pages use curly ’ and “ ”, and some use … (U+2026) or em dashes; these are noted where they matter. One timestamp (CCADB) has a narrow no-break space before "PM".
 - **Times:** X and Google Groups times are as the pages rendered them on this machine, in US Eastern (EST). Aaronson's blog shows its own clock, which is US Central: 9:48 pm there is 10:48 pm ET, or 03:48 UTC the next day.
 
-**Tier key** (the brief's scheme, never rounded up): RUMOUR · REPORTED (UNCONFIRMED) · OFFICIAL STATEMENT · PUBLISHED · VERIFIED. **P** = primary page, **S** = secondary only.
+**Tier key** (the brief's scheme, never rounded up): RUMOUR · REPORTED (UNCONFIRMED) · OFFICIAL STATEMENT · PUBLISHED · VERIFIED, and REPORTED, which the tables below also use (production log 13). **P** = primary page, **S** = secondary only.
 
 ---
 

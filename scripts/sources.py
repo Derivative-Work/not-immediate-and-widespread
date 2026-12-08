@@ -167,7 +167,7 @@ def main():
           "discoverers, it co-signed the Dec 5 statement and it published the lattice papers. Check its claims, and "
           "the notes that quote it, against the pages rather than against this list.", "",
           "- **Quotes** (inside quotation marks) are verbatim from the linked page. Each was copied from the page's "
-          "saved copy in `docs/sources/` (saved Dec 7, 2026, production log 11), and `scripts/surtitles_check.py` "
+          "saved copy in `docs/sources/` (saved Dec 7, 2026, production log 11; the release-day check's on Dec 8, decisions 42), and `scripts/surtitles_check.py` "
           "finds every one there.",
           "- **Tiers**, never rounded up: RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · "
           "VERIFIED. VERIFIED means the production checked it itself (the factors, the hash).",

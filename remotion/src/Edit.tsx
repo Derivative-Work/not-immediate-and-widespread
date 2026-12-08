@@ -1,8 +1,8 @@
 // The edit (M4): the pre-show (the Stage Manager's announcement, in the human's mix, with its two cards over the hall:
 // decisions 28), then the song on the map, the surtitles in the bedsheet (the lyric) and the programme held up in the
 // hall (the notes: decisions 24), the camcorder over everything; the hall fades to black as the applause dies; then the
-// end cards, the programme and its errata slip on a table (decisions 27), under the instrumental, and everything fades
-// out together at the end of the last card. The sound is the human's mix from frame 0 (config/look.json 'audio').
+// end cards, the programme and its errata slip on a table (decisions 27), then the series' card (decisions 44), under
+// the instrumental, and everything fades out together at the end of the last card. The sound is the human's mix from frame 0 (config/look.json 'audio').
 import React from 'react';
 import {AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import endcards from '../../config/endcards.json';

@@ -360,3 +360,8 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
     topic be tightly restricted to a small, dedicated team that coordinates closely with the spy agency", but not the
     pause. It also relays Reuters' Dec 6 report.
 - **Effect:** decisions 44. The description's Dec 7 line stands as written (decisions 42).
+
+## 32. 2026-12-08 — The documentation checked before the repository goes public
+
+- **What:** "make sure the repo is self-consistent documentation-wise to prepare it for publishing".
+- **Effect:** decisions 45.

@@ -907,3 +907,55 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   - The Shorts don't change: none shows the cover or the end cards. The "migrate" Short is patched for B7 only
     (decisions 42).
 - **`METADATA.md`:** the length, the end screen (over the series card, the last 5 s) and the release candidates.
+
+## 45. 2026-12-08 — The documentation made consistent for publishing
+
+- **Context:** human interventions 32.
+- **Checked:**
+  - **The logs:** every numbered entry, in sequence: decisions 1–45, production log 1–43, human interventions 1–32,
+    AI changes 1–8. Every reference to an entry, in the docs, configs and code, names one that exists.
+  - **Paths:** every path the docs, configs and code cite exists in git or in `MANIFEST.sha256`. The rest name sibling
+    projects' scripts, or files `scripts/stage_public.py` makes.
+  - **Generated files:** they match their sources. `scripts/surtitles_check.py`: 39 cards, 46 quotes, 0 problems.
+    `srt.py`, `shorts_srt.py`, `sources.py` and `audit_prompt.py` leave their outputs unchanged.
+  - **Privacy:**
+    - **Secrets:** no secret, key or session token in any tracked file. The two token-shaped strings in the Suno
+      captures are hCaptcha challenges.
+    - **Personal details:** the creator's private address appears nowhere, and the commits use a GitHub address. The
+      creator's name appears where the series has it: the copyright lines, the briefs' bylines and the planning
+      chat's share. The machine's paths are in the render logs, as in the published siblings.
+- **Fixed:**
+  - **`README.md`:**
+    - **The status,** now December 8: M0–M5 done; release day, with rc2 and the Shorts; the upload open.
+    - **The stages:** the release-day page saves; the music's post-filter, as the human chose for the credit
+      (human interventions 29); the sync checks; the cover's address; the highlighted refusal; the series' card.
+    - **The release renders:** `scripts/render_final.sh` and `render_patch.py`, in place of a draft command.
+    - **Credits:** the series' line.
+  - **`docs/plan.md`:**
+    - **The M4 gate,** marked answered, with each answer in the human's words. Its question 6, the programme over
+      the push-ins' corner, is answered with the cut.
+    - **M5** marked passed.
+    - **A release section:** what's done, and the human's steps.
+    - **History lines:** notes that the placeholders are filled and the series' card follows the slip.
+  - **The REPORTED tier:** `CLAUDE.md`'s and `docs/surtitle_sources.md`'s tier keys gain it. It has been used since
+    the first notes (production log 13), and `surtitles_check.py`, the README and `docs/sources.md` already list it.
+    `CLAUDE.md` also marks the brief's Claude Doc as private (`docs/brief.md` is its mirror).
+  - **`METADATA.md`:**
+    - **The music credit:** the "credits" that name the post-filter are the description's. The credits page on screen
+      says "Suno v6, the song and its instrumental".
+    - **Chapters:** the shortest is Verse the Third, 26 s, not the pre-show.
+    - **After upload:** set the video as the repository's website.
+  - **`LICENSE-media.md`:** it said the cited statements and reports were "cited, not reproduced", and it put all of
+    `docs/` under CC BY-NC-SA. The cited pages' saved copies in `docs/sources/` are now excluded: they belong to
+    their publishers and are kept so every quote can be checked against the page as it stood.
+  - **`docs/sources.md`:** its page copies are dated Dec 7, or Dec 8 for the release-day check
+    (`scripts/sources.py`).
+  - **`remotion/src/Edit.tsx`'s header:** the series' card is named in it.
+- **For the human, before the repository is public:** the history also holds two kinds of material that aren't the
+  production's:
+  - **The cited pages' saved copies:** 75 files in `docs/sources/`, including full-text news articles. The series'
+    published siblings commit none.
+  - **The raw network responses in the Suno captures** (`docs/suno*/resp_*.json`, `page.html`): Suno's feature
+    flags, with about 20 Suno staff email addresses as their owners, and its bot-detection and billing responses.
+- Taking either out of the public repository means removing it from the history before it is published. That is
+  the human's call.

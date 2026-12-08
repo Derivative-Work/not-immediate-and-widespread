@@ -12,7 +12,7 @@ pre-show announcement and the understudy slip say so. The human approves at each
 and supplies what the agent can't reach (Suno, other labs' apps for the audits, and the Stage Manager's two bookends,
 which the human voices: decisions 6).
 
-**Start here:** the brief is the Claude Doc https://claude.ai/artifact/3hLGYUoZRXAYQy6wjFPpps (doc
+**Start here:** the brief is the Claude Doc (private to the creator) https://claude.ai/artifact/3hLGYUoZRXAYQy6wjFPpps (doc
 `15d3e705-e2dc-4bd3-a164-d4dcb9b5ef04`, one tab, body `e9006582-29d5`): concept and look, lyrics (v5), sets, cast
 and props, the pre-show announcement and understudy slip, surtitles, shot list ST01–ST18, production plan, cautions,
 program insert, open items and the audit prompt. Read it with the docs tools, not a web fetch; `docs/brief.md` is a
@@ -34,7 +34,8 @@ Gemini's v2 was written from in `docs/lyric_brief_v2.md`, the Suno take in `docs
   Systems Operational's broadcast frame, Did Not Sign Up's camera clocks (no timestamp overlay), Sandbox Rhapsody's
   operatic look.
 - **Programme notes** (the brief's surtitle cards, `config/surtitles.json`): verbatim only inside quotation marks,
-  copied from the primary page, never from the lyric or a news summary. Tier tags RUMOUR · REPORTED (UNCONFIRMED) · OFFICIAL STATEMENT · PUBLISHED · VERIFIED, never rounded up. `docs/sources.md`
+  copied from the primary page, never from the lyric or a news summary. Tier tags RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · VERIFIED (the brief's five,
+  and REPORTED since the first notes: production log 13), never rounded up. `docs/sources.md`
   lists every claim on screen with its pages (`scripts/sources.py`, from the configs and `docs/sources/index.json`):
   re-run it after any change to the notes, props, pre-show or end cards.
 - **Audio:** Suno's take as generated (`audio/song/sitting-on-it-suno.wav`, 220.76 s, "The Rumor Mill") and its 11

@@ -29,16 +29,18 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
 - **Make the repository public.** Every description links to
   https://github.com/Derivative-Work/not-immediate-and-widespread, which is private until then.
 - **Intervention count.** Update the number in the main description (`grep -c '^## ' log/human_interventions.md`;
-  31 on 2026-12-08).
+  32 on 2026-12-08).
 - **Settled on 2026-12-08** (human interventions 29, decisions 40):
   - **End cards:** both now say the sources are "linked in the description" (the credits page and the errata
     slip). The description links the full list, [`docs/sources.md`](docs/sources.md); all 54 pages are too many
     for YouTube's 5,000 characters.
   - **The Shorts' header:** it keeps "Satire · its sources are in the programme below". YouTube's altered-content
     label and each description's first line say "AI-generated"; the series' other Shorts print it on screen.
-  - **The credits:** they name the post-filter, music-deslop (M6f 10k), as Effective Immediately's and
-    Distillation (Allegedly)'s do.
-- **After upload:** put the video's link in the README and in the Shorts' footer below (`<main video link>`).
+  - **The description's credits:** they name the post-filter, music-deslop (M6f 10k), as Effective Immediately's
+    and Distillation (Allegedly)'s do. The on-screen credits page says "Suno v6, the song and its instrumental".
+    The README names the post-filter too.
+- **After upload:** put the video's link in the README and in the Shorts' footer below (`<main video link>`), and
+  set it as the repository's website on GitHub, as Ration Your RAM's is.
 
 ---
 
@@ -79,7 +81,7 @@ So the Much Hedging Amateur Operatic Society, a village company that doesn't exi
 WHO HAS A STAKE
 Anthropic is a party to this story: its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers. Its staff and Claude also feature in the backstory, and the FT reported, unconfirmed, that about six Anthropic engineers are embedded at the NSA. Claude, Anthropic's model, researched the story, wrote the programme's notes and audited the song; Claude Code made the video. Claude stepped aside as lyricist, citing a conflict of interest. A later request for a Claude draft was stopped by an automated safety system, and no reason was given. So the words are Gemini's (Google), revised by the creator. Google is in the story too: Chrome's P-256 change, its own factoring papers, and Gemini reportedly helped guess the lattice paper's title. OpenAI is the other discovering lab. ChatGPT, Copilot and Gemini also audited the song; Microsoft and Google are among the nine companies in the Dec 2 call for faster migration. The creator worked at Microsoft from 2014 to 2017.
 
-The creator voiced the Stage Manager, mixed the sound, picked the takes and ran the outside audits. All 31 interventions are logged, with every prompt:
+The creator voiced the Stage Manager, mixed the sound, picked the takes and ran the outside audits. All 32 interventions are logged, with every prompt:
 https://github.com/Derivative-Work/not-immediate-and-widespread
 
 CHAPTERS
@@ -146,7 +148,7 @@ Not Immediate and Widespread, Factoring in P, post-quantum cryptography, PQC, RS
 | Captions | Upload `subtitles/sitting-on-it.en.srt` as English subtitles (55 cues: the announcement and the lyric as sung). The surtitles burned in on the bedsheet carry the same lyric. |
 | License | Standard YouTube License. YouTube's only Creative Commons option is CC BY, which would drop the NC-SA terms; the description states the licence instead. |
 | Thumbnail | Pick one of the three below (PNG, 1280×720, each under YouTube's 2 MB). |
-| Chapters | From the description (first at 0:00, each 10 s or longer; the shortest is the pre-show, 32 s). |
+| Chapters | From the description (first at 0:00, each 10 s or longer; the shortest is Verse the Third, 26 s). |
 | End screen | Over the series card, the last 5 s (from 4:39.3), YouTube's shortest. The card sits above the middle of the frame; put Subscribe and one video on the table below it, and check in Studio's preview that neither covers the card's links. The errata slip before it stays clear. The last 2 s fade to black. |
 | Comments | Open. |
 | Visibility | Unlisted for a check pass, then public. |

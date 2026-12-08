@@ -13,7 +13,7 @@ ownership reason as "subscribed" (a paid plan), so the free tier's terms, under 
 
 ## What this covers
 
-- The video in all its cuts, with its surtitles, end cards and thumbnail.
+- The video in all its cuts, with its surtitles, end cards and thumbnails.
 - The music: the Suno v6 take "The Rumor Mill" (6205c5b5) and its Suno Studio stems, and the instrumental cover
   take (aadd2344, also "subscribed"), as generated and as the human processed them (`audio/`).
 - The human's recordings and mix: the Stage Manager's voice and the full mix with its stems (`audio/mix/`,
@@ -22,8 +22,8 @@ ownership reason as "subscribed" (a paid plan), so the free tier's terms, under 
 - The on-screen text and graphics: surtitles, signs, placards, the easel sign, the program insert and errata slip, and
   every other word the code renders.
 - The production record, written by the agent: the logs and prompts under `log/`, the timing maps, the lyrics files,
-  the documents under `docs/` (with the mirrors of the brief and the lyric brief) and the planning chat in
-  `docs/planning_chat/`.
+  the production's own documents under `docs/` (with the mirrors of the brief and the lyric brief) and the planning
+  chat in `docs/planning_chat/`.
 
 ## What this doesn't cover
 
@@ -39,7 +39,10 @@ ownership reason as "subscribed" (a paid plan), so the free tier's terms, under 
   not CC BY-NC-SA: "Audience crowd party voices theatre CAA 190209" by TRP (Freesound, via freesound_community)
   and "Cheering Crowd" by Universfield. They are part of the mix, and not offered on their own. Their pages are
   in `docs/sfx/`.
-- **Statements, reports and posts** cited in the surtitles and the description are cited, not reproduced.
+- **The cited pages:** the statements, reports, papers and posts cited in the programme's notes and the description
+  belong to their authors and publishers. The copies saved in `docs/sources/` are kept so every quote can be
+  checked against the page as it stood. They aren't offered under this licence. `docs/sources/index.json` gives
+  each one's address.
 
 ## Attribution
 

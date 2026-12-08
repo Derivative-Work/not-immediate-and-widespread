@@ -97,3 +97,15 @@ From the WhisperX passes (production log 4); `lyrics/as_sung.txt` marks what nee
   - s551 and s556 do the swap cleanly but skip the old padlock.
 - **In all:** 16 takes on three prompts. Asked for both ST08 actions in one 8.5 s clip, LTX drops the swap's
   mechanics (decisions 23).
+
+## 8. 2026-12-07 — LTX-2.3 on the overture without singing (production log 33)
+
+- **Asked** for a tableau with closed lips and the Herald's closed-lipped smile, from a first frame in which he sings
+  open-mouthed (comp_mill). All eight takes start open-mouthed and close it within 20–45 frames.
+- **mill_ov (the prompt alone):** s541 has him look down at his feet through the middle, his face mostly hidden. s542
+  turns his head aside. s543 keeps his mouth open to about frame 44. s544 shuts it by frame 20.
+- **mill_ov_av (with the overture's own sound, A2V):** with the frozen audio latent he sings for more of the clip in
+  every seed: s544 throughout, s541 at 144 and 192, s542 and s543 in the first 50 frames and again at the end.
+  The prompt's "No one sings, speaks or opens their mouth" was outweighed by the music.
+- In every take the Herald's raised arm, lowered, uncovers chorus members standing behind him in the composite.
+  No one new enters.

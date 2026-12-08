@@ -1,5 +1,5 @@
 {
- "_doc": "M3: LTX-2.3 clips from the locked composites (scripts/clips.py; the graph after Sugar Push's scripts/m4_look.py ltx_graph, same author, MIT, without its IC-LoRA). Modes: 'loop' starts on the composite (LTXVImgToVideoInplace) and is guided back to it at the last frame (LTXVAddGuide, frame -1, 'last_strength', default 0.6: decisions 15), so loops of one composite chain in any order; 'arrive' has no first frame and lands on the composite at full strength (an entrance: the next loop carries on without a jump); 'free' starts on the composite and goes where the prompt goes (a one-way exit). The input is the composite cropped to 'crop' (plate pixels; the stage with some hall around it, at the model's aspect) and scaled to 'size'; the edit scales each clip back into the crop and keeps the plate outside the stage mask (decisions 13), after scripts/lock_clips.py holds every frame to the composite. 'shots' says where a clip is meant to go (the edit decides). Seeds from config/seeds.json m3_clips, the first 'takes' of them (default 1). Per clip: 'negative' names one of 'negatives' (default 'negative_default'; the first batch used v1); 'crop' and 'size' override the defaults (an LTX size is a multiple of 32); 'mid_guides' adds the composite as a weak guide inside the clip, [[frame (a multiple of 8), strength], ...]; 'still' appends 'still_sentence' to the prompt. (The distilled checkpoint runs at CFG 1, where the negative prompt has no effect: production log 18.) 'hold' (default 'hold_default') holds everything outside the stage, dilated by 'hold_dilate' plate px, to the composite in every frame. 'stay' appends 'stay_sentence' (for clips with entrances). 'retired' clips are kept as a record and skipped.",
+ "_doc": "M3: LTX-2.3 clips from the locked composites (scripts/clips.py; the graph after Sugar Push's scripts/m4_look.py ltx_graph, same author, MIT, without its IC-LoRA). Modes: 'loop' starts on the composite (LTXVImgToVideoInplace) and is guided back to it at the last frame (LTXVAddGuide, frame -1, 'last_strength', default 0.6: decisions 15), so loops of one composite chain in any order; 'arrive' has no first frame and lands on the composite at full strength (an entrance: the next loop carries on without a jump); 'free' starts on the composite and goes where the prompt goes (a one-way exit). The input is the composite cropped to 'crop' (plate pixels; the stage with some hall around it, at the model's aspect) and scaled to 'size'; the edit scales each clip back into the crop and keeps the plate outside the stage mask (decisions 13), after scripts/lock_clips.py holds every frame to the composite. 'shots' says where a clip is meant to go (the edit decides). Seeds from config/seeds.json m3_clips, the first 'takes' of them (default 1). Per clip: 'negative' names one of 'negatives' (default 'negative_default'; the first batch used v1); 'crop' and 'size' override the defaults (an LTX size is a multiple of 32); 'mid_guides' adds the composite as a weak guide inside the clip, [[frame (a multiple of 8), strength], ...]; 'still' appends 'still_sentence' to the prompt. (The distilled checkpoint runs at CFG 1, where the negative prompt has no effect: production log 18.) 'hold' (default 'hold_default') holds everything outside the stage, dilated by 'hold_dilate' plate px, to the composite in every frame. 'stay' appends 'stay_sentence' (for clips with entrances). 'retired' clips are kept as a record and skipped. 'audio' ({'from_s'}): A2V, the song ('audio_source', the take as the human processed it, as in the mix) from that song time for the clip's length, encoded and frozen, so the picture is generated to the real sound (decisions 31). mill_ov and mill_ov_av: ST02's overture without singing, by prompt alone and with A2V; the prompt alone worked (mill_ov_s544 plays ST02), A2V didn't (decisions 31).",
  "model": {
   "ckpt": "ltx-2.3-22b-distilled-fp8.safetensors",
   "text_encoder": "gemma_3_12B_it_fp4_mixed.safetensors",
@@ -1243,6 +1243,35 @@
    "last_strength": 0.6,
    "prompt": "An amateur theatre performance on a small village-hall stage. In front of a painted grey stone building flat with a padlocked door between two columns, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat sings at the left. Three stiff officials in grey three-piece suits and grey bowler hats stand in a row before the door; two stagehands in black kneel at the chain and a small padlock; an old open trunk stands at the right. The stagehand bent at the chain, dressed all in black, unhooks the small padlock and drops it into the open trunk, then digs in the trunk and lifts out an old rusty black iron padlock, blows a puff of dust off it and holds it up to the audience, then puts it back in the trunk, lifts out a large grey cardboard padlock wrapped in duct tape, hangs it on the chain in the middle of the door where the small one was, and walks off into the wing at the right. The officials do not move. Warm footlights.",
    "_note": "min_swap2's action with no tag (min_swap2 and min_swap3 turned the white card tag into a second big padlock; AI changes 7) and the stagehand's blacks named. RSA-3072 is carried by the surtitle (human interventions 11). Seeds m4_retakes3."
+  },
+  "mill_ov": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST02"
+   ],
+   "mode": "loop",
+   "frames": 209,
+   "prompt": "An amateur theatre performance on a small village-hall stage, while the orchestra plays the overture, before anyone sings. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat lowers his arms, closes his mouth and waits with a broad closed-lipped smile, rocking on his heels in time with the music. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat stand in a tableau with their lips closed, swaying gently to the music and glancing at one another, and a stagehand dressed in black stands at the right. No one sings, speaks or opens their mouth. At the very end the man in the green coat takes a breath and throws his arms wide to begin. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45
+  },
+  "mill_ov_av": {
+   "comp": "comp_mill",
+   "shots": [
+    "ST02"
+   ],
+   "mode": "loop",
+   "frames": 209,
+   "prompt": "An amateur theatre performance on a small village-hall stage, while the orchestra plays the overture, before anyone sings. In front of a painted windmill flat, a bearded man in a too-large bottle-green frock coat over a mustard waistcoat lowers his arms, closes his mouth and waits with a broad closed-lipped smile, rocking on his heels in time with the music. Around him a chorus of villagers in Victorian shawls, bonnets, waistcoats and a bowler hat stand in a tableau with their lips closed, swaying gently to the music and glancing at one another, and a stagehand dressed in black stands at the right. No one sings, speaks or opens their mouth. At the very end the man in the green coat takes a breath and throws his arms wide to begin. Warm footlights.",
+   "hold": true,
+   "still": true,
+   "last_strength": 0.45,
+   "audio": {
+    "from_s": 0.0
+   },
+   "retired": true,
+   "why": "A2V with the overture's sound: in all four seeds the Herald sings more than in mill_ov, not less (decisions 31). mill_ov_s544 plays ST02."
   }
  },
  "negatives": {
@@ -1253,5 +1282,6 @@
  "still_sentence": "Only the people already on stage appear; no one enters or leaves, and nothing passes in front of the camera.",
  "hold_dilate": 24,
  "hold_default": true,
- "stay_sentence": "Everyone stays on the stage, inside the arch, and nothing passes in front of the camera."
+ "stay_sentence": "Everyone stays on the stage, inside the arch, and nothing passes in front of the camera.",
+ "audio_source": "audio/song/sitting-on-it-deslopped.wav"
 }

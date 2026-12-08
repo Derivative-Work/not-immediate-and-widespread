@@ -483,3 +483,36 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   hedges". This decision reverses that, on the human's request (human interventions 16).
 - **The words themselves are unchanged,** checked against their pages by `scripts/surtitles_check.py`. The redaction
   code stays in `Surtitles.tsx`, unused.
+
+## 31. 2026-12-07 — No singing in the overture: ST02 retaken by prompt (agent, on the human's request)
+
+- **The request** (the human): "in some of the generated scenes the cast is visibly singing while there is none in the
+  track. It's particularly noticeable in the beginning … I don't mind if you have to regenerate … (I'm still not
+  concerned about exact mouth matching while there's sung audio.)"
+- **Where the track has no voice** (the Suno take's lead and backing stems under −40 dB for 1 s or more): song 0–6.9
+  (ST02, the overture), 124.4–126.4 (ST12, a blackout), 147.5–148.7 (ST14) and from the halt to the fade (ST17's tail,
+  ST18). Checked against the takes that play there:
+  - **ST02 (mill_a2_s541):** the Herald sings open-mouthed through the whole overture. Its prompt asked him to "sing
+    out", and its first frame (the composite) has his mouth wide open. **This is what the human saw.**
+  - **ST14:** the Herald is laughing at the board, not singing.
+  - **ST17–ST18 (co_sm2_s541):** a few mouths are open in the first 20 frames, frozen from the last sung note. The
+    company bows over the applause; the Stage Manager's lips move briefly as he arrives (about song 216.7–217.1).
+    Small at this distance; **left as it is**, for the human to call.
+- **Two methods tried on ST02,** the same new prompt (the overture before anyone sings: the company in a closed-lipped
+  tableau, swaying; the Herald waits with a closed-lipped smile, then takes a breath and throws his arms wide at the
+  very end), 209 frames, loop mode on comp_mill, the hall held, four seeds each (`m4_overture`, 541–544):
+  - **mill_ov, the prompt alone:** in all four the Herald closes his mouth after the first frames and keeps it shut
+    through the middle. The chorus's mouths are closed or grinning.
+  - **mill_ov_av, the same with A2V:** `scripts/clips.py` gained an `audio` option. It feeds the clip its own span of
+    the song (the take as the human processed it), encoded by LTX-2.3's audio VAE and frozen with a noise mask of 0,
+    in place of the empty audio latent (after ComfyUI-LTXVideo's A2V workflow). The aim was that the overture's sound,
+    having no voice, would keep the mouths shut. **It did the opposite:** in all four seeds the Herald sings for more
+    of the clip than in mill_ov (s544 throughout). Retired, kept in `config/clips.json` and on disk.
+  - The face crops of all eight are in `review/m4/overture_mouths.jpg`.
+- **Picked: mill_ov_s544,** whose mouth closes earliest. In the edit:
+  - The first frame must be the composite (loop mode), so his mouth is open for the first 20 frames (to song 0.67 s).
+    That is behind the closed curtain, whose first tug is at 0.8 s.
+  - It then stays closed until about 6.4 s, and opens with the arms as the take returns to the composite for ST03.
+    That is the breath before the first sung word (7.04 s), and the prompt asked for it.
+- **Changes:** `config/edit.json` ST02 plays mill_ov_s544 in place of mill_a2_s541 (kept, with a `_was` note). The
+  r2 draft still has the old take.

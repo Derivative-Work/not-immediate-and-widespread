@@ -903,3 +903,28 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - **Copies for sending,** split at the ST12 blackout: `…_r2_540p_part1.mp4` (0–151.2 s, 27 MB) and `…_part2.mp4`
   (151.2–279.3 s, 23 MB). Two-pass x264 at 1.3 Mbit/s, AAC 128 kbit/s
   (`ffmpeg -ss <a> -to <b> -i <cut> -c:v libx264 -b:v 1300k -pass 1|2 …`).
+
+## 33. 2026-12-07 — ST02's overture without singing: eight takes, one picked (GPU; CPU)
+
+- **Why:** decisions 31 (human interventions 19). The Herald sang over the instrumental intro.
+- **Code:** `scripts/clips.py` gained an optional A2V `audio` setting (`LoadAudio` → `LTXVAudioVAEEncode` →
+  `SetLatentNoiseMask` with a `SolidMask` of 0, in place of `LTXVEmptyLatentAudio`); a clip's audio is the song (`config/clips.json`
+  `audio_source`, `audio/song/sitting-on-it-deslopped.wav`) from `audio.from_s`, cut by ffmpeg to the clip's length
+  into `assets/gen/clips/_inputs/`. New clips mill_ov and mill_ov_av (the same prompt; the second with
+  `audio: {from_s: 0}`), new seed list `m4_overture` (541–544).
+- **Batch:** `scripts/comfy_batch.sh m4_overture '.venv/bin/python -I scripts/clips.py mill_ov mill_ov_av --seeds
+  m4_overture'`, queued to start when the r2 draft finished, 22:49–22:57. Eight takes, 52–66 s each. Memory: lowest
+  available 23.0 GB, peak swap 6.3 GB, peak VRAM 31.2 GB; 34.7 GB available after the stop
+  (`log/render_logs/m4_overture_*`). Prompts verbatim: `log/prompts/clips/mill_ov.txt`, `mill_ov_av.txt`; rows in
+  `log/prompts/clips.md`.
+- **Check:** face crops of the Herald at ten frames of every take (`review/m4/overture_mouths.jpg`), the first 48
+  frames every 4, and the chorus at five frames of s543 and s544. A2V made the singing worse (ai_changes 8).
+- **Locked:** `.venv/bin/python -I scripts/lock_clips.py mill_ov` (the four prompt-only takes): shift at most 0.4 px,
+  spill at most 0.1%, cover at most 3% (`review/m3/mill_ov_s54*.jpg`).
+- **Edit:** ST02 plays mill_ov_s544 (`config/edit.json`); `.venv/bin/python -I scripts/stage_public.py` staged it.
+- **Test render, full size:** `cd remotion && npx remotion render Edit ../renders/m4_tests/st02_overture_s544.mp4
+  --frames=743-1015 --concurrency=10` (the end of the pre-show to the start of ST03; 16 MB;
+  `log/render_logs/m4_st02_overture.out`). Sheet: `review/m4/st02_overture_s544.jpg` (`render_sheet.py … 743 … -0.5
+  0.5 1.2 2 3 4 5 6 6.6 7.2`); the Herald's face from the render, `review/m4/st02_overture_s544_faces.jpg`. His mouth
+  is behind the closed curtain while it is open (to 0.67 s), then closed through 6 s, opening with his arms from 6.4 s,
+  the breath before the first line.

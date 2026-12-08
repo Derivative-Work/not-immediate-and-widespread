@@ -11,6 +11,10 @@ composite at full strength; 'free' has the first frame only; 'chain' starts on t
 'last_strength' (default 0.3), so a chain of them doesn't wander off.
 'end' (another composite's name, in config/picks.json) guides a loop's last frame to that composite instead of back
 to its own: a change of state that the shots after it start from (ST08's padlock swap, decisions 20).
+'audio' ({'from_s': song seconds}): A2V, the song (config/clips.json 'audio_source') from there for the clip's length,
+encoded by the audio VAE and frozen, in place of the empty audio latent, so the picture follows the real sound. Tried
+for ST02's instrumental overture and not used: with the overture's sound the Herald sang more, not less, than with
+the prompt alone (decisions 31).
 Inputs: the picked composite (config/picks.json) cropped to the clip crop and scaled to the model's size →
 assets/gen/clips/_inputs/<pick>.png. Outputs assets/gen/clips/<id>/<id>_s<seed>.mp4; prompts verbatim in
 log/prompts/clips/<id>.txt and one row per take in log/prompts/clips.md. Existing takes are skipped (resumable).
@@ -19,6 +23,7 @@ Usage: .venv/bin/python -I scripts/clips.py [id ...] [--seeds 541,542 | --seeds 
 import argparse
 import datetime
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -54,7 +59,7 @@ class G:
 
 
 def graph(prompt, seed, n, first=None, last=None, prefix="soi/clip", last_strength=1.0, size=None, negative=None,
-          mids=(), hold=None):
+          mids=(), hold=None, audio=None):
     assert (n - 1) % 8 == 0, f"LTX needs 8k+1 frames, not {n}"
     M, (W, H), fps = CFG["model"], size or CFG["size"], CFG["fps"]
     g = G()
@@ -86,7 +91,14 @@ def graph(prompt, seed, n, first=None, last=None, prefix="soi/clip", last_streng
                    strength=last_strength)
         p, ng, lat = G.o(ag, 0), G.o(ag, 1), G.o(ag, 2)
     avae = g.add("LTXVAudioVAELoader", ckpt_name=M["ckpt"])
-    alat = g.add("LTXVEmptyLatentAudio", frames_number=n, frame_rate=int(fps), batch_size=1, audio_vae=G.o(avae))
+    if audio:
+        # A2V (after ComfyUI-LTXVideo's LTX-2.5 A2V workflow): the clip's own stretch of the song, encoded and frozen
+        # (noise mask 0), so the picture is generated to the real sound (decisions 31: tried, not used)
+        enc = g.add("LTXVAudioVAEEncode", audio=G.o(g.add("LoadAudio", audio=audio)), audio_vae=G.o(avae))
+        zero = g.add("SolidMask", value=0.0, width=1024, height=1024)
+        alat = g.add("SetLatentNoiseMask", samples=G.o(enc), mask=G.o(zero))
+    else:
+        alat = g.add("LTXVEmptyLatentAudio", frames_number=n, frame_rate=int(fps), batch_size=1, audio_vae=G.o(avae))
     av = g.add("LTXVConcatAVLatent", video_latent=lat, audio_latent=G.o(alat))
     ks = g.add("KSampler", model=G.o(ck), seed=seed, steps=M["steps"], cfg=M["cfg"], sampler_name=M["sampler"],
                scheduler=M["scheduler"], positive=p, negative=ng, latent_image=G.o(av), denoise=1.0)
@@ -125,6 +137,19 @@ def input_for(c):
         im = cv2.imread(str(ROOT / "assets/gen/comps" / c["comp"] / f"{PICKS[c['comp']]}_locked.png"))
         dest.parent.mkdir(parents=True, exist_ok=True)
         cv2.imwrite(str(dest), cv2.resize(im[y0:y1, x0:x1], tuple(size), interpolation=cv2.INTER_AREA))
+    return dest
+
+
+def audio_for(c):
+    """The song (CFG 'audio_source') from the clip's 'audio' 'from_s' (song seconds), as long as the clip."""
+    a = c["audio"]
+    dur = c["frames"] / CFG["fps"]
+    dest = OUT / "_inputs" / f"audio_{a['from_s']:.3f}_{dur:.3f}.wav"
+    if not dest.exists():
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(a['from_s'], 0):.3f}", "-t", f"{dur:.3f}", "-i",
+                        str(ROOT / CFG["audio_source"]), "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(dest)],
+                       check=True)
     return dest
 
 
@@ -176,8 +201,9 @@ def main():
             last = end_name if mode in ("loop", "arrive") or (mode == "chain" and c.get("pull")) else None
             ls = c.get("last_strength", {"loop": 0.6, "chain": 0.3}.get(mode, 1.0))
             hold = (name, cc.upload_image(hold_mask(c))) if c.get("hold", CFG.get("hold_default", False)) else None
+            aud = cc.upload_image(audio_for(c)) if c.get("audio") else None
             g, save = graph(prompt, seed, c["frames"], first, last, f"soi/{cid}_s{seed}", ls, c.get("size"), negative,
-                            c.get("mid_guides", ()), hold)
+                            c.get("mid_guides", ()), hold, aud)
             outputs, secs = cc.run(g)
             vid = next(v for k, vs in outputs[save].items() if k in ("images", "videos", "gifs") for v in vs)
             cc.download(vid, dest)
@@ -188,6 +214,8 @@ def main():
                                        + (f"; last (at {ls})" if last else "")}[mode]
             fl += "".join(f", frame {i} (at {st})" for i, st in c.get("mid_guides", ()))
             fl += f"; negative {c.get('negative', CFG['negative_default'])}" + ("; hall held" if hold else "")
+            if aud:
+                fl += f"; audio: the song from {c['audio']['from_s']} s, frozen (A2V)"
             with open(LOG, "a") as f:
                 f.write(f"| {cid} | {seed} | {c['frames']} | {fl} | `{dest.relative_to(ROOT)}` | {secs:.1f} | {when} |\n")
             print(f"{cid} seed {seed}: {dest.relative_to(ROOT)} ({secs:.1f} s)", flush=True)

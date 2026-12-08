@@ -137,3 +137,11 @@ Append-only: every clip, kept or rejected. LTX-2.3: `ltx-2.3-22b-distilled-fp8.s
 | min_swap4 | 555 | 257 | `comp_ministry_v2_s541.png`: first; last `comp_ministry_after_s541.png` (at 0.6); negative v2; hall held | `assets/gen/clips/min_swap4/min_swap4_s555.mp4` | 70.1 | 2026-12-07T14:27:42-05:00 |
 | min_swap4 | 556 | 257 | `comp_ministry_v2_s541.png`: first; last `comp_ministry_after_s541.png` (at 0.6); negative v2; hall held | `assets/gen/clips/min_swap4/min_swap4_s556.mp4` | 70.2 | 2026-12-07T14:28:52-05:00 |
 | min_swap4 | 557 | 257 | `comp_ministry_v2_s541.png`: first; last `comp_ministry_after_s541.png` (at 0.6); negative v2; hall held | `assets/gen/clips/min_swap4/min_swap4_s557.mp4` | 70.1 | 2026-12-07T14:30:02-05:00 |
+| mill_ov | 541 | 209 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_ov/mill_ov_s541.mp4` | 65.5 | 2026-12-07T22:50:34-05:00 |
+| mill_ov | 542 | 209 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_ov/mill_ov_s542.mp4` | 52.4 | 2026-12-07T22:51:27-05:00 |
+| mill_ov | 543 | 209 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_ov/mill_ov_s543.mp4` | 52.4 | 2026-12-07T22:52:19-05:00 |
+| mill_ov | 544 | 209 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held | `assets/gen/clips/mill_ov/mill_ov_s544.mp4` | 53.1 | 2026-12-07T22:53:12-05:00 |
+| mill_ov_av | 541 | 209 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held; audio: the song from 0.0 s, frozen (A2V) | `assets/gen/clips/mill_ov_av/mill_ov_av_s541.mp4` | 53.1 | 2026-12-07T22:54:05-05:00 |
+| mill_ov_av | 542 | 209 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held; audio: the song from 0.0 s, frozen (A2V) | `assets/gen/clips/mill_ov_av/mill_ov_av_s542.mp4` | 53.1 | 2026-12-07T22:54:58-05:00 |
+| mill_ov_av | 543 | 209 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held; audio: the song from 0.0 s, frozen (A2V) | `assets/gen/clips/mill_ov_av/mill_ov_av_s543.mp4` | 53.1 | 2026-12-07T22:55:52-05:00 |
+| mill_ov_av | 544 | 209 | `comp_mill_s541.png`: first and last (at 0.45); negative v2; hall held; audio: the song from 0.0 s, frozen (A2V) | `assets/gen/clips/mill_ov_av/mill_ov_av_s544.mp4` | 53.1 | 2026-12-07T22:56:45-05:00 |

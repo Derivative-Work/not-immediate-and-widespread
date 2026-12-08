@@ -33,8 +33,9 @@ about any company or person:** where they discuss a fact, the programme's notes 
      words, the credits, the errata slip's NSA line and more).
   2. **The r2 draft** is rendering, with the human's mix, the programme's explanations of five terms and the
      officials' quotes in full.
-  3. **No singing where the track has none:** in the instrumental intro (ST02) the Herald visibly sings. New takes
-     are being generated, by prompt alone and with the song's audio as a condition (in progress).
+  3. **No singing where the track has none:** the instrumental intro (ST02) is retaken, so the Herald waits with his
+     mouth shut until the breath before his first line (decisions 31). Conditioning the clip on the song's audio was
+     tried and made it worse. The r2 draft still has the old take.
   4. **Then the checks (M5):** every quote against its primary page, every frame for real people and logos, the
      sources still to find ([`docs/sources.md`](docs/sources.md) marks them **To source**), and the audits. Then
      release day (M6): recheck the news and update the last notes.

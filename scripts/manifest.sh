@@ -3,7 +3,7 @@
 # renders, the edit, rejected large files under archive/ and the raw source pages.
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
-dirs=(audio timing assets/gen assets/real renders edit archive review docs/sources)
+dirs=(audio timing assets/gen assets/real renders edit archive review docs/sources docs/sfx)
 existing=()
 for d in "${dirs[@]}"; do [ -d "$d" ] && existing+=("$d"); done
 # Frame sequences are never archived: they regenerate from the logged commands.

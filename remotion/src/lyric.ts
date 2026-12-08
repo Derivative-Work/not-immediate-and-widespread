@@ -3,7 +3,14 @@
 import captions from '../../config/captions.json';
 import {LINES, LOOK} from './config';
 
-export const CAPTIONS = captions as {sections: Record<string, string>; lines: Record<string, string>};
+export const CAPTIONS = captions as unknown as {sections: Record<string, string>; lines: Record<string, string>;
+  times?: Record<string, [number, number]>};
+
+/** A line's sung span: the map's, or captions.json 'times' where someone else delivers it (the human's Stage Manager). */
+export const lineSpan = (key: string): {start: number; end: number} => {
+  const t = CAPTIONS.times?.[key];
+  return t ? {start: t[0], end: t[1]} : LINES[key];
+};
 export const LYRIC_KEYS = Object.keys(CAPTIONS.lines);
 export const sectionOf = (key: string) => key.split('|')[0];
 
@@ -33,8 +40,8 @@ export type LyricWin = {key: string; text: string; start: number; end: number};
 export const lyricWindows = (): LyricWin[] => {
   const S = LOOK.surtitle;
   return LYRIC_KEYS.map((key, i) => {
-    const l = LINES[key];
-    const next = LYRIC_KEYS[i + 1] ? LINES[LYRIC_KEYS[i + 1]].start - S.lyric_lead_s : Infinity;
+    const l = lineSpan(key);
+    const next = LYRIC_KEYS[i + 1] ? lineSpan(LYRIC_KEYS[i + 1]).start - S.lyric_lead_s : Infinity;
     return {key, text: CAPTIONS.lines[key], start: l.start - S.lyric_lead_s, end: Math.min(next, l.end + S.lyric_hold_s)};
   });
 };

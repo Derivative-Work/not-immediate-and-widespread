@@ -1,0 +1,476 @@
+{
+ "model": "large-v3",
+ "stem": "audio/stems/human/Voiceover.aif",
+ "whisperx": null,
+ "segments": [
+  {
+   "start": 0.551,
+   "end": 3.193,
+   "text": "Good evening, ladies and gentlemen, and welcome.",
+   "words": [
+    {
+     "w": "Good",
+     "start": 0.551,
+     "end": 0.832,
+     "score": 0.815
+    },
+    {
+     "w": "evening,",
+     "start": 1.052,
+     "end": 1.392,
+     "score": 0.919
+    },
+    {
+     "w": "ladies",
+     "start": 1.432,
+     "end": 1.732,
+     "score": 0.782
+    },
+    {
+     "w": "and",
+     "start": 1.792,
+     "end": 1.852,
+     "score": 0.998
+    },
+    {
+     "w": "gentlemen,",
+     "start": 1.892,
+     "end": 2.353,
+     "score": 0.865
+    },
+    {
+     "w": "and",
+     "start": 2.493,
+     "end": 2.613,
+     "score": 0.756
+    },
+    {
+     "w": "welcome.",
+     "start": 2.753,
+     "end": 3.193,
+     "score": 0.908
+    }
+   ]
+  },
+  {
+   "start": 3.654,
+   "end": 5.595,
+   "text": "A change to tonight's cast.",
+   "words": [
+    {
+     "w": "A",
+     "start": 3.654,
+     "end": 3.714,
+     "score": 0.963
+    },
+    {
+     "w": "change",
+     "start": 3.814,
+     "end": 4.214,
+     "score": 0.924
+    },
+    {
+     "w": "to",
+     "start": 4.234,
+     "end": 4.274,
+     "score": 0.014
+    },
+    {
+     "w": "tonight's",
+     "start": 4.334,
+     "end": 4.714,
+     "score": 0.726
+    },
+    {
+     "w": "cast.",
+     "start": 4.774,
+     "end": 5.595,
+     "score": 0.927
+    }
+   ]
+  },
+  {
+   "start": 5.615,
+   "end": 11.64,
+   "text": "At this performance, the role of librettist, usually played by Claude, will be played by its understudy, Gemini.",
+   "words": [
+    {
+     "w": "At",
+     "start": 5.615,
+     "end": 5.655,
+     "score": 0.0
+    },
+    {
+     "w": "this",
+     "start": 5.695,
+     "end": 5.835,
+     "score": 0.865
+    },
+    {
+     "w": "performance,",
+     "start": 5.875,
+     "end": 6.436,
+     "score": 0.894
+    },
+    {
+     "w": "the",
+     "start": 6.616,
+     "end": 6.736,
+     "score": 0.717
+    },
+    {
+     "w": "role",
+     "start": 6.756,
+     "end": 6.956,
+     "score": 0.79
+    },
+    {
+     "w": "of",
+     "start": 6.996,
+     "end": 7.036,
+     "score": 1.0
+    },
+    {
+     "w": "librettist,",
+     "start": 7.096,
+     "end": 7.597,
+     "score": 0.679
+    },
+    {
+     "w": "usually",
+     "start": 7.957,
+     "end": 8.237,
+     "score": 0.821
+    },
+    {
+     "w": "played",
+     "start": 8.277,
+     "end": 8.477,
+     "score": 0.92
+    },
+    {
+     "w": "by",
+     "start": 8.497,
+     "end": 8.597,
+     "score": 0.839
+    },
+    {
+     "w": "Claude,",
+     "start": 8.677,
+     "end": 9.058,
+     "score": 0.727
+    },
+    {
+     "w": "will",
+     "start": 9.298,
+     "end": 9.458,
+     "score": 0.797
+    },
+    {
+     "w": "be",
+     "start": 9.478,
+     "end": 9.558,
+     "score": 0.757
+    },
+    {
+     "w": "played",
+     "start": 9.638,
+     "end": 9.998,
+     "score": 0.845
+    },
+    {
+     "w": "by",
+     "start": 10.158,
+     "end": 10.299,
+     "score": 0.822
+    },
+    {
+     "w": "its",
+     "start": 10.359,
+     "end": 10.459,
+     "score": 0.833
+    },
+    {
+     "w": "understudy,",
+     "start": 10.559,
+     "end": 11.099,
+     "score": 0.846
+    },
+    {
+     "w": "Gemini.",
+     "start": 11.139,
+     "end": 11.64,
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "start": 12.16,
+   "end": 15.362,
+   "text": "Claude has stepped aside, citing a conflict of interest.",
+   "words": [
+    {
+     "w": "Claude",
+     "start": 12.16,
+     "end": 12.58,
+     "score": 0.853
+    },
+    {
+     "w": "has",
+     "start": 12.62,
+     "end": 12.78,
+     "score": 0.882
+    },
+    {
+     "w": "stepped",
+     "start": 12.84,
+     "end": 13.121,
+     "score": 0.98
+    },
+    {
+     "w": "aside,",
+     "start": 13.221,
+     "end": 13.761,
+     "score": 0.883
+    },
+    {
+     "w": "citing",
+     "start": 13.941,
+     "end": 14.221,
+     "score": 0.888
+    },
+    {
+     "w": "a",
+     "start": 14.261,
+     "end": 14.302,
+     "score": 0.507
+    },
+    {
+     "w": "conflict",
+     "start": 14.382,
+     "end": 14.842,
+     "score": 0.908
+    },
+    {
+     "w": "of",
+     "start": 14.862,
+     "end": 14.922,
+     "score": 0.75
+    },
+    {
+     "w": "interest.",
+     "start": 14.962,
+     "end": 15.362,
+     "score": 0.858
+    }
+   ]
+  },
+  {
+   "start": 16.063,
+   "end": 22.488,
+   "text": "A later attempt to bring Claude back was stopped by an automated safety check, for reasons not disclosed to the management.",
+   "words": [
+    {
+     "w": "A",
+     "start": 16.063,
+     "end": 16.123,
+     "score": 0.666
+    },
+    {
+     "w": "later",
+     "start": 16.183,
+     "end": 16.483,
+     "score": 0.821
+    },
+    {
+     "w": "attempt",
+     "start": 16.543,
+     "end": 16.883,
+     "score": 0.72
+    },
+    {
+     "w": "to",
+     "start": 16.943,
+     "end": 17.024,
+     "score": 0.753
+    },
+    {
+     "w": "bring",
+     "start": 17.044,
+     "end": 17.224,
+     "score": 0.736
+    },
+    {
+     "w": "Claude",
+     "start": 17.264,
+     "end": 17.544,
+     "score": 0.718
+    },
+    {
+     "w": "back",
+     "start": 17.604,
+     "end": 17.884,
+     "score": 0.985
+    },
+    {
+     "w": "was",
+     "start": 18.024,
+     "end": 18.164,
+     "score": 0.924
+    },
+    {
+     "w": "stopped",
+     "start": 18.204,
+     "end": 18.485,
+     "score": 0.81
+    },
+    {
+     "w": "by",
+     "start": 18.545,
+     "end": 18.665,
+     "score": 0.828
+    },
+    {
+     "w": "an",
+     "start": 18.705,
+     "end": 18.765,
+     "score": 0.75
+    },
+    {
+     "w": "automated",
+     "start": 18.845,
+     "end": 19.265,
+     "score": 0.788
+    },
+    {
+     "w": "safety",
+     "start": 19.305,
+     "end": 19.605,
+     "score": 0.816
+    },
+    {
+     "w": "check,",
+     "start": 19.645,
+     "end": 19.886,
+     "score": 0.844
+    },
+    {
+     "w": "for",
+     "start": 20.146,
+     "end": 20.286,
+     "score": 0.794
+    },
+    {
+     "w": "reasons",
+     "start": 20.326,
+     "end": 20.686,
+     "score": 0.755
+    },
+    {
+     "w": "not",
+     "start": 20.866,
+     "end": 21.127,
+     "score": 0.722
+    },
+    {
+     "w": "disclosed",
+     "start": 21.267,
+     "end": 21.807,
+     "score": 0.784
+    },
+    {
+     "w": "to",
+     "start": 21.827,
+     "end": 21.887,
+     "score": 0.627
+    },
+    {
+     "w": "the",
+     "start": 21.927,
+     "end": 22.007,
+     "score": 0.832
+    },
+    {
+     "w": "management.",
+     "start": 22.047,
+     "end": 22.488,
+     "score": 0.842
+    }
+   ]
+  },
+  {
+   "start": 23.088,
+   "end": 25.55,
+   "text": "The management thanks you for your understanding.",
+   "words": [
+    {
+     "w": "The",
+     "start": 23.088,
+     "end": 23.208,
+     "score": 0.736
+    },
+    {
+     "w": "management",
+     "start": 23.248,
+     "end": 23.688,
+     "score": 0.9
+    },
+    {
+     "w": "thanks",
+     "start": 23.808,
+     "end": 24.129,
+     "score": 0.769
+    },
+    {
+     "w": "you",
+     "start": 24.169,
+     "end": 24.309,
+     "score": 0.882
+    },
+    {
+     "w": "for",
+     "start": 24.409,
+     "end": 24.549,
+     "score": 0.835
+    },
+    {
+     "w": "your",
+     "start": 24.609,
+     "end": 24.849,
+     "score": 0.802
+    },
+    {
+     "w": "understanding.",
+     "start": 24.949,
+     "end": 25.55,
+     "score": 0.846
+    }
+   ]
+  },
+  {
+   "start": 236.378,
+   "end": 237.804,
+   "text": "So kindly migrate.",
+   "words": [
+    {
+     "w": "So",
+     "start": 236.378,
+     "end": 236.599,
+     "score": 0.843
+    },
+    {
+     "w": "kindly",
+     "start": 236.74,
+     "end": 237.201,
+     "score": 0.905
+    },
+    {
+     "w": "migrate.",
+     "start": 237.282,
+     "end": 237.804,
+     "score": 0.891
+    }
+   ]
+  }
+ ]
+}

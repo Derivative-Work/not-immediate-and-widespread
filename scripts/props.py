@@ -47,7 +47,7 @@ MAP = json.load(open(ROOT / "timing/map.json"))
 LOOK = json.load(open(ROOT / "config/look.json"))
 FPS = 30
 XF = 6                                    # Clips.tsx's crossfade, frames
-PRE_F = math.floor(LOOK["preroll_s"] * FPS + 0.5)
+PRE_F = math.floor(LOOK["audio"]["song_at_s"] * FPS + 0.5)   # config.ts PRE_F: song time 0 on the nearest frame
 SEEDS = json.load(open(ROOT / "config/seeds.json"))
 
 

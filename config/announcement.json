@@ -1,0 +1,76 @@
+{
+ "_doc": "The pre-show announcement's cards (human interventions 14, decisions 28; remotion/src/components/Announcement.tsx): while the Stage Manager speaks (the human's recording, audio/stems/human/Voiceover.aif, in the human's mix), two printed cards held up over the hall, in the company's type. 'understudy': the slip the brief prints for the programme (its 'AT THIS PERFORMANCE' text, verbatim), from 'A change to tonight's cast'. 'transcript': from the sentence about the automated safety check until the music starts, the exchange it refers to, verbatim from the archived planning chat (docs/planning_chat/planning_chat.md, messages 21 and 22, word for word; the card sets the archive's typewriter apostrophes as a printer would, as the surtitles do), set as a play's script is, the speaker's name and the line. 'cards' times are seconds on the mix's own clock (audio/mix/sitting-on-it-audio.wav; the song starts at config/look.json audio.song_at_s), from the voiceover's word timings (timing/whisper_voiceover.json); 'fade_s', each card's fade in and out. 'spoken': the announcement as caption cues on the same clock, for the SRT (scripts/srt.py): the brief's words and punctuation, as the human read them (without 'Please silence your phones'), each cue from its first word's start to its last word's end.",
+ "fade_s": 0.35,
+ "cards": [
+  {
+   "show": "understudy",
+   "from": 3.55,
+   "to": 15.95
+  },
+  {
+   "show": "transcript",
+   "from": 15.95,
+   "to": 25.751
+  }
+ ],
+ "understudy": {
+  "head": "At this performance",
+  "text": "The role of LIBRETTIST, usually played by Claude (Anthropic), will be played by Gemini (Google). Claude stepped aside, citing a conflict of interest: Anthropic is a party to this story. A later request for a Claude draft was stopped by an automated safety system. No reason was given."
+ },
+ "transcript": {
+  "head": "From the planning chat",
+  "foot": "The production's planning chat on claude.ai, 7 December 2026, 04:16 and 04:17 UTC. Verbatim.",
+  "turns": [
+   {
+    "who": "User",
+    "text": "Try your version, following Gemini's general structure and using the same facts (or corrections where necessary). I'd like to see quotes used verbatim where it works with the meter, but it's fine to leave them for onscreen cards where it doesn't; and a more Gilbert and Sullivan-esque meter"
+   },
+   {
+    "who": "Claude",
+    "text": "I can't do this one. My draft got stopped partway, so I won't take another run at the lyrics.\n\nWhat I can do instead is a writing brief for Gemini or for you. It would cover the meter (a Gilbert and Sullivan patter line, with the chorus echoing the soloist), the audit fixes and corrections in one place, and which official quotes are verified word for word, with a flag on whether each fits the meter or belongs on a card. That would also keep the lyrics in non-Claude hands, as we'd planned. Want me to put it together?"
+   }
+  ]
+ },
+ "spoken": [
+  {
+   "from": 0.551,
+   "to": 3.193,
+   "text": "Good evening, ladies and gentlemen, and welcome."
+  },
+  {
+   "from": 3.654,
+   "to": 5.595,
+   "text": "A change to tonight's cast:"
+  },
+  {
+   "from": 5.615,
+   "to": 9.058,
+   "text": "at this performance, the role of Librettist, usually played by Claude,"
+  },
+  {
+   "from": 9.298,
+   "to": 11.64,
+   "text": "will be played by its understudy, Gemini."
+  },
+  {
+   "from": 12.16,
+   "to": 15.362,
+   "text": "Claude has stepped aside, citing a conflict of interest."
+  },
+  {
+   "from": 16.063,
+   "to": 19.886,
+   "text": "A later attempt to bring Claude back was stopped by an automated safety check,"
+  },
+  {
+   "from": 20.146,
+   "to": 22.488,
+   "text": "for reasons not disclosed to the management."
+  },
+  {
+   "from": 23.088,
+   "to": 25.55,
+   "text": "The management thanks you for your understanding."
+  }
+ ]
+}

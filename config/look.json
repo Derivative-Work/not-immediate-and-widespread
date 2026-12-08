@@ -1,5 +1,5 @@
 {
- "_doc": "M4 look and layout (remotion/src). The frame is 16:9 (decisions 12). Plate pixels are the picked plate's (2560x1440), scaled to the frame. 'bedsheet' is the sheet's corners in plate pixels (TL, TR, BR, BL), measured by eye on the plate at 3x (production log 14); 'projection' insets the projected slide inside it. 'trim': the agent's fade (decisions 7): from the coda's last chord (219.0 s) plus 0.1 s to silence by 219.90 s. 'preroll_s': the placeholder's length before the song (decisions 6; the brief's announcement is about 30 s), replaced by the human's recording. 'easel': the easel board's white face in plate pixels (TL, TR, BR, BL; measured the same way) and the sign painted on it (ST01: the society's name and the show title; decisions 5 and 10), visible in every shot since the easel is the plate's. 'surtitle': the projected slide's type; 'mode' says what the bedsheet carries: 'lyric', the words being sung, one slide per line, as a house's surtitles do (human interventions 13, decisions 24; remotion/src/lyric.ts: up 'lyric_lead_s' before the line, held 'lyric_hold_s' after it, 'lyric_px' at most, smaller when a half-line is longer than the slide fits at 'lyric_em_per_char' em a character), or 'evidence', the brief's cards (config/surtitles.json), as M4 first had it. 'playbill' (human interventions 13, decisions 24; remotion/src/components/Playbill.tsx): the Society's printed programme, held up in the front row, carrying the evidence cards as its notes, a card a page, the page turned over its left edge in 'turn_frames', finishing 'lead_s' before the card's window. 'on' shows it; 'size' and 'at' (its top left), frame pixels; 'tilt', degrees [x, y, z]; 'drift_px', a hand's slow drift; 'pad_px', the card's inset; 'head_px', the heading's size; 'light' and 'sepia', the hall's light on it; 'blackout_brightness', its light in a blackout; 'from_s', the song time it appears (the cover first, 'cover').",
+ "_doc": "M4 look and layout (remotion/src). The frame is 16:9 (decisions 12). Plate pixels are the picked plate's (2560x1440), scaled to the frame. 'bedsheet' is the sheet's corners in plate pixels (TL, TR, BR, BL), measured by eye on the plate at 3x (production log 14); 'projection' insets the projected slide inside it. 'audio' (human interventions 14, decisions 28): the edit's sound is the human's mix ('mix': the Stage Manager's announcement, the song, the applause, the instrumental), on its own clock: the song's frame 0 is at 'song_at_s' in it (cross-correlated with the take: production log 28), which is the pre-roll before song time 0, and the instrumental cover starts at 'instrumental_at_s'. The composition puts song time 0 on the nearest frame and scripts/stage_public.py delays the staged mix by the difference (under a frame), so picture and sound match to the sample. 'scene_fade': the hall's fade to black after the song, as the applause dies (song seconds; it was the agent's trim, decisions 7, and the human's mix ends the applause there too); the end cards follow after edit.json 'tail_s'. 'easel': the easel board's white face in plate pixels (TL, TR, BR, BL; measured the same way) and the sign painted on it (ST01: the society's name and the show title; decisions 5 and 10), visible in every shot since the easel is the plate's. 'surtitle': the projected slide's type; 'mode' says what the bedsheet carries: 'lyric', the words being sung, one slide per line, as a house's surtitles do (human interventions 13, decisions 24; remotion/src/lyric.ts: up 'lyric_lead_s' before the line, held 'lyric_hold_s' after it, 'lyric_px' at most, smaller when a half-line is longer than the slide fits at 'lyric_em_per_char' em a character), or 'evidence', the brief's cards (config/surtitles.json), as M4 first had it. 'playbill' (human interventions 13, decisions 24; remotion/src/components/Playbill.tsx): the Society's printed programme, held up in the front row, carrying the evidence cards as its notes, a card a page, the page turned over its left edge in 'turn_frames', finishing 'lead_s' before the card's window. 'on' shows it; 'size' and 'at' (its top left), frame pixels; 'tilt', degrees [x, y, z]; 'drift_px', a hand's slow drift; 'pad_px', the card's inset; 'head_px', the heading's size; 'light' and 'sepia', the hall's light on it; 'blackout_brightness', its light in a blackout; 'from_s', the song time it appears (the cover first, 'cover'): 0, with the music, after the announcement's cards (decisions 28).",
  "frame": {
   "width": 1920,
   "height": 1080,
@@ -9,10 +9,14 @@
   "width": 2560,
   "height": 1440
  },
- "preroll_s": 30,
- "trim": {
-  "fade_from_s": 219.1,
-  "silent_by_s": 219.9
+ "audio": {
+  "mix": "audio/mix/sitting-on-it-audio.wav",
+  "song_at_s": 25.751,
+  "instrumental_at_s": 242.0
+ },
+ "scene_fade": {
+  "from_s": 219.1,
+  "to_s": 219.9
  },
  "bedsheet": [
   [
@@ -131,7 +135,7 @@
  },
  "playbill": {
   "on": true,
-  "from_s": -3,
+  "from_s": 0,
   "paper": "#efe5cf",
   "ink": "#231d18",
   "blackout_brightness": 0.3,

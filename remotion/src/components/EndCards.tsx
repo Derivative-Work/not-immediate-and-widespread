@@ -1,8 +1,10 @@
-// The end cards (brief, Program insert; decisions 27): after the trim, the Society's printed programme on a table,
-// shot from above by the same camcorder. Its credits page, with the understudy slip and the errata slip tucked in
-// under its edge; then each slip on its own, as someone takes it out to read. The words are the brief's
-// (config/endcards.json); a placeholder the human hasn't filled yet prints in red. The table is made in code
-// (feTurbulence grain), lit by one lamp; the type is the company's own; hedera ornaments as on the programme.
+// The end cards (brief, Program insert; decisions 27, 28): after the scene's fade, under the instrumental, the
+// Society's printed programme on a table, shot from above by the same camcorder: its credits page, with the
+// understudy slip and the errata slip tucked in under its edge; then the errata slip on its own, as someone takes it
+// out to read. (The understudy slip is the pre-show's card now, over the hall: components/Announcement.tsx.) The
+// words are the brief's (config/endcards.json); a placeholder the human hasn't filled yet prints in red. The table is
+// made in code (feTurbulence grain), lit by one lamp; the type is the company's own; hedera ornaments as on the
+// programme. Sheet, Head and Ink are shared with the announcement's cards.
 import React from 'react';
 import {interpolate, random, useCurrentFrame} from 'remotion';
 import endcards from '../../../config/endcards.json';
@@ -10,13 +12,13 @@ import {clamp, FPS, H, LOOK, SEED, W} from '../config';
 
 const E = endcards as any;
 const P = LOOK.playbill as any;
-const ORN = "'Noto Sans Symbols 2'";
-const SLIP = {understudy: '#efe3a6', errata: '#ecd2cc'} as const;
+export const ORN = "'Noto Sans Symbols 2'";
+export const SLIP = {understudy: '#efe3a6', errata: '#ecd2cc'} as const;
 
 export const ENDCARDS_S: number = E.lead_in_s + E.cards.reduce((s: number, c: any) => s + c.dur_s, 0);
 
 /** The text with the unfilled placeholders in red. */
-const Ink: React.FC<{text: string}> = ({text}) => {
+export const Ink: React.FC<{text: string}> = ({text}) => {
   const ph = (E.placeholders as string[]).map((p) => p.replace(/[[\]]/g, '\\$&')).join('|');
   const parts = text.split(new RegExp(`(${ph})`));
   return <>{parts.map((s, i) => (E.placeholders.includes(s)
@@ -52,7 +54,7 @@ const Lamp: React.FC = () => (
 );
 
 /** A printed sheet: stock, fibre, a rule, ink that bites; lying on the table with a soft shadow. */
-const Sheet: React.FC<{w: number; h: number; x: number; y: number; rot: number; paper: string; rule?: boolean;
+export const Sheet: React.FC<{w: number; h: number; x: number; y: number; rot: number; paper: string; rule?: boolean;
   children?: React.ReactNode}> = ({w, h, x, y, rot, paper, rule = true, children}) => (
   <div style={{position: 'absolute', left: x - w / 2, top: y - h / 2, width: w, height: h, background: paper,
     transform: `rotate(${rot}deg)`, boxShadow: '0 14px 30px rgba(0,0,0,0.5), 0 2px 5px rgba(0,0,0,0.35)', overflow: 'hidden',
@@ -71,7 +73,7 @@ const Sheet: React.FC<{w: number; h: number; x: number; y: number; rot: number; 
   </div>
 );
 
-const Head: React.FC<{text: string; size: number}> = ({text, size}) => (
+export const Head: React.FC<{text: string; size: number}> = ({text, size}) => (
   <div style={{fontSize: size, letterSpacing: size * 0.16, textTransform: 'uppercase', textAlign: 'center', whiteSpace: 'nowrap'}}>
     <span style={{fontFamily: ORN, letterSpacing: 0, marginRight: size * 0.5}}>❧</span>
     {text}
@@ -87,32 +89,17 @@ const Programme: React.FC = () => {
       <Sheet w={560} h={260} x={1250} y={392} rot={-5} paper={SLIP.understudy} rule={false} />
       <Sheet w={740} h={1000} x={930} y={540} rot={-1.6} paper={P.paper}>
         <div style={{position: 'absolute', inset: '70px 76px', display: 'flex', flexDirection: 'column', alignItems: 'center',
-          textAlign: 'center', gap: 22}}>
+          textAlign: 'center', gap: 18}}>
           <div style={{fontSize: 24, letterSpacing: 3, textTransform: 'uppercase'}}>{C.society}</div>
           <div style={{fontSize: 46, fontWeight: 700, lineHeight: 1.05}}>{C.title}</div>
           <div style={{marginTop: 18}}><Head text={C.head} size={22} /></div>
-          <div style={{display: 'flex', flexDirection: 'column', gap: 18, fontSize: 29, lineHeight: 1.3, marginTop: 8}}>
+          <div style={{display: 'flex', flexDirection: 'column', gap: 13, fontSize: 26, lineHeight: 1.28, marginTop: 4}}>
             {C.lines.map((l: string) => <div key={l}><Ink text={l} /></div>)}
           </div>
           <div style={{flex: 1}} />
           <div style={{display: 'flex', flexDirection: 'column', gap: 8, fontSize: 21, lineHeight: 1.3, fontStyle: 'normal'}}>
             {C.foot.map((l: string) => <div key={l}>{l}</div>)}
           </div>
-        </div>
-      </Sheet>
-    </>
-  );
-};
-
-const Understudy: React.FC = () => {
-  const C = E.understudy;
-  return (
-    <>
-      <Sheet w={740} h={1000} x={560} y={600} rot={-9} paper={P.paper} />
-      <Sheet w={1080} h={560} x={1010} y={530} rot={1.2} paper={SLIP.understudy}>
-        <div style={{position: 'absolute', inset: '62px 84px', display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 26}}>
-          <div style={{fontSize: 40, fontWeight: 700, letterSpacing: 6, textTransform: 'uppercase', textAlign: 'center'}}>{C.head}</div>
-          <div style={{fontSize: 34, lineHeight: 1.38, textAlign: 'center'}}><Ink text={C.text} /></div>
         </div>
       </Sheet>
     </>
@@ -144,7 +131,7 @@ const Errata: React.FC = () => {
   );
 };
 
-/** Frame 0 is the end of the trim's tail. */
+/** Frame 0 is the end of the scene's fade and its tail. */
 export const EndCards: React.FC = () => {
   const f = useCurrentFrame();
   const t = f / FPS - E.lead_in_s;
@@ -162,7 +149,7 @@ export const EndCards: React.FC = () => {
   const total = E.cards.reduce((a: number, c: any) => a + c.dur_s, 0);
   const out = interpolate(t, [total - E.fade_out_s, total], [1, 0], clamp);
   const inn = i === 0 ? interpolate(u, [0, 0.5], [0, 1], clamp) : 1;
-  const Show = {programme: Programme, understudy: Understudy, errata: Errata}[card.show as 'programme'];
+  const Show = {programme: Programme, errata: Errata}[card.show as 'programme'];
   return (
     <div style={{position: 'absolute', inset: 0, opacity: Math.min(out, inn), overflow: 'hidden', background: '#000'}}>
       <div style={{position: 'absolute', inset: 0, transform: `translate(${dx}px, ${dy}px) scale(${z})`, transformOrigin: '50% 50%'}}>

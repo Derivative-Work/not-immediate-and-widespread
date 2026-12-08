@@ -1,5 +1,6 @@
 """Stage the edit's inputs into remotion/public/gen/ (git-ignored): the picked plate, the picked locked composites
-(config/picks.json; assets/gen/comps/<item>/<pick>_locked.png), the song, the plate's hall as an overlay
+(config/picks.json; assets/gen/comps/<item>/<pick>_locked.png), the human's mix (mix.wav, delayed under a frame
+so the song starts on a frame), the plate's hall as an overlay
 (plate_hall.png: the plate with the stage mask cut out, feathered as scripts/lock_plate.py does, so the clips play
 underneath it), and the locked M3 clips config/edit.json names (clips/<take>.mp4) with their frame counts and hall
 light (clips_meta.json, from scripts/lock_clips.py). A take with placards (config/placards.json "takes"; scripts/placards.py) is
@@ -10,8 +11,10 @@ picked or locked yet are listed and skipped.
 Usage: .venv/bin/python -I scripts/stage_public.py
 """
 import json
+import math
 import os
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -46,7 +49,24 @@ for item in ("plate_open", "comp_mill", "comp_ministry", "comp_ministry_after", 
         print(f"{item}: not picked yet")
         continue
     put(ROOT / "assets/gen/comps" / item / f"{PICKS[item]}_locked.png", f"{item}.png")
-put(ROOT / "audio/song/sitting-on-it-suno.wav", "song.wav")
+# The sound is the human's mix (config/look.json 'audio'): song time 0 is on the frame nearest audio.song_at_s
+# (remotion/src/config.ts PRE_F), so the staged mix is delayed by the difference, in samples, to land on it exactly.
+AUDIO = json.load(open(ROOT / "config/look.json"))["audio"]
+MIX = ROOT / AUDIO["mix"]
+rate = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=sample_rate",
+                           "-of", "csv=p=0", str(MIX)], capture_output=True, text=True, check=True).stdout)
+pre_f = math.floor(AUDIO["song_at_s"] * 30 + 0.5)                     # JavaScript's Math.round, as config.ts sec()
+pad = round((pre_f / 30 - AUDIO["song_at_s"]) * rate)
+if pad < 0:
+    raise SystemExit("the mix would have to start early: pad < 0")
+dest = OUT / "mix.wav"
+stamp = OUT / "mix.json"
+want = {"mix": AUDIO["mix"], "size": MIX.stat().st_size, "mtime": MIX.stat().st_mtime, "pad_samples": pad}
+if not (dest.exists() and stamp.exists() and json.load(open(stamp)) == want):
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(MIX), "-af", f"adelay=delays={pad}S:all=1",
+                    "-c:a", "pcm_f32le", str(dest)], check=True)
+    json.dump(want, open(stamp, "w"))
+print(f"mix.wav <- {AUDIO['mix']}, delayed {pad} samples ({pad / rate * 1000:.2f} ms) so song time 0 is frame {pre_f}")
 
 plate = cv2.imread(str(ROOT / "assets/gen/stills/plate_closed" / f"{PICKS['plate_closed']}.png"))
 f = PLATE["feather"] * 2 + 1

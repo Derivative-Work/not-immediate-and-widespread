@@ -397,3 +397,53 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   this story, so this one is the human's call (CLAUDE.md, conflict of interest). "Every claim on screen is sourced in
   the description" stays too. The programme's notes now carry the sources on screen as well, and the description
   is still to write (M6).
+
+## 28. 2026-12-07 — The human's mix, the announcement's two cards, the end under the instrumental (agent, on the human's request)
+
+The human's mix and request: human interventions 14. Measurements and commands: production log 28.
+
+- **The mix is the edit's sound.** Its clock is the edit's (`config/look.json` `audio`):
+  - **Song time 0** is at 25.751 s in the mix. The composition puts it on the nearest frame (773, 25.767 s), and
+    staging delays the mix by 752 samples (15.7 ms), so picture and sound line up exactly.
+  - **The 30 s pre-roll placeholder and the agent's trim are gone** (decisions 6, 7).
+  - **The hall fades** at the same song time as before (219.1–219.9 s), now as the human's applause dies away.
+    `trim` is renamed `scene_fade`.
+  - **The end cards** follow after the 1 s black, under the instrumental.
+  - **"Just fade out at the end of the end cards":** the picture and the mix fade together over the errata's last
+    2 s (it was 1 s). The video is 279.3 s.
+  - **On the beat:** the first card falls on a beat of the instrumental. The programme card goes from 10 to 10.1 s,
+    so the cut to the errata lands on one too.
+- **The understudy slip moves from the table to the pre-show** (`remotion/src/components/Announcement.tsx`,
+  `config/announcement.json`). The brief's slip, word for word, is held up over the hall from "A change to tonight's
+  cast" (mix 3.55 s). The end cards lose their understudy shot. The slip still peeks out of the programme on the
+  table.
+- **The transcript card,** from "A later attempt to bring Claude back was stopped by an automated safety check"
+  (mix 15.95 s) until the music starts:
+  - **The text** is the planning chat's messages 21 (the request) and 22 (Claude's reply), word for word from the
+    archived chat (`docs/planning_chat/planning_chat.md`). It matches the human's screenshot.
+  - **It is set in code, not the screenshot.** Every word on screen is made in code, and the screenshot carries the
+    chat app's own look (no trade dress).
+  - **Set as a play's script** (USER., CLAUDE.), in the company's type, on programme paper. Above it, "From the
+    planning chat". Below, "The production's planning chat on claude.ai, 7 December 2026, 04:16 and 04:17 UTC.
+    Verbatim."
+  - **What changed in setting:** the archive's typewriter apostrophes are set curly, as the surtitles' are. The
+    screenshot's "Thought for 1m 2s" line is the app's and is left out.
+  - **No comment is added.** The card states the refusal with the reason it gave (CLAUDE.md, conflict of interest).
+  - **Reading time:** the reply is 9.8 s on screen; the request is set smaller, as context. A viewer may need to
+    pause; the card can't stay longer without covering the curtain's opening.
+- **Both cards:**
+  - The hall dims a little behind them, and each rises into view and drifts as if a hand held it, under the
+    camcorder's look like everything else.
+  - The programme in the front row now comes up with the music (song 0 s; it was −3 s), after the cards.
+- **"So kindly migrate" is the human's now:** the surtitle follows the human's delivery (song 210.63–212.05 s;
+  `config/captions.json` `times`), not Suno's (211.0–212.42 s).
+- **The SRT carries the announcement:** its eight sentences come first, as cues timed on the voiceover's words,
+  then the lyric. It is still an SRT of what is said: the cards' printed text isn't in it. This adds to decisions
+  24's lyric-only SRT, for viewers who can't hear the Stage Manager. **Open to the human:** keep it, or drop it to
+  the lyric alone.
+- **The credits** (agent's words, open to the human):
+  - the Stage Manager line becomes "The Stage Manager and the sound mix: [creator]";
+  - "Music: Suno v6, the song and its instrumental";
+  - a new line: "Sound effects from Pixabay: a theatre crowd by TRP (Freesound) and a cheering crowd by
+    Universfield". The Pixabay licence doesn't require credit; it is given anyway.
+  - `LICENSE-media.md` notes that the two sound effects are under the Pixabay Content License, not CC BY-NC-SA.

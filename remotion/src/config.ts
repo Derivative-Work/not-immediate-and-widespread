@@ -17,10 +17,16 @@ export const SEED = (seeds as any).main as number;
 /** Plate pixels to frame pixels. */
 export const PS = W / LOOK.plate.width;
 export const sec = (s: number) => Math.round(s * FPS);
-/** Song time 0 sits after the pre-roll (the pre-show announcement's placeholder). */
-export const PRE_F = sec(LOOK.preroll_s);
-export const END_S = LOOK.trim.silent_by_s as number;
-/** The end cards (components/EndCards.tsx) start after the trim's tail. */
+/** Song time 0 sits where the song starts in the human's mix (config/look.json 'audio'), on the nearest frame: the
+ * pre-roll is the Stage Manager's announcement. */
+export const PRE_F = sec(LOOK.audio.song_at_s);
+/** The staged mix is delayed by this much (under a frame), so the song's start lands on PRE_F exactly
+ * (scripts/stage_public.py works it out the same way). */
+export const MIX_PAD_S = PRE_F / FPS - LOOK.audio.song_at_s;
+/** A time on the mix's own clock (the human's session: the announcement's words) to composition seconds. */
+export const mixToVideoS = (s: number) => s + MIX_PAD_S;
+export const END_S = LOOK.scene_fade.to_s as number;
+/** The end cards (components/EndCards.tsx) start after the scene's fade and its tail. */
 export const ENDCARDS_FROM_F = PRE_F + sec(END_S) + sec(EDIT.tail_s);
 export const ENDCARDS_F = sec((endcards as any).lead_in_s + (endcards as any).cards.reduce((s: number, c: any) => s + c.dur_s, 0));
 export const TOTAL_F = ENDCARDS_FROM_F + ENDCARDS_F;

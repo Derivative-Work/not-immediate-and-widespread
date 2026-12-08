@@ -58,5 +58,12 @@
   "Final chorus|2": "The UK keeps its thirty-one, the US deadlines still the same,",
   "Final chorus|3": "They “do not present an immediate and widespread threat”—no name!",
   "Outro|0": "…so kindly migrate."
- }
+ },
+ "times": {
+  "Outro|0": [
+   210.627,
+   212.053
+  ]
+ },
+ "_times_doc": "Song-time [start, end] that replace the map's for a line someone else delivers: the Stage Manager's 'so kindly migrate', spoken by the human in the human's mix (timing/whisper_voiceover.json, minus the song's offset 25.751 s), in place of Suno's."
 }

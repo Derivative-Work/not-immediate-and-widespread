@@ -142,3 +142,35 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** the surtitles project the lyric, one line at a time, and the programme, held up in the front row,
   carries the evidence cards as its notes. This replaces decisions 11 (the human's M0 answer 9: the surtitles as the
   only on-screen text). Decisions 24, production log 24.
+
+## 14. 2026-12-07 — The Stage Manager, the mix and the instrumental; the announcement's cards
+
+- **What the human delivered** (in `~/Downloads`, copied into `audio/`, out of git; production log 28):
+  - **The full mix**, `sitting-on-it-audio.wav` → `audio/mix/` (48 kHz stereo float, 429.77 s). It is the edit's
+    sound from here on: it replaces the agent's 30 s silent pre-roll and the agent's trim (decisions 6, 7).
+  - **Its three stems**, `sitting-on-it-audio/` → `audio/stems/human/`: `AI SLOP.aif` (the music), `Voiceover.aif`
+    (the human as the Stage Manager) and `SFX.aif`. The mix is their sum.
+  - **The take as the human processed it**, `sitting-on-it-deslopped.wav`, and **a new Suno take**,
+    `sitting-on-it-instrumental.wav` and `sitting-on-it-instrumental-deslopped.wav` → `audio/song/`. The mix's music
+    is the processed versions.
+- **The new Suno take:** https://suno.com/s/75GAYIILPjtsJlkb, "The Rumor Mill", v6, an instrumental cover of the song
+  (184.8 s), made by the human on 2026-12-07 and owned as "subscribed", like the first take. Its page is archived in
+  `docs/suno_instrumental/`, records only (no audio fetched).
+- **The sound effects,** two from Pixabay, free for use under the Pixabay Content License:
+  - "Audience crowd party voices theatre CAA 190209" by TRP (Freesound), uploaded by freesound_community
+    (https://pixabay.com/sound-effects/people-audience-crowd-party-voices-theatre-caa-190209-50395/), under the start
+    of the announcement;
+  - "Cheering Crowd" by Universfield (https://pixabay.com/sound-effects/people-cheering-crowd-242638/), the applause.
+  Their pages are archived in `docs/sfx/`.
+- **What the mix does,** as measured (production log 28):
+  - the house's chatter and the Stage Manager's announcement, 0–25.55 s, read from the brief without "Please silence
+    your phones";
+  - the song from 25.751 s, cut at the halt (song 211 s), where the human speaks the Stage Manager's "So kindly
+    migrate" in place of Suno's;
+  - the applause, then the instrumental from 242.0 s to its end.
+- **What the human asked** (verbatim): "Just fade out at the end of the end cards. Let's put the actual "at this
+  performance" card (over the rest of the scene, not on a table) at my voiceover, and when I start talking about the
+  safeguards, show the actual quote from the transcript (either render from it or use my attached screenshot,
+  formatted as a card)." The screenshot shows the planning chat's messages 21 and 22 (the request for a Claude
+  draft, and Claude's reply).
+- **Effect:** decisions 28, production log 28.

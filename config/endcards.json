@@ -1,15 +1,11 @@
 {
- "_doc": "M4: the end cards (brief, Program insert and Pre-show announcement and understudy slip; decisions 27): the Society's printed programme, its credits page, with the understudy slip and the errata slip tucked inside, shot from above on a table after the trim, by the same camcorder (remotion/src/components/EndCards.tsx). The words are the brief's. The 'placeholders' (in square brackets, as the brief has them; FLUX.2 [dev] is a model's name, not one) are what the human fills (the creator's name, the second auditor and the auditors' makers, after M5), printed in red until then so it can't pass unseen. 'cards': each shot's length in seconds, in order. 'lead_in_s': the black between the trim's tail and the first card. 'fade_out_s': the last card's fade to black.",
+ "_doc": "M4: the end cards (brief, Program insert and Pre-show announcement and understudy slip; decisions 27): the Society's printed programme, its credits page, with the understudy slip (now the announcement's card: config/announcement.json) and the errata slip tucked inside, shot from above on a table after the scene's fade, under the human's instrumental, by the same camcorder (remotion/src/components/EndCards.tsx). The words are the brief's. The 'placeholders' (in square brackets, as the brief has them; FLUX.2 [dev] is a model's name, not one) are what the human fills (the creator's name, the second auditor and the auditors' makers, after M5), printed in red until then so it can't pass unseen. 'cards': each shot's length in seconds, in order (the programme's 10.1 s puts the cut to the errata on a beat of the instrumental: production log 28). 'lead_in_s': the black between the scene's fade (and its tail) and the first card. 'fade_out_s': the last card's fade to black, and the human's mix fades with it (human interventions 14).",
  "lead_in_s": 0.5,
- "fade_out_s": 1.0,
+ "fade_out_s": 2.0,
  "cards": [
   {
    "show": "programme",
-   "dur_s": 10
-  },
-  {
-   "show": "understudy",
-   "dur_s": 9
+   "dur_s": 10.1
   },
   {
    "show": "errata",
@@ -22,18 +18,15 @@
   "head": "Credits",
   "lines": [
    "Words: Gemini (Google), revised by [creator].",
-   "The Stage Manager: [creator].",
+   "The Stage Manager and the sound mix: [creator].",
    "Research and audits: Claude (Anthropic). Second audit: [third model].",
-   "Music: Suno v6. Pictures: LTX-2.3 (Lightricks) and FLUX.2 [dev] (Black Forest Labs)."
+   "Music: Suno v6, the song and its instrumental. Pictures: LTX-2.3 (Lightricks) and FLUX.2 [dev] (Black Forest Labs).",
+   "Sound effects from Pixabay: a theatre crowd by TRP (Freesound) and a cheering crowd by Universfield."
   ],
   "foot": [
    "The company is fictional. No company, agency or venue endorses this video.",
    "Every claim on screen is sourced in the description, with its evidence tier."
   ]
- },
- "understudy": {
-  "head": "At this performance",
-  "text": "The role of LIBRETTIST, usually played by Claude (Anthropic), will be played by Gemini (Google). Claude stepped aside, citing a conflict of interest: Anthropic is a party to this story. A later request for a Claude draft was stopped by an automated safety system. No reason was given."
  },
  "errata": {
   "head": "Errata",

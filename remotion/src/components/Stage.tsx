@@ -5,7 +5,7 @@
 // the full company, so the change behind it isn't seen (decisions 18); ST18's closes halfway and sticks. ST17's halt snaps on a work light.
 import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {clamp, EDIT, H, LINES, LOOK, MAP, PS, songS, W} from '../config';
+import {clamp, EDIT, FPS, H, LINES, LOOK, MAP, PRE_F, PS, songS, W} from '../config';
 import {Clips} from './Clips';
 import {Curtain} from './Curtain';
 import {EaselSign} from './EaselSign';
@@ -78,7 +78,7 @@ export const Stage: React.FC<{children?: React.ReactNode}> = ({children}) => {
   </>;
   const WL = LOOK.work_light;
   const work = e.work_light && t >= LINES[WL.from_line].end;
-  const dim = shot.id === 'ST01' ? interpolate(t, [shot.end - LOOK.preroll_s, shot.end - LOOK.preroll_s + 4], [1.22, 1], clamp) : 1;
+  const dim = shot.id === 'ST01' ? interpolate(t, [-PRE_F / FPS, -PRE_F / FPS + 4], [1.22, 1], clamp) : 1;
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: '#000'}}>
       <div style={{position: 'absolute', width: W, height: H, transformOrigin: '0 0',

@@ -13,7 +13,7 @@ message 33).
 | M1 | Stills (done 2026-12-07: production log 9–10; picks approved, decisions 16) | The hall plate once (stage, short sagging red curtain, bedsheet surtitle screen, foreground heads from behind); then the four flats and the props, every sign and label blank; takes with contact sheets | Pick takes | FLUX.2 [dev] |
 | M2 | Section composites (done 2026-12-07: production log 12, 14, 16; approved, decisions 16) | One still per section: plate + flat + cast, the plate locked so the frame never moves | Approve the four composites | FLUX.2 [dev] |
 | M3 | Motion (done 2026-12-07: production log 17–22; gate answered, human interventions 10, decisions 21) | An img2vid pass per composite, sized to its shots (`timing/map.json`); loops for the stagehands, messengers and company; the blackouts; the fallback (stills with Remotion sway, bob, slide) for any chorus that fails | Pick clips | LTX-2.3 |
-| M4 | Assembly in Remotion (draft cut r1 2026-12-07: production log 27; gate open) | Cuts on the map, blackouts, push-ins, the surtitles keystoned into the bedsheet, all words in code (easel sign, placards, board, scroll, price tags), the camcorder look, the pre-show announcement, the program insert and errata slip | Approve the cut | No |
+| M4 | Assembly in Remotion (draft cut r1 2026-12-07: production log 27; the human's mix and the announcement's cards: production log 28; gate open) | Cuts on the map, blackouts, push-ins, the surtitles keystoned into the bedsheet, all words in code (easel sign, placards, board, scroll, price tags), the camcorder look, the pre-show announcement, the program insert and errata slip | Approve the cut | No |
 | M5 | Checks | Copy-check every quote against its primary page (the notes, and the lyric's three quoted lines now on the surtitles: decisions 24); the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
 | M6 | Release day | Recheck the news (a disclosure, the contractor rule, Bitcoin Core's proposals); update the last surtitles and the program insert | Release | No |
 
@@ -171,15 +171,22 @@ the edit (`scripts/props.py`):
 - **The SRT:** `subtitles/sitting-on-it.en.srt` (`scripts/srt.py`), the same cues and line breaks as the bedsheet,
   on the video's clock.
 
-**The end cards** (decisions 27, production log 26): after the trim, the programme's credits page and its two slips
-(the understudy slip, the errata) on a table, shot from above, 41.5 s. The words are the brief's. The placeholders
-([creator], [third model], the auditors' makers) print in red until the human fills them.
+**The end cards** (decisions 27–28, production log 26): after the hall's fade, under the instrumental, the
+programme's credits page (the two slips peeking out) and then the errata slip, on a table, shot from above; 32.6 s,
+faded out with the mix. The words are the brief's. The placeholders ([creator], [third model], the auditors'
+makers) print in red until the human fills them.
+
+**The human's mix** (human interventions 14, decisions 28, production log 28): the Stage Manager's announcement, the
+song (cut at the halt for the human's "So kindly migrate"), the applause and the instrumental cover. It replaces the
+pre-roll placeholder and the agent's trim. Over the announcement, two printed cards are held up over the hall: the
+understudy slip from "A change to tonight's cast", then, from the automated safety check, the planning chat's
+request and Claude's reply, word for word. The SRT carries the announcement too.
 
 ## M4 gate (open)
 
 The draft cut (`renders/m4_draft/not-immediate_m4_draft_r1_540p.mp4`, half resolution; production log 27) has every prop and word in place, the surtitles
-carrying the lyric, the programme carrying the notes, and the end cards. Still to come from the human: the two
-Stage Manager recordings and the trim (decisions 6, 7).
+carrying the lyric, the programme carrying the notes, and the end cards. The human's mix and the announcement's
+cards come in r2 (production log 28–29).
 
 1. **The cut:** approve it, or name what to change.
 2. **The Telephone's words** (ST05, decisions 26): "might?", "would", "CAN", then the dropped banner "WILL!", as the
@@ -194,3 +201,6 @@ Stage Manager recordings and the trim (decisions 6, 7).
    retake.
 6. **Still open from decisions 24:** in the ST04 and ST08 push-ins the programme covers the stage's bottom-left
    corner.
+7. **The announcement's cards and the end** (decisions 28): the two cards' look and timing, the transcript card's
+   9.8 s, the SRT carrying the announcement, and the new credit lines ("The Stage Manager and the sound mix", the
+   Pixabay line).

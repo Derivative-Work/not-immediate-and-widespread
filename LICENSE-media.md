@@ -14,7 +14,10 @@ ownership reason as "subscribed" (a paid plan), so the free tier's terms, under 
 ## What this covers
 
 - The video in all its cuts, with its surtitles, end cards and thumbnail.
-- The music: the Suno v6 take "The Rumor Mill" (6205c5b5) and its Suno Studio stems (`audio/`).
+- The music: the Suno v6 take "The Rumor Mill" (6205c5b5) and its Suno Studio stems, and the instrumental cover
+  take (aadd2344, also "subscribed"), as generated and as the human processed them (`audio/`).
+- The human's recordings and mix: the Stage Manager's voice and the full mix with its stems (`audio/mix/`,
+  `audio/stems/human/`), apart from the two sound effects below.
 - The generated stills and clips, the sets, props and performers as generated, and the frames rendered from them.
 - The on-screen text and graphics: surtitles, signs, placards, the easel sign, the program insert and errata slip, and
   every other word the code renders.
@@ -30,7 +33,12 @@ ownership reason as "subscribed" (a paid plan), so the free tier's terms, under 
   above; the credit is the brief's.
 - **The generative models** (FLUX.2 [dev], LTX-2.3 and any others logged) are used under their own licences and aren't
   offered here.
-- **The Suno page records** in `docs/suno/` are Suno's metadata for the take, kept as a record.
+- **The Suno page records** in `docs/suno/` and `docs/suno_instrumental/` are Suno's metadata for the takes, kept as
+  a record.
+- **The two sound effects** in the mix are from Pixabay, under the [Pixabay Content License](https://pixabay.com/service/license-summary/),
+  not CC BY-NC-SA: "Audience crowd party voices theatre CAA 190209" by TRP (Freesound, via freesound_community)
+  and "Cheering Crowd" by Universfield. They are part of the mix, and not offered on their own. Their pages are
+  in `docs/sfx/`.
 - **Statements, reports and posts** cited in the surtitles and the description are cited, not reproduced.
 
 ## Attribution

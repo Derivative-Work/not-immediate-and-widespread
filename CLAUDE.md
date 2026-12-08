@@ -38,7 +38,9 @@ Gemini's v2 was written from in `docs/lyric_brief_v2.md`, the Suno take in `docs
 - **Audio:** Suno's take as generated (`audio/song/sitting-on-it-suno.wav`, 220.76 s, "The Rumor Mill") and its 11
   Suno Studio stems (`audio/stems/suno/`), all on one timeline. The stems are separations: timings from the stems,
   levels from the song. No fixed grid: beats are tracked (about 136 bpm; the take doesn't accelerate, AI changes 3).
-  Sections, lines, words and each shot's span are in `timing/map.json` (`scripts/timing_map.py`).
+  Sections, lines, words and each shot's span are in `timing/map.json` (`scripts/timing_map.py`). The edit's
+  sound is the human's mix (`audio/mix/sitting-on-it-audio.wav`: the announcement, the song from 25.751 s, the
+  applause, the instrumental cover; stems in `audio/stems/human/`; `config/look.json` `audio`; decisions 28).
 - **Licence:** like the rest of the series, MIT code (`LICENSE`) and CC BY-NC-SA 4.0 video and assets
   (`LICENSE-media.md`), confirmed by the human; the take is on a paid plan ("subscribed").
 - **Logs:** `log/production_log.md` gets one entry per generation, render or analysis step, with the command and output
@@ -49,8 +51,9 @@ Gemini's v2 was written from in `docs/lyric_brief_v2.md`, the Suno take in `docs
 - **Seeds:** every random process reads its seed from `config/seeds.json`; main seed 541 (decisions 4).
 - **Shot IDs** (ST01–ST18, ST14a) never change: inserts take a letter suffix, removals retire their ID.
 - **On screen:** the surtitles are the lyric, one slide per sung line (`config/captions.json`; an SRT for the upload
-  too); the programme's notes are the evidence; no other captions (decisions 24, replacing 11). Every blackout snaps
-  with the music; the agent's trim fades the song out by 219.90 s until the human's replaces it (decisions 7–10).
+  too); the programme's notes are the evidence; no other captions but the pre-show's two printed cards (decisions
+  24, replacing 11; 28). Every blackout snaps with the music; the hall fades by song 219.90 s as the applause dies,
+  and the end cards fade out with the mix (decisions 7–10, 28).
 - **Large files** (audio, generated assets, renders, the edit) stay out of git; run `scripts/manifest.sh` after adding
   any. Log the command that regenerates them. Check `df -h ~` before big renders (91 GB free at setup).
 - **Sibling projects** in `~/Projects` are reference only: read them for method, never modify them.

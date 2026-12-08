@@ -771,3 +771,63 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - **Copies for sending,** split at the ST12 blackout: `…_r1_540p_part1.mp4` (0–155.25 s, 27 MB) and `…_part2.mp4`
   (155.25–292.4 s, 24 MB). Two-pass x264 at 1.3 Mbit/s, AAC 128 kbit/s:
   `ffmpeg -ss <a> -to <b> -i <cut> -c:v libx264 -b:v 1300k -pass 1|2 …`.
+
+## 28. 2026-12-07 — The human's mix: ingest, alignment, the announcement's cards (GPU for WhisperX; CPU)
+
+- **Ingest** (human interventions 14): `cp -p` from `~/Downloads` into `audio/mix/`, `audio/stems/human/` and
+  `audio/song/` (out of git; `scripts/manifest.sh`). `ffprobe`:
+
+  | File | Format | Length |
+  |---|---|---|
+  | `audio/mix/sitting-on-it-audio.wav` | 48 kHz stereo float | 429.77 s |
+  | `audio/stems/human/AI SLOP.aif` | 48 kHz 16-bit | 427.36 s |
+  | `audio/stems/human/Voiceover.aif` | 48 kHz 16-bit | 238.94 s |
+  | `audio/stems/human/SFX.aif` | 48 kHz 16-bit | 245.77 s |
+  | `audio/song/sitting-on-it-deslopped.wav` | 48 kHz 24-bit | 220.76 s |
+  | `audio/song/sitting-on-it-instrumental.wav`, `…-instrumental-deslopped.wav` | 48 kHz 16- and 24-bit | 184.80 s |
+
+- **Alignment** (normalised cross-correlation at 4 kHz, then at 48 kHz; inline numpy and scipy):
+  - **The stems sum to the mix,** 1 ms late, as the human's session bounced them.
+  - **The song** is at 25.751 s in the mix (25.75098 s at 48 kHz). Its drift is 0.0 between song 20 s and 180 s,
+    so the timing map holds unchanged.
+  - **The music stem is the processed take,** not the take as generated: least-squares residuals are −68.7 dB for
+    the processed take and −41.4 dB for the original, the stem at gain 0.686. It follows the take to song 210.75 s
+    and is silent from 212 s.
+  - **The instrumental** starts at 242.0 s in the mix and is its processed version (−68.7 dB against −40.5 dB).
+  - **The voiceover** runs 0–25.55 s and 236.38–237.80 s. **The crowd** runs 0–6.5 s; **the applause** runs
+    237.7–245.4 s (song 211.95–219.65 s).
+- **The voiceover's words:** `NLTK_DATA=$PWD/.venv/nltk_data .venv/bin/python scripts/transcribe_vocals.py
+  "audio/stems/human/Voiceover.aif" timing/whisper_voiceover.json large-v3` (RTX 5090, otherwise idle).
+  - The brief's announcement, word for word, without "Please silence your phones".
+  - "So kindly migrate." at 236.38–237.80 s, which is song 210.63–212.05 s.
+- **The instrumental's beats:** librosa's tracker gives 136.0 bpm, the take's tempo. Its first swell (instrumental
+  3.4 s, mix 245.4 s) falls where the hall's fade ends. The first end card starts within a frame of a beat
+  (instrumental 5.13 s). A 10.1 s programme card puts the cut to the errata on the beat at 15.26 s.
+- **Pages archived** (records only, no audio):
+  - `node scripts/fetch_suno.mjs https://suno.com/s/75GAYIILPjtsJlkb docs/suno_instrumental` resolves to
+    `suno.com/song/aadd2344-ff88-4f95-9c8a-d1790035db31?sh=75GAYIILPjtsJlkb` (30 JSON responses).
+  - `python3 -I scripts/suno_clip.py docs/suno_instrumental aadd2344-ff88-4f95-9c8a-d1790035db31` writes
+    `clip.json` and an empty `lyrics.txt`: v6, task "cover", instrumental, 184.8 s, ownership "subscribed".
+  - `node scripts/fetch_page.mjs <url> docs/sfx/crowd-theatre` and `… docs/sfx/cheering-crowd` save the two Pixabay
+    pages (text kept; HTML in the manifest). Both read "Free for use under the Pixabay Content License".
+- **Code and config** (decisions 28):
+  - `config/look.json`: `audio`, `scene_fade`, and the programme from song 0 s.
+  - `config/announcement.json` and `remotion/src/components/Announcement.tsx`: the two cards. The paper (`Sheet`,
+    `Head`, `Ink`) is now exported from `EndCards.tsx`, and the end cards lose their understudy shot.
+  - `remotion/src/config.ts`: `PRE_F` comes from the mix (773), with `MIX_PAD_S` and `mixToVideoS`.
+  - `remotion/src/Edit.tsx`: the mix from frame 0, faded with the last card.
+  - `Stage.tsx`: ST01's house lights dim from the first frame.
+  - `lyric.ts` `lineSpan` and `config/captions.json` `times`: "so kindly migrate" on the human's delivery.
+  - `config/endcards.json`: the credits, and the programme card at 10.1 s. The credits page's type is 26 px (was 29),
+    to fit the added line.
+  - `scripts/props.py`: `PRE_F` from the mix. The stored overlays need no re-render: `placed` is in song time.
+- **Staging:** `.venv/bin/python -I scripts/stage_public.py` writes `remotion/public/gen/mix.wav`: the mix delayed
+  752 samples (15.67 ms) with `adelay`, stored as float. Checked: the staged file is the mix sample for sample, after
+  752 zeros.
+- **SRT:** `.venv/bin/python -I scripts/srt.py` writes `subtitles/sitting-on-it.en.srt`: 8 spoken and 47 sung cues,
+  00:00:00,447 to 00:03:59,020.
+- **Checks:** `npx tsc --noEmit -p .` passes. Stills (`npx remotion still Edit <out> --frame=N`) at frames 300 (the
+  slip), 630 (the transcript), 7103 (the halt), 7253 (the applause) and 7565, 8018 and 8360 (the end cards).
+  - **The first credits still:** the added line pushed the second foot line off the page, so the type went down.
+  - **The first transcript still:** the card had 170 px of empty paper, so it went from 860 to 800 px tall.
+- **The edit is now 8378 frames (279.27 s).**

@@ -1129,3 +1129,19 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
       panel's 127 against 185, so both fade.
     - The edit's own frame 7354 has the same picture (`edit_7354.png`).
   - **Sheet:** `review/m4/shorts_stills.jpg`.
+
+## 40. 2026-12-08 — The first release render stopped; the Shorts framed closer (CPU)
+
+- **First attempt:** `scripts/render_final.sh rc1` (new; decisions 36). It checks the machine, samples memory to
+  `log/render_logs/final_<tag>_mem.csv`, renders the edit at 1440p, then each Short, then fades the Shorts' audio.
+  It skips outputs that exist.
+  - **Failed at its first frame:** "TypeError: The "height" prop passed to `stitchFramesToVideo()` must be an
+    integer, but is 1439.999999964." (`log/render_logs/final_rc1.out`). Nothing was written.
+  - **Fix:** the scale is now `1.3333333333333333`; in Node, 1080 and 1920 times it are exactly 1440 and 2560.
+- **The Shorts framed closer** (decisions 37; human interventions 26):
+  - **Code:** `Stage` takes `view`, and `Edit` passes it on; `Shorts.tsx` gives `config/shorts.json` `view`,
+    [1288, 585, 1.32]. `npx tsc --noEmit -p ..` passes.
+  - **Stills:** a new bundle (`log/render_logs/shorts_bundle_view.out`), then the same seven Short frames to
+    `renders/m4_tests/shorts/view/`, first at 1.38 (the push's framing, which cut the feet), then at 1.32.
+  - **Regression:** the edit's frame 3181 matches its last render to 2 levels of 255.
+  - **Sheet:** `review/m4/shorts_stills_view.jpg`.

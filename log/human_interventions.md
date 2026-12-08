@@ -272,3 +272,10 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   1440p. The Shorts are "Immediate and widespread" (ST10–ST11), the Telephone (ST05) and "…so kindly migrate"
   (ST17–ST18), with the programme as a panel under the picture. The renders are release candidates until the human's
   fact check and the remaining gates.
+
+## 26. 2026-12-08 — The Shorts framed closer
+
+- **What:** While the release renders were being set up: "for the shorts it's probably best to just use the slightly
+  zoomed in view so that the surtitles are more legible -- there's a bunch of dead space on the sides anyway".
+- **Effect:** decisions 37: the Shorts' picture is framed as the edit's push-ins are, at 1.32 (the push's 1.38 cuts
+  the performers' feet).

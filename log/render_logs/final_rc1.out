@@ -1,0 +1,52 @@
+== 2026-12-08T00:39:43-05:00 start (rc1)
+               total        used        free      shared  buff/cache   available
+Mem:            38Gi       4.6Gi        17Gi       919Mi        17Gi        33Gi
+Swap:           31Gi       6.3Gi        25Gi
+291 MiB, 0 %
+/dev/vda2      1007G  859G  105G  90% /
+ 00:39:43 up 28 days,  4:31,  2 users,  load average: 0.53, 0.56, 0.67
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Bundling 6%
+Bundling 25%
+Bundling 32%
+Bundling 54%
+Bundling 65%
+Bundling 71%
+Bundling 76%
+Bundling 81%
+Bundling 87%
+Bundling 92%
+Bundling 98%
+Bundling 100%
+Getting composition
+Composition          Edit
+Codec                h264
+Output               /home/antiai-aiclub/Projects/sitting-on-it/renders/final/not-immediate-and-widespread_1440p_rc1.mp4.part.mp4
+Concurrency          10x
+Rendered 0/8378
+
+TypeError: The "height" prop passed to `stitchFramesToVideo()` must be an integer, but is 1439.999999964.
+    at validateDimension (/home/antiai-aiclub/Projects/sitting-on-it/node_modules/remotion/dist/cjs/validation/validate-dimensions.js:15:15)
+    at prespawnFfmpeg (/home/antiai-aiclub/Projects/sitting-on-it/node_modules/@remotion/renderer/dist/prespawn-ffmpeg.js:77:38)
+    at createPrestitcherIfNecessary (/home/antiai-aiclub/Projects/sitting-on-it/node_modules/@remotion/renderer/dist/render-media.js:253:64)
+    at renderFramesProc.onFrame (/home/antiai-aiclub/Projects/sitting-on-it/node_modules/@remotion/renderer/dist/render-media.js:447:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async renderFrameWithOptionToReject (/home/antiai-aiclub/Projects/sitting-on-it/node_modules/@remotion/renderer/dist/render-frame-with-option-to-reject.js:160:17)

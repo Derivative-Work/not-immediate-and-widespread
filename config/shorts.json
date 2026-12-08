@@ -1,6 +1,11 @@
 {
- "_doc": "The vertical Shorts (remotion/src/Shorts.tsx, one composition per entry: Short-<id>; human interventions 25, decisions 36), 1080x1920, after Effective Immediately's and Distillation (Allegedly)'s: a header (the programme cover's lines, the stretch's section and 'satire'), the edit's whole picture, uncropped, 'pic_w' px wide, without the programme in its corner, and that programme as a panel under it, the same pages turned on the same cues, 'pic_w' px wide, so every quote keeps its source and tier on screen. Everything sits in the platforms' safe zone, y 'safe', and clear of the right-hand buttons. from/to: a shot's start or end on the timing map (timing/map.json), song seconds; 'tail_s' runs on past 'to' (into a blackout). The music starts on the first frame; fades of 'fade_in_s' and 'fade_out_s' are added when encoding. Captions: scripts/shorts_srt.py, the upload SRT's cues inside each Short.",
+ "_doc": "The vertical Shorts (remotion/src/Shorts.tsx, one composition per entry: Short-<id>; human interventions 25, decisions 36), 1080x1920, after Effective Immediately's and Distillation (Allegedly)'s: a header (the programme cover's lines, the stretch's section and 'satire'), the edit's picture, 'pic_w' px wide, framed closer, as its push-ins are ('view': [x, y, zoom] in plate pixels; ST04's and ST08's push is [1288, 566, 1.38], which cuts the performers' feet, so 1.32 and a little lower: the top of the bedsheet to the stage floor, without the hall's windows, so the surtitles are 1.32 times as large: human interventions 26) and without the programme in its corner, and that programme as a panel under it, the same pages turned on the same cues, 'pic_w' px wide, so every quote keeps its source and tier on screen. Everything sits in the platforms' safe zone, y 'safe', and clear of the right-hand buttons. from/to: a shot's start or end on the timing map (timing/map.json), song seconds; 'tail_s' runs on past 'to' (into a blackout). The music starts on the first frame; fades of 'fade_in_s' and 'fade_out_s' are added when encoding. Captions: scripts/shorts_srt.py, the upload SRT's cues inside each Short.",
  "pic_w": 950,
+ "view": [
+  1288,
+  585,
+  1.32
+ ],
  "safe": [
   140,
   1400

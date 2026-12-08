@@ -678,3 +678,18 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   - **Sound:** the music starts on the first frame, with 0.15 s and 0.6 s fades added when encoding.
 - **Release candidates:** the renders are rc1 until the human's fact check (M5) and the remaining gates. Changes
   there would be re-rendered.
+
+## 37. 2026-12-08 — The Shorts framed closer; the 1440p scale written in full (the human's call; a fix)
+
+- **Context:** human interventions 26.
+- **The Shorts' picture is framed closer** (`config/shorts.json` `view`, `remotion/src/components/Stage.tsx` `view`,
+  passed through `Edit`). The Stage starts from a base framing instead of the whole plate, so the hall's windows at
+  the sides are left out and the bedsheet, with its surtitles, is 1.32 times as large as in the edit. The grain and
+  the vignette stay at their size. Without a `view` the edit is unchanged (frame 3181, a push-in, matches its last
+  render to 2 levels of 255).
+  - **Why 1.32 and not the push-ins' 1.38:** ST04's and ST08's push, [1288, 566, 1.38] in plate pixels, cuts the
+    performers' feet at the bottom edge. [1288, 585, 1.32] runs from just above the bedsheet to the stage floor.
+  - **The layout is unchanged:** a 16:9 picture 950 px wide, the header above, the programme panel below.
+- **The 1440p scale, to full precision:** `--scale=1.3333333333` gave a height of 1439.999999964, which the encoder
+  refuses (production log 40). `--scale=1.3333333333333333` (4/3 to double precision) gives exactly 2560×1440.
+  `scripts/render_final.sh` has it.

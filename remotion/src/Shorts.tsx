@@ -2,8 +2,9 @@
 // Effective Immediately's src/Shorts.tsx (itself after Distillation (Allegedly)'s). Everything sits in the platforms'
 // safe zone (config 'safe', y) and clear of the ~130 px button rail on the right:
 // - above: the programme cover's lines as the title, the stretch's section, and "satire";
-// - the edit's whole picture, uncropped (so nothing in its framing is lost), 'pic_w' px wide, with its own sound, but
-//   without the programme in its corner;
+// - the edit's picture, 'pic_w' px wide, with its own sound, framed as its push-ins are ('view': the bedsheet and the
+//   stage, the hall's windows left out, so the surtitles are larger; human interventions 26), without the programme in
+//   its corner;
 // - below: that programme, the same pages turned on the same cues, as large as the picture is wide, so every quote on
 //   screen keeps its source, date and tier (the brief's rule for the notes).
 import React from 'react';
@@ -84,7 +85,7 @@ export const Short: React.FC<{id: string}> = ({id}) => {
       <div style={{position: 'absolute', left: 0, top: PIC_TOP, width: PIC_W, height: PIC_H, overflow: 'hidden'}}>
         <div style={{position: 'absolute', left: 0, top: 0, width: W, height: H, transform: `scale(${K})`,
           transformOrigin: '0 0'}}>
-          <Sequence from={-from}><Edit programme={false} /></Sequence>
+          <Sequence from={-from}><Edit programme={false} view={C.view} /></Sequence>
         </div>
       </div>
       <Panel from={from} />

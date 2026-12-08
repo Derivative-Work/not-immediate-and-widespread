@@ -32,16 +32,18 @@ const Torch: React.FC<{shot: any; t: number}> = ({shot, t}) => {
   );
 };
 
-export const Stage: React.FC<{children?: React.ReactNode}> = ({children}) => {
+/** 'view': a base framing, [x, y, zoom] in plate pixels, held for the whole stretch (the Shorts frame the hall as the
+ * edit's push-ins do: decisions 36); a push starts from it. Default: the whole plate. */
+export const Stage: React.FC<{children?: React.ReactNode; view?: [number, number, number]}> = ({children, view}) => {
   const frame = useCurrentFrame();
   const t = songS(frame);
   const shot = shotAt(t);
   const e = EDIT.shots[shot.id] ?? {};
   if (e.blackout) return <Torch shot={shot} t={t} />;
-  let z = 1, cx = LOOK.plate.width / 2, cy = LOOK.plate.height / 2;
+  let [cx, cy, z] = view ?? [LOOK.plate.width / 2, LOOK.plate.height / 2, 1];
   if (e.push) {
     const k = interpolate(t, [shot.start, shot.start + (e.push_s ?? 1)], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
-    z = 1 + (e.push[2] - 1) * k;
+    z += (e.push[2] - z) * k;
     cx += (e.push[0] - cx) * k;
     cy += (e.push[1] - cy) * k;
   }

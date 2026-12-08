@@ -31,6 +31,9 @@ for c in CARDS:
         for m in QUOTED.findall(c.get(field, "")):
             if not any(m in t for t in texts.values()):
                 probs.append(f"quotation in {field} not found in the card's pages: {m[:60]}")
+    for g in c.get("gloss", []):   # the production's own words (decisions 29): no quotation marks at all
+        if any(ch in g["term"] + g["means"] for ch in "\"“”‘"):
+            probs.append(f"quotation mark in gloss: {g['term']}")
     for k in (c["from"], c["to"]):
         if k not in LINES:
             probs.append(f"no line {k}")

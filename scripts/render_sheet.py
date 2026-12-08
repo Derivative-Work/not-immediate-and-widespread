@@ -1,8 +1,10 @@
 """A contact sheet of a range render: frames at given song times, each labelled with its time and shot (the edit's
-frame is 900 + 30 t, Remotion's --frames start is the render's frame 0).
+frame is PRE_F + 30 t, PRE_F the frame nearest the song's start in the human's mix, config/look.json audio.song_at_s,
+as remotion/src/config.ts has it; Remotion's --frames start is the render's frame 0).
 Usage: .venv/bin/python -I scripts/render_sheet.py <render.mp4> <first frame> <out.jpg> <cols> <t> [t ...]
 """
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -11,11 +13,12 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 MAP = json.load(open(ROOT / "timing/map.json"))
+PRE_F = math.floor(json.load(open(ROOT / "config/look.json"))["audio"]["song_at_s"] * 30 + 0.5)
 
 
 def shot_at(t):
     for sid, s in MAP["shots"].items():
-        if s["start"] is not None and s["start"] <= t < s["end"]:
+        if (s["start"] is None or s["start"] <= t) and t < s["end"]:
             return sid
     return ""
 
@@ -26,7 +29,7 @@ def main():
     cap = cv2.VideoCapture(src)
     tiles = []
     for t in times:
-        cap.set(cv2.CAP_PROP_POS_FRAMES, round(900 + 30 * t) - first)
+        cap.set(cv2.CAP_PROP_POS_FRAMES, round(PRE_F + 30 * t) - first)
         ok, f = cap.read()
         if not ok:
             raise SystemExit(f"no frame at {t} s")

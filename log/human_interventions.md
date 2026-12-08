@@ -174,3 +174,16 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   formatted as a card)." The screenshot shows the planning chat's messages 21 and 22 (the request for a Claude
   draft, and Claude's reply).
 - **Effect:** decisions 28, production log 28.
+
+## 15. 2026-12-07 — Explain the least-known terms in the programme
+
+- **What:** The human asked: "Look into the lyrics as displayed as surtitles: list the acronyms viewers are least
+  likely to know -- particularly ones that were invented for the lyrics to make them feel more opaque". The agent
+  reported:
+  - every acronym on the surtitles is in the archived sources;
+  - three are shorthand the lyric made to fit the meter, two of them after the agent's own audit: "half-one
+    twenty-seven", "thirty-one" and "EO";
+  - the least-known real terms are BQP, P, P-256 CAs and PQC, NCSC and TLS 1.3, and the programme's notes explained
+    none of them.
+  The agent offered to add explanations for the top four. The human answered: "Yes add the explanations".
+- **Effect:** decisions 29, production log 29.

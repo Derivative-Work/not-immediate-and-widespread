@@ -831,3 +831,24 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   - **The first credits still:** the added line pushed the second foot line off the page, so the type went down.
   - **The first transcript still:** the card had 170 px of empty paper, so it went from 860 to 800 px tall.
 - **The edit is now 8378 frames (279.27 s).**
+
+## 29. 2026-12-07 — The programme's explanations; the pre-show at full size (CPU)
+
+- **The explanations** (decisions 29):
+  - `config/surtitles.json` gives cards V1a, V2d, V3c and B7 a `gloss`, and `config/look.json` sets the type size
+    (`surtitle.gloss_px`, 31).
+  - `Surtitles.tsx` `Slide` sets them under a rule above the credit.
+  - `scripts/surtitles_check.py` rejects quotation marks in a `gloss`. It passes: 39 cards, 45 quotes, 0 problems.
+  - `npx tsc --noEmit -p .` passes.
+  - Stills at frames 1029, 3190, 4841 and 6269 show each page while its line is sung. The crops, at full size, are
+    in `review/m4/glosses.jpg`. All four fit; V2d, the fullest, has its quotes just under the heading.
+- **The pre-show, at full size:** `cd remotion && npx remotion render Edit ../renders/m4_tests/preshow_000_033.mp4
+  --frames=0-990 --concurrency=10` (about 12 min; `log/render_logs/m4_preshow.out`), rendered before the
+  explanations. It is 33.0 s and 39 MB.
+  - **Sheet:** `.venv/bin/python -I scripts/render_sheet.py renders/m4_tests/preshow_000_033.mp4 0
+    review/m4/preshow_000_033.jpg 4 -25.5 -23 -21 -15 -9.5 -5 -1 6`. `render_sheet.py` now places song time on the
+    mix's clock (frame 773 + 30 t; it was the old pre-roll's 900).
+  - **Copy for sending:** `renders/m4_tests/preshow_000_033_share.mp4` (26 MB), two-pass x264 at 6 Mbit/s, AAC
+    192 kbit/s.
+- **The r2 draft:** started once, then stopped before it had rendered anything, so that it would include the
+  explanations. It was restarted after them (production log 30).

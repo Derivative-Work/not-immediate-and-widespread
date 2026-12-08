@@ -59,7 +59,8 @@ const LyricSlide: React.FC<{text: string}> = ({text}) => {
   );
 };
 
-/** One evidence card, laid out in slide pixels (projection.slide): on the bedsheet, or printed in the programme. */
+/** One evidence card, laid out in slide pixels (projection.slide): on the bedsheet, or printed in the programme. A
+ * 'gloss' (decisions 29), the production's explanation of a term the lyric sings, sits under a short rule above the credit. */
 export const Slide: React.FC<{card: any}> = ({card}) => {
   const quotes: any[] = card.quotes ?? [];
   const chars = quotes.reduce((n, q) => n + q.q.length, 0) + (card.say?.length ?? 0);
@@ -81,6 +82,13 @@ export const Slide: React.FC<{card: any}> = ({card}) => {
       <div style={{display: 'flex', flexDirection: 'column', gap: 16, justifyContent: 'center', flex: 1}}>
         {!card.say_after && !card.inline && say}{qs}{card.say_after && say}
       </div>
+      {card.gloss ? (
+        <div style={{fontSize: S.gloss_px, lineHeight: 1.22, marginTop: 20, display: 'flex', flexDirection: 'column',
+          alignItems: 'center', gap: 4}}>
+          <div style={{width: 160, borderTop: `2px solid ${LOOK.projection.ink}`, opacity: 0.6, marginBottom: 8}} />
+          {card.gloss.map((g: any) => <div key={g.term}><b>{g.term}:</b> {g.means}</div>)}
+        </div>
+      ) : null}
       <div style={{fontSize: S.credit_px, marginTop: 18}}>
         {card.credit}
         <span style={{fontSize: S.tier_px, fontWeight: 700, letterSpacing: 2, border: `3px solid ${LOOK.projection.ink}`,

@@ -447,3 +447,28 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   - a new line: "Sound effects from Pixabay: a theatre crowd by TRP (Freesound) and a cheering crowd by
     Universfield". The Pixabay licence doesn't require credit; it is given anyway.
   - `LICENSE-media.md` notes that the two sound effects are under the Pixabay Content License, not CC BY-NC-SA.
+
+## 29. 2026-12-07 — The programme explains four terms (agent, on the human's request)
+
+- **What** (`config/surtitles.json` `gloss`; `remotion/src/components/Surtitles.tsx` `Slide`): four of the
+  programme's pages explain the term being sung, under a short rule above the credit, in the credit's size of type.
+  The explanation goes on the page that is up as the term is sung.
+
+  | Page | Line | Explanation |
+  |---|---|---|
+  | V1a | "Factoring in P" (Verse 1) | **P (polynomial time):** the problems an ordinary computer can solve efficiently. RSA's security rests on factoring being hard. |
+  | V2d | "Chrome drops P-256 CAs" (Verse 2) | **P-256:** a widely used elliptic curve. **CAs (certificate authorities):** the bodies browsers trust to vouch for websites' keys. |
+  | V3c | "OpenAI proved P equals BQP" (Verse 3) | **BQP (bounded-error quantum polynomial time):** the problems a quantum computer can solve efficiently. P = BQP would mean an ordinary computer could efficiently solve them all too. |
+  | B7 | "federal contractors—PQC!" (Bridge) | **PQC (post-quantum cryptography):** encryption designed to resist attacks by quantum computers. |
+
+- **The rules they keep:**
+  - They are the production's own words, so they carry no quotation marks; `scripts/surtitles_check.py` now fails
+    any explanation that has one.
+  - They define terms and claim nothing: none says any algorithm, curve or key size is broken.
+  - Each page's tier still belongs to its quote, and the explanation doesn't change it.
+- **Not explained:**
+  - The lyric's own shorthand: "half-one twenty-seven", "thirty-one" and "EO 14412". The pages up when they are
+    sung already spell out the first half of 2027, 1 January 2031 and Executive Order 14412.
+  - NCSC, TLS 1.3, RSA-2048, FT and NYT. The programme names the FT and NYT in full; the other three are open to
+    the human.
+- **Open to the human:** the wording, and whether to explain more terms.

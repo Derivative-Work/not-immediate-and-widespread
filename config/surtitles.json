@@ -1,5 +1,5 @@
 {
- "_doc": "M4 surtitles, drafted 2026-12-07 from docs/surtitle_sources.md (production log 13). Each card: the lyric lines it spans (timing/map.json keys), 'quotes' shown inside quotation marks (verbatim, each checked against its saved page in docs/sources/ by scripts/surtitles_check.py), 'say' (the production's own words, never in quotation marks), 'credit' (who, where, when) and 'tier' (RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · VERIFIED; never rounded up). The cards' former 'gate' questions (docs/plan.md, M1 and M2 gate, 4.1–4.8) were answered at the gate (decisions 16); 'redact' keeps only the listed words of a quote visible (Act 2 chorus). 'release_day' marks cards to recheck at M6. 'say_after' puts the card's own words after its quotes; 'inline' runs them into the first quote.",
+ "_doc": "M4 surtitles, drafted 2026-12-07 from docs/surtitle_sources.md (production log 13). Each card: the lyric lines it spans (timing/map.json keys), 'quotes' shown inside quotation marks (verbatim, each checked against its saved page in docs/sources/ by scripts/surtitles_check.py), 'say' (the production's own words, never in quotation marks), 'credit' (who, where, when) and 'tier' (RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · VERIFIED; never rounded up). The cards' former 'gate' questions (docs/plan.md, M1 and M2 gate, 4.1–4.8) were answered at the gate (decisions 16); 'redact' keeps only the listed words of a quote visible (Act 2 chorus). 'release_day' marks cards to recheck at M6. 'say_after' puts the card's own words after its quotes; 'inline' runs them into the first quote. 'gloss' (decisions 29): the production's explanation of a term the lyric sings that viewers are least likely to know, where the card is up as it is sung: the term, then what it means, set under the card's text and never in quotation marks.",
  "cards": [
   {
    "id": "V1a",
@@ -13,7 +13,13 @@
     }
    ],
    "credit": "Scott Aaronson, comment on his blog Shtetl-Optimized · Nov 24, 2026",
-   "tier": "RUMOUR"
+   "tier": "RUMOUR",
+   "gloss": [
+    {
+     "term": "P (polynomial time)",
+     "means": "the problems an ordinary computer can solve efficiently. RSA's security rests on factoring being hard."
+    }
+   ]
   },
   {
    "id": "V1a2",
@@ -265,7 +271,17 @@
     }
    ],
    "credit": "Chrome Root Program, CCADB public list · Dec 3, 2026 (P-256 CA keys distrusted from March 15, 2027)",
-   "tier": "OFFICIAL STATEMENT"
+   "tier": "OFFICIAL STATEMENT",
+   "gloss": [
+    {
+     "term": "P-256",
+     "means": "a widely used elliptic curve."
+    },
+    {
+     "term": "CAs (certificate authorities)",
+     "means": "the bodies browsers trust to vouch for websites' keys."
+    }
+   ]
   },
   {
    "id": "V2e",
@@ -412,7 +428,13 @@
     }
    ],
    "credit": "Martin Shkreli on X, quoting Godel Terminal (which he co-founded) · Dec 4, 2026",
-   "tier": "RUMOUR"
+   "tier": "RUMOUR",
+   "gloss": [
+    {
+     "term": "BQP (bounded-error quantum polynomial time)",
+     "means": "the problems a quantum computer can solve efficiently. P = BQP would mean an ordinary computer could efficiently solve them all too."
+    }
+   ]
   },
   {
    "id": "V3d",
@@ -564,7 +586,13 @@
    "release_day": true,
    "say": "EO 14412 orders a proposed rule requiring federal contractors to comply by Dec 31, 2030, within 180 days: by about Dec 19, 2026. Not yet published (Federal Register, checked Dec 7).",
    "credit": "EO 14412 §6(c) · Federal Register search, Dec 7, 2026",
-   "tier": "PUBLISHED"
+   "tier": "PUBLISHED",
+   "gloss": [
+    {
+     "term": "PQC (post-quantum cryptography)",
+     "means": "encryption designed to resist attacks by quantum computers."
+    }
+   ]
   },
   {
    "id": "F1",

@@ -286,3 +286,19 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   other songs".
 - **Effect:** decisions 38: `METADATA.md`, after Effective Immediately's, Distillation (Allegedly)'s and Ration Your
   RAM's, with three choices left to the human.
+
+## 28. 2026-12-08 — The fact check: the pages Claude couldn't open
+
+- **What:** The agent listed the source pages it couldn't open (bot checks, a blank page, a protected account, a 403;
+  `docs/surtitle_sources.md`, "Pages that failed to open"). The human checked them:
+  - "1 and 3: I'm not able to get to FT either, but these seem to be backed by a few secondhand sources" (the FT's
+    Dec 3 report, note V2e; its June report on Anthropic engineers at the NSA, the errata slip).
+  - "2: NYT reporting does not appear to have this line anymore. It also does not list errata itself or log any
+    changes to the article. However, *several* secondhand sources carry this line, citing the NYT, implying that it
+    was there at one point in the past." (note V2f)
+  - "4: don't we have the primary source on this" (the nine firms, note V2b).
+- **Asked** whether the NYT's article still reports that the NSA asked the labs to pause: "The pause claim is gone
+  too". The human chose the wording that rests the note on the secondary reports, and the lyric line joining the
+  errata slip's list.
+- **Effect:** decisions 39. V2e and the slip's FT line are unchanged. V2f is rewritten, and the slip names a fourth
+  line that outruns the sources.

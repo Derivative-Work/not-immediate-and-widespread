@@ -307,16 +307,9 @@
    "shot": "ST09",
    "from": "Verse 2|5",
    "to": "Verse 2|5",
-   "say": "The NSA asked OpenAI and Anthropic to pause their cryptography research, which is now",
-   "quotes": [
-    {
-     "q": "tightly restricted to a small, dedicated team that coordinates closely with the spy agency.",
-     "file": "bitcoinmagazine_nyt_pause.txt"
-    }
-   ],
-   "credit": "The New York Times, Dec 3, 2026, via Bitcoin Magazine · not addressed by the NSA, OpenAI or Anthropic",
-   "tier": "REPORTED (UNCONFIRMED)",
-   "inline": true
+   "say": "Reported, citing the NYT: the NSA asked OpenAI and Anthropic to pause their cryptography research and keep any further work to a small team working closely with the agency. The NYT’s article no longer says so, and records no correction.",
+   "credit": "Bitcoin Magazine (Dec 3) and Crypto Briefing (Dec 5), citing The New York Times, Dec 3, 2026 · not addressed by the NSA, OpenAI or Anthropic",
+   "tier": "REPORTED (UNCONFIRMED)"
   },
   {
    "id": "V2g",

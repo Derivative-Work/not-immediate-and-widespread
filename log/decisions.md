@@ -721,3 +721,43 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   - **The music credit:** the siblings named the post-filter and its setting. Here it says "processed by the
     creator" until the human names them.
 - **No thumbnail yet:** three options are described, to be made in code on request.
+
+## 39. 2026-12-08 — The NYT's pause report, no longer in the NYT (the human's fact check)
+
+- **Context:** human interventions 28.
+- **Note V2f** (ST09, 1:51; `config/surtitles.json`):
+  - **No quotation marks now.** The quoted words, "tightly restricted to a small, dedicated team that coordinates
+    closely with the spy agency.", are no longer on the NYT's page. Notes quote only the primary page (the brief),
+    so the card can't quote them as the NYT's.
+  - **New wording:** "Reported, citing the NYT: the NSA asked OpenAI and Anthropic to pause their cryptography
+    research and keep any further work to a small team working closely with the agency. The NYT’s article no
+    longer says so, and records no correction."
+  - **New credit:** "Bitcoin Magazine (Dec 3) and Crypto Briefing (Dec 5), citing The New York Times, Dec 3,
+    2026 · not addressed by the NSA, OpenAI or Anthropic". Bitcoin Magazine reports both parts; Crypto Briefing
+    only the small team. Both pages are saved.
+  - **Tier:** REPORTED (UNCONFIRMED), unchanged.
+  - **A second fix, found by the agent while rewriting:** the old card said the research "is now" tightly
+    restricted. Bitcoin Magazine says the NSA "wanted any further work on the topic" restricted, a request, not a
+    state.
+- **The errata slip** (`config/endcards.json`): the lyric's "The N-Y-T heard N-S-A said pause the work" now outruns
+  its source, as the human chose. The last production erratum names four lines instead of three. Its text: "Recorded
+  before the checks, four lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did
+  give a reason; no report was found that “merged the two”; and the NYT’s article no longer says the NSA asked for
+  a pause. The notes say so."
+- **The slip's spacing** (`remotion/src/components/EndCards.tsx`): the longer line pushed "The notes say so." onto
+  the sheet's border. The gaps are now 12 px between sections (was 16) and 7 px between items (was 9), and the top
+  inset 44 px (was 48). The type size is unchanged.
+- **Unchanged:**
+  - **Note V2e and the slip's FT line:** the human couldn't reach the FT either, and several secondary sources
+    carry both reports.
+  - **Note V2b:** its primary page, the joint statement on both labs' pages, is saved and lists nine firms. "First
+    reported as eight" rests on the saved Guardian (Dec 3) and Decrypt pages, so the blocked Axios page added
+    nothing. The agent listed it among the critical pages in error.
+- **Renders:** V2f and the slip are in the main video only, so the 1440p final needs an rc2. No Short shows either:
+  the widespread Short's programme is already on V2g at its first frame (frames 0–14 of rc1 checked), and migrate
+  ends before the end cards.
+- **Also updated:**
+  - `scripts/sources.py`: V2f's pages and note; the errata's "four known errors".
+  - Regenerated: `docs/sources.md` and `docs/audit_prompt.md`.
+  - `docs/surtitle_sources.md`, `docs/plan.md`, and `METADATA.md` (WHAT HAPPENED; the main description is now 4,839
+    characters).

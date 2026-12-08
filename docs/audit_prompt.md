@@ -258,9 +258,8 @@ The FT named two labs, and spared RSA-2048;
       The production's words: Two people familiar with the disclosures: the findings, from OpenAI and Anthropic, did not compromise RSA-2048.
 The NYT heard NSA said pause the work and sit and wait!
     NOTE V2f (programme page 19, from 1:51) · REPORTED (UNCONFIRMED)
-      Credit printed: The New York Times, Dec 3, 2026, via Bitcoin Magazine · not addressed by the NSA, OpenAI or Anthropic
-      The production's words: The NSA asked OpenAI and Anthropic to pause their cryptography research, which is now
-      Quote: “tightly restricted to a small, dedicated team that coordinates closely with the spy agency.”  [page: https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research]
+      Credit printed: Bitcoin Magazine (Dec 3) and Crypto Briefing (Dec 5), citing The New York Times, Dec 3, 2026 · not addressed by the NSA, OpenAI or Anthropic
+      The production's words: Reported, citing the NYT: the NSA asked OpenAI and Anthropic to pause their cryptography research and keep any further work to a small team working closely with the agency. The NYT’s article no longer says so, and records no correction.
 Britain’s NCSC weighed in, no math named, plain and solid:
     NOTE V2g (programme page 20, from 1:55) · REPORTED
       Credit printed: Ollie Whitehouse, NCSC CTO, to journalists · Dec 3, 2026, as reported by The Record and the FT
@@ -399,7 +398,7 @@ E. THE END CARDS (words in square brackets are placeholders, printed in red unti
 - Errata slip, Production errata:
     - Claude stepped aside as lyricist, citing a conflict of interest. A later request for a Claude draft was stopped by an automated safety system, and no reason was given.
     - One lyric change: “fifty grand” became “fifty K” after the music generator refused it, saying it matched an artist’s name.
-    - Recorded before the checks, three lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; and no report was found that “merged the two”. The notes say so.
+    - Recorded before the checks, four lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; no report was found that “merged the two”; and the NYT’s article no longer says the NSA asked for a pause. The notes say so.
 
 F. CLAUDE'S OWN CHOICES TO CHECK FIRST (its maker is a party)
 - Lyric changes Claude recommended and the creator adopted: removing the word "ruse"; cutting a line that concluded

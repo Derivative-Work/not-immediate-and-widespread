@@ -144,7 +144,11 @@ Compiled 2026-12-07 by Claude (Anthropic). **Anthropic is a party to this story*
 - **Nov 25 "can break RSA"** (the all-caps post): not found.
 - **Bünz's own post** (secondary via Crypto Briefing only).
 - **RSA-270's who and when** (Wikipedia only; the forum post was blocked). The arithmetic is verified.
-- **The FT's and NYT's own wording** (both sites blocked; secondary only).
+- **The FT's and NYT's own wording** (both sites blocked; secondary only). Dec 8, the human's check (human
+  interventions 28): the FT is blocked for the human too; its two reports (Dec 3, and June via Tom's Hardware) are
+  carried by several secondary sources. The NYT's Dec 3 article no longer reports the pause request or the
+  restricted-team line, and shows no correction or change log, though several secondary sources quote it
+  (decisions 39).
 - **The NSA advisory PDF text** (403), including the RSA-3072/P-384 interim wording (secondary via Valsorda and Symbolic).
 - **The Guardian's pre-release Nov 30 version** (rewritten; Wayback 403).
 - **"The press merged the two"** (no example found).

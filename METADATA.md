@@ -7,6 +7,9 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
 - **The fact check and the remaining gates** (M5, M4) are the human's. The files below are release candidate 1
   (`rc1`); any change to a note, a card or the cut means a re-render (`scripts/render_final.sh rc2`, about 5 h 15 min
   for all four), and the file names below take the new tag.
+  - **Already changed since rc1** (decisions 39): note V2f (the NYT's report) and the errata slip's fourth line. Both
+    are in the main video only, so it needs an rc2. The Shorts are unaffected: the widespread Short's programme is
+    already on the next note at its first frame.
 - **Re-check the news** on release day (M6, the brief's three items): any disclosure of the findings; the federal
   contractor rule, due about Dec 19 (note B7: "Not yet published", checked Dec 7); Bitcoin Core's January proposals.
   The notes and the descriptions are as of **December 7, 2026**. If the rule is published, note B7 and the last line
@@ -88,7 +91,7 @@ WHAT HAPPENED (as of Dec 7, 2026, with the programme's tiers)
 • Nov 21–29, RUMOUR: the "Factoring in P" posts lost their hedges as they were reposted.
 • Nov 30, PUBLISHED: Anthropic's lattice papers, "not practical for the parameter sets of ML-KEM and ML-DSA."
 • Dec 2, OFFICIAL STATEMENT: the NSA, "to immediately accelerate the transition to post-quantum cryptography (PQC)". Nine companies called for faster migration.
-• Dec 3: Chrome will distrust P-256 certificate-authority keys from March 15, 2027, naming no algorithm as broken (OFFICIAL STATEMENT). The FT: the findings did not compromise RSA-2048 (REPORTED). The NYT: the NSA asked both labs to pause their cryptography research (REPORTED, UNCONFIRMED).
+• Dec 3: Chrome will distrust P-256 certificate-authority keys from March 15, 2027, naming no algorithm as broken (OFFICIAL STATEMENT). The FT: the findings did not compromise RSA-2048 (REPORTED). Reports citing the NYT: the NSA asked both labs to pause their cryptography research; the NYT's article no longer says so (REPORTED, UNCONFIRMED).
 • Dec 5, OFFICIAL STATEMENT: Anthropic and OpenAI, "The weaknesses are in the underlying mathematics and have always existed." They are "not publishing our methods or exact discovery timelines".
 • Pending: the federal contractor rule EO 14412 orders, due about Dec 19.
 
@@ -114,7 +117,7 @@ Satire. The company is fictional; no company, agency or venue endorses this vide
 #AIgenerated #musicvideo #satire
 ```
 
-The description is under YouTube's 5,000 characters (4,787 characters, checked by length). If an edit
+The description is under YouTube's 5,000 characters (4,839 characters, checked by length). If an edit
 pushes it over, shorten WHAT HAPPENED first; every line of it is a programme note, in `docs/sources.md`.
 
 ### Tags

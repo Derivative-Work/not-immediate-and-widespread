@@ -59,8 +59,13 @@ EXTRA = {
     "V2e": (["decrypt_ft_rsa2048", "bitcoinmagazine_nyt_pause"],
             "The FT's page is behind a bot check, so the card has no quotation marks: its words are as Decrypt and "
             "Bitcoin Magazine report them."),
-    "V2f": ([], "The NYT's page loaded blank; secondary only. Nothing archived here from the NSA, OpenAI or Anthropic "
-            "addresses it."),
+    "V2f": (["bitcoinmagazine_nyt_pause", "cryptobriefing_cost_estimates"],
+            "Secondary only. The NYT's article (https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html) "
+            "loaded blank here; on Dec 8 the human found it no longer reports the pause request or the restricted-team "
+            "line, and shows no correction or change log (human interventions 28). Bitcoin Magazine reports both parts; "
+            "Crypto Briefing only the small team. Until then the card quoted the line, from Bitcoin Magazine, and said "
+            "the research \"is now\" restricted where the report says the NSA wanted it so (decisions 39). Nothing "
+            "archived here from the NSA, OpenAI or Anthropic addresses it."),
     "V2g": (["decrypt_ft_rsa2048"], "The Record and the FT (via Decrypt) give different lead-ins; the card quotes only "
             "the words both share. REPORTED: the CTO's words to journalists, known only through the press, not an "
             "NCSC statement (OFFICIAL STATEMENT until the M5 audits, decisions 33)."),
@@ -246,8 +251,10 @@ def main():
          "reports said eight, without Meta (V2b)."),
         ([], "The production's record: the planning chat and human interventions 1. No reason was given for the stop."),
         ([], "Human interventions 1; Suno's refusal as the planning chat records it."),
-        (["anthropic_2026-12-02_joint_statement_pqc", "ccadb_chrome_p256_notice", "guardian_2026-11-30_explainer"],
-         "The lyric's three known errors, found by Claude and the M5 audits (decisions 33): V2b, V2d, V1g."),
+        (["anthropic_2026-12-02_joint_statement_pqc", "ccadb_chrome_p256_notice", "guardian_2026-11-30_explainer",
+          "bitcoinmagazine_nyt_pause"],
+         "The lyric's four known errors: V2b, V2d and V1g, found by Claude and the M5 audits (decisions 33), and V2f, "
+         "found by the human's fact check (human interventions 28, decisions 39)."),
     ]
     items = [i for s in E["sections"] for i in s["items"]]
     assert len(items) == len(ERRATA), "the errata slip changed: update ERRATA in scripts/sources.py"

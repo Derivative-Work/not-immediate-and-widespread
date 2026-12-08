@@ -1202,3 +1202,24 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - **`METADATA.md`:**
   - **Intervention count:** 27 (human interventions 27 was logged after decisions 38's commit).
   - **New checklist line:** the migrate Short opens on B7.
+
+## 42. 2026-12-08 — Note V2f and the errata slip after the human's NYT check: regenerated, stills (CPU)
+
+- **Changes:** decisions 39. They are in `config/surtitles.json` (V2f), `config/endcards.json` (the fourth erratum),
+  `remotion/src/components/EndCards.tsx` (the slip's gaps) and `scripts/sources.py`.
+- **Checks and regeneration:**
+  - `.venv/bin/python -I scripts/surtitles_check.py`: 39 cards, 45 quotes, 0 problems. V2f now has no quote; its
+    window, song 85.80–90.04 s, is unchanged.
+  - `.venv/bin/python -I scripts/sources.py`: `docs/sources.md`, 38 notes shown, 45 quotes, 11 errata lines.
+  - `.venv/bin/python -I scripts/audit_prompt.py`: `docs/audit_prompt.md`, 42,496 characters.
+  - `npx tsc --noEmit -p ..` passes.
+- **Stills** (`cd remotion && npx remotion bundle --out-dir=<scratch>`, then `npx remotion still <bundle> Edit
+  ../renders/m6_tests/edit_<f>.png --frame=<f>`; logs `log/render_logs/v2f_errata_*.out`):
+  - **`edit_3413.png`** (song 88.0 s): V2f, five lines and its credit. It fits its page at a legible size.
+  - **`edit_7900.png`:** the errata slip before the spacing change. Its last line, "The notes say so.", sits on the
+    sheet's border.
+  - **`edit_7900_r2.png` and `edit_7730_r2.png`:** after the change, the slip's text clears the border with room to
+    spare.
+  - **`short_telephone_f10.png`:** a Short-telephone frame, rendered by mistake while checking; kept.
+- **The Shorts:** frames 0, 4, 8 and 14 of the widespread Short (rc1) show V2g in the panel, not V2f, so no Short
+  needs re-rendering.

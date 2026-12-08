@@ -167,11 +167,11 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
    - Note: The FT's page is behind a bot check, so the card has no quotation marks: its words are as Decrypt and Bitcoin Magazine report them.
 19. **V2f** · ST09 · 1:51 · **REPORTED (UNCONFIRMED)**
    - Sung: “The N-Y-T heard N-S-A said pause the work and sit and wait!”
-   - Credit printed: The New York Times, Dec 3, 2026, via Bitcoin Magazine · not addressed by the NSA, OpenAI or Anthropic
-   - “tightly restricted to a small, dedicated team that coordinates closely with the spy agency.”  
-     <https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research> (bitcoinmagazine.com; saved: `docs/sources/bitcoinmagazine_nyt_pause.txt`)
-   - The production's words, not a quote: The NSA asked OpenAI and Anthropic to pause their cryptography research, which is now
-   - Note: The NYT's page loaded blank; secondary only. Nothing archived here from the NSA, OpenAI or Anthropic addresses it.
+   - Credit printed: Bitcoin Magazine (Dec 3) and Crypto Briefing (Dec 5), citing The New York Times, Dec 3, 2026 · not addressed by the NSA, OpenAI or Anthropic
+   - The production's words, not a quote: Reported, citing the NYT: the NSA asked OpenAI and Anthropic to pause their cryptography research and keep any further work to a small team working closely with the agency. The NYT’s article no longer says so, and records no correction.
+   - Also: <https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research> (bitcoinmagazine.com; saved: `docs/sources/bitcoinmagazine_nyt_pause.txt`)
+   - Also: <https://cryptobriefing.com/nsa-encryption-warning-bitcoin/> (cryptobriefing.com; saved: `docs/sources/cryptobriefing_cost_estimates.txt`)
+   - Note: Secondary only. The NYT's article (https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html) loaded blank here; on Dec 8 the human found it no longer reports the pause request or the restricted-team line, and shows no correction or change log (human interventions 28). Bitcoin Magazine reports both parts; Crypto Briefing only the small team. Until then the card quoted the line, from Bitcoin Magazine, and said the research "is now" restricted where the report says the NSA wanted it so (decisions 39). Nothing archived here from the NSA, OpenAI or Anthropic addresses it.
 20. **V2g** · ST10 · 1:55 · **REPORTED**
    - Sung: “Britain's N-C-S-C weighed in, no math named, plain and solid: / "That discovery is new, and that discovery is valid!"”
    - Credit printed: Ollie Whitehouse, NCSC CTO, to journalists · Dec 3, 2026, as reported by The Record and the FT
@@ -391,11 +391,12 @@ Every word on stage is set in code (the generated boards are blank). Each sits u
    - The production's record: the planning chat and human interventions 1. No reason was given for the stop.
 10. One lyric change: “fifty grand” became “fifty K” after the music generator refused it, saying it matched an artist’s name.
    - Human interventions 1; Suno's refusal as the planning chat records it.
-11. Recorded before the checks, three lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; and no report was found that “merged the two”. The notes say so.
+11. Recorded before the checks, four lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; no report was found that “merged the two”; and the NYT’s article no longer says the NSA asked for a pause. The notes say so.
    - <https://www.anthropic.com/news/joint-statement-post-quantum-cryptography> (anthropic.com; saved: `docs/sources/anthropic_2026-12-02_joint_statement_pqc.txt`)
    - <https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o> (groups.google.com; saved: `docs/sources/ccadb_chrome_p256_notice.txt`)
    - <https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer> (theguardian.com; saved: `docs/sources/guardian_2026-11-30_explainer.txt`)
-   - The lyric's three known errors, found by Claude and the M5 audits (decisions 33): V2b, V2d, V1g.
+   - <https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research> (bitcoinmagazine.com; saved: `docs/sources/bitcoinmagazine_nyt_pause.txt`)
+   - The lyric's four known errors: V2b, V2d and V1g, found by Claude and the M5 audits (decisions 33), and V2f, found by the human's fact check (human interventions 28, decisions 39).
 
 ## Not claims
 

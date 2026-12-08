@@ -959,3 +959,17 @@ The human's mix and request: human interventions 14. Measurements and commands: 
     flags, with about 20 Suno staff email addresses as their owners, and its bot-detection and billing responses.
 - Taking either out of the public repository means removing it from the history before it is published. That is
   the human's call.
+
+## 46. 2026-12-08 — Correction to decisions 45: the Suno captures' raw responses were never committed
+
+- **Wrong in decisions 45:** its second item for the human, and the hCaptcha line, describe files that aren't in the
+  repository. `.gitignore` keeps `docs/suno*/resp_*.json` and `page.html` out of git. The Suno files tracked are
+  `clip.json`, `lyrics.txt` and `page.txt` for each take. No tracked file, and no file in any past commit, holds a
+  Suno staff address (`git grep` over every revision).
+- **Left for the human:** the cited pages' saved copies, 74 files plus `index.json` in `docs/sources/`, all in the
+  history. By kind:
+  - 23 news reports;
+  - 13 X posts;
+  - 12 lab and company pages;
+  - 15 government pages and Federal Register searches;
+  - 11 others (Aaronson's blog, a forum, a paper, Wikipedia).

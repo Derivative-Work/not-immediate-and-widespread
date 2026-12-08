@@ -1,7 +1,7 @@
 // The end cards (brief, Program insert; decisions 27, 28): after the scene's fade, under the instrumental, the
 // Society's printed programme on a table, shot from above by the same camcorder: its credits page, with the
 // understudy slip and the errata slip tucked in under its edge; then the errata slip on its own, as someone takes it
-// out to read. (The understudy slip is the pre-show's card now, over the hall: components/Announcement.tsx.) The
+// out to read; then the series' card, as Ration Your RAM's last card (human interventions 31). (The understudy slip is the pre-show's card now, over the hall: components/Announcement.tsx.) The
 // words are the brief's (config/endcards.json); a placeholder the human hasn't filled yet prints in red. The table is
 // made in code (feTurbulence grain), lit by one lamp; the type is the company's own; hedera ornaments as on the
 // programme. Sheet, Head and Ink are shared with the announcement's cards.
@@ -131,6 +131,24 @@ const Errata: React.FC = () => {
   );
 };
 
+/** The series' card (human interventions 31): its name and its links, as Ration Your RAM's last card, on the table
+ * above the middle, so YouTube's end-screen elements can sit on the table below it. */
+const Series: React.FC = () => {
+  const C = E.series;
+  return (
+    <Sheet w={1080} h={430} x={960} y={390} rot={-1.2} paper={P.paper}>
+      <div style={{position: 'absolute', inset: '50px 60px', display: 'flex', flexDirection: 'column', alignItems: 'center',
+        justifyContent: 'center', textAlign: 'center'}}>
+        <div style={{fontSize: 66, fontWeight: 700, letterSpacing: 8, textTransform: 'uppercase', lineHeight: 1,
+          whiteSpace: 'nowrap'}}>{C.title}</div>
+        <div style={{display: 'flex', flexDirection: 'column', gap: 10, fontSize: 34, marginTop: 34}}>
+          {C.socials.map((s: string) => <div key={s}>{s}</div>)}
+        </div>
+      </div>
+    </Sheet>
+  );
+};
+
 /** Frame 0 is the end of the scene's fade and its tail. */
 export const EndCards: React.FC = () => {
   const f = useCurrentFrame();
@@ -149,7 +167,7 @@ export const EndCards: React.FC = () => {
   const total = E.cards.reduce((a: number, c: any) => a + c.dur_s, 0);
   const out = interpolate(t, [total - E.fade_out_s, total], [1, 0], clamp);
   const inn = i === 0 ? interpolate(u, [0, 0.5], [0, 1], clamp) : 1;
-  const Show = {programme: Programme, errata: Errata}[card.show as 'programme'];
+  const Show = {programme: Programme, errata: Errata, series: Series}[card.show as 'programme'];
   return (
     <div style={{position: 'absolute', inset: 0, opacity: Math.min(out, inn), overflow: 'hidden', background: '#000'}}>
       <div style={{position: 'absolute', inset: 0, transform: `translate(${dx}px, ${dy}px) scale(${z})`, transformOrigin: '50% 50%'}}>

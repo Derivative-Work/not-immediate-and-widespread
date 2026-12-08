@@ -99,14 +99,21 @@ const Leaf: React.FC<{page: Page}> = ({page}) => {
   const [w, h] = P.size as [number, number];
   if (!page.card) {
     const [a, b, c] = P.cover as string[];
+    const foot = (P.cover_foot ?? []) as string[];   // the repository (human interventions 31)
     return (
       <Paper>
         <div style={{display: 'flex', flexDirection: 'column', height: '100%', alignItems: 'center', justifyContent: 'center',
-          textAlign: 'center', gap: 10}}>
+          textAlign: 'center', gap: 10, paddingBottom: foot.length ? 62 : 0, boxSizing: 'border-box'}}>
           <div style={{fontSize: 22, letterSpacing: 3, textTransform: 'uppercase'}}>{a}</div>
           <Head text={b} size={18} />
           <div style={{fontSize: 52, fontWeight: 700, lineHeight: 1.04}}>{c}</div>
         </div>
+        {foot.length ? (
+          <div style={{position: 'absolute', left: 0, right: 0, bottom: 30, textAlign: 'center', fontSize: 19,
+            lineHeight: 1.3}}>
+            {foot.map((l) => <div key={l}>{l}</div>)}
+          </div>
+        ) : null}
       </Paper>
     );
   }

@@ -1,5 +1,5 @@
 {
- "_doc": "M4: the end cards (brief, Program insert and Pre-show announcement and understudy slip; decisions 27): the Society's printed programme, its credits page, with the understudy slip (now the announcement's card: config/announcement.json) and the errata slip tucked inside, shot from above on a table after the scene's fade, under the human's instrumental, by the same camcorder (remotion/src/components/EndCards.tsx). The words are the brief's. The 'placeholders' (in square brackets, as the brief has them; FLUX.2 [dev] is a model's name, not one) are what the human fills (the creator's name, the second auditor and the auditors' makers, after M5), printed in red until then so it can't pass unseen. All are filled since M5 (human interventions 23, decisions 34); the list stays as a guard. 'cards': each shot's length in seconds, in order (the programme's 10.1 s puts the cut to the errata on a beat of the instrumental: production log 28). 'lead_in_s': the black between the scene's fade (and its tail) and the first card. 'fade_out_s': the last card's fade to black, and the human's mix fades with it (human interventions 14).",
+ "_doc": "M4: the end cards (brief, Program insert and Pre-show announcement and understudy slip; decisions 27): the Society's printed programme, its credits page, with the understudy slip (now the announcement's card: config/announcement.json) and the errata slip tucked inside, shot from above on a table after the scene's fade, under the human's instrumental, by the same camcorder (remotion/src/components/EndCards.tsx). The words are the brief's. The 'placeholders' (in square brackets, as the brief has them; FLUX.2 [dev] is a model's name, not one) are what the human fills (the creator's name, the second auditor and the auditors' makers, after M5), printed in red until then so it can't pass unseen. All are filled since M5 (human interventions 23, decisions 34); the list stays as a guard. 'cards': each shot's length in seconds, in order (the programme's 10.1 s puts the cut to the errata on a beat of the instrumental: production log 28; the errata's 22.04 s puts the cut to the series card on the beat at instrumental 37.29 s). 'series': the last card, as Ration Your RAM's: the series' name and its links (human interventions 31), long enough for YouTube's end screen (5 s at least). 'lead_in_s': the black between the scene's fade (and its tail) and the first card. 'fade_out_s': the last card's fade to black, and the human's mix fades with it (human interventions 14).",
  "lead_in_s": 0.5,
  "fade_out_s": 2.0,
  "cards": [
@@ -9,9 +9,20 @@
   },
   {
    "show": "errata",
-   "dur_s": 22
+   "dur_s": 22.04
+  },
+  {
+   "show": "series",
+   "dur_s": 5
   }
  ],
+ "series": {
+  "title": "Derivative Work",
+  "socials": [
+   "youtube.com/@DerivativeWork",
+   "github.com/Derivative-Work"
+  ]
+ },
  "programme": {
   "society": "The Much Hedging Amateur Operatic Society",
   "title": "(Not) Immediate and Widespread",

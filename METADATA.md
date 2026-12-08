@@ -8,9 +8,10 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
   interventions 30, decisions 42).
 - **Release candidates:** the main video and the "migrate" Short are rc2; the "widespread" and "telephone" Shorts
   are rc1. rc2 is rc1 with the changed stretches re-rendered and spliced in, losslessly, at rc1's keyframes:
-  - **Main video:** the planning-chat card's highlight, notes V2f and B7, the credits page and the errata slip.
+  - **Main video:** the planning-chat card's highlight, the repository on the programme's cover, notes V2f and B7,
+    the credits page and the errata slip, and a new last card, the series' (5 s longer: 4:44.3).
   - **"migrate" Short:** its first 250 frames (B7).
-  - Decisions 39–42, production log 43. A later change to a note or a card can be patched the same way
+  - Decisions 39–44, production log 43. A later change to a note or a card can be patched the same way
     (`scripts/render_patch.py`). A change to the cut means a full render (`scripts/render_final.sh`; 4 h 36 min for
     the main video).
 - **The news was rechecked on 2026-12-08** (M6, the brief's three items; decisions 42). The notes and the
@@ -26,7 +27,7 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
 - **Make the repository public.** Every description links to
   https://github.com/Derivative-Work/not-immediate-and-widespread, which is private until then.
 - **Intervention count.** Update the number in the main description (`grep -c '^## ' log/human_interventions.md`;
-  30 on 2026-12-08).
+  31 on 2026-12-08).
 - **Settled on 2026-12-08** (human interventions 29, decisions 40):
   - **End cards:** both now say the sources are "linked in the description" (the credits page and the errata
     slip). The description links the full list, [`docs/sources.md`](docs/sources.md); all 54 pages are too many
@@ -41,7 +42,7 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
 
 ## Main video (16:9, 2560×1440, 30 fps)
 
-**File:** `renders/final/not-immediate-and-widespread_1440p_rc2.mp4` (4:39.3, 1.6 GB; production log 43).
+**File:** `renders/final/not-immediate-and-widespread_1440p_rc2.mp4` (4:44.3, 1.6 GB; production log 43).
 Captions: `subtitles/sitting-on-it.en.srt`. Thumbnail: one of three, `renders/thumbnails/thumb_{A,B,C}.png` (options below).
 
 ### Title
@@ -76,7 +77,7 @@ So the Much Hedging Amateur Operatic Society, a village company that doesn't exi
 WHO HAS A STAKE
 Anthropic is a party to this story: its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers. Its staff and Claude also feature in the backstory, and the FT reported, unconfirmed, that about six Anthropic engineers are embedded at the NSA. Claude, Anthropic's model, researched the story, wrote the programme's notes and audited the song; Claude Code made the video. Claude stepped aside as lyricist, citing a conflict of interest. A later request for a Claude draft was stopped by an automated safety system, and no reason was given. So the words are Gemini's (Google), revised by the creator. Google is in the story too: Chrome's P-256 change, its own factoring papers, and Gemini reportedly helped guess the lattice paper's title. OpenAI is the other discovering lab. ChatGPT, Copilot and Gemini also audited the song; Microsoft and Google are among the nine companies in the Dec 2 call for faster migration. The creator worked at Microsoft from 2014 to 2017.
 
-The creator voiced the Stage Manager, mixed the sound, picked the takes and ran the outside audits. All 30 interventions are logged, with every prompt:
+The creator voiced the Stage Manager, mixed the sound, picked the takes and ran the outside audits. All 31 interventions are logged, with every prompt:
 https://github.com/Derivative-Work/not-immediate-and-widespread
 
 CHAPTERS
@@ -144,7 +145,7 @@ Not Immediate and Widespread, Factoring in P, post-quantum cryptography, PQC, RS
 | License | Standard YouTube License. YouTube's only Creative Commons option is CC BY, which would drop the NC-SA terms; the description states the licence instead. |
 | Thumbnail | Pick one of the three below (PNG, 1280×720, each under YouTube's 2 MB). |
 | Chapters | From the description (first at 0:00, each 10 s or longer; the shortest is the pre-show, 32 s). |
-| End screen | Over the errata slip's last 15 s, from 4:24 to the end. The slip fills the middle of the frame (about 20–74% of its width): put Subscribe in the strip of table on the left and one video on the blank page at the right, and check in Studio's preview that neither covers the slip's text. The last 2 s fade to black. |
+| End screen | Over the series card, the last 5 s (from 4:39.3), YouTube's shortest. The card sits above the middle of the frame; put Subscribe and one video on the table below it, and check in Studio's preview that neither covers the card's links. The errata slip before it stays clear. The last 2 s fade to black. |
 | Comments | Open. |
 | Visibility | Unlisted for a check pass, then public. |
 

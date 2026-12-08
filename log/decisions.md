@@ -880,3 +880,30 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   NAME.".
 - **Checked:** no logo; the faces are the generated cast, which the human's frame check covered (human interventions
   30); no word says anything is broken. A is suggested; the human picks at upload.
+
+## 44. 2026-12-08 — The repository on the programme's cover; the series card; a longer rc2
+
+- **Context:** human interventions 31.
+- **The programme's cover** (`config/look.json` `playbill.cover_foot`, `Playbill.tsx`): two lines at its foot,
+  "Notes, sources and the production log:" and "github.com/Derivative-Work/not-immediate-and-widespread". The cover
+  is up from the song's start (0:25.8, frame 773) until the first note's page has turned (frame 985), about 7 s. The
+  title block moves up to make room. The easel sign was the other title, but it is in nearly every frame (a full
+  render) and too small for a 55-character address. A printed card held up first was the agent's suggestion, which the
+  human's clarification replaced.
+- **The series card** (`config/endcards.json` `series`, `EndCards.tsx`): after the errata slip, as Ration Your RAM's
+  last card: "DERIVATIVE WORK", then "youtube.com/@DerivativeWork" and "github.com/Derivative-Work". It is a printed
+  card on the same table, above the middle, for 5 s. That is YouTube's shortest end screen, so its elements can sit on
+  the table below the card and leave the errata slip clear. The end cards' 2 s fade, with the mix, moves to it.
+- **The errata slip** holds 22.04 s (was 22), so the cut to the series card falls on the instrumental's beat at
+  37.29 s (librosa, 136 bpm, as production log 28 found for the cut to the slip).
+- **Length:** the video is 8,529 frames, 4:44.3, 151 frames longer. The mix runs to 429.8 s, so the instrumental
+  plays on under the new card.
+- **rc2:**
+  - `scripts/render_patch.py --frames=8529`: the last stretch runs on to the new end. The sound is the composition's
+    own, rendered by Remotion and encoded AAC 320 kbit/s as the release renders', since rc1's is shorter and fades
+    at the old end.
+  - The stretches: 250–1230 (the planning-chat card's highlight and the cover; it replaces the 250–980 piece, now in
+    `archive/renders/patch/`), V2f's and B7's (already rendered), and 7310 to the end.
+  - The Shorts don't change: none shows the cover or the end cards. The "migrate" Short is patched for B7 only
+    (decisions 42).
+- **`METADATA.md`:** the length, the end screen (over the series card, the last 5 s) and the release candidates.

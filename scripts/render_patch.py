@@ -15,9 +15,14 @@ and splices them into the earlier render without re-encoding the rest.
    - the video's timestamps against the base's (the same list: the picture stays where it was against the sound);
    - a full decode with no errors.
    Then run scripts/av_check.py on the output.
+6. A longer composition (--frames=N, its frame count, more than the base's: decisions 44): the stretch that reaches
+   the base's end runs on to the composition's end, and the sound can't be the base's (it is shorter, and its fade
+   is at the old end), so the composition's own sound is rendered (Remotion, --codec=wav) and encoded as the release
+   renders' is (AAC, 320 kbit/s). The checks then hold for the base's frames and timestamps, and the extra frames
+   must follow at 1/30 s.
 
-Usage: .venv/bin/python -I scripts/render_patch.py <base.mp4> <out.mp4> <tag> <composition> <scale> <a-b> [<a-b> ...]
-       (a-b: first and last changed frame, inclusive, on the composition's timeline)
+Usage: .venv/bin/python -I scripts/render_patch.py <base.mp4> <out.mp4> <tag> <composition> <scale> [--frames=N]
+       <a-b> [<a-b> ...]   (a-b: first and last changed frame, inclusive, on the composition's timeline)
 """
 import json
 import subprocess
@@ -69,19 +74,27 @@ def framemd5(path):
 
 
 def main():
-    base, out, tag, comp, scale = Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5]
-    wanted = [tuple(int(v) for v in r.split("-")) for r in sys.argv[6:]]
+    args = sys.argv[1:]
+    longer = [a for a in args if a.startswith("--frames=")]
+    args = [a for a in args if not a.startswith("--frames=")]
+    base, out, tag, comp, scale = Path(args[0]), Path(args[1]), args[2], args[3], args[4]
+    wanted = [tuple(int(v) for v in r.split("-")) for r in args[5:]]
     total = nframes(base)
+    new_total = int(longer[0].split("=")[1]) if longer else total
+    assert new_total >= total, "a shorter composition can't be patched"
     keys = keyframes(base)
     spans = []
     for a, b in sorted(wanted):
         lo = max(k for k in keys if k <= a)
         hi = min([k for k in keys if k > b] + [total])
+        if hi == total:
+            hi = new_total                                 # the last stretch runs on to the composition's end
         if spans and lo <= spans[-1][1]:
             spans[-1] = (spans[-1][0], max(hi, spans[-1][1]))
         else:
             spans.append((lo, hi))
-    print(f"{base.name}: {total} frames, {len(keys)} keyframes; patching "
+    assert new_total == total or spans[-1][1] == new_total, "a longer composition needs a stretch to its end"
+    print(f"{base.name}: {total} frames, {len(keys)} keyframes; the composition {new_total}; patching "
           + ", ".join(f"{a}-{b - 1} ({b - a} frames)" for a, b in spans))
 
     PATCH.mkdir(parents=True, exist_ok=True)
@@ -104,12 +117,14 @@ def main():
 
     with tempfile.TemporaryDirectory(dir=PATCH) as tmp:
         tmp = Path(tmp)
-        cuts = sorted({x for s in spans for x in s} - {0, total})
+        cuts = sorted({x for s in spans for x in s} - {0, total, new_total})
         run(["ffmpeg", "-v", "error", "-nostdin", "-i", str(base), "-map", "0:v:0", "-c", "copy", "-f", "segment",
              "-segment_frames", ",".join(map(str, cuts)), "-reset_timestamps", "1", str(tmp / "base_%03d.mp4")])
         bounds = [0] + cuts + [total]
         parts = []
         for i, (a, b) in enumerate(zip(bounds, bounds[1:])):
+            if b == total and (a, new_total) in pieces:
+                b = new_total
             src = pieces.get((a, b), tmp / f"base_{i:03d}.mp4")
             n = nframes(src)
             assert n == b - a, f"piece {a}-{b - 1}: {n} frames, expected {b - a} (the split missed a keyframe)"
@@ -118,26 +133,41 @@ def main():
         run(["ffmpeg", "-v", "error", "-nostdin", "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"),
              "-c", "copy", str(tmp / "video.mp4")])
         part = out.with_suffix(".part.mp4")
-        run(["ffmpeg", "-v", "error", "-nostdin", "-i", str(tmp / "video.mp4"), "-i", str(base), "-map", "0:v:0",
-             "-map", "1:a:0", "-c", "copy", "-movflags", "+faststart", str(part)])
+        if new_total == total:
+            run(["ffmpeg", "-v", "error", "-nostdin", "-i", str(tmp / "video.mp4"), "-i", str(base), "-map", "0:v:0",
+                 "-map", "1:a:0", "-c", "copy", "-movflags", "+faststart", str(part)])
+        else:
+            wav = PATCH / f"{tag}_audio.wav"
+            if not wav.exists():
+                with open(ROOT / f"log/render_logs/patch_{tag}_audio.out", "w") as fh:
+                    subprocess.run(["npx", "remotion", "render", comp, str(wav.with_suffix(".part.wav")), "--codec=wav",
+                                    f"--concurrency={CONC}"], cwd=ROOT / "remotion", check=True, stdout=fh,
+                                   stderr=subprocess.STDOUT)
+                wav.with_suffix(".part.wav").rename(wav)
+            run(["ffmpeg", "-v", "error", "-nostdin", "-i", str(tmp / "video.mp4"), "-i", str(wav), "-map", "0:v:0",
+                 "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", str(part)])
+            print(f"  the composition's own sound: {wav.relative_to(ROOT)}, encoded AAC 320 kbit/s")
 
     n = nframes(part)
-    assert n == total, f"{part.name}: {n} frames, expected {total}"
+    assert n == new_total, f"{part.name}: {n} frames, expected {new_total}"
     errors = subprocess.run(["ffmpeg", "-v", "error", "-nostdin", "-i", str(part), "-f", "null", "-"],
                             capture_output=True, text=True).stderr.strip()
     assert not errors, f"decode errors: {errors[:500]}"
     ts_got, ts_want = pts(part), pts(base)
-    assert ts_got == ts_want, (f"the timestamps differ from the base's (first at frame "
-                               f"{next(i for i, (x, y) in enumerate(zip(ts_got, ts_want)) if x != y)})")
+    assert ts_got[:total] == ts_want, (f"the timestamps differ from the base's (first at frame "
+                                       f"{next(i for i, (x, y) in enumerate(zip(ts_got, ts_want)) if x != y)})")
+    steps = [round(y - x, 1) for x, y in zip(ts_got[total - 1:], ts_got[total:])]
+    assert all(abs(s - 1000 / FPS) < 0.2 for s in steps), f"the extra frames aren't 1/{FPS} s apart: {steps[:5]}"
     got, want = framemd5(part), framemd5(base)
-    for (a, b), p in pieces.items():
-        want[a:b] = framemd5(p)
+    for (a, b), p in sorted(pieces.items(), reverse=True):   # the last first: it may be longer than what it replaces
+        want[a:min(b, total)] = framemd5(p)
     bad = [i for i, (x, y) in enumerate(zip(got, want)) if x != y]
-    assert len(got) == total and not bad, f"{len(bad)} frames differ from their source, first {bad[:5]}"
+    assert len(got) == len(want) == new_total and not bad, f"{len(bad)} frames differ from their source, first {bad[:5]}"
     part.rename(out)
     changed = sum(b - a for a, b in spans)
-    print(json.dumps({"out": str(out), "frames": total, "re-rendered": changed,
-                      "copied from base": total - changed, "framemd5": "every frame matches its source",
+    print(json.dumps({"out": str(out), "frames": new_total, "re-rendered": changed,
+                      "copied from base": new_total - changed, "sound": "the base's" if new_total == total
+                      else "the composition's, rendered", "framemd5": "every frame matches its source",
                       "decode errors": 0}))
 
 

@@ -1,0 +1,47 @@
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Bundling 6%
+Bundling 25%
+Bundling 31%
+Bundling 54%
+Bundling 65%
+Bundling 71%
+Bundling 76%
+Bundling 81%
+Bundling 87%
+Bundling 92%
+Bundling 98%
+Bundling 100%
+Getting composition
+Composition          Edit
+Codec                h264
+Output               /home/antiai-aiclub/Projects/sitting-on-it/renders/final/patch/rc2_07310_08377.part.mp4
+Concurrency          10x
+Rendered 0/1068
+Rendered 1/1068, time remaining: 5h 13m 21s
+Rendered 2/1068, time remaining: 2h 36m 57s
+Rendered 3/1068, time remaining: 1h 44m 36s
+Rendered 4/1068, time remaining: 1h 18m 24s
+Rendered 5/1068, time remaining: 1h 6m 42s
+Rendered 6/1068, time remaining: 56m 33s
+Rendered 7/1068, time remaining: 48m 26s
+Rendered 8/1068, time remaining: 42m 21s
+Rendered 9/1068, time remaining: 38m 17s
+Rendered 10/1068, time remaining: 34m 26s

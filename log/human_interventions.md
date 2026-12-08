@@ -338,3 +338,25 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   weakness in elliptic-curve cryptography; the brief's rule is that nothing on stage says an algorithm or curve is
   broken): where should it go? The human chose "Description only (Recommended)".
 - **Effect:** decisions 42.
+
+## 31. 2026-12-08 — The repository on the programme's cover; a series end card; the NYT's Dec 7 article
+
+- **What:** "two more in addition to the open news and Federal Register checks: on the title card at the beginning,
+  put the link to this repository; add one more end card (the "Derivative Work" and socials link, like in Ration
+  Your RAM)".
+- **Asked** where the link should go, taking the easel sign as the title card: on the easel all night, or a printed
+  card held up first. The human chose "Printed title card first (Recommended)", then clarified: "no, not the easel
+  sign: the cover of the program (roughly 27s in)".
+- **The NYT's Dec 7 article** (https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html; bot-blocked
+  for the agent): the human pasted its text "as of now" (Dec 8). Not saved in `docs/sources/` (the human's copy of a
+  paywalled page, and nothing on screen rests on it). What the description's Dec 7 line rests on:
+  - "Leading artificial intelligence models recently identified a weakness on a common encryption standard used
+    widely on the internet, according to people with knowledge of the matter".
+  - "The encryption standard, known as elliptic curve cryptography".
+  - "It could not be determined how severe the newly discovered weakness in elliptic curve cryptography is".
+  - "Asked for comment, Anthropic and OpenAI representatives did not address the discovery at issue and instead
+    referred to a joint statement".
+  - It restates the Dec 3 report's other half, that the NSA asked the labs "to ensure that any further work on the
+    topic be tightly restricted to a small, dedicated team that coordinates closely with the spy agency", but not the
+    pause. It also relays Reuters' Dec 6 report.
+- **Effect:** decisions 44. The description's Dec 7 line stands as written (decisions 42).

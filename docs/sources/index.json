@@ -1,0 +1,202 @@
+{
+ "_doc": "The archive's index: each saved page's stem (docs/sources/<stem>.txt, .html, .pdf or .json) and the address it was saved from, read from the page's own canonical link where it has one and otherwise from docs/surtitle_sources.md. Saved 2026-12-07 with scripts/fetch_page.mjs (production log 11); 'note' says when the saved copy is not the page. scripts/sources.py reads it to link every programme note to its page.",
+ "aaronson_2026-11-23_p10359": {
+  "url": "https://scottaaronson.blog/?p=10359"
+ },
+ "aaronson_2026-11-24_p10362": {
+  "url": "https://scottaaronson.blog/?p=10362"
+ },
+ "aaronson_2026-11-25_p10379": {
+  "url": "https://scottaaronson.blog/?p=10379"
+ },
+ "aaronson_2026-11-30_p10405": {
+  "url": "https://scottaaronson.blog/?p=10405"
+ },
+ "aaronson_2026-12-02_p10430": {
+  "url": "https://scottaaronson.blog/?p=10430"
+ },
+ "aaronson_2026-12-05_p10454": {
+  "url": "https://scottaaronson.blog/?p=10454"
+ },
+ "anthropic_2026-12-02_joint_statement_pqc": {
+  "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+ },
+ "anthropic_formal_math": {
+  "url": "https://github.com/anthropics/formal-math"
+ },
+ "anthropic_formal_math_lattices": {
+  "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+ },
+ "anthropic_lattice_papers": {
+  "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+  "note": "the four PDFs in the repository's lattices/papers/, with their pdftotext"
+ },
+ "axios_2026-12-03_eight_firms": {
+  "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+  "note": "bot check: the saved page has no article"
+ },
+ "bitcoinmagazine_2026-12-04_below_50000": {
+  "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000"
+ },
+ "bitcoinmagazine_nyt_pause": {
+  "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research"
+ },
+ "ccadb_chrome_p256_notice": {
+  "url": "https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o"
+ },
+ "cirg_statement_1": {
+  "url": "https://cirg.org/statements/1/"
+ },
+ "cisa_2026-12-02_joint_statement": {
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+ },
+ "cognition_2026-09_rsa260": {
+  "url": "https://cognition.com/blog/factoring-rsa-260"
+ },
+ "computerweekly_2026-12_ncsc": {
+  "url": "https://www.computerweekly.com/news/366655660/AI-discoveries-pose-national-security-threat-to-encryption-says-NCSC"
+ },
+ "cryptobriefing_2026-12-04_bunz_12m": {
+  "url": "https://cryptobriefing.com/bunz-elliptic-curve-attack-12m-cost/"
+ },
+ "cryptobriefing_cost_estimates": {
+  "url": "https://cryptobriefing.com/nsa-encryption-warning-bitcoin/"
+ },
+ "cryptobriefing_glassnode_9b": {
+  "url": "https://cryptobriefing.com/bitcoin-holders-realize-9b-losses-glassnode/"
+ },
+ "decrypt_ft_rsa2048": {
+  "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption"
+ },
+ "eo14412_fr_2026-06-25": {
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-25/pdf/2026-12909.pdf",
+  "note": "the PDF and its pdftotext"
+ },
+ "federalregister_2026-12-07_public_inspection": {
+  "url": "https://www.federalregister.gov/public-inspection/current",
+  "note": "the API's current public inspection list, saved Dec 7 (filings updated Dec 4)"
+ },
+ "federalregister_2026-12-07_search_far_since_nov1": {
+  "url": "https://www.federalregister.gov/",
+  "note": "API search: documents matching \"Federal Acquisition Regulation\", published on or after Nov 1, 2026 (3 results)"
+ },
+ "federalregister_2026-12-07_search_post-quantum": {
+  "url": "https://www.federalregister.gov/",
+  "note": "API search: documents matching \"post-quantum\", published on or after June 22, 2026 (5 results)"
+ },
+ "fortune_musk_rsa_rumor": {
+  "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/"
+ },
+ "glassnode_telegram_2026-12-07": {
+  "url": "https://t.me/s/glassnode",
+  "note": "Glassnode's public Telegram channel, saved Dec 7"
+ },
+ "google_blog_chrome_p256": {
+  "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+ },
+ "guardian_2026-11-28_could_ai_break_encryption": {
+  "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity"
+ },
+ "guardian_2026-11-30_anthropic_to_announce": {
+  "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+ },
+ "guardian_2026-11-30_explainer": {
+  "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer"
+ },
+ "guardian_2026-12-03_joint_statement": {
+  "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+ },
+ "incrypted_roberts_denial": {
+  "url": "https://incrypted.com/en/openai-denied-rumors-of-breakthrough-in-cracking-bitcoin-cryptography/"
+ },
+ "joint_statement_anthropic_2026-12-05": {
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+ },
+ "joint_statement_openai_2026-12-05": {
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+ },
+ "kingy_2026-11-22_factoring_rumor": {
+  "url": "https://kingy.ai/blog/polynomial-time-factoring/"
+ },
+ "mersenneforum_2026-11-12_rsa270": {
+  "url": "https://www.mersenneforum.org/node/1125296/page3#post1130660",
+  "note": "bot check: the saved page has no post"
+ },
+ "mittr_2026-11-30_explain_ai_threat_encryption": {
+  "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+ },
+ "ncsc_2026-12_urgent_action_pqc": {
+  "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
+ },
+ "nsa_2026-12-01_csa_immediate_actions_pqc": {
+  "url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
+  "note": "HTTP 403: not saved (the .403.html is the error page)"
+ },
+ "nsa_2026-12-02_release": {
+  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+ },
+ "omb_m-26-15": {
+  "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+  "note": "the PDF and its pdftotext"
+ },
+ "openai_2026-12-02_joint_statement_pqc": {
+  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+ },
+ "saweis_2026-09-19_rsa896": {
+  "url": "https://saweis.net/posts/rsa-896.html"
+ },
+ "symbolic_2026-12-02_interim": {
+  "url": "https://symbolic.software/blog/2026-12-02-post-quantum-transition/"
+ },
+ "therecord_2026-12-03_uk_ncsc": {
+  "url": "https://therecord.media/uk-cryptography-cyber-encryption"
+ },
+ "tomshardware_2026-06_nsa_anthropic_engineers": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nsa-using-clause-mythos-for-offensive-cyber-operations-report-claims-says-half-a-dozen-anthropic-engineers-embedded-inside-the-agency"
+ },
+ "valsorda_nsa_advisory": {
+  "url": "https://words.filippo.io/nsa-advisory/"
+ },
+ "wikipedia_rsa_numbers": {
+  "url": "https://en.wikipedia.org/wiki/RSA_numbers"
+ },
+ "x_andrensobol_2026-11-29": {
+  "url": "https://x.com/andrENsobol/status/2127170381324890337"
+ },
+ "x_andrewcurran_2026-11-25_crack_rsa": {
+  "url": "https://x.com/AndrewCurran_/status/2125589468786909510"
+ },
+ "x_andrewcurran_2026-11-26_rumors_list": {
+  "url": "https://x.com/AndrewCurran_/status/2126075530785276195"
+ },
+ "x_anthropicai_2026-11-30_lattice_papers": {
+  "url": "https://x.com/AnthropicAI/status/2127538548119339339"
+ },
+ "x_danintheory_2026-12-04_denial": {
+  "url": "https://x.com/danintheory/status/2128996152158904401"
+ },
+ "x_elonmusk_2026-11-29_reply": {
+  "url": "https://x.com/elonmusk/status/2127095392907248028"
+ },
+ "x_guillemet_2026-12-05_cost": {
+  "url": "https://x.com/P3b7_/status/2129152247799947571"
+ },
+ "x_intangiblecoins_2026-11-28_chain_trace": {
+  "url": "https://x.com/intangiblecoins/status/2126856274004353453"
+ },
+ "x_martinshkreli_2026-12-04_pbqp": {
+  "url": "https://x.com/MartinShkreli/status/2128941103760220336"
+ },
+ "x_martinshkreli_2026-12-05_reply": {
+  "url": "https://x.com/MartinShkreli/status/2129119717730472411"
+ },
+ "x_mixy1_2026-11-30_title_guess": {
+  "url": "https://x.com/_mixy1/status/2127374724791697629"
+ },
+ "x_trending_2026-11-27_rumors": {
+  "url": "https://x.com/i/trending/2125496391958921248"
+ },
+ "x_xenoimpulse_2026-11-21": {
+  "url": "https://x.com/Xenoimpulse/status/2124219890781605978"
+ }
+}

@@ -1,0 +1,136 @@
+# (Not) Immediate and Widespread
+
+**AI-generated satire. In production: not published.** A patter song about the "Factoring in P" rumours of
+November 2026, the cryptography findings two AI labs disclosed to governments without saying what they were, and the
+vague official statements around them. It is staged as the Much Hedging Amateur Operatic Society's one-night run (an
+invented village company) and filmed from the back of a parish hall on one locked camcorder. The production is
+visibly cheap, and that's the joke: institutions that won't show their work, staged by a company that can't afford to
+hide theirs. As in a real house, the surtitles on the bedsheet carry the words being sung, and the printed programme,
+held up in the front row, carries every source, date and evidence tier. Working name: Sitting On It.
+
+**Conflict of interest:** Anthropic is a party to this story. Its researchers are among the discoverers, it co-signed
+the labs' Dec 5 statement and it published the lattice papers the song mentions. Claude, Anthropic's model, researched
+the sources, wrote the brief and made the video through Claude Code. It stepped aside as lyricist, citing that
+conflict, so the words are Gemini's (Google), revised by the human. A later request for a Claude draft was stopped by
+an automated safety system, and no reason was given. The pre-show announcement and the end cards say so. Models from
+other labs will audit the plan, and every audit finding Claude rejects goes to the human.
+
+This repository is the production record. Claude Code produces the video. A human approves each milestone, made the
+Suno generations, voiced the Stage Manager, made the sound mix, picks the takes and will run the audits in the other
+labs' apps. Every human action is logged in the human's words in
+[`log/human_interventions.md`](log/human_interventions.md) (17 so far).
+
+**The production log and decisions are written by the agent and are a record of the work, not a statement of fact
+about any company or person:** where they discuss a fact, the programme's notes and their sources are the reference.
+
+## Where it stands (December 7, 2026)
+
+- **Done:** setup and timing (M0), the stills and the hall (M1), the section composites (M2), the motion (M3), and a
+  540p draft cut (M4, r1): every prop and word in place, the human's mix, the announcement's two cards, and the end
+  cards.
+- **Open:**
+  1. **The M4 gate:** seven questions for the human in [`docs/plan.md`](docs/plan.md) (the cut, the rumour notes'
+     words, the credits, the errata slip's NSA line and more).
+  2. **The r2 draft** is rendering, with the human's mix, the programme's explanations of five terms and the
+     officials' quotes in full.
+  3. **No singing where the track has none:** in the instrumental intro (ST02) the Herald visibly sings. New takes
+     are being generated, by prompt alone and with the song's audio as a condition (in progress).
+  4. **Then the checks (M5):** every quote against its primary page, every frame for real people and logos, the
+     sources still to find ([`docs/sources.md`](docs/sources.md) marks them **To source**), and the audits. Then
+     release day (M6): recheck the news and update the last notes.
+
+## How it was made
+
+| Stage | What | Tools |
+| --- | --- | --- |
+| Research | The rumour chain, the statements and the papers, each page saved on Dec 7 and every quote checked against its saved copy ([`docs/surtitle_sources.md`](docs/surtitle_sources.md), [`docs/sources/`](docs/sources/)) | Claude; headless Chrome |
+| Words | Written by Gemini from a lyric brief ([`docs/lyric_brief_v2.md`](docs/lyric_brief_v2.md)), revised by the human; one line changed after Suno refused it ([`lyrics/`](lyrics/)) | Gemini; a human |
+| Song | One Suno take, "The Rumor Mill" ([`docs/suno/`](docs/suno/)), as the human processed it, with its 11 stems for timing | Suno v6 |
+| Sound | The human's mix: the Stage Manager's pre-show announcement (the human's voice), the song, the applause and an instrumental cover under the end cards ([`docs/suno_instrumental/`](docs/suno_instrumental/), [`docs/sfx/`](docs/sfx/)) | Suno v6; Pixabay sound effects; a human |
+| Timing | Lyrics aligned to the vocal stem, beats tracked (about 136 bpm), the shots placed on the map ([`timing/map.json`](timing/map.json)); the mix aligned to the take by cross-correlation | WhisperX, librosa |
+| Stills | The hall (one plate, locked), the four sets, the cast and props, every sign blank | FLUX.2 [dev] in ComfyUI, on an NVIDIA GeForce RTX 5090 |
+| Clips | Moving shots from the section composites, each frame held to the hall so the camera never moves | LTX-2.3 image-to-video in ComfyUI |
+| Graphics and edit | Every word on screen: the surtitles keystoned into the bedsheet, the programme's pages, the words on props and placards, the pre-show cards, the end cards, the subtitles; the cut | Remotion 4 |
+| Checks | Every quote found in its saved page (`scripts/surtitles_check.py`); contact sheets of every render ([`review/`](review/)); audits by other labs' models (M5) | a script; a human; other labs' chat apps |
+| Human | Milestone approvals, the Suno takes, the Stage Manager's voice, the mix, the takes, the audits, every note | a human |
+
+## How it's staged
+
+- **The surtitles are the lyric,** one slide per sung line, on a bedsheet over the stage
+  ([`config/captions.json`](config/captions.json)).
+- **The programme is the evidence.** A spectator in the front row holds it up and turns a page as each claim is sung:
+  the quote, who said it and when, and its tier (RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT ·
+  PUBLISHED · VERIFIED, never rounded up). Quotes are verbatim from the primary page; four pages also explain a term
+  ([`config/surtitles.json`](config/surtitles.json)).
+- **No guessing on stage:** no prop, sign or note says any algorithm, curve or key size is broken. The generated
+  boards are blank; their words are set in code ([`config/props.json`](config/props.json),
+  [`config/placards.json`](config/placards.json)).
+- **No real people on stage,** no logos, and nothing from any existing production: people are named only in the
+  programme's notes, and newspapers only as plain text.
+- **The pre-show:** the Stage Manager's announcement over the PA, with the understudy slip and the planning-chat
+  exchange it refers to held up as cards ([`config/announcement.json`](config/announcement.json)).
+- **The end cards:** the Society's programme, its credits page and an errata slip of disclosures, under the
+  instrumental ([`config/endcards.json`](config/endcards.json)).
+
+## Sources
+
+[`docs/sources.md`](docs/sources.md) lists every factual claim on screen with the pages to check it against: each of
+the programme's 38 notes and its quotes, the pre-show cards, the words on props, and the errata slip line by line. It
+is generated by [`scripts/sources.py`](scripts/sources.py) from the configs that render the video, and it marks what
+is still to be sourced. The research notes behind it, with the discrepancies found between the brief, the lyric and
+the pages, are in [`docs/surtitle_sources.md`](docs/surtitle_sources.md).
+
+## Where things are
+
+- [`log/production_log.md`](log/production_log.md): every generation, analysis and render, with the command, inputs
+  and outputs.
+- [`log/human_interventions.md`](log/human_interventions.md): every human action, in the human's words.
+- [`log/decisions.md`](log/decisions.md): every deviation from the brief, and why.
+  [`log/ai_changes.md`](log/ai_changes.md): what the generators changed.
+- [`log/prompts/`](log/prompts/): every still and clip prompt with its seed, and the Suno prompt.
+- [`docs/brief.md`](docs/brief.md): a plain-text mirror of the brief (concept, lyrics, sets, cast, shot list ST01–ST18,
+  cautions, programme insert, audit prompt). The video deviates from it where `log/decisions.md` says so.
+- [`docs/plan.md`](docs/plan.md): the milestones and the open gate's questions.
+- [`docs/planning_chat/`](docs/planning_chat/): the planning chat. [`docs/suno/`](docs/suno/) and
+  [`docs/suno_instrumental/`](docs/suno_instrumental/): the Suno takes' page records.
+- [`lyrics/`](lyrics/): the lyrics as pasted and as sung. [`subtitles/`](subtitles/): the SRT.
+- [`config/`](config/): the notes, captions, props, picks, look and every edit setting. [`timing/`](timing/): the
+  timing map.
+- [`remotion/src/`](remotion/src/): the graphics and the edit. [`scripts/`](scripts/): one script per step, each
+  documented at the top.
+- [`review/`](review/): a contact sheet for every render.
+
+## Reproducing it
+
+Large files (audio, stills, clips, renders, the edit) are not in git; [`MANIFEST.sha256`](MANIFEST.sha256) lists
+them with checksums. The steps, in order, with their exact commands, are in the production log.
+
+- Every random process reads its seed from [`config/seeds.json`](config/seeds.json) (main seed 541, for the
+  "five-four-one pages" the lyric sings). Stills and clips with the same seed, weights and ComfyUI version should match
+  on the same GPU (production uses an NVIDIA GeForce RTX 5090, 32 GB); expect small differences elsewhere.
+- The song can't be regenerated: Suno doesn't give the same song twice, and the mix was made by hand.
+- Python steps run on this repository's environment (`uv sync`); captures and the edit need Node (`npm ci`).
+  Rendering: `cd remotion && npx remotion render Edit <out.mp4>`.
+
+## Licences
+
+- **Video and assets:** [CC BY-NC-SA 4.0](LICENSE-media.md). That file lists exactly what it covers and what it
+  doesn't (the models, the Suno page records, the two Pixabay sound effects, the statements and reports cited).
+- **Code:** [MIT](LICENSE). Rendering it needs [Remotion](https://www.remotion.dev), which has its own licence: free
+  for individuals, small companies and non-profits.
+
+## Credits
+
+- **Words:** Gemini (Google), from a lyric brief, revised by the human. Claude stepped aside as lyricist (above).
+- **Music:** Suno v6, one take ("The Rumor Mill", 6205c5b5), and an instrumental cover of it (aadd2344) under the end
+  cards, both made by the human.
+- **The Stage Manager and the sound mix:** the human.
+- **Sound effects** (Pixabay Content License): "Audience crowd party voices theatre CAA 190209" by TRP (Freesound),
+  and "Cheering Crowd" by Universfield.
+- **Research, brief and video:** Claude Code with Claude Opus 5.5 (Anthropic), with stills from FLUX.2 [dev] (Black
+  Forest Labs) and motion from LTX-2.3 (Lightricks), each used under its own licence.
+- **Pipeline:** the ComfyUI and LTX-2.3 steps reuse the series' scripts (Effective Immediately, Buy It on Margin,
+  Sugar Push; same author, MIT).
+- **Fonts:** [Old Standard TT](https://fonts.google.com/specimen/Old+Standard+TT) and
+  [Noto Sans Symbols 2](https://fonts.google.com/noto/specimen/Noto+Sans+Symbols+2) (SIL Open Font License 1.1), in
+  `remotion/public/fonts/`.

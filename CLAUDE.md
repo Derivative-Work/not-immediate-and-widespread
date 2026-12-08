@@ -34,7 +34,9 @@ Gemini's v2 was written from in `docs/lyric_brief_v2.md`, the Suno take in `docs
   Systems Operational's broadcast frame, Did Not Sign Up's camera clocks (no timestamp overlay), Sandbox Rhapsody's
   operatic look.
 - **Programme notes** (the brief's surtitle cards, `config/surtitles.json`): verbatim only inside quotation marks,
-  copied from the primary page, never from the lyric or a news summary. Tier tags RUMOUR · REPORTED (UNCONFIRMED) · OFFICIAL STATEMENT · PUBLISHED · VERIFIED, never rounded up.
+  copied from the primary page, never from the lyric or a news summary. Tier tags RUMOUR · REPORTED (UNCONFIRMED) · OFFICIAL STATEMENT · PUBLISHED · VERIFIED, never rounded up. `docs/sources.md`
+  lists every claim on screen with its pages (`scripts/sources.py`, from the configs and `docs/sources/index.json`):
+  re-run it after any change to the notes, props, pre-show or end cards.
 - **Audio:** Suno's take as generated (`audio/song/sitting-on-it-suno.wav`, 220.76 s, "The Rumor Mill") and its 11
   Suno Studio stems (`audio/stems/suno/`), all on one timeline. The stems are separations: timings from the stems,
   levels from the song. No fixed grid: beats are tracked (about 136 bpm; the take doesn't accelerate, AI changes 3).

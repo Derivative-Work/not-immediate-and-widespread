@@ -861,3 +861,29 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   quotes fit the page in full.
 - **The r2 draft:** stopped a second time at frame 690 of 8378, so that it would include this change. It was
   restarted after it (production log 31).
+
+## 31. 2026-12-07 — The README and the sources list (CPU)
+
+- **On the human's request** (human interventions 18), in the format of the series' READMEs and Effective
+  Immediately's `docs/sources.md`.
+- **`docs/sources/index.json`** (new): each saved page's stem and the address it was saved from, read from the page's
+  own canonical link (50 pages) or from `docs/surtitle_sources.md` (13: PDFs, API searches and the pages behind bot
+  checks, with a note saying so). 63 entries; every file in `docs/sources/` has one.
+- **`scripts/sources.py`** (new) → **`docs/sources.md`**: `.venv/bin/python -I scripts/sources.py` printed "38 notes
+  shown, 1 not shown, 45 quotes, 10 errata lines".
+  - **The programme's notes** in the order the programme turns to them (Surtitles.tsx `windows()`, mirrored), each
+    with its video time, tier, the line it sits under, the printed credit, every quote linked to its page and saved
+    copy, the production's own words, the explanations, the other pages behind it and what was checked (from
+    `docs/surtitle_sources.md`). A2c (optional) is listed as not shown.
+  - **The pre-show** cards, **the words on props and placards** (from `config/props.json` and `config/placards.json`),
+    and **the errata slip** line by line.
+  - **What it found to settle:**
+    - three backstory items on the errata slip have no saved page (the subexponential factoring proof, the ETH
+      preprint, Google's factoring paper), so they're marked **To source**;
+    - the slip's "one of the eight companies" doesn't match the Dec 2 statement, which now lists nine (V2b);
+    - the credits page says "Every claim on screen is sourced in the description", while the sources are now in the
+      programme's notes and `docs/sources.md`.
+    All three are for the human, at the M4 gate or at the copy-check (M5).
+- **`README.md`** (new): the premise, the conflict of interest, where it stands, how it was made, how it's staged,
+  sources, where things are, reproducing it, licences and credits.
+- **CLAUDE.md:** the programme notes bullet says to re-run `scripts/sources.py` after any change to what it lists.

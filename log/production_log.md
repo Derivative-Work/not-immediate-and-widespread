@@ -887,3 +887,19 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - **`README.md`** (new): the premise, the conflict of interest, where it stands, how it was made, how it's staged,
   sources, where things are, reproducing it, licences and credits.
 - **CLAUDE.md:** the programme notes bullet says to re-run `scripts/sources.py` after any change to what it lists.
+
+## 32. 2026-12-07 — The M4 draft cut, r2 (CPU)
+
+- **(Production log 30 pointed here as 31; the README and sources list took that number.)**
+- **Render:** `cd remotion && npx remotion render Edit ../renders/m4_draft/not-immediate_m4_draft_r2_540p.mp4
+  --scale=0.5 --concurrency=10`, restarted after production log 30 and finished 22:49 (`log/render_logs/m4_draft_r2.out`).
+  960×540, 279.3 s, 123 MB. It has the human's mix, the announcement's two cards, the programme's explanations
+  (production log 29) and the officials' quotes in full (production log 30). The intro (ST02) is still the old take,
+  in which the Herald sings over the instrumental (the retakes are in progress).
+- **Sheet:** `.venv/bin/python -I scripts/render_sheet.py renders/m4_draft/not-immediate_m4_draft_r2_540p.mp4 0
+  review/m4/m4_draft_r2.jpg 5 -24 -18 -6 4 12 27 33 41 52 60 78 90 104 120 129 140 146 165 182 195 214 225 240`.
+  The two pre-show cards, every shot with its props and words, the programme's pages, and both end cards are in
+  place. At 90.0 s the programme is mid-turn and the surtitle mid-fade; those are transitions, not faults.
+- **Copies for sending,** split at the ST12 blackout: `…_r2_540p_part1.mp4` (0–151.2 s, 27 MB) and `…_part2.mp4`
+  (151.2–279.3 s, 23 MB). Two-pass x264 at 1.3 Mbit/s, AAC 128 kbit/s
+  (`ffmpeg -ss <a> -to <b> -i <cut> -c:v libx264 -b:v 1300k -pass 1|2 …`).

@@ -69,8 +69,8 @@ a quantum lattice tactic;
 
 15
 00:00:55,989 --> 00:00:59,611
-Dramatic’lly slower than the
-methods that already exist!
+“Dramatically slower than the
+methods that already exist”!
 
 16
 00:00:59,611 --> 00:01:04,695
@@ -145,12 +145,12 @@ no math named, plain and solid:
 30
 00:01:59,735 --> 00:02:03,374
 “That discovery is new,
-and that discovery is valid!”
+and that discovery is valid”!
 
 31
 00:02:03,374 --> 00:02:07,095
 “That discovery is new,
-and that discovery is valid!”
+and that discovery is valid”!
 
 32
 00:02:07,095 --> 00:02:12,867

@@ -227,7 +227,7 @@ def main():
          "preprint."),
         (["tomshardware_2026-06_nsa_anthropic_engineers"], "REPORTED (UNCONFIRMED): Tom's Hardware, June 5, 2026, "
          "citing the FT (not archived: bot check) and \"people familiar with the arrangement\"; about offensive cyber "
-         "operations, not cryptography."),
+         "operations, not cryptography. The human kept it as unconfirmed reporting, attributed (human interventions 23)."),
         (["ccadb_chrome_p256_notice", "google_blog_chrome_p256", "google_research_2026-11-25_integer_factorization",
           "google_research_2026-11-25_cogentic_papers", "x_mixy1_2026-11-30_title_guess"],
          "Google's factoring paper: \"Unconditional Integer Factorization in Time L_N[1/3, O(1)]\", posted by Google "

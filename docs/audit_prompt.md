@@ -190,7 +190,7 @@ Not RSA, not factoring—a quantum lattice tactic;
     NOTE V1e (programme page 6, from 0:52) · OFFICIAL STATEMENT
       Credit printed: Anthropic on X · Nov 30, 2026
       Quote: “The results do not have practical, real-world consequences for today’s security systems.”  [page: https://x.com/AnthropicAI/status/2127538548119339339]
-Dramatic’lly slower than the methods that already exist!
+“Dramatically slower than the methods that already exist”!
     NOTE V1f (programme page 7, from 0:55) · OFFICIAL STATEMENT
       Credit printed: Anthropic on X · Nov 30, 2026
       Quote: “For real-world key sizes, the method is still dramatically slower than the methods that already exist.”  [page: https://x.com/AnthropicAI/status/2127538548119339339]
@@ -265,10 +265,10 @@ Britain’s NCSC weighed in, no math named, plain and solid:
     NOTE V2g (programme page 20, from 1:55) · REPORTED
       Credit printed: Ollie Whitehouse, NCSC CTO, to journalists · Dec 3, 2026, as reported by The Record and the FT
       Quote: “that discovery is new, and that discovery is valid”  [page: https://therecord.media/uk-cryptography-cyber-encryption]
-“That discovery is new, and that discovery is valid!”
+“That discovery is new, and that discovery is valid”!
 
 [Act 2 chorus] (headed “Act II Chorus: The Exact Echo” in the programme)
-e| “That discovery is new, and that discovery is valid!”
+e| “That discovery is new, and that discovery is valid”!
     NOTE A2a (programme page 21, from 2:03) · OFFICIAL STATEMENT
       Credit printed: NSA press release · Dec 2, 2026
       Quote: “Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use.”  [page: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/]
@@ -380,8 +380,8 @@ D. WORDS ON PROPS AND PLACARDS
 
 E. THE END CARDS (words in square brackets are placeholders, printed in red until they are filled)
 - Programme, The Much Hedging Amateur Operatic Society, “(Not) Immediate and Widespread”, Credits:
-    Words: Gemini (Google), revised by [creator].
-    The Stage Manager and the sound mix: [creator].
+    Words: Gemini (Google), revised by the creator.
+    The Stage Manager and the sound mix: the creator.
     Research and audits: Claude (Anthropic). Further audits: ChatGPT (OpenAI), Copilot (Microsoft) and Gemini (Google).
     Music: Suno v6, the song and its instrumental. Pictures: LTX-2.3 (Lightricks) and FLUX.2 [dev] (Black Forest Labs).
     Sound effects from Pixabay: a theatre crowd by TRP (Freesound) and a cheering crowd by Universfield.
@@ -391,11 +391,11 @@ E. THE END CARDS (words in square brackets are placeholders, printed in red unti
     - Anthropic is a party to this story. Its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers.
     - Claude, which researched and audited the song, is Anthropic’s model. Its research used only public sources, listed in the description.
     - Anthropic staff and Claude also feature in the backstory: the RSA-896 record, the subexponential factoring proof, and an ETH preprint.
-    - Reported, to verify: about six Anthropic engineers are embedded at the NSA.
+    - Reported by the FT (June 2026, via Tom’s Hardware), unconfirmed: about six Anthropic engineers are embedded at the NSA, helping it use Claude Mythos.
     - Google wrote the lyric through Gemini. Chrome’s P-256 change and Google’s own factoring papers are part of this story, and Gemini reportedly helped guess the lattice paper’s title.
     - OpenAI is the other discovering lab.
     - The auditors’ makers are parties too: OpenAI (ChatGPT) is the other lab; Microsoft (Copilot) and Google (Gemini) are among the nine in the Dec 2 call.
-    - [Creator] worked at Microsoft from 2014 to 2017. Microsoft is one of the nine companies in the Dec 2 call for faster migration.
+    - The creator worked at Microsoft from 2014 to 2017. Microsoft is one of the nine companies in the Dec 2 call for faster migration.
 - Errata slip, Production errata:
     - Claude stepped aside as lyricist, citing a conflict of interest. A later request for a Claude draft was stopped by an automated safety system, and no reason was given.
     - One lyric change: “fifty grand” became “fifty K” after the music generator refused it, saying it matched an artist’s name.
@@ -405,23 +405,25 @@ F. CLAUDE'S OWN CHOICES TO CHECK FIRST (its maker is a party)
 - Lyric changes Claude recommended and the creator adopted: removing the word "ruse"; cutting a line that concluded
   curves were the target; "stands tall" to "stay intact"; adding "Galactic" and the two-week hold on the drafts;
   adding Chrome; crediting "researchers testing unreleased new models" rather than the models themselves.
-- V1a and V1a2 present Aaronson's comment as viral but not the origin. V1c dates the drafts to CIRG's Nov 16 and says
-  Anthropic gave no date for the government's copy. V1d shows the title before and after. V1e and V1f quote
-  Anthropic's own reassurances as OFFICIAL STATEMENT. V1g pairs the Guardian's "break" with its "RSA, is untouched"
-  and notes that both pieces came after Anthropic's post. The bridge's notes (B1 to B5) quote the labs' own statement.
-- The errata slip: "Claude … knows nothing about the undisclosed findings beyond public reporting"; the backstory
-  line, each item credited to Claude or Anthropic staff: the RSA-896 record (https://saweis.net/posts/rsa-896.html),
-  the subexponential factoring proof (https://github.com/IsaacRudich/SubexponentialDeterministicFactoring) and the
-  ETH (Exponential Time Hypothesis) preprint (https://github.com/anthropics/formal-math/tree/main/eth); Google's own
-  factoring paper (https://github.com/google-research/google-research/tree/master/cogentic_research_papers); and
-  "Reported, to verify: about six Anthropic engineers are embedded at the NSA" (from Tom's Hardware, June 5, 2026,
-  citing the FT: https://www.tomshardware.com/tech-industry/artificial-intelligence/nsa-using-clause-mythos-for-offensive-cyber-operations-report-claims-says-half-a-dozen-anthropic-engineers-embedded-inside-the-agency).
-  Should it stay unverified, be reworded or be dropped?
+- V1a and V1a2 present Aaronson's comment as viral but not the origin; V1a quotes it whole and says it is now struck
+  through, and A1c quotes his later addition. V1c names who had the drafts (several CIRG members from Nov 16; the US
+  government, no date given). V1d shows the title before and after. V1e and V1f quote Anthropic's own reassurances as
+  OFFICIAL STATEMENT. V1g pairs the Guardian's "break" with its "RSA, is untouched" and says no report merging the two
+  was found. The bridge's notes (B1 to B5) quote the labs' own statement; B4 adds that it doesn't say which
+  cryptography is affected. V3e says nothing official ties the rumoured attack to the labs' findings.
+- The errata slip: Claude's research "used only public sources"; the backstory line, each item credited to Claude or
+  Anthropic staff: the RSA-896 record (https://saweis.net/posts/rsa-896.html), the subexponential factoring proof
+  (https://github.com/IsaacRudich/SubexponentialDeterministicFactoring) and the ETH (Exponential Time Hypothesis)
+  preprint (https://github.com/anthropics/formal-math/tree/main/eth); Google's own factoring papers
+  (https://github.com/google-research/google-research/tree/master/cogentic_research_papers); and the NSA line, from
+  Tom's Hardware, June 5, 2026, citing the FT:
+  https://www.tomshardware.com/tech-industry/artificial-intelligence/nsa-using-clause-mythos-for-offensive-cyber-operations-report-claims-says-half-a-dozen-anthropic-engineers-embedded-inside-the-agency
+  The creator kept it as attributed, unconfirmed reporting. Is it fairly worded?
 - The refusal: the slip and the announcement say the Claude draft was stopped and no reason was given. Nothing more
   is known. Check that nothing on screen claims more, in either direction.
-- Known open points, found by Claude, for you to judge: the lyric sings "Eight giant firms" (the statement now lists
-  nine; note V2b says so); the lyric's quoted line "Dramatic’lly slower than the methods that already exist!" contracts
-  Anthropic's "dramatically" inside quotation marks; no example was found of the press "merging the two"; Chrome did
-  state a reason, but no specific finding ("the reason undisclosed"); the chorus's "It can break RSA!" has no source
-  of its own (an all-caps repost of that wording wasn't found); the Nov 21 post is on a protected account and is
-  quoted secondhand.
+- Known errors in the recorded lyric, now corrected in the notes and on the errata slip: "Eight giant firms" (nine);
+  "the reason undisclosed" (Chrome gave one, naming no finding); "merged the two" (no such report found). Also: the
+  lyric's "outflows" has no source in the notes; the surtitles set the quoted words as their sources have them (the
+  take sings "Dramatic’lly"); the Nov 21 post is on a protected account and is quoted secondhand.
+- An earlier round of audits (ChatGPT, Copilot, Gemini) and Claude's triage of it are in the production's log; the
+  findings Claude did not take up were left to the creator.

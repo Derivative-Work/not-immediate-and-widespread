@@ -1022,3 +1022,21 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   - **Sheets:** `review/m4/m5_fixes_notes.jpg` and `review/m4/m5_fixes_endcards.jpg`. Every page fits. V1a, with the
     whole comment, and V2d are the densest.
   - **The errata slip** overflowed at 25 px, which was refit as above; the slip now has two lines to spare.
+
+## 37. 2026-12-08 — The human's calls on the audits (decisions 34); stills for the legibility pass (CPU)
+
+- **Configs:** `config/captions.json` (Verse 1|6, Verse 2|7, Act 2 chorus|0) and `config/endcards.json` (credits
+  "the creator"; the errata's NSA line and "The creator worked …"). `scripts/sources.py` notes the NSA decision;
+  `scripts/audit_prompt.py`'s section F is brought up to date.
+- **Regenerated:**
+  - `scripts/sources.py`: 46 quotes, 11 errata lines.
+  - `scripts/surtitles_check.py`: 0 problems.
+  - `scripts/srt.py`: 47 sung cues; the three lines read as on the bedsheet.
+  - `scripts/audit_prompt.py`: 42,419 characters.
+- **Stills:**
+  - **Bundle:** `cd remotion && npx remotion bundle --out-dir=<scratch>` (`log/render_logs/legibility_bundle.out`).
+  - **Stills:** `npx remotion still <bundle> Edit ../renders/m4_tests/legibility/before/<id>.png --frame=<f>`:
+    understudy 300, transcript 600, box 1763, telephone 2423, padlock 3203, placard_ft 3338, quote_dram 1731,
+    quote_valid 3648, denied 4958, tags 5213, scroll 6263, credits 7600, errata 7950.
+  - **Sheet:** the two quote lines and both end cards in `review/m4/decisions34_quotes_endcards.jpg`. Both lines fit
+    the bedsheet. The errata slip fits, with the NSA line now on two lines.

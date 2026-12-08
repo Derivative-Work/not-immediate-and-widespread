@@ -1,5 +1,5 @@
 {
- "_doc": "M4: the end cards (brief, Program insert and Pre-show announcement and understudy slip; decisions 27): the Society's printed programme, its credits page, with the understudy slip (now the announcement's card: config/announcement.json) and the errata slip tucked inside, shot from above on a table after the scene's fade, under the human's instrumental, by the same camcorder (remotion/src/components/EndCards.tsx). The words are the brief's. The 'placeholders' (in square brackets, as the brief has them; FLUX.2 [dev] is a model's name, not one) are what the human fills (the creator's name, the second auditor and the auditors' makers, after M5), printed in red until then so it can't pass unseen. 'cards': each shot's length in seconds, in order (the programme's 10.1 s puts the cut to the errata on a beat of the instrumental: production log 28). 'lead_in_s': the black between the scene's fade (and its tail) and the first card. 'fade_out_s': the last card's fade to black, and the human's mix fades with it (human interventions 14).",
+ "_doc": "M4: the end cards (brief, Program insert and Pre-show announcement and understudy slip; decisions 27): the Society's printed programme, its credits page, with the understudy slip (now the announcement's card: config/announcement.json) and the errata slip tucked inside, shot from above on a table after the scene's fade, under the human's instrumental, by the same camcorder (remotion/src/components/EndCards.tsx). The words are the brief's. The 'placeholders' (in square brackets, as the brief has them; FLUX.2 [dev] is a model's name, not one) are what the human fills (the creator's name, the second auditor and the auditors' makers, after M5), printed in red until then so it can't pass unseen. All are filled since M5 (human interventions 23, decisions 34); the list stays as a guard. 'cards': each shot's length in seconds, in order (the programme's 10.1 s puts the cut to the errata on a beat of the instrumental: production log 28). 'lead_in_s': the black between the scene's fade (and its tail) and the first card. 'fade_out_s': the last card's fade to black, and the human's mix fades with it (human interventions 14).",
  "lead_in_s": 0.5,
  "fade_out_s": 2.0,
  "cards": [
@@ -17,8 +17,8 @@
   "title": "(Not) Immediate and Widespread",
   "head": "Credits",
   "lines": [
-   "Words: Gemini (Google), revised by [creator].",
-   "The Stage Manager and the sound mix: [creator].",
+   "Words: Gemini (Google), revised by the creator.",
+   "The Stage Manager and the sound mix: the creator.",
    "Research and audits: Claude (Anthropic). Further audits: ChatGPT (OpenAI), Copilot (Microsoft) and Gemini (Google).",
    "Music: Suno v6, the song and its instrumental. Pictures: LTX-2.3 (Lightricks) and FLUX.2 [dev] (Black Forest Labs).",
    "Sound effects from Pixabay: a theatre crowd by TRP (Freesound) and a cheering crowd by Universfield."
@@ -37,11 +37,11 @@
      "Anthropic is a party to this story. Its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers.",
      "Claude, which researched and audited the song, is Anthropic’s model. Its research used only public sources, listed in the description.",
      "Anthropic staff and Claude also feature in the backstory: the RSA-896 record, the subexponential factoring proof, and an ETH preprint.",
-     "Reported, to verify: about six Anthropic engineers are embedded at the NSA.",
+     "Reported by the FT (June 2026, via Tom’s Hardware), unconfirmed: about six Anthropic engineers are embedded at the NSA, helping it use Claude Mythos.",
      "Google wrote the lyric through Gemini. Chrome’s P-256 change and Google’s own factoring papers are part of this story, and Gemini reportedly helped guess the lattice paper’s title.",
      "OpenAI is the other discovering lab.",
      "The auditors’ makers are parties too: OpenAI (ChatGPT) is the other lab; Microsoft (Copilot) and Google (Gemini) are among the nine in the Dec 2 call.",
-     "[Creator] worked at Microsoft from 2014 to 2017. Microsoft is one of the nine companies in the Dec 2 call for faster migration."
+     "The creator worked at Microsoft from 2014 to 2017. Microsoft is one of the nine companies in the Dec 2 call for faster migration."
     ]
    },
    {

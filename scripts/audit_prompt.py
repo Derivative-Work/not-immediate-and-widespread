@@ -240,26 +240,28 @@ def main():
 - Lyric changes Claude recommended and the creator adopted: removing the word "ruse"; cutting a line that concluded
   curves were the target; "stands tall" to "stay intact"; adding "Galactic" and the two-week hold on the drafts;
   adding Chrome; crediting "researchers testing unreleased new models" rather than the models themselves.
-- V1a and V1a2 present Aaronson's comment as viral but not the origin. V1c dates the drafts to CIRG's Nov 16 and says
-  Anthropic gave no date for the government's copy. V1d shows the title before and after. V1e and V1f quote
-  Anthropic's own reassurances as OFFICIAL STATEMENT. V1g pairs the Guardian's "break" with its "RSA, is untouched"
-  and notes that both pieces came after Anthropic's post. The bridge's notes (B1 to B5) quote the labs' own statement.
-- The errata slip: "Claude … knows nothing about the undisclosed findings beyond public reporting"; the backstory
-  line, each item credited to Claude or Anthropic staff: the RSA-896 record (https://saweis.net/posts/rsa-896.html),
-  the subexponential factoring proof (https://github.com/IsaacRudich/SubexponentialDeterministicFactoring) and the
-  ETH (Exponential Time Hypothesis) preprint (https://github.com/anthropics/formal-math/tree/main/eth); Google's own
-  factoring paper (https://github.com/google-research/google-research/tree/master/cogentic_research_papers); and
-  "Reported, to verify: about six Anthropic engineers are embedded at the NSA" (from Tom's Hardware, June 5, 2026,
-  citing the FT: https://www.tomshardware.com/tech-industry/artificial-intelligence/nsa-using-clause-mythos-for-offensive-cyber-operations-report-claims-says-half-a-dozen-anthropic-engineers-embedded-inside-the-agency).
-  Should it stay unverified, be reworded or be dropped?
+- V1a and V1a2 present Aaronson's comment as viral but not the origin; V1a quotes it whole and says it is now struck
+  through, and A1c quotes his later addition. V1c names who had the drafts (several CIRG members from Nov 16; the US
+  government, no date given). V1d shows the title before and after. V1e and V1f quote Anthropic's own reassurances as
+  OFFICIAL STATEMENT. V1g pairs the Guardian's "break" with its "RSA, is untouched" and says no report merging the two
+  was found. The bridge's notes (B1 to B5) quote the labs' own statement; B4 adds that it doesn't say which
+  cryptography is affected. V3e says nothing official ties the rumoured attack to the labs' findings.
+- The errata slip: Claude's research "used only public sources"; the backstory line, each item credited to Claude or
+  Anthropic staff: the RSA-896 record (https://saweis.net/posts/rsa-896.html), the subexponential factoring proof
+  (https://github.com/IsaacRudich/SubexponentialDeterministicFactoring) and the ETH (Exponential Time Hypothesis)
+  preprint (https://github.com/anthropics/formal-math/tree/main/eth); Google's own factoring papers
+  (https://github.com/google-research/google-research/tree/master/cogentic_research_papers); and the NSA line, from
+  Tom's Hardware, June 5, 2026, citing the FT:
+  https://www.tomshardware.com/tech-industry/artificial-intelligence/nsa-using-clause-mythos-for-offensive-cyber-operations-report-claims-says-half-a-dozen-anthropic-engineers-embedded-inside-the-agency
+  The creator kept it as attributed, unconfirmed reporting. Is it fairly worded?
 - The refusal: the slip and the announcement say the Claude draft was stopped and no reason was given. Nothing more
   is known. Check that nothing on screen claims more, in either direction.
-- Known open points, found by Claude, for you to judge: the lyric sings "Eight giant firms" (the statement now lists
-  nine; note V2b says so); the lyric's quoted line "Dramatic’lly slower than the methods that already exist!" contracts
-  Anthropic's "dramatically" inside quotation marks; no example was found of the press "merging the two"; Chrome did
-  state a reason, but no specific finding ("the reason undisclosed"); the chorus's "It can break RSA!" has no source
-  of its own (an all-caps repost of that wording wasn't found); the Nov 21 post is on a protected account and is
-  quoted secondhand."""]
+- Known errors in the recorded lyric, now corrected in the notes and on the errata slip: "Eight giant firms" (nine);
+  "the reason undisclosed" (Chrome gave one, naming no finding); "merged the two" (no such report found). Also: the
+  lyric's "outflows" has no source in the notes; the surtitles set the quoted words as their sources have them (the
+  take sings "Dramatic’lly"); the Nov 21 post is on a protected account and is quoted secondhand.
+- An earlier round of audits (ChatGPT, Copilot, Gemini) and Claude's triage of it are in the production's log; the
+  findings Claude did not take up were left to the creator."""]
     (ROOT / "docs/audit_prompt.md").write_text("\n".join(md) + "\n")
     n, chars = sum(len(v) for v in by.values()), len("\n".join(md))
     print(f"docs/audit_prompt.md: {len(CAP['lines'])} lines, {n} notes, {chars} characters")

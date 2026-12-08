@@ -1,5 +1,5 @@
 {
- "_doc": "The lyric as it reads on the surtitles and in the SRT (human interventions 13, decisions 24): the timing map's lines (timing/map.json, as sung) with Suno's spellings turned back into the names they stand for (N-S-A is NSA, P-two-fifty-six C-A's is P-256 CAs, E-O fourteen-four-twelve is EO 14412). Other numbers stay in words, as in the brief's lyric; quotation marks are the lyric's own (but for Verse 1|6, whose contracted 'Dramatic’lly' isn't Anthropic's word: its marks are dropped and note V1f quotes it in full, decisions 33), set as a printer would (curly quotes and apostrophes, an ellipsis). Lines after the trim (220.00 s) are left out. 'sections': each section's heading in the programme's notes, a village printer's version of the brief's names.",
+ "_doc": "The lyric as it reads on the surtitles and in the SRT (human interventions 13, decisions 24): the timing map's lines (timing/map.json, as sung) with Suno's spellings turned back into the names they stand for (N-S-A is NSA, P-two-fifty-six C-A's is P-256 CAs, E-O fourteen-four-twelve is EO 14412). Other numbers stay in words, as in the brief's lyric; quotation marks are the lyric's own (the quoted words as their sources have them: 'Dramatically' in full where the take sings 'Dramatic’lly', and the lyric's own exclamation marks outside the quotation marks, as in They “do not present …”!; only a first letter is capitalized; human interventions 23, decisions 34), set as a printer would (curly quotes and apostrophes, an ellipsis). Lines after the trim (220.00 s) are left out. 'sections': each section's heading in the programme's notes, a village printer's version of the brief's names.",
  "sections": {
   "Verse 1": "Verse the First",
   "Act 1 chorus": "Act I Chorus: The Telephone Echo",
@@ -17,7 +17,7 @@
   "Verse 1|3": "Five-four-one pages dropped a quantum hit on structured lattices!",
   "Verse 1|4": "Anthropic held the drafts two weeks—the lead word now “Galactic”,",
   "Verse 1|5": "Not RSA, not factoring—a quantum lattice tactic;",
-  "Verse 1|6": "Dramatic’lly slower than the methods that already exist!",
+  "Verse 1|6": "“Dramatically slower than the methods that already exist”!",
   "Verse 1|7": "The press still merged the two into a scare that old keys won’t persist!",
   "Act 1 chorus|0": "They might be close! It’s in P now! The labs are sitting on it all!",
   "Act 1 chorus|1": "It would crack RSA! It can break RSA! The keys will fall!",
@@ -32,8 +32,8 @@
   "Verse 2|4": "The FT named two labs, and spared RSA-2048;",
   "Verse 2|5": "The NYT heard NSA said pause the work and sit and wait!",
   "Verse 2|6": "Britain’s NCSC weighed in, no math named, plain and solid:",
-  "Verse 2|7": "“That discovery is new, and that discovery is valid!”",
-  "Act 2 chorus|0": "“That discovery is new, and that discovery is valid!”",
+  "Verse 2|7": "“That discovery is new, and that discovery is valid”!",
+  "Act 2 chorus|0": "“That discovery is new, and that discovery is valid”!",
   "Act 2 chorus|1": "They “do not present an immediate and widespread threat”!",
   "Act 2 chorus|2": "Oh, what a lovely, logical, opaque new bit of news:",
   "Act 2 chorus|3": "They warn of something undisclosed in math we still must use!",

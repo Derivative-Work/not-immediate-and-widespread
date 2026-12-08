@@ -240,3 +240,18 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   draft's two parts (it cites `video_1.mp4` and `video_2.mp4`).
 - **Effect:** copied unchanged to `log/audits/2026-12-07_m5_{chatgpt,copilot,gemini}.md` (`cmp` identical); triaged
   in `log/audits/2026-12-07_m5_triage.md`; fixes in decisions 33 and production log 36.
+
+## 23. 2026-12-08 — The audits' open calls, and legibility
+
+- **What:** The human answered the triage's three calls (decisions 33):
+  - "1. Keep it as unconfirmed reporting"
+  - "2. Write it in the lyrics as "Dramatically" (no abbreviation) so that the quote actually reflects the quote"
+  - "3. Yes, name the audits, and put "the creator" (as in the sibling projects)"
+  
+  And: "Let's also see about ways to make the text more legible everywhere".
+- **Effect:**
+  - Decisions 34.
+  - The errata's NSA line attributed to the FT and marked unconfirmed.
+  - The surtitles set the quoted words as their sources have them.
+  - "the creator" in the credits and the errata.
+  - Legibility: production log 37 (in progress).

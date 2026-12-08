@@ -582,3 +582,27 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   - the FT's own URLs;
   - the tiers' taxonomy;
   - A1a.
+
+## 34. 2026-12-08 — Quotes on the surtitles as their sources have them; the NSA line; the creator (the human's calls)
+
+- **Context:** human interventions 23, answering decisions 33's open calls.
+- **The surtitles** (`config/captions.json`, and the SRT):
+  - **Verse 1|6** reads “Dramatically slower than the methods that already exist”!: the word in full, as Anthropic
+    wrote it, while the take sings "Dramatic’lly".
+  - **The rule applied to the NCSC line:** the agent applied the human's rule ("so that the quote actually reflects
+    the quote") to the lyric's other line that put its own "!" inside quotation marks. Verse 2|7 and Act 2 chorus|0
+    now read “That discovery is new, and that discovery is valid”! The CTO's words end without one (The Record, and
+    the FT via Decrypt).
+  - **What stays:** the lyric already sets They “do not present …”! that way. Only a quote's first letter is
+    capitalized, as at the start of a line.
+  - Decisions 33's dropped marks are reversed.
+  - `lyrics/as_sung.txt` stays the record of what is sung.
+- **The errata's NSA line** (M4 gate 4) is kept as unconfirmed reporting, attributed: "Reported by the FT (June 2026,
+  via Tom’s Hardware), unconfirmed: about six Anthropic engineers are embedded at the NSA, helping it use Claude
+  Mythos." Tom's Hardware: "'half a dozen' staff from Anthropic embedded inside the agency", helping with "using and
+  customizing Mythos".
+- **The creator:** "the creator" fills `[creator]` in the credits, and "The creator worked at Microsoft …" leads the
+  errata line, as the sibling projects credit the human. No placeholder is left. The list stays in
+  `config/endcards.json` as a guard, so a new bracket would still print in red.
+- **The audits** are named in the credits, as decisions 33 had them.
+- **Scripts:** `scripts/audit_prompt.py`'s section F describes the current state for any later audit.

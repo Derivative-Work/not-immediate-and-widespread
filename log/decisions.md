@@ -989,3 +989,40 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   Each gives the reason for keeping the copies, and says a publisher who wants a copy taken down can email
   derivative-work@albertarmea.com or open an issue on GitHub. The human handles the requests.
 - **Unchanged:** the copies themselves, and `scripts/surtitles_check.py`'s result (39 cards, 46 quotes, 0 problems).
+
+## 48. 2026-12-08 — Five clickbait-adjacent titles, each with a thumbnail
+
+- **Context:** human interventions 35. The video is up (human interventions 34); a title and thumbnail can be changed
+  after upload.
+- **Five pairs** (`METADATA.md`: titles 5–9, thumbnails D–H). Each hook is something the video already shows:
+  - **E, title 5:** the empty box labelled NOT INCLUDED; "METHODS / NOT INCLUDED." The joint statement of Dec 5 says
+    the labs "are not publishing our methods". The title keeps the statement's "some" ("weaknesses in some of the
+    cryptography").
+  - **D, title 6:** the planning chat's highlighted reply, "I can't do this one. My draft got stopped partway…";
+    "NO REASON / GIVEN.", the pre-show's words.
+  - **H, title 7:** the understudy slip; "CLAUDE SAT / THIS ONE OUT."
+  - **F, title 8:** the final chorus under "The NSA says act right now"; "NOT IMMEDIATE. / BUT HURRY." The title sets
+    the two Dec 2 phrases side by side, verbatim.
+  - **G, title 9:** the NYT placard and its bedsheet line; "REPORTED, / THEN GONE." (note V2f).
+- **Rules kept:**
+  - **Words:** no word says or asks whether anything is broken. Quotation marks hold only verbatim words. "Not
+    immediate" on F's card shortens "not … immediate and widespread", as the video's title does, without quotation
+    marks.
+  - **The stopped draft:** D, H and title 6 say Claude's reply and that no reason was given, and stop there.
+  - **People and logos:** no person is named. The faces are the generated cast, covered by the human's frame check
+    (human interventions 30). The NYT is plain text on the placard, as in the video.
+  - **Made in code:** every word.
+  - **G and title 9** say the NYT reported the request, not that it happened (REPORTED (UNCONFIRMED)). They hold
+    only while V2f does.
+- **Left out:**
+  - **The Bitcoin blackboard ("50 GRAND K"):** a price in a thumbnail reads as a trading hook. It would also make the
+    music generator's refusal, and the lyric's change around it, the hook.
+  - **The "$860 billion … to break one key" estimate:** a RUMOUR, and it says "break".
+  - **The Act I bedsheet's "It's in P now!":** the rumour, as said.
+  - **The quantum-stocks line:** it names a person and a market move.
+  - **The NYT's Dec 7 report:** it names a kind of cryptography, and is in the description's WHAT HAPPENED only (the
+    human's call).
+- **Suggested:** E with title 5. It is the most clickable of the five that needs no caveat: it names no one, nothing
+  in it can age, and the words are the statement's.
+- **Reframed once:** D's first crop cut the chat card at both sides; it now shows the whole card. The first render is
+  in `archive/thumbnails/`.

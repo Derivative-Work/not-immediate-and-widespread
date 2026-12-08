@@ -379,3 +379,8 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 
 - **What:** the human uploaded the main video to YouTube: "video URL https://www.youtube.com/watch?v=cGos3A8bTH8".
 - **Effect:** production log 44.
+
+## 35. 2026-12-08 — More titles and thumbnails, clickbait-adjacent
+
+- **What:** "Find me some more clickbait-adjacent title and thumbnail combinations".
+- **Effect:** decisions 48, production log 45.

@@ -1,0 +1,154 @@
+== 2026-12-08T12:08:43-05:00 bundle
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+🧹 Webpack config change detected. Clearing cache... 
+⚡️ Cached bundle. Subsequent renders will be faster.
++ /tmp/claude-1000/s/266530022782/scratchpad/thumbx/bundle
+== 2026-12-08T12:08:48-05:00 Thumb-D
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Getting composition
+Composition          Thumb-D
+Format               png
+Output               /tmp/claude-1000/s/266530022782/scratchpad/thumbx/thumb_D.png
+Rendered 1/1
++                    /tmp/claude-1000/s/266530022782/scratchpad/thumbx/thumb_D.png
+== 2026-12-08T12:08:51-05:00 Thumb-E
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Getting composition
+Composition          Thumb-E
+Format               png
+Output               /tmp/claude-1000/s/266530022782/scratchpad/thumbx/thumb_E.png
+Rendered 1/1
++                    /tmp/claude-1000/s/266530022782/scratchpad/thumbx/thumb_E.png
+== 2026-12-08T12:08:53-05:00 Thumb-F
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Getting composition
+Composition          Thumb-F
+Format               png
+Output               /tmp/claude-1000/s/266530022782/scratchpad/thumbx/thumb_F.png
+Rendered 1/1
++                    /tmp/claude-1000/s/266530022782/scratchpad/thumbx/thumb_F.png
+== 2026-12-08T12:08:56-05:00 Thumb-G
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Getting composition
+Composition          Thumb-G
+Format               png
+Output               /tmp/claude-1000/s/266530022782/scratchpad/thumbx/thumb_G.png
+Rendered 1/1
++                    /tmp/claude-1000/s/266530022782/scratchpad/thumbx/thumb_G.png
+== 2026-12-08T12:08:59-05:00 Thumb-H
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Getting composition
+Composition          Thumb-H
+Format               png
+Output               /tmp/claude-1000/s/266530022782/scratchpad/thumbx/thumb_H.png
+Rendered 1/1
++                    /tmp/claude-1000/s/266530022782/scratchpad/thumbx/thumb_H.png
+== 2026-12-08T12:09:01-05:00 done
+== 2026-12-08T12:09:42-05:00 bundle (D reframed)
+-------------
+
+○ /tmp/claude-1000/s/266530022782/scratchpad/thumbx/bundle
+Rendered 1/1
++                    /tmp/claude-1000/s/266530022782/scratchpad/thumbx/thumb_D2.png

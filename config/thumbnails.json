@@ -1,5 +1,5 @@
 {
- "_doc": "The upload thumbnails (human interventions 30: 'Yes, render them'; decisions 43; METADATA.md, Thumbnail options): frames of the edit, frozen, framed and cropped, with one printed card over them in the company's type, set in code like every other word on screen. No logo, no real person, and no word that says anything is broken. remotion/src/thumbs/ is a separate entry point, so the release renders' bundle (remotion/src/index.ts) never includes it. Each: 'frame', the edit's frame (the picture as in rc2 there); 'programme', whether the front row's programme shows; 'view', the stage's base framing in plate pixels [x, y, zoom], as the Shorts' (decisions 36); 'crop', a further crop of the 1920x1080 frame [x, y, zoom] about its centre; 'card', the printed card in thumbnail pixels: its lines, centre, size, rotation and type size. Render: npx remotion still remotion/src/thumbs/index.ts Thumb-<id> renders/thumbnails/thumb_<id>.png, then a JPEG under YouTube's 2 MB.",
+ "_doc": "The upload thumbnails (A–C: human interventions 30, 'Yes, render them', decisions 43; D–H, the clickbait-adjacent five, each paired with a title: human interventions 35, decisions 48; METADATA.md, Title and Thumbnail options): frames of the edit, frozen, framed and cropped, with one printed card over them in the company's type, set in code like every other word on screen. No logo, no real person, and no word that says anything is broken. remotion/src/thumbs/ is a separate entry point, so the release renders' bundle (remotion/src/index.ts) never includes it. Each: 'frame', the edit's frame (the picture as in rc2 there); 'programme', whether the front row's programme shows; 'view', the stage's base framing in plate pixels [x, y, zoom], as the Shorts' (decisions 36); 'crop', a further crop of the 1920x1080 frame [x, y, zoom] about its centre; 'card', the printed card in thumbnail pixels: its lines, centre, size, rotation and type size. Render: npx remotion still remotion/src/thumbs/index.ts Thumb-<id> renders/thumbnails/thumb_<id>.png, then a JPEG under YouTube's 2 MB.",
  "size": [
   1280,
   720
@@ -75,6 +75,126 @@
     "h": 130,
     "rot": 2.5,
     "size": 58
+   }
+  },
+  "D": {
+   "frame": 593,
+   "programme": false,
+   "crop": [
+    956,
+    480,
+    1.42
+   ],
+   "card": {
+    "lines": [
+     "No reason",
+     "given."
+    ],
+    "x": 1015,
+    "y": 618,
+    "w": 430,
+    "h": 150,
+    "rot": 2.5,
+    "size": 46
+   }
+  },
+  "E": {
+   "frame": 2003,
+   "programme": false,
+   "view": [
+    1420,
+    850,
+    1.9
+   ],
+   "crop": [
+    960,
+    540,
+    1
+   ],
+   "card": {
+    "lines": [
+     "Methods",
+     "not included."
+    ],
+    "x": 300,
+    "y": 625,
+    "w": 540,
+    "h": 160,
+    "rot": -2.5,
+    "size": 42
+   }
+  },
+  "F": {
+   "frame": 6623,
+   "programme": false,
+   "view": [
+    1288,
+    585,
+    1.32
+   ],
+   "crop": [
+    960,
+    540,
+    1
+   ],
+   "card": {
+    "lines": [
+     "Not immediate.",
+     "But hurry."
+    ],
+    "x": 300,
+    "y": 625,
+    "w": 540,
+    "h": 160,
+    "rot": -2,
+    "size": 42
+   }
+  },
+  "G": {
+   "frame": 3398,
+   "programme": false,
+   "view": [
+    1288,
+    585,
+    1.32
+   ],
+   "crop": [
+    960,
+    540,
+    1
+   ],
+   "card": {
+    "lines": [
+     "Reported,",
+     "then gone."
+    ],
+    "x": 290,
+    "y": 625,
+    "w": 500,
+    "h": 160,
+    "rot": -2.5,
+    "size": 46
+   }
+  },
+  "H": {
+   "frame": 233,
+   "programme": false,
+   "crop": [
+    962,
+    494,
+    1.5
+   ],
+   "card": {
+    "lines": [
+     "Claude sat",
+     "this one out."
+    ],
+    "x": 1010,
+    "y": 635,
+    "w": 470,
+    "h": 150,
+    "rot": 2,
+    "size": 40
    }
   }
  }

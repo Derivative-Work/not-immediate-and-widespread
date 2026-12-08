@@ -49,7 +49,7 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
 ## Main video (16:9, 2560×1440, 30 fps)
 
 **File:** `renders/final/not-immediate-and-widespread_1440p_rc2.mp4` (4:44.3, 1.6 GB; production log 43).
-Captions: `subtitles/sitting-on-it.en.srt`. Thumbnail: one of three, `renders/thumbnails/thumb_{A,B,C}.png` (options below).
+Captions: `subtitles/sitting-on-it.en.srt`. Thumbnail: one of eight, `renders/thumbnails/thumb_{A..H}.png` (options below).
 
 ### Title
 
@@ -67,6 +67,19 @@ With a hook (each true to the record):
 | 2 | `AI Labs Found Weaknesses in Internet Cryptography. Which? They Won't Say. (A Patter Song)` | 89 | Joint statement, Dec 5: "researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet", and they "are not publishing our methods or exact discovery timelines". |
 | 3 | `"A Significant Threat," but Not "Immediate and Widespread": an AI-Made Patter Song` | 82 | Both phrases are verbatim, both Dec 2: the NSA's release ("presents a significant threat") and the ONCD, NSA and CISA joint statement ("do not present an immediate and widespread threat"). |
 | 4 | `The Much Hedging Amateur Operatic Society Presents: (Not) Immediate and Widespread` | 82 | The easel sign. |
+
+Clickbait-adjacent (human interventions 35, decisions 48), each paired with its thumbnail below and true to the
+record. Titles and thumbnails can be changed after upload, so these can follow the first one.
+
+| # | Title | Characters | Pairs with | Why it's true |
+| --- | --- | --- | --- | --- |
+| 5 (suggested of these) | `AI Labs Found Weaknesses in Some Internet Cryptography. Methods Not Included.` | 77 | E | Joint statement, Dec 5: researchers at Anthropic and OpenAI "separately found weaknesses in some of the cryptography that protects the internet"; they "are not publishing our methods or exact discovery timelines". "Some" is the statement's. |
+| 6 | `Claude Said "I Can't Do This One." So Gemini Wrote the Words.` | 61 | D | The planning chat, verbatim (the pre-show's card): Claude's reply after its draft was stopped. Gemini's v2 was written from the brief Claude offered there instead. |
+| 7 | `Tonight's Librettist: Gemini. Claude Sat This One Out.` | 54 | H | The understudy slip: Claude stepped aside, citing a conflict of interest. Echoes the working name, Sitting On It. |
+| 8 | `No "Immediate and Widespread Threat." But "Immediately Accelerate."` | 66 | F | Both Dec 2: the ONCD, NSA and CISA joint statement ("do not present an immediate and widespread threat") and the NSA's advice to national security system owners ("to immediately accelerate the transition to post-quantum cryptography (PQC)"). |
+| 9 | `The NYT Reported the NSA Asked AI Labs to Pause. Then That Part Was Gone.` | 73 | G | Note V2f: the NYT's Dec 3 report that the NSA asked OpenAI and Anthropic to pause their cryptography research is no longer in its article, which records no correction. It says the NYT reported it, not that it happened: the request itself is REPORTED (UNCONFIRMED). If the NYT restores or corrects the article, retire this one. |
+
+None says why the draft was stopped: the system gave no reason, and the titles stop there. None names a person.
 
 Avoid any title that says or asks whether RSA, or any algorithm, is broken (the brief's "no guessing"): no lab or
 agency has named the findings, and the FT reported (two people familiar) that they did not compromise RSA-2048.
@@ -149,7 +162,7 @@ Not Immediate and Widespread, Factoring in P, post-quantum cryptography, PQC, RS
 | Language / caption language | English / English |
 | Captions | Upload `subtitles/sitting-on-it.en.srt` as English subtitles (55 cues: the announcement and the lyric as sung). The surtitles burned in on the bedsheet carry the same lyric. |
 | License | Standard YouTube License. YouTube's only Creative Commons option is CC BY, which would drop the NC-SA terms; the description states the licence instead. |
-| Thumbnail | Pick one of the three below (PNG, 1280×720, each under YouTube's 2 MB). |
+| Thumbnail | Pick one of the eight below (PNG, 1280×720, each under YouTube's 2 MB). |
 | Chapters | From the description (first at 0:00, each 10 s or longer; the shortest is Verse the Third, 26 s). |
 | End screen | Over the series card, the last 5 s (from 4:39.3), YouTube's shortest. The card sits above the middle of the frame; put Subscribe and one video on the table below it, and check in Studio's preview that neither covers the card's links. The errata slip before it stays clear. The last 2 s fade to black. |
 | Comments | Open. |
@@ -162,12 +175,19 @@ Rendered 2026-12-08 (human interventions 30, decisions 43): `renders/thumbnails/
 printed card in the company's type, all made in code (`config/thumbnails.json`, `remotion/src/thumbs/`). None has a
 logo, a real person, or a word saying anything is broken. Re-render one with
 `npx remotion still remotion/src/thumbs/index.ts Thumb-<id> renders/thumbnails/thumb_<id>.png --frame=0`.
+D–H, the clickbait-adjacent five, were added the same day (human interventions 35, decisions 48), side by side in
+`review/m6/thumbnails_2.jpg`; each pairs with a title above (5–9).
 
 | Option | Picture | Text | Notes |
 | --- | --- | --- | --- |
 | **A (suggested)** | The Act II chorus (frame 3880), framed as the Shorts are: the officials in a row under the bedsheet reading They "do not present an immediate and widespread threat"! | (NOT) IMMEDIATE / AND WIDESPREAD | The title and the quote in one frame; pairs with title 1 or 3. |
 | B | The Act I chorus (frame 2368), closer, below the bedsheet's words (which say "It can break RSA!"): the slip reading "might?" small, the banner reading "WILL!" | HOW A RUMOUR / LOSES ITS HEDGES | The Telephone joke; every page under it is tagged RUMOUR. |
 | C | The final chorus (frame 6960): the programme in the front row, close, its note "do not present an immediate and widespread threat" / No finding named. / OFFICIAL STATEMENT, and the company, arms up | NO NAME. | The final chorus's last words; pairs with title 2. |
+| D | The planning chat (frame 593, −6 s), the whole card: USER's request, then CLAUDE's reply, highlighted: "I can't do this one. My draft got stopped partway, so I won't take another run at the lyrics." | NO REASON / GIVEN. | Title 6. The pre-show's own words ("No reason was given."). The card sits over the end of Claude's offer, not the highlight. |
+| **E (suggested of these)** | The Act I chorus (frame 2003), closer: the soloist, the "might?" slip and the empty box labelled NOT INCLUDED, the bedsheet's words out of frame | METHODS / NOT INCLUDED. | Title 5. The box is the brief's quantum computer; the card is the joint statement's "not publishing our methods". |
+| F | The final chorus (frame 6623), the Shorts' framing: the company, arms out, under the bedsheet reading "The NSA says act right now, on some math that we still must use!" | NOT IMMEDIATE. / BUT HURRY. | Title 8. The two Dec 2 statements in four words. "Not immediate" shortens the joint statement's "not … immediate and widespread", as the video's title does; the card has no quotation marks. |
+| G | Verse the Second (frame 3398), the Shorts' framing: the bedsheet reading "The NYT heard NSA said pause the work and sit and wait!", the NYT placard, the officials | REPORTED, / THEN GONE. | Title 9, and only while note V2f holds. |
+| H | The understudy slip (frame 233, −18 s): AT THIS PERFORMANCE, whole and legible | CLAUDE SAT / THIS ONE OUT. | Title 7. |
 
 ---
 

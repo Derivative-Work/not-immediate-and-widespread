@@ -1328,3 +1328,25 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   - **The main description's "All 33 interventions are logged"** stays as it went up. The checklist notes that the
     upload made 34.
 - **Not changed:** the brief. The repository is still private (`gh repo view … --json visibility`).
+
+## 45. 2026-12-08 — Thumbnails D–H rendered (CPU)
+
+- **Why:** human interventions 35, decisions 48.
+- **Config:** `config/thumbnails.json` gains D (frame 593, crop [956, 480, 1.42]), E (2003, view [1420, 850, 1.9]),
+  F (6623) and G (3398), both in the Shorts' view [1288, 585, 1.32], and H (233, crop [962, 494, 1.5]). None shows
+  the programme.
+- **Frames first:** the candidates were pulled from rc2 to choose them (`ffmpeg -i
+  renders/final/not-immediate-and-widespread_1440p_rc2.mp4 -vf "select=eq(n\,<f>),scale=1280:720"`, frames 233, 593,
+  1583, 2003, 3398, 6623 and 6800; scratch, not kept).
+- **Render:** one bundle, then the stills (log: `log/render_logs/thumbnails_2.out`):
+  - `npx remotion bundle remotion/src/thumbs/index.ts --out-dir <scratch>/bundle`
+  - `npx remotion still <scratch>/bundle Thumb-<id> <scratch>/thumb_<id>.png --frame=0` for D–H. About 40 s in all.
+  - D reframed (its first crop, [935, 400, 1.75], cut the chat card at both sides), re-bundled and rendered again.
+  - The log's "Version mismatch" warning (zod) is in the first thumbnails' log too (`thumbnails.out`); the stills
+    rendered.
+- **Outputs:** `renders/thumbnails/thumb_{D,E,F,G,H}.png`, 1280×720 PNG, 1.44–1.63 MB each (under YouTube's 2 MB).
+  The first D is `archive/thumbnails/thumb_D_tight-crop.png`.
+- **Sheet:** `review/m6/thumbnails_2.jpg`. Tiles 640×360, three to a row, each labelled with its frame (an inline
+  OpenCV script, as the first sheet).
+- **Machine:** another project's CPU jobs were running (load 15–20). 30 GB of RAM was free and the GPU idle; a still is
+  one page render, so it was run alongside.

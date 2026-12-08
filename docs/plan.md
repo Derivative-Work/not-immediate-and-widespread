@@ -230,7 +230,8 @@ final render: 1440p (`--scale`), for sharper type and YouTube's higher bitrate. 
   - **Shorts:** "migrate" is rc2; "widespread" and "telephone" are rc1.
   - **Checks:** all of them frame by frame against their sources, and for sync against the mix.
   - **Sheets:** `review/m6/`.
-- **The thumbnails:** three options (decisions 43, `review/m6/thumbnails.jpg`).
+- **The thumbnails:** three options (decisions 43, `review/m6/thumbnails.jpg`), and five clickbait-adjacent ones,
+  each with a title (decisions 48, `review/m6/thumbnails_2.jpg`).
 - **The human's steps,** from `METADATA.md`'s checklist:
   1. Make the repository public.
   2. Upload the main video, then the Shorts, with the titles, descriptions and settings there. The main video is up:

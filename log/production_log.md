@@ -1223,3 +1223,84 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   - **`short_telephone_f10.png`:** a Short-telephone frame, rendered by mistake while checking; kept.
 - **The Shorts:** frames 0, 4, 8 and 14 of the widespread Short (rc1) show V2g in the panel, not V2f, so no Short
   needs re-rendering.
+
+## 43. 2026-12-08 — rc2: the main video and the "migrate" Short patched from rc1; the news rechecked (CPU)
+
+- **Changes in it:** decisions 40–44, human interventions 29–31:
+  - **Main video:** the refusal marked on the planning-chat card; the repository on the programme's cover; V2f with
+    Reuters; B7 as of Dec 8; the errata slip back to three lines; the series card after it; the slip at 22.04 s.
+  - **"Migrate" Short:** B7.
+- **`scripts/render_patch.py`** (decisions 41, 44):
+  - **Fixes:** ffprobe's CSV ends its lines with a comma, which broke `keyframes()` and `pts()`. An output outside
+    the repository crashed the summary.
+  - **New option:** `--frames=N`, for a longer composition. The last stretch runs to the new end, the sound is
+    the composition's own (`npx remotion render <comp> <wav> --codec=wav`, then AAC 320 kbit/s), and the checks
+    hold the base's frames and timestamps plus 1/30 s steps after them.
+- **Stopped runs:**
+  - **07:14–07:21:** decisions 41's two ranges. Its V2f piece predates Reuters
+    (`archive/renders/patch/rc2_03265_03514_v2f-before-reuters.mp4`). Its end stretch had bundled the slip before
+    decisions 42, so it was stopped (`log/render_logs/patch_rc2_07310_08377_stopped.out`, memory
+    `patch_rc2_stopped_mem.csv`, peak 10.7 GB).
+  - **07:28–08:17 (run 1):**
+    - **Pieces kept:** 3265–3514 (V2f, 07:52) and 6060–6809 (B7, 08:17).
+    - **Piece archived:** 250–980 (07:44; the highlight only, made before the cover's link), as
+      `archive/renders/patch/rc2_00250_00980_highlight-only.mp4`.
+    - **Stopped** as it reached the end stretch, which had bundled the slip before decisions 44.
+    - **The watcher's mistake:** its `pkill -f` matched its own command line, so it ended itself and the chain's
+      shell (exit 144) but not the patch script. That script and its render were stopped by PID 10 s into the
+      stretch, with no frame rendered.
+    - **Logs:** `rc2_chain_run1.out`, `patch_rc2_07310_08377_stopped2.out`, `patch_rc2_00250_00980_superseded.out`;
+      `patch_rc2_run1.out` is empty, because Python's output was still buffered when it stopped. Memory:
+      `patch_rc2_run1_mem.csv`, peak 15.9 GB.
+- **Stills** (`npx remotion still Edit ../renders/m6_tests/rc2c_<f>.png --frame=<f> --scale=1.3333333333333333`, log
+  `log/render_logs/rc2c_stills.out`):
+  - **850:** the cover with its two-line foot.
+  - **8375:** the slip, three errata.
+  - **8400 and 8460:** the series card.
+- **Run 2, 08:18–10:18.** The chain is `log/render_logs/rc2_chain2.sh`; its output is `log/render_logs/rc2_chain.out`:
+  - **Main video:** `.venv/bin/python -I scripts/render_patch.py
+    renders/final/not-immediate-and-widespread_1440p_rc1.mp4 renders/final/not-immediate-and-widespread_1440p_rc2.mp4
+    rc2 Edit 1.3333333333333333 --frames=8529 470-990 3300-3480 6215-6600 7400-8528`.
+    - **Stretches** at rc1's keyframes: 250–1230 (981 frames, done 08:41); 3265–3514 and 6060–6809 (reused from
+      run 1); 7310–8528 (1,219 frames, done 09:36).
+    - **The sound:** 09:36–10:10, `renders/final/patch/rc2_audio.wav`. Remotion steps through all 8,529 frames to
+      collect it, so it took 34 min, not the few minutes planned.
+    - **Splice:** 3,200 frames re-rendered, 5,329 copied. Every piece's parameter sets match rc1's. Every frame's
+      framemd5 matches its source, and the decode has no errors.
+  - **"Migrate" Short:** `render_patch.py renders/final/raw/short_migrate_rc1.mp4
+    renders/final/raw/short_migrate_rc2.mp4 rc2-short-migrate Short-migrate 1 0-206`. It patched 0–249 (250
+    frames, 10:12–10:15) with the base's sound, and every frame matched. Then the fades (`config/shorts.json`:
+    0.15 s in, 0.6 s out from 31.933 s) went to `renders/final/not-immediate-and-widespread_short_migrate_rc2.mp4`.
+- **Results:**
+  - **`renders/final/not-immediate-and-widespread_1440p_rc2.mp4`:** H.264 2560×1440, 30 fps, 8,529 frames,
+    284.300 s (4:44.3), 1,615.2 MB. Video 45.1 Mbit/s; AAC 48 kHz, 326 kbit/s.
+    - **`scripts/av_check.py … 0 8529`** at 5–282 s: every lag 0.000 ms.
+      - Up to 279 s, levels −0.00 to −0.05 dB and correlation 0.9995 or better.
+      - At 282 s, −0.99 dB and 0.9917. That 1 s window runs into the end's 2 s fade, which starts at 282.3 s.
+    - **The fade,** as 0.25 s RMS of rc2 against the mix: within 1 dB up to 282.0 s, then −1.3, −4.4, −9.4 and
+      −20.3 dB at 282.5–284.0 s. The last 50 ms peak at 0.007.
+  - **`renders/final/not-immediate-and-widespread_short_migrate_rc2.mp4`:** 1080×1920, 976 frames, 32.533 s,
+    37.6 MB. Lags 0.000 ms; levels −0.02 to −0.09 dB.
+- **Determinism:** PSNR of rc2 against rc1 on the frames each stretch re-rendered without a change:
+  - **250–469:** mean 47.28 dB, lowest 46.92.
+  - **3265–3336:** 45.50, lowest 44.33.
+  - **6060–6213:** 45.50, lowest 45.16.
+  - **7310–7413:** 44 frames identical (the black after the hall's fade, from frame 7370); the other 60 average
+    47.38, lowest 45.27.
+  - So the frames match rc1 up to the encoding (decisions 41). The chain's own line for 7310–7413 printed a mean of
+    27.34, because its awk read "inf" as 0; the figures above come from the same ffmpeg output, read in Python.
+- **Memory:** `log/render_logs/patch_rc2_mem.csv`, peak 27.6 GB used at 10:00:52 (the sound render), with 38 GB
+  installed. The GPU was idle, and nothing else was running. Afterwards no render process was left.
+- **Federal Register:** today's public inspection list, saved at 9:44 ET, regular filings updated Dec 8 at 8:45 ET
+  (`curl https://www.federalregister.gov/api/v1/public-inspection-documents/current.json?per_page=1000` →
+  `docs/sources/federalregister_2026-12-08_public_inspection_0945et.json`).
+  - **Result:** 111 filings; none is a FAR rule or mentions FIPS, cryptography or post-quantum.
+  - **The Defense Department's three** (2026-24974, -24975, -24977): information collections, with no match for
+    those terms in their PDFs.
+  - **So** B7's "Not yet published (Federal Register, checked Dec 8)" holds. The file is added to B7's pages in
+    `scripts/sources.py`, and `docs/sources.md` is regenerated.
+- **Sheets:**
+  - **`review/m6/final_rc2.jpg`:** rc1's times, plus −12, 87.5, 188, 253, 255, 257 and 258.
+  - **`review/m6/short_migrate_rc2.jpg`:** 187.5 … 219.3.
+  - **What they show:** the marked refusal (−6 s), the cover's link (4 s), V2f with Reuters (87.5 s), B7 (182,
+    188 s), and the series card from the cut to its fade.

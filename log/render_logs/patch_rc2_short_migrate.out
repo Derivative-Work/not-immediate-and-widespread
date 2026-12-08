@@ -1,0 +1,3 @@
+short_migrate_rc1.mp4: 976 frames, 4 keyframes; the composition 976; patching 0-249 (250 frames)
+  renders/final/patch/rc2-short-migrate_00000_00249.mp4: 250 frames, parameter sets match the base
+{"out": "renders/final/raw/short_migrate_rc2.mp4", "frames": 976, "re-rendered": 250, "copied from base": 726, "sound": "the base's", "framemd5": "every frame matches its source", "decode errors": 0}

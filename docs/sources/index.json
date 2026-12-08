@@ -96,6 +96,10 @@
   "url": "https://www.federalregister.gov/public-inspection/current",
   "note": "the API's current public inspection list, saved Dec 8 (filings updated Dec 7)"
  },
+ "federalregister_2026-12-08_public_inspection_0945et": {
+  "url": "https://www.federalregister.gov/public-inspection/current",
+  "note": "the API's current public inspection list, saved Dec 8 at 9:44 ET (regular filings updated Dec 8, 8:45 ET): 111 filings, none a FAR rule or about FIPS, cryptography or post-quantum; the Defense Department's three are information collections (TRICARE inpatient satisfaction, personnel accountability, a claimant's statement)"
+ },
  "federalregister_2026-12-08_search_cryptography_since_dec1": {
   "url": "https://www.federalregister.gov/",
   "note": "API search: documents matching cryptography, published on or after Dec 1, 2026 (1 result)"

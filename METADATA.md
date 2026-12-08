@@ -16,9 +16,11 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
     the main video).
 - **The news was rechecked on 2026-12-08** (M6, the brief's three items; decisions 42). The notes and the
   descriptions are as of **December 8, 2026**:
-  - **The federal contractor rule:** not yet published (note B7, "checked Dec 8").
+  - **The federal contractor rule:** not yet published (note B7, "checked Dec 8"), nor on the public inspection list
+    posted Dec 8 at 8:45 ET (production log 43).
   - **A disclosure:** no lab or agency has named the findings. The NYT's Dec 7 report (elliptic-curve
-    cryptography, citing people familiar) is in WHAT HAPPENED only, the human's call. Check that it still says so:
+    cryptography, citing people familiar) is in WHAT HAPPENED only, the human's call. The human's copy of Dec 8 still
+    said so (human interventions 31); if uploading later, check again:
     https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html
   - **Bitcoin's January proposals:** drafts are due by the end of January 2027; nothing on screen depends on them.
   - **If uploading after Dec 8,** recheck the rule (due about Dec 19). If it's published, note B7 and the last line

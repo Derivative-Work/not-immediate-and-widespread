@@ -1,0 +1,7 @@
+not-immediate-and-widespread_1440p_rc1.mp4: 8378 frames, 38 keyframes; the composition 8529; patching 250-1230 (981 frames), 3265-3514 (250 frames), 6060-6809 (750 frames), 7310-8528 (1219 frames)
+  renders/final/patch/rc2_00250_01230.mp4: 981 frames, parameter sets match the base
+  renders/final/patch/rc2_03265_03514.mp4: 250 frames, parameter sets match the base
+  renders/final/patch/rc2_06060_06809.mp4: 750 frames, parameter sets match the base
+  renders/final/patch/rc2_07310_08528.mp4: 1219 frames, parameter sets match the base
+  the composition's own sound: renders/final/patch/rc2_audio.wav, encoded AAC 320 kbit/s
+{"out": "renders/final/not-immediate-and-widespread_1440p_rc2.mp4", "frames": 8529, "re-rendered": 3200, "copied from base": 5329, "sound": "the composition's, rendered", "framemd5": "every frame matches its source", "decode errors": 0}

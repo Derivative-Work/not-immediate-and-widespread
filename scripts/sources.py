@@ -91,7 +91,7 @@ EXTRA = {
     "B6": (["eo14412_fr_2026-06-25", "omb_m-26-15"],
            "The 2030 and 2031 dates cover high-value assets and high-impact systems, not National Security Systems. "
            "The TLS 1.3 date traces to EO 14306, through M-26-15."),
-    "B7": (["eo14412_fr_2026-06-25", "federalregister_2026-12-08_public_inspection",
+    "B7": (["eo14412_fr_2026-06-25", "federalregister_2026-12-08_public_inspection", "federalregister_2026-12-08_public_inspection_0945et",
             "federalregister_2026-12-08_search_far_since_nov1", "federalregister_2026-12-08_search_post-quantum",
             "federalregister_2026-12-08_search_cryptography_since_dec1"],
            "180 days from June 22, 2026 is Dec 19. §6(c): \"to require covered contractors to comply by December 31, "

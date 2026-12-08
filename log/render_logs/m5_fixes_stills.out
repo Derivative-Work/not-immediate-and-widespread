@@ -1,0 +1,405 @@
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/V1a.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/V1a.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/V1a2.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/V1a2.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/V1c.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/V1c.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/V1g.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/V1g.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/A1c.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/A1c.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/V2c.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/V2c.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/V2d.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/V2d.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/V2g.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/V2g.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/V3b.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/V3b.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/V3e.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/V3e.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/B4.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/B4.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/credits.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/credits.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/errata.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/errata.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/errata.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
+○                    ../renders/m4_tests/m5_fixes/errata.png
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Getting composition
+Composition          Edit
+Format               png
+Output               ../renders/m4_tests/m5_fixes/errata_in.png
+Rendered 0/1
+Rendered 0/1
+Rendered 1/1
++                    ../renders/m4_tests/m5_fixes/errata_in.png

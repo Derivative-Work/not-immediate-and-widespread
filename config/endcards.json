@@ -19,7 +19,7 @@
   "lines": [
    "Words: Gemini (Google), revised by [creator].",
    "The Stage Manager and the sound mix: [creator].",
-   "Research and audits: Claude (Anthropic). Second audit: [third model].",
+   "Research and audits: Claude (Anthropic). Further audits: ChatGPT (OpenAI), Copilot (Microsoft) and Gemini (Google).",
    "Music: Suno v6, the song and its instrumental. Pictures: LTX-2.3 (Lightricks) and FLUX.2 [dev] (Black Forest Labs).",
    "Sound effects from Pixabay: a theatre crowd by TRP (Freesound) and a cheering crowd by Universfield."
   ],
@@ -35,12 +35,12 @@
     "head": "Disclosures",
     "items": [
      "Anthropic is a party to this story. Its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers.",
-     "Claude, which researched and audited the song, is Anthropic’s model. It knows nothing about the undisclosed findings beyond public reporting.",
+     "Claude, which researched and audited the song, is Anthropic’s model. Its research used only public sources, listed in the description.",
      "Anthropic staff and Claude also feature in the backstory: the RSA-896 record, the subexponential factoring proof, and an ETH preprint.",
      "Reported, to verify: about six Anthropic engineers are embedded at the NSA.",
-     "Google wrote the lyric through Gemini. Chrome’s P-256 change and Google’s own factoring paper are part of this story, and Gemini reportedly helped guess the lattice paper’s title.",
+     "Google wrote the lyric through Gemini. Chrome’s P-256 change and Google’s own factoring papers are part of this story, and Gemini reportedly helped guess the lattice paper’s title.",
      "OpenAI is the other discovering lab.",
-     "The auditors’ makers are parties too: [each auditor’s maker].",
+     "The auditors’ makers are parties too: OpenAI (ChatGPT) is the other lab; Microsoft (Copilot) and Google (Gemini) are among the nine in the Dec 2 call.",
      "[Creator] worked at Microsoft from 2014 to 2017. Microsoft is one of the nine companies in the Dec 2 call for faster migration."
     ]
    },
@@ -48,7 +48,8 @@
     "head": "Production errata",
     "items": [
      "Claude stepped aside as lyricist, citing a conflict of interest. A later request for a Claude draft was stopped by an automated safety system, and no reason was given.",
-     "One lyric change: “fifty grand” became “fifty K” after the music generator refused it, saying it matched an artist’s name."
+     "One lyric change: “fifty grand” became “fifty K” after the music generator refused it, saying it matched an artist’s name.",
+     "Recorded before the checks, three lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; and no report was found that “merged the two”. The notes say so."
     ]
    }
   ]

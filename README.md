@@ -13,12 +13,12 @@ the labs' Dec 5 statement and it published the lattice papers the song mentions.
 the sources, wrote the brief and made the video through Claude Code. It stepped aside as lyricist, citing that
 conflict, so the words are Gemini's (Google), revised by the human. A later request for a Claude draft was stopped by
 an automated safety system, and no reason was given. The pre-show announcement and the end cards say so. Models from
-other labs will audit the plan, and every audit finding Claude rejects goes to the human.
+other labs audited it, and every audit finding Claude didn't take up goes to the human.
 
 This repository is the production record. Claude Code produces the video. A human approves each milestone, made the
 Suno generations, voiced the Stage Manager, made the sound mix, picks the takes and will run the audits in the other
 labs' apps. Every human action is logged in the human's words in
-[`log/human_interventions.md`](log/human_interventions.md) (17 so far).
+[`log/human_interventions.md`](log/human_interventions.md) (22 so far).
 
 **The production log and decisions are written by the agent and are a record of the work, not a statement of fact
 about any company or person:** where they discuss a fact, the programme's notes and their sources are the reference.
@@ -36,8 +36,10 @@ about any company or person:** where they discuss a fact, the programme's notes 
   3. **No singing where the track has none:** the instrumental intro (ST02) is retaken, so the Herald waits with his
      mouth shut until the breath before his first line (decisions 31). Conditioning the clip on the song's audio was
      tried and made it worse. The r2 draft still has the old take.
-  4. **Then the checks (M5):** every quote against its primary page, every frame for real people and logos, and the
-     audits. Then release day (M6): recheck the news and update the last notes.
+  4. **The checks (M5):** three audits are in, from ChatGPT, Copilot and Gemini, verbatim in
+     [`log/audits/`](log/audits/) with Claude's triage. The fixes they led to are made (decisions 33), and the
+     findings Claude didn't take up wait for the human. Still to do: every quote against its primary page, every
+     frame for real people and logos. Then release day (M6): recheck the news and update the last notes.
 
 ## How it was made
 

@@ -118,8 +118,8 @@ const Errata: React.FC = () => {
             <div key={s.head} style={{display: 'flex', flexDirection: 'column', gap: 9}}>
               <div style={{marginTop: 6}}><Head text={s.head} size={21} /></div>
               {s.items.map((it: string) => (
-                <div key={it} style={{display: 'flex', gap: 12, fontSize: 25, lineHeight: 1.3}}>
-                  <span style={{fontFamily: ORN, fontSize: 15, lineHeight: '32px'}}>❧</span>
+                <div key={it} style={{display: 'flex', gap: 12, fontSize: 23, lineHeight: 1.3}}>
+                  <span style={{fontFamily: ORN, fontSize: 14, lineHeight: '30px'}}>❧</span>
                   <span><Ink text={it} /></span>
                 </div>
               ))}

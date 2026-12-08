@@ -14,7 +14,7 @@ message 33).
 | M2 | Section composites (done 2026-12-07: production log 12, 14, 16; approved, decisions 16) | One still per section: plate + flat + cast, the plate locked so the frame never moves | Approve the four composites | FLUX.2 [dev] |
 | M3 | Motion (done 2026-12-07: production log 17–22; gate answered, human interventions 10, decisions 21) | An img2vid pass per composite, sized to its shots (`timing/map.json`); loops for the stagehands, messengers and company; the blackouts; the fallback (stills with Remotion sway, bob, slide) for any chorus that fails | Pick clips | LTX-2.3 |
 | M4 | Assembly in Remotion (draft cut r1 2026-12-07: production log 27; the human's mix and the announcement's cards: production log 28; gate open) | Cuts on the map, blackouts, push-ins, the surtitles keystoned into the bedsheet, all words in code (easel sign, placards, board, scroll, price tags), the camcorder look, the pre-show announcement, the program insert and errata slip | Approve the cut | No |
-| M5 | Checks (the audit prompt ready 2026-12-07: `docs/audit_prompt.md`, production log 35) | Copy-check every quote against its primary page (the notes, and the lyric's three quoted lines now on the surtitles: decisions 24); the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
+| M5 | Checks (the audit prompt ready 2026-12-07: `docs/audit_prompt.md`, production log 35; three audits in and triaged: `log/audits/2026-12-07_m5_triage.md`, decisions 33) | Copy-check every quote against its primary page (the notes, and the lyric's three quoted lines now on the surtitles: decisions 24); the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
 | M6 | Release day | Recheck the news (a disclosure, the contractor rule, Bitcoin Core's proposals); update the last surtitles and the program insert | Release | No |
 
 ## The take against the brief (M0)
@@ -204,3 +204,9 @@ cards come in r2 (production log 28–29).
 7. **The announcement's cards and the end** (decisions 28): the two cards' look and timing, the transcript card's
    9.8 s, the SRT carrying the announcement, and the new credit lines ("The Stage Manager and the sound mix", the
    Pixabay line).
+
+**From the M5 audits** (`log/audits/2026-12-07_m5_triage.md`, decisions 33): ChatGPT and Copilot flag the Telephone's
+words (2) as reading like an assertion; Claude suggests no change (every page shown with them is tagged RUMOUR). The
+credits (3) now name the three audits. On the NSA line (4) the audits split: Gemini and Copilot say drop it, ChatGPT
+says keep it as attributed, unconfirmed reporting; the triage gives a wording the saved page supports. Also new for
+the human: the surtitle of "Dramatic’lly …" no longer has quotation marks.

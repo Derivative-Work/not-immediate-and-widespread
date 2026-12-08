@@ -231,3 +231,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 
 - **What:** The human asked: "make me the audit prompt".
 - **Effect:** `docs/audit_prompt.md` (production log 35), for the human to run in other labs' apps (M5).
+
+## 22. 2026-12-07 — The M5 audits
+
+- **What:** The human ran `docs/audit_prompt.md` in other labs' apps and saved the answers: "the ones I could get are
+  in ~/Downloads/sitting-on-it-*-audit.md". Three came back: ChatGPT (OpenAI), Copilot (Microsoft) and Gemini
+  (Google). By their own first lines, ChatGPT and Copilot had web access; Gemini had none but was given the r2
+  draft's two parts (it cites `video_1.mp4` and `video_2.mp4`).
+- **Effect:** copied unchanged to `log/audits/2026-12-07_m5_{chatgpt,copilot,gemini}.md` (`cmp` identical); triaged
+  in `log/audits/2026-12-07_m5_triage.md`; fixes in decisions 33 and production log 36.

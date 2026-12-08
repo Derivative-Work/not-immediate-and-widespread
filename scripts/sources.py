@@ -25,7 +25,11 @@ PRE_S = math.floor(LOOK["audio"]["song_at_s"] * 30 + 0.5) / 30  # the video time
 
 # Per card: the pages behind its own words ('say', the credit) beyond its quotes, and what was checked.
 EXTRA = {
-    "V1a": ([], "The comment replies to a reader and went viral; it didn't start the rumour (V1a2, the Act 1 chorus)."),
+    "V1a": ([], "The comment replies to a reader and went viral; it didn't start the rumour (V1a2, the Act 1 chorus). "
+            "Aaronson has since struck it through on the page and added a note (A1c); quoted in full since the M5 "
+            "audits (decisions 33)."),
+    "A1c": ([], "Aaronson's addition to comment #23. The page gives it no date; comment #88 (Nov 30, 5:33 pm) quotes "
+            "an article that describes it, so it was there by then."),
     "V1b": (["saweis_2026-09-19_rsa896", "wikipedia_rsa_numbers", "mersenneforum_2026-11-12_rsa270"],
             "p × q = N checked for all three, RSA-896 from Weis's page, RSA-260 and RSA-270 from Wikipedia's factors. "
             "RSA-270's who and when rest on Wikipedia; the forum post it cites is behind a bot check."),
@@ -38,7 +42,8 @@ EXTRA = {
             "\"Galactic\" and also drops \"of small rank over power-of-two cyclotomic rings\"."),
     "V1g": (["guardian_2026-11-28_could_ai_break_encryption"],
             "Both quoted pieces are timestamped after Anthropic's post (6:01 PM ET). The Guardian's pre-release piece "
-            "(Nov 28) doesn't mention ML-KEM."),
+            "(Nov 28) doesn't mention ML-KEM. No report merging the lattice papers with the RSA rumour was found, "
+            "and the card says so (the M5 audits, decisions 33)."),
     "A1a": (["x_xenoimpulse_2026-11-21", "kingy_2026-11-22_factoring_rumor"],
             "The original is on a protected account and can't be viewed; the words are as Alex Thorn quoted them. "
             "Secondary only."),
@@ -48,25 +53,30 @@ EXTRA = {
              "axios_2026-12-03_eight_firms"],
             "Dec 3 coverage lists eight firms, without Meta; both labs' pages now list nine. Anthropic's page shows "
             "dateModified 2026-12-03T23:14Z; when Meta was added isn't known beyond that."),
-    "V2c": (["google_blog_chrome_p256"], ""),
+    "V2c": (["google_blog_chrome_p256"], "The notice recommends replacements; it names no algorithm as broken."),
     "V2d": (["google_blog_chrome_p256"], "The distrust date (P-256 CA keys, March 15, 2027) is in the CCADB notice and "
-            "Google's post."),
+            "Google's post. Chrome gives a reason (the quote) but no specific finding."),
     "V2e": (["decrypt_ft_rsa2048", "bitcoinmagazine_nyt_pause"],
             "The FT's page is behind a bot check, so the card has no quotation marks: its words are as Decrypt and "
             "Bitcoin Magazine report them."),
     "V2f": ([], "The NYT's page loaded blank; secondary only. Nothing archived here from the NSA, OpenAI or Anthropic "
             "addresses it."),
     "V2g": (["decrypt_ft_rsa2048"], "The Record and the FT (via Decrypt) give different lead-ins; the card quotes only "
-            "the words both share."),
+            "the words both share. REPORTED: the CTO's words to journalists, known only through the press, not an "
+            "NCSC statement (OFFICIAL STATEMENT until the M5 audits, decisions 33)."),
     "V3a": ([], "The production note: human interventions 1 (Suno's refusal, as the "
             "planning chat records it) and the brief."),
-    "V3b": (["cryptobriefing_glassnode_9b"], "Glassnode's own channel; Crypto Briefing reports the same figure."),
+    "V3b": (["cryptobriefing_glassnode_9b"], "Glassnode's own channel; Crypto Briefing reports the same figure. "
+            "Realized losses are on-chain sales below cost, not money leaving the market; no page in the programme "
+            "sources the lyric's \"outflows\"."),
     "V3c": (["incrypted_roberts_denial"], "Godel Terminal was co-founded by Shkreli (Incrypted; the Community Note on "
             "his post), so its \"sources\" are his own."),
     "V3d": (["incrypted_roberts_denial"], "Roberts's post is his own, not a company statement. Aaronson relays the "
             "billion (\"Apparently\") and cites no data."),
     "V3e": (["cryptobriefing_2026-12-04_bunz_12m"], "Bünz's own post isn't archived; secondary only. The attack itself "
-            "is a rumour; the figure is a cost estimate for it."),
+            "is a rumour; the figure is a cost estimate for it. Guillemet's premise (V3f) shows the rumour's link "
+            "to the labs: \"if the NSA's mystery result is a 2^(n/3) attack on ECC\". No lab or agency has named "
+            "the findings."),
     "V3f": ([], "The attack itself is a rumour; the figures are Guillemet's estimates of its cost under two models."),
     "B1": (["joint_statement_openai_2026-12-05"], "The same statement is on OpenAI's site."),
     "B6": (["eo14412_fr_2026-06-25", "omb_m-26-15"],
@@ -204,7 +214,9 @@ def main():
            "**The errata slip**, line by line:", ""]
     ERRATA = [  # (pages, note) per line, in the slip's order
         (["joint_statement_anthropic_2026-12-05", "anthropic_formal_math_lattices"], ""),
-        ([], "The production's statement about Claude; no page."),
+        ([], "The production's statement about Claude: every page it used is in this list. (Until the M5 audits it "
+         "read \"It knows nothing about the undisclosed findings beyond public reporting\", which nothing can check; "
+         "decisions 33.)"),
         (["saweis_2026-09-19_rsa896", "rudich_rousseau_subexp_factoring", "anthropic_formal_math_eth"],
          "RSA-896: Stephen A. Weis (Anthropic), with Claude. The subexponential factoring proof: Isaac Rudich and "
          "Louis-Martin Rousseau (Polytechnique Montréal), a Lean proof that one deterministic machine factors in time "
@@ -221,15 +233,21 @@ def main():
          "Google's factoring paper: \"Unconditional Integer Factorization in Time L_N[1/3, O(1)]\", posted by Google "
          "Research on Nov 25, 2026, generated by Cogentic (a harness built at Google Research and Google DeepMind) on Gemini 4, with a Lean "
          "formalization announced and not yet released. Unrefereed. Gemini's part in the title: Debono credits \"my "
-         "close friend gemini\"."),
+         "close friend gemini\". Google Research posted a second factoring paper the same day: \"Unconditional "
+         "Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction\" (its folder's own "
+         "page isn't archived)."),
         (["joint_statement_anthropic_2026-12-05"], ""),
-        ([], "A placeholder, filled after the audits (M5)."),
+        (["joint_statement_anthropic_2026-12-05", "anthropic_2026-12-02_joint_statement_pqc"],
+         "The M5 audits, verbatim: log/audits/2026-12-07_m5_chatgpt.md, _copilot.md and _gemini.md (Gemini without web "
+         "access)."),
         (["anthropic_2026-12-02_joint_statement_pqc", "openai_2026-12-02_joint_statement_pqc"],
          "The creator's own statement, and the Dec 2 statement's nine signatories, Microsoft among them: the same text "
          "on both labs' pages, which asks organizations \"to accelerate the migration as soon as possible\". Dec 3 "
          "reports said eight, without Meta (V2b)."),
         ([], "The production's record: the planning chat and human interventions 1. No reason was given for the stop."),
         ([], "Human interventions 1; Suno's refusal as the planning chat records it."),
+        (["anthropic_2026-12-02_joint_statement_pqc", "ccadb_chrome_p256_notice", "guardian_2026-11-30_explainer"],
+         "The lyric's three known errors, found by Claude and the M5 audits (decisions 33): V2b, V2d, V1g."),
     ]
     items = [i for s in E["sections"] for i in s["items"]]
     assert len(items) == len(ERRATA), "the errata slip changed: update ERRATA in scripts/sources.py"

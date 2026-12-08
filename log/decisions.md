@@ -538,3 +538,47 @@ The human's mix and request: human interventions 14. Measurements and commands: 
     released.
   - All three are unrefereed. **Two of the three concern Anthropic's model,** so the human should check them against
     their pages.
+
+## 33. 2026-12-08 — The M5 audits: what changed, and what goes to the human (agent)
+
+- **Context:** human interventions 22. Three audits (ChatGPT, Copilot, Gemini), triaged finding by finding in
+  `log/audits/2026-12-07_m5_triage.md`. Claude's maker is a party: every finding Claude didn't take up is listed
+  there for the human, with the reason, and the triage's stake check lists the changes that favour Anthropic.
+- **The programme's notes** (`config/surtitles.json`):
+  - **V1a:** Aaronson's comment #23 is struck through on its page, and his later addition asks people to stop citing
+    it (ChatGPT 6). V1a now says so and quotes the whole comment, including "virtually certain … bombshells for
+    cryptography".
+  - **A1c:** it quoted the struck words. It now quotes his addition ("Please stop citing me …"; "a rumor is a rumor
+    is a rumor …").
+  - **V1a2:** takes the P explanation from V1a, reworded: "Fast factoring would break RSA."
+  - **V1c:** who had the drafts and when. **V1g:** no report merging the two was found. **V2c:** Chrome names no
+    algorithm as broken. **V2d:** Chrome's reason, and no finding; the P-256 and CA explanations reworded.
+  - **V2g:** OFFICIAL STATEMENT → REPORTED (a CTO's words to journalists, known only through the press).
+  - **V3b:** what realized losses are. **V3e:** nothing official ties the rumoured attack to the labs' findings.
+    **B4:** the statement doesn't say which cryptography is affected.
+- **The surtitles:** "Dramatic’lly slower than the methods that already exist!" (Verse 1|6) loses its quotation
+  marks, on the bedsheet and in the SRT, because "Dramatic’lly" isn't Anthropic's word (all three audits). The rest
+  of the lyric keeps its marks. This deviates from decisions 24 ("quotation marks are the lyric's own"). The human
+  may restore them.
+- **The end cards** (`config/endcards.json`): this deviates from the brief's program insert.
+  - **The credits** name the further audits.
+  - **The errata slip:**
+    - Claude's line now reads "Its research used only public sources, listed in the description".
+    - "Google’s own factoring papers" (there are two).
+    - The auditors' makers are named.
+    - A new production erratum names the lyric's three known errors (eight firms, Chrome's reason, "merged the two").
+  - **The NSA line is unchanged:** it is the human's call (M4 gate 4).
+  - **The slip's items** are set at 23 px instead of 25 px so the new line fits.
+- **The DENIED placard:** a third seed paints it through the messenger's turn (Gemini 8). The track had lost the board
+  for clip frames 110–134.
+- **Not changed, for the human** (the triage gives the reasons):
+  - the Telephone's words (ChatGPT 1, Copilot 4);
+  - the NSA's scope (ChatGPT 5);
+  - B7 (to the release-day recheck);
+  - V3d;
+  - Meta's timing;
+  - Suno's refusal;
+  - Gemini 4;
+  - the FT's own URLs;
+  - the tiers' taxonomy;
+  - A1a.

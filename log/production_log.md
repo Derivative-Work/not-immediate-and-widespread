@@ -971,3 +971,54 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   - Claude's own choices to check first (F), among them the lyric changes Claude recommended, the notes on
     Anthropic's papers and statements, the errata's Anthropic lines with their pages, and six known open points.
 - **Docs:** `docs/plan.md` (M5 row) and `README.md` point to it.
+
+## 36. 2026-12-08 — The M5 audits: recorded, triaged, fixed (CPU)
+
+- **Why:** human interventions 22; the changes are decisions 33.
+- **Recorded:** `cp -p ~/Downloads/sitting-on-it-{chatgpt,copilot,gemini}-audit.md` → `log/audits/2026-12-07_m5_*.md`
+  (`cmp`: identical). Triage: `log/audits/2026-12-07_m5_triage.md`.
+- **Checked against the saved pages:**
+  - Aaronson's comment #23: `<strike>` in the HTML, the "[Added later: …]" text, and comment #88 (Nov 30) describing
+    the correction.
+  - Google's folder: two factoring papers, Nov 25; Gemini 4 named for the first.
+  - Anthropic's Nov 30 post: drafts to "outside cryptographers and the US government".
+  - The NSA sentence's scope.
+  - Guillemet's premise.
+  - The Dec 2 statement's "A joint statement from" the nine.
+- **One search** (extended) for coverage that merged the lattice papers with the RSA rumour. It found debunks of a
+  Bitcoin-keys scare (Yahoo Tech, The Factum, CoinDesk), not such a report. Nothing saved.
+- **The DENIED placard** (Gemini 8):
+  - **Symptom:** the r2 draft shows the placard blank from 0:17.25 to 0:18.0 of part 2 (song 142.7–143.4 s). Track 1
+    ends at clip frame 109, as the board turns edge-on.
+  - **Fix:** `config/placards.json` gains a third DENIED seed at frame 118 (432, 316). Run:
+    `.venv/bin/python -I scripts/placards.py ex_d2_s541` (`log/render_logs/placards_ex_d2_s541_r2.log`).
+  - **The new track:**
+    - It paints frames 114–134: 21 visible, 20 registered.
+    - It found only 3 detections and none clean, so it has no corner-error figure, but it looks right in the zoom.
+    - Tracks 1 and 3 are unchanged (28–109, 160–199).
+  - **Archived:** the first outputs are in `archive/m4_tests/denied_r1/`.
+  - **Still small:** the word is about 25 px wide at clip size, about 14 px tall at 1080p. To check in the full-size
+    render.
+- **Configs:** `config/surtitles.json` (11 notes), `config/captions.json` (Verse 1|6), `config/endcards.json`.
+  `remotion/src/components/EndCards.tsx` sets the errata slip's items at 23 px (25 before), ornament 14 px on a 30 px
+  line, so the eleventh item fits.
+- **Regenerated:**
+  - `.venv/bin/python -I scripts/sources.py`: "38 notes shown, 1 not shown, 46 quotes, 11 errata lines". The
+    `ERRATA` list gains the new erratum and its pages, and the notes for V1a, A1c, V1g, V2c, V2d, V2g, V3b and V3e
+    are updated.
+  - `scripts/surtitles_check.py`: "39 cards, 46 quotes; 0 problems".
+  - `scripts/srt.py`: "8 spoken and 47 sung cues".
+  - `scripts/audit_prompt.py`: 42,175 characters.
+  - `scripts/manifest.sh`.
+- **Stills:**
+  - **Commands:** `cd remotion && npx remotion bundle --out-dir=<scratch>`, then
+    `npx remotion still <bundle> Edit ../renders/m4_tests/m5_fixes/<id>.png --frame=<f>`. Logs in
+    `log/render_logs/m5_fixes_*.out`.
+  - **Frames, each about 1.2 s into the note's window:**
+    - V1a 1020, V1a2 1131, V1c 1372, V1g 1828, A1c 2124;
+    - V2c 3075, V2d 3181, V2g 3510;
+    - V3b 4713, V3e 5055, B4 5915;
+    - credits 7600, errata 7950.
+  - **Sheets:** `review/m4/m5_fixes_notes.jpg` and `review/m4/m5_fixes_endcards.jpg`. Every page fits. V1a, with the
+    whole comment, and V2d are the densest.
+  - **The errata slip** overflowed at 25 px, which was refit as above; the slip now has two lines to spare.

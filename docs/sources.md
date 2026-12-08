@@ -17,16 +17,17 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
 1. **V1a** · ST03 · 0:32 · **RUMOUR**
    - Sung: “It started late November with a quiet comment on a blog / That hedged on Factoring in P and sent the web into a fog;”
    - Credit printed: Scott Aaronson, comment on his blog Shtetl-Optimized · Nov 24, 2026
-   - “I’ve now heard many, many rumors that one or both labs are sitting on Factoring in P. I don’t know how much to credit this.”  
+   - “I’ve now heard many, many rumors that one or both labs are sitting on Factoring in P. I don’t know how much to credit this. While I’m virtually certain that the labs are, indeed, sitting on one or more bombshells for cryptography, it’s possible that the exact nature of those bombshells has gotten distorted via a game of Telephone.”  
      <https://scottaaronson.blog/?p=10362> (scottaaronson.blog; saved: `docs/sources/aaronson_2026-11-24_p10362.txt`)
-   - Explained (the production's words): **P (polynomial time):** the problems an ordinary computer can solve efficiently. RSA's security rests on factoring being hard.
-   - Note: The comment replies to a reader and went viral; it didn't start the rumour (V1a2, the Act 1 chorus).
+   - The production's words, not a quote: Comment #23, since struck through by its author:
+   - Note: The comment replies to a reader and went viral; it didn't start the rumour (V1a2, the Act 1 chorus). Aaronson has since struck it through on the page and added a note (A1c); quoted in full since the M5 audits (decisions 33).
 2. **V1a2** · ST03 · 0:36 · **RUMOUR**
    - Sung: “That hedged on Factoring in P and sent the web into a fog;”
    - Credit printed: Andrew Curran on X · Nov 25, 2026
    - “this rumor has persisted for about ten days”  
      <https://x.com/AndrewCurran_/status/2125589468786909510> (x.com; saved: `docs/sources/x_andrewcurran_2026-11-25_crack_rsa.txt`)
    - The production's words, not a quote: The comment went viral. The rumour was older:
+   - Explained (the production's words): **P (polynomial time):** the problems an ordinary computer can solve efficiently. Fast factoring would break RSA.
 3. **V1b** · ST03 · 0:40 · **VERIFIED**
    - Sung: “While factoring on GPUs set records with old practices,”
    - Credit printed: Eric Lu, Cognition blog (RSA-260) · saweis.net (RSA-896)
@@ -39,10 +40,10 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
    - Note: p × q = N checked for all three, RSA-896 from Weis's page, RSA-260 and RSA-270 from Wikipedia's factors. RSA-270's who and when rest on Wikipedia; the forum post it cites is behind a bot check.
 4. **V1c** · ST04 · 0:44 · **PUBLISHED**
    - Sung: “Five-four-one pages dropped a quantum hit on structured lattices!”
-   - Credit printed: Anthropic, github.com/anthropics/formal-math · CIRG statement, Nov 30
+   - Credit printed: Anthropic, github.com/anthropics/formal-math and on X · CIRG statement · Nov 30, 2026
    - “The results are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA.”  
      <https://github.com/anthropics/formal-math/tree/main/lattices> (github.com; saved: `docs/sources/anthropic_formal_math_lattices.txt`)
-   - The production's words, not a quote: Four papers, 541 pages, published Nov 30, 2026. Drafts went to several outside cryptographers on Nov 16.
+   - The production's words, not a quote: Four papers, 541 pages, published Nov 30, 2026. Anthropic shared drafts with outside cryptographers (several CIRG members, from Nov 16) and the US government (no date given).
    - Also: <https://github.com/anthropics/formal-math/tree/main/lattices> (github.com; saved: `docs/sources/anthropic_lattice_papers/`; the four PDFs in the repository's lattices/papers/, with their pdftotext)
    - Also: <https://cirg.org/statements/1/> (cirg.org; saved: `docs/sources/cirg_statement_1.txt`)
    - Also: <https://x.com/AnthropicAI/status/2127538548119339339> (x.com; saved: `docs/sources/x_anthropicai_2026-11-30_lattice_papers.txt`)
@@ -73,8 +74,9 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
      <https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer> (theguardian.com; saved: `docs/sources/guardian_2026-11-30_explainer.txt`)
    - “So far, a more commonly used form of encryption, RSA, is untouched.”  
      <https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers> (theguardian.com; saved: `docs/sources/guardian_2026-11-30_anthropic_to_announce.txt`)
+   - The production's words, not a quote: The Guardian said “break” of the post-quantum standards, and kept RSA apart. The production found no report that merged the two.
    - Also: <https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity> (theguardian.com; saved: `docs/sources/guardian_2026-11-28_could_ai_break_encryption.txt`)
-   - Note: Both quoted pieces are timestamped after Anthropic's post (6:01 PM ET). The Guardian's pre-release piece (Nov 28) doesn't mention ML-KEM.
+   - Note: Both quoted pieces are timestamped after Anthropic's post (6:01 PM ET). The Guardian's pre-release piece (Nov 28) doesn't mention ML-KEM. No report merging the lattice papers with the RSA rumour was found, and the card says so (the M5 audits, decisions 33).
 
 ### Act 1 chorus: the rumour chain
 
@@ -93,9 +95,13 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
      <https://scottaaronson.blog/?p=10359> (scottaaronson.blog; saved: `docs/sources/aaronson_2026-11-23_p10359.txt`)
 11. **A1c** · ST05 · 1:09 · **RUMOUR**
    - Sung: “They might be close! It's in P now! The labs are sitting on it all!”
-   - Credit printed: Scott Aaronson · Nov 24, 2026 ("I don’t know how much to credit this.")
-   - “one or both labs are sitting on Factoring in P”  
+   - Credit printed: Scott Aaronson, added to his Nov 24 comment (on the page by Nov 30, 2026)
+   - “Please stop citing me as an authority who claims that the labs are sitting on Factoring in P, while tweeting this comment out-of-context as your evidence.”  
      <https://scottaaronson.blog/?p=10362> (scottaaronson.blog; saved: `docs/sources/aaronson_2026-11-24_p10362.txt`)
+   - “a rumor is a rumor is a rumor, and the parts that I’m “virtually certain” about fall well short of Factoring in P.”  
+     <https://scottaaronson.blog/?p=10362> (scottaaronson.blog; saved: `docs/sources/aaronson_2026-11-24_p10362.txt`)
+   - The production's words, not a quote: He later struck the comment through, adding:
+   - Note: Aaronson's addition to comment #23. The page gives it no date; comment #88 (Nov 30, 5:33 pm) quotes an article that describes it, so it was there by then.
 12. **A1d** · ST05 · 1:11 · **RUMOUR**
    - Sung: “It would crack R-S-A! It can break R-S-A! The keys will fall!”
    - Credit printed: Andrew Curran on X · Nov 25, 2026
@@ -137,7 +143,9 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
    - Credit printed: Chrome Root Program, CCADB public list · Dec 3, 2026
    - “we recommend P-384, or RSA with a modulus of at least 3072 bits”  
      <https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o> (groups.google.com; saved: `docs/sources/ccadb_chrome_p256_notice.txt`)
+   - The production's words, not a quote: What Chrome recommends instead. It names no algorithm as broken:
    - Also: <https://blog.google/security/keeping-https-connections-safe-in-chrome/> (blog.google; saved: `docs/sources/google_blog_chrome_p256.txt`)
+   - Note: The notice recommends replacements; it names no algorithm as broken.
 17. **V2d** · ST08 · 1:44 · **OFFICIAL STATEMENT**
    - Sung: “And Chrome drops P-two-fifty-six C-A's, the reason undisclosed!”
    - Credit printed: Chrome Root Program, CCADB public list · Dec 3, 2026 (P-256 CA keys distrusted from March 15, 2027)
@@ -145,10 +153,11 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
      <https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o> (groups.google.com; saved: `docs/sources/ccadb_chrome_p256_notice.txt`)
    - “P-384 and larger RSA keys do not protect against quantum computers.”  
      <https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o> (groups.google.com; saved: `docs/sources/ccadb_chrome_p256_notice.txt`)
+   - The production's words, not a quote: The reason Chrome gave; it names no finding:
    - Also: <https://blog.google/security/keeping-https-connections-safe-in-chrome/> (blog.google; saved: `docs/sources/google_blog_chrome_p256.txt`)
-   - Explained (the production's words): **P-256:** a widely used elliptic curve.
-   - Explained (the production's words): **CAs (certificate authorities):** the bodies browsers trust to vouch for websites' keys.
-   - Note: The distrust date (P-256 CA keys, March 15, 2027) is in the CCADB notice and Google's post.
+   - Explained (the production's words): **P-256:** a widely used elliptic-curve standard for keys and signatures.
+   - Explained (the production's words): **CAs (certificate authorities):** they issue the certificates that tie a website to its key; browsers choose which CAs to trust.
+   - Note: The distrust date (P-256 CA keys, March 15, 2027) is in the CCADB notice and Google's post. Chrome gives a reason (the quote) but no specific finding.
 18. **V2e** · ST09 · 1:48 · **REPORTED**
    - Sung: “The F-T named two labs, and spared R-S-A twenty-forty-eight;”
    - Credit printed: Financial Times, Dec 3, 2026, via Decrypt and Bitcoin Magazine
@@ -163,13 +172,13 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
      <https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research> (bitcoinmagazine.com; saved: `docs/sources/bitcoinmagazine_nyt_pause.txt`)
    - The production's words, not a quote: The NSA asked OpenAI and Anthropic to pause their cryptography research, which is now
    - Note: The NYT's page loaded blank; secondary only. Nothing archived here from the NSA, OpenAI or Anthropic addresses it.
-20. **V2g** · ST10 · 1:55 · **OFFICIAL STATEMENT**
+20. **V2g** · ST10 · 1:55 · **REPORTED**
    - Sung: “Britain's N-C-S-C weighed in, no math named, plain and solid: / "That discovery is new, and that discovery is valid!"”
    - Credit printed: Ollie Whitehouse, NCSC CTO, to journalists · Dec 3, 2026, as reported by The Record and the FT
    - “that discovery is new, and that discovery is valid”  
      <https://therecord.media/uk-cryptography-cyber-encryption> (therecord.media; saved: `docs/sources/therecord_2026-12-03_uk_ncsc.txt`)
    - Also: <https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption> (decrypt.co; saved: `docs/sources/decrypt_ft_rsa2048.txt`)
-   - Note: The Record and the FT (via Decrypt) give different lead-ins; the card quotes only the words both share.
+   - Note: The Record and the FT (via Decrypt) give different lead-ins; the card quotes only the words both share. REPORTED: the CTO's words to journalists, known only through the press, not an NCSC statement (OFFICIAL STATEMENT until the M5 audits, decisions 33).
 
 ### Act 2 chorus
 
@@ -203,8 +212,9 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
    - Credit printed: Glassnode (realized losses, Dec 3 and 4, 2026)
    - “That makes $9B in losses in two days, the most ever.”  
      <https://t.me/s/glassnode> (t.me; saved: `docs/sources/glassnode_telegram_2026-12-07.txt`; Glassnode's public Telegram channel, saved Dec 7)
+   - The production's words, not a quote: Realized losses: coins sold for less than their last price on-chain. Not a measure of money leaving the market.
    - Also: <https://cryptobriefing.com/bitcoin-holders-realize-9b-losses-glassnode/> (cryptobriefing.com; saved: `docs/sources/cryptobriefing_glassnode_9b.txt`)
-   - Note: Glassnode's own channel; Crypto Briefing reports the same figure.
+   - Note: Glassnode's own channel; Crypto Briefing reports the same figure. Realized losses are on-chain sales below cost, not money leaving the market; no page in the programme sources the lyric's "outflows".
 25. **V3c** · ST14 · 2:39 · **RUMOUR**
    - Sung: “A claim said Open-A-I proved P equals B-Q-P,”
    - Credit printed: Martin Shkreli on X, quoting Godel Terminal (which he co-founded) · Dec 4, 2026
@@ -227,9 +237,9 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
    - Credit printed: Crypto Briefing, reporting Bünz · Dec 4–5, 2026 · the attack itself: rumoured
    - “upward of $12 million per key”  
      <https://cryptobriefing.com/nsa-encryption-warning-bitcoin/> (cryptobriefing.com; saved: `docs/sources/cryptobriefing_cost_estimates.txt`)
-   - The production's words, not a quote: Benedikt Bünz's estimate for a rumoured attack of 2^85 operations, priced at Bitcoin-mining costs.
+   - The production's words, not a quote: Benedikt Bünz's estimate for a rumoured attack of 2^85 operations, priced at Bitcoin-mining costs. Nothing official ties such an attack to the labs’ findings.
    - Also: <https://cryptobriefing.com/bunz-elliptic-curve-attack-12m-cost/> (cryptobriefing.com; saved: `docs/sources/cryptobriefing_2026-12-04_bunz_12m.txt`)
-   - Note: Bünz's own post isn't archived; secondary only. The attack itself is a rumour; the figure is a cost estimate for it.
+   - Note: Bünz's own post isn't archived; secondary only. The attack itself is a rumour; the figure is a cost estimate for it. Guillemet's premise (V3f) shows the rumour's link to the labs: "if the NSA's mystery result is a 2^(n/3) attack on ECC". No lab or agency has named the findings.
 28. **V3f** · ST14 · 2:50 · **RUMOUR**
    - Sung: “Up to eight-sixty billion bucks—no two folks could agree!”
    - Credit printed: Charles Guillemet on X · Dec 5, 2026 · the attack itself: rumoured
@@ -266,6 +276,7 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
    - Credit printed: Anthropic and OpenAI, joint statement · Dec 5, 2026
    - “We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines.”  
      <https://www.anthropic.com/news/joint-statement-cryptography> (anthropic.com; saved: `docs/sources/joint_statement_anthropic_2026-12-05.txt`)
+   - The production's words, not a quote: It doesn’t say which cryptography is affected.
 33. **B5** · ST15 · 3:19 · **OFFICIAL STATEMENT**
    - Sung: “They'll migrate half-one twenty-seven, adding safeguard guidelines!”
    - Credit printed: Anthropic and OpenAI, joint statement · Dec 5, 2026
@@ -342,15 +353,15 @@ Every word on stage is set in code (the generated boards are blank). Each sits u
 
 ## The end cards
 
-**The credits page** (statements about the video, not claims): Words: Gemini (Google), revised by [creator]. The Stage Manager and the sound mix: [creator]. Research and audits: Claude (Anthropic). Second audit: [third model]. Music: Suno v6, the song and its instrumental. Pictures: LTX-2.3 (Lightricks) and FLUX.2 [dev] (Black Forest Labs). Sound effects from Pixabay: a theatre crowd by TRP (Freesound) and a cheering crowd by Universfield. The company is fictional. No company, agency or venue endorses this video. Every claim is sourced in the programme’s notes, with its evidence tier; the full list is in the description.
+**The credits page** (statements about the video, not claims): Words: Gemini (Google), revised by [creator]. The Stage Manager and the sound mix: [creator]. Research and audits: Claude (Anthropic). Further audits: ChatGPT (OpenAI), Copilot (Microsoft) and Gemini (Google). Music: Suno v6, the song and its instrumental. Pictures: LTX-2.3 (Lightricks) and FLUX.2 [dev] (Black Forest Labs). Sound effects from Pixabay: a theatre crowd by TRP (Freesound) and a cheering crowd by Universfield. The company is fictional. No company, agency or venue endorses this video. Every claim is sourced in the programme’s notes, with its evidence tier; the full list is in the description.
 
 **The errata slip**, line by line:
 
 1. Anthropic is a party to this story. Its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers.
    - <https://www.anthropic.com/news/joint-statement-cryptography> (anthropic.com; saved: `docs/sources/joint_statement_anthropic_2026-12-05.txt`)
    - <https://github.com/anthropics/formal-math/tree/main/lattices> (github.com; saved: `docs/sources/anthropic_formal_math_lattices.txt`)
-2. Claude, which researched and audited the song, is Anthropic’s model. It knows nothing about the undisclosed findings beyond public reporting.
-   - The production's statement about Claude; no page.
+2. Claude, which researched and audited the song, is Anthropic’s model. Its research used only public sources, listed in the description.
+   - The production's statement about Claude: every page it used is in this list. (Until the M5 audits it read "It knows nothing about the undisclosed findings beyond public reporting", which nothing can check; decisions 33.)
 3. Anthropic staff and Claude also feature in the backstory: the RSA-896 record, the subexponential factoring proof, and an ETH preprint.
    - <https://saweis.net/posts/rsa-896.html> (saweis.net; saved: `docs/sources/saweis_2026-09-19_rsa896.txt`)
    - <https://github.com/IsaacRudich/SubexponentialDeterministicFactoring> (github.com; saved: `docs/sources/rudich_rousseau_subexp_factoring.txt`; saved Dec 8 UTC (production log 34))
@@ -359,17 +370,19 @@ Every word on stage is set in code (the generated boards are blank). Each sits u
 4. Reported, to verify: about six Anthropic engineers are embedded at the NSA.
    - <https://www.tomshardware.com/tech-industry/artificial-intelligence/nsa-using-clause-mythos-for-offensive-cyber-operations-report-claims-says-half-a-dozen-anthropic-engineers-embedded-inside-the-agency> (tomshardware.com; saved: `docs/sources/tomshardware_2026-06_nsa_anthropic_engineers.txt`)
    - REPORTED (UNCONFIRMED): Tom's Hardware, June 5, 2026, citing the FT (not archived: bot check) and "people familiar with the arrangement"; about offensive cyber operations, not cryptography.
-5. Google wrote the lyric through Gemini. Chrome’s P-256 change and Google’s own factoring paper are part of this story, and Gemini reportedly helped guess the lattice paper’s title.
+5. Google wrote the lyric through Gemini. Chrome’s P-256 change and Google’s own factoring papers are part of this story, and Gemini reportedly helped guess the lattice paper’s title.
    - <https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o> (groups.google.com; saved: `docs/sources/ccadb_chrome_p256_notice.txt`)
    - <https://blog.google/security/keeping-https-connections-safe-in-chrome/> (blog.google; saved: `docs/sources/google_blog_chrome_p256.txt`)
    - <https://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization> (github.com; saved: `docs/sources/google_research_2026-11-25_integer_factorization.txt`; saved Dec 8 UTC (production log 34))
    - <https://github.com/google-research/google-research/tree/master/cogentic_research_papers> (github.com; saved: `docs/sources/google_research_2026-11-25_cogentic_papers.txt`; saved Dec 8 UTC (production log 34))
    - <https://x.com/_mixy1/status/2127374724791697629> (x.com; saved: `docs/sources/x_mixy1_2026-11-30_title_guess.txt`)
-   - Google's factoring paper: "Unconditional Integer Factorization in Time L_N[1/3, O(1)]", posted by Google Research on Nov 25, 2026, generated by Cogentic (a harness built at Google Research and Google DeepMind) on Gemini 4, with a Lean formalization announced and not yet released. Unrefereed. Gemini's part in the title: Debono credits "my close friend gemini".
+   - Google's factoring paper: "Unconditional Integer Factorization in Time L_N[1/3, O(1)]", posted by Google Research on Nov 25, 2026, generated by Cogentic (a harness built at Google Research and Google DeepMind) on Gemini 4, with a Lean formalization announced and not yet released. Unrefereed. Gemini's part in the title: Debono credits "my close friend gemini". Google Research posted a second factoring paper the same day: "Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction" (its folder's own page isn't archived).
 6. OpenAI is the other discovering lab.
    - <https://www.anthropic.com/news/joint-statement-cryptography> (anthropic.com; saved: `docs/sources/joint_statement_anthropic_2026-12-05.txt`)
-7. The auditors’ makers are parties too: [each auditor’s maker].
-   - A placeholder, filled after the audits (M5).
+7. The auditors’ makers are parties too: OpenAI (ChatGPT) is the other lab; Microsoft (Copilot) and Google (Gemini) are among the nine in the Dec 2 call.
+   - <https://www.anthropic.com/news/joint-statement-cryptography> (anthropic.com; saved: `docs/sources/joint_statement_anthropic_2026-12-05.txt`)
+   - <https://www.anthropic.com/news/joint-statement-post-quantum-cryptography> (anthropic.com; saved: `docs/sources/anthropic_2026-12-02_joint_statement_pqc.txt`)
+   - The M5 audits, verbatim: log/audits/2026-12-07_m5_chatgpt.md, _copilot.md and _gemini.md (Gemini without web access).
 8. [Creator] worked at Microsoft from 2014 to 2017. Microsoft is one of the nine companies in the Dec 2 call for faster migration.
    - <https://www.anthropic.com/news/joint-statement-post-quantum-cryptography> (anthropic.com; saved: `docs/sources/anthropic_2026-12-02_joint_statement_pqc.txt`)
    - <https://openai.com/index/joint-statement-post-quantum-cryptography/> (openai.com; saved: `docs/sources/openai_2026-12-02_joint_statement_pqc.txt`)
@@ -378,6 +391,11 @@ Every word on stage is set in code (the generated boards are blank). Each sits u
    - The production's record: the planning chat and human interventions 1. No reason was given for the stop.
 10. One lyric change: “fifty grand” became “fifty K” after the music generator refused it, saying it matched an artist’s name.
    - Human interventions 1; Suno's refusal as the planning chat records it.
+11. Recorded before the checks, three lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; and no report was found that “merged the two”. The notes say so.
+   - <https://www.anthropic.com/news/joint-statement-post-quantum-cryptography> (anthropic.com; saved: `docs/sources/anthropic_2026-12-02_joint_statement_pqc.txt`)
+   - <https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o> (groups.google.com; saved: `docs/sources/ccadb_chrome_p256_notice.txt`)
+   - <https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer> (theguardian.com; saved: `docs/sources/guardian_2026-11-30_explainer.txt`)
+   - The lyric's three known errors, found by Claude and the M5 audits (decisions 33): V2b, V2d, V1g.
 
 ## Not claims
 

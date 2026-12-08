@@ -8,18 +8,13 @@
    "to": "Verse 1|1",
    "quotes": [
     {
-     "q": "I’ve now heard many, many rumors that one or both labs are sitting on Factoring in P. I don’t know how much to credit this.",
+     "q": "I’ve now heard many, many rumors that one or both labs are sitting on Factoring in P. I don’t know how much to credit this. While I’m virtually certain that the labs are, indeed, sitting on one or more bombshells for cryptography, it’s possible that the exact nature of those bombshells has gotten distorted via a game of Telephone.",
      "file": "aaronson_2026-11-24_p10362.txt"
     }
    ],
    "credit": "Scott Aaronson, comment on his blog Shtetl-Optimized · Nov 24, 2026",
    "tier": "RUMOUR",
-   "gloss": [
-    {
-     "term": "P (polynomial time)",
-     "means": "the problems an ordinary computer can solve efficiently. RSA's security rests on factoring being hard."
-    }
-   ]
+   "say": "Comment #23, since struck through by its author:"
   },
   {
    "id": "V1a2",
@@ -34,7 +29,13 @@
     }
    ],
    "credit": "Andrew Curran on X · Nov 25, 2026",
-   "tier": "RUMOUR"
+   "tier": "RUMOUR",
+   "gloss": [
+    {
+     "term": "P (polynomial time)",
+     "means": "the problems an ordinary computer can solve efficiently. Fast factoring would break RSA."
+    }
+   ]
   },
   {
    "id": "V1b",
@@ -56,14 +57,14 @@
    "shot": "ST04",
    "from": "Verse 1|3",
    "to": "Verse 1|3",
-   "say": "Four papers, 541 pages, published Nov 30, 2026. Drafts went to several outside cryptographers on Nov 16.",
+   "say": "Four papers, 541 pages, published Nov 30, 2026. Anthropic shared drafts with outside cryptographers (several CIRG members, from Nov 16) and the US government (no date given).",
    "quotes": [
     {
      "q": "The results are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA.",
      "file": "anthropic_formal_math_lattices.txt"
     }
    ],
-   "credit": "Anthropic, github.com/anthropics/formal-math · CIRG statement, Nov 30",
+   "credit": "Anthropic, github.com/anthropics/formal-math and on X · CIRG statement · Nov 30, 2026",
    "tier": "PUBLISHED"
   },
   {
@@ -129,7 +130,9 @@
     }
    ],
    "credit": "The Guardian, Nov 30, 2026: explainer (18.48 EST) and news report (19.00 EST), both after Anthropic's post",
-   "tier": "REPORTED"
+   "tier": "REPORTED",
+   "say": "The Guardian said “break” of the post-quantum standards, and kept RSA apart. The production found no report that merged the two.",
+   "say_after": true
   },
   {
    "id": "A1a",
@@ -166,12 +169,17 @@
    "to": "Act 1 chorus|0",
    "quotes": [
     {
-     "q": "one or both labs are sitting on Factoring in P",
+     "q": "Please stop citing me as an authority who claims that the labs are sitting on Factoring in P, while tweeting this comment out-of-context as your evidence.",
+     "file": "aaronson_2026-11-24_p10362.txt"
+    },
+    {
+     "q": "a rumor is a rumor is a rumor, and the parts that I’m “virtually certain” about fall well short of Factoring in P.",
      "file": "aaronson_2026-11-24_p10362.txt"
     }
    ],
-   "credit": "Scott Aaronson · Nov 24, 2026 (\"I don’t know how much to credit this.\")",
-   "tier": "RUMOUR"
+   "credit": "Scott Aaronson, added to his Nov 24 comment (on the page by Nov 30, 2026)",
+   "tier": "RUMOUR",
+   "say": "He later struck the comment through, adding:"
   },
   {
    "id": "A1d",
@@ -252,7 +260,8 @@
     }
    ],
    "credit": "Chrome Root Program, CCADB public list · Dec 3, 2026",
-   "tier": "OFFICIAL STATEMENT"
+   "tier": "OFFICIAL STATEMENT",
+   "say": "What Chrome recommends instead. It names no algorithm as broken:"
   },
   {
    "id": "V2d",
@@ -275,13 +284,14 @@
    "gloss": [
     {
      "term": "P-256",
-     "means": "a widely used elliptic curve."
+     "means": "a widely used elliptic-curve standard for keys and signatures."
     },
     {
      "term": "CAs (certificate authorities)",
-     "means": "the bodies browsers trust to vouch for websites' keys."
+     "means": "they issue the certificates that tie a website to its key; browsers choose which CAs to trust."
     }
-   ]
+   ],
+   "say": "The reason Chrome gave; it names no finding:"
   },
   {
    "id": "V2e",
@@ -320,7 +330,7 @@
     }
    ],
    "credit": "Ollie Whitehouse, NCSC CTO, to journalists · Dec 3, 2026, as reported by The Record and the FT",
-   "tier": "OFFICIAL STATEMENT"
+   "tier": "REPORTED"
   },
   {
    "id": "A2a",
@@ -396,7 +406,9 @@
     }
    ],
    "credit": "Glassnode (realized losses, Dec 3 and 4, 2026)",
-   "tier": "PUBLISHED"
+   "tier": "PUBLISHED",
+   "say": "Realized losses: coins sold for less than their last price on-chain. Not a measure of money leaving the market.",
+   "say_after": true
   },
   {
    "id": "V3c",
@@ -448,7 +460,7 @@
      "file": "cryptobriefing_cost_estimates.txt"
     }
    ],
-   "say": "Benedikt Bünz's estimate for a rumoured attack of 2^85 operations, priced at Bitcoin-mining costs.",
+   "say": "Benedikt Bünz's estimate for a rumoured attack of 2^85 operations, priced at Bitcoin-mining costs. Nothing official ties such an attack to the labs’ findings.",
    "credit": "Crypto Briefing, reporting Bünz · Dec 4–5, 2026 · the attack itself: rumoured",
    "tier": "RUMOUR"
   },
@@ -529,7 +541,9 @@
     }
    ],
    "credit": "Anthropic and OpenAI, joint statement · Dec 5, 2026",
-   "tier": "OFFICIAL STATEMENT"
+   "tier": "OFFICIAL STATEMENT",
+   "say": "It doesn’t say which cryptography is affected.",
+   "say_after": true
   },
   {
    "id": "B5",

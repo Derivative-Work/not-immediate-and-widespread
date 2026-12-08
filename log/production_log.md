@@ -1304,3 +1304,27 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   - **`review/m6/short_migrate_rc2.jpg`:** 187.5 … 219.3.
   - **What they show:** the marked refusal (−6 s), the cover's link (4 s), V2f with Reuters (87.5 s), B7 (182,
     188 s), and the series card from the cut to its fade.
+
+## 44. 2026-12-08 — The video's link in the README and the Shorts' footer (web)
+
+- **The upload:** human interventions 34, https://www.youtube.com/watch?v=cGos3A8bTH8.
+- **Check:** YouTube's oEmbed for the link (`curl -s -o /dev/null -w '%{http_code}'
+  'https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=<id>&format=json'`):
+  - **This video:** 403. Ration Your RAM's video gives 200 and a made-up ID gives 400, so the video exists but
+    doesn't show its details to an outside request yet, as when it is private.
+- **The link,** as https://youtu.be/cGos3A8bTH8 (Ration Your RAM's form), is now in:
+  - **The README:** a "Watch it on YouTube" line; the status line ("Finished and uploaded December 8, 2026"); "Where
+    it stands", which now lists what's left for the human.
+  - **`METADATA.md`:** the Shorts' shared footer, and the checklist's "After upload" item.
+  - **`docs/plan.md`:** the M6 row and the release section.
+- **The repository's website:**
+  - **The attempt:** `gh repo edit Derivative-Work/not-immediate-and-widespread --homepage
+    https://www.youtube.com/watch?v=cGos3A8bTH8` was refused: "HTTP 403: Resource not accessible by personal access
+    token".
+  - **So:** the website field stays with the human, and the README, `METADATA.md` and the plan say so.
+- **Also:**
+  - **The README:** "will run the audits" now reads "ran the audits"; M5 is done.
+  - **The interventions:** the README's count is now 34.
+  - **The main description's "All 33 interventions are logged"** stays as it went up. The checklist notes that the
+    upload made 34.
+- **Not changed:** the brief. The repository is still private (`gh repo view … --json visibility`).

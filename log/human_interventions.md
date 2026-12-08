@@ -374,3 +374,8 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   of changing without notice or correction history. I will handle takedown requests if and when they arrive -- put a
   note that publishers may email derivative-work@albertarmea.com or open an issue on GitHub."
 - **Effect:** decisions 47.
+
+## 34. 2026-12-08 — The main video uploaded
+
+- **What:** the human uploaded the main video to YouTube: "video URL https://www.youtube.com/watch?v=cGos3A8bTH8".
+- **Effect:** production log 44.

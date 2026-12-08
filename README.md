@@ -1,7 +1,6 @@
 # (Not) Immediate and Widespread
 
-**AI-generated satire.** Finished December 8, 2026, and not yet uploaded: the video's link goes here at upload. A
-patter song about the "Factoring in P" rumours of
+**AI-generated satire.** Finished and uploaded December 8, 2026. A patter song about the "Factoring in P" rumours of
 November 2026, the cryptography findings two AI labs disclosed to governments without saying what they were, and the
 vague official statements around them. It is staged as the Much Hedging Amateur Operatic Society's one-night run (an
 invented village company) and filmed from the back of a parish hall on one locked camcorder. The production is
@@ -16,10 +15,12 @@ conflict, so the words are Gemini's (Google), revised by the human. A later requ
 an automated safety system, and no reason was given. The pre-show announcement and the end cards say so. Models from
 other labs audited it, and every audit finding Claude didn't take up goes to the human.
 
+**Watch it on YouTube:** https://youtu.be/cGos3A8bTH8
+
 This repository is the production record. Claude Code produces the video. A human approves each milestone, made the
-Suno generations, voiced the Stage Manager, made the sound mix, picks the takes and will run the audits in the other
+Suno generations, voiced the Stage Manager, made the sound mix, picks the takes and ran the audits in the other
 labs' apps. Every human action is logged in the human's words in
-[`log/human_interventions.md`](log/human_interventions.md) (33 so far).
+[`log/human_interventions.md`](log/human_interventions.md) (34 so far).
 
 **The production log and decisions are written by the agent and are a record of the work, not a statement of fact
 about any company or person:** where they discuss a fact, the programme's notes and their sources are the reference.
@@ -35,10 +36,12 @@ about any company or person:** where they discuss a fact, the programme's notes 
   - **Release day (M6):** the news rechecked on Dec 8 (decisions 42, production log 43), and the release renders.
     The main video is rc2, 4:44.3 at 2560×1440; the three vertical Shorts are also done. Every render is checked frame
     by frame and for sync against the mix (production log 41, 43).
-- **Open, the human's:** the upload, from [`METADATA.md`](METADATA.md): its titles, descriptions, settings and the
-  checklist before uploading. That is: make this repository public, pick a thumbnail, put the end screen over the
-  series card, then add the video's link here. If the upload is after Dec 8, recheck the federal contractor rule
-  first (the checklist says how).
+- **Uploaded:** the main video, by the human on Dec 8 (human interventions 34): https://youtu.be/cGos3A8bTH8. Its
+  link is now here and in the Shorts' footer (production log 44).
+- **Open, the human's:** the rest of the upload, from [`METADATA.md`](METADATA.md): the video's thumbnail and end
+  screen, the three Shorts, the video as this repository's website, and making this repository public. If the
+  Shorts go up after Dec 8, recheck the federal contractor rule first: the "migrate" Short opens on its note (the
+  checklist says how).
 
 ## How it was made
 

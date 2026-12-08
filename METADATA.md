@@ -29,7 +29,7 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
 - **Make the repository public.** Every description links to
   https://github.com/Derivative-Work/not-immediate-and-widespread, which is private until then.
 - **Intervention count.** Update the number in the main description (`grep -c '^## ' log/human_interventions.md`;
-  33 on 2026-12-08).
+  33 when the video went up on 2026-12-08; the upload itself is 34).
 - **Settled on 2026-12-08** (human interventions 29, decisions 40):
   - **End cards:** both now say the sources are "linked in the description" (the credits page and the errata
     slip). The description links the full list, [`docs/sources.md`](docs/sources.md); all 54 pages are too many
@@ -40,7 +40,9 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
     and Distillation (Allegedly)'s do. The on-screen credits page says "Suno v6, the song and its instrumental".
     The README names the post-filter too.
 - **After upload:** put the video's link in the README and in the Shorts' footer below (`<main video link>`), and
-  set it as the repository's website on GitHub, as Ration Your RAM's is.
+  set it as the repository's website on GitHub, as Ration Your RAM's is. Done in the README and the footer:
+  https://youtu.be/cGos3A8bTH8 (uploaded by the human, 2026-12-08; human interventions 34, production log 44). The
+  website is the human's: the agent's token may not change the repository's settings.
 
 ---
 
@@ -197,7 +199,7 @@ Not Immediate and Widespread, Factoring in P, post-quantum cryptography, NSA, cr
 **Shared footer** (end of every description):
 
 ```
-Full video, with who has a stake and every source: <main video link>
+Full video, with who has a stake and every source: https://youtu.be/cGos3A8bTH8
 Production log, with every prompt and every human intervention: https://github.com/Derivative-Work/not-immediate-and-widespread
 Words: Gemini (Google), revised by the creator · Music: Suno · Research, notes and video: Claude and Claude Code (Anthropic, a party to this story)
 Video and assets CC BY-NC-SA 4.0. Satire; the company is fictional and not affiliated with any company or agency named. Not investment advice.

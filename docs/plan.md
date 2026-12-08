@@ -15,7 +15,7 @@ message 33).
 | M3 | Motion (done 2026-12-07: production log 17–22; gate answered, human interventions 10, decisions 21) | An img2vid pass per composite, sized to its shots (`timing/map.json`); loops for the stagehands, messengers and company; the blackouts; the fallback (stills with Remotion sway, bob, slide) for any chorus that fails | Pick clips | LTX-2.3 |
 | M4 | Assembly in Remotion (draft cut r1 2026-12-07: production log 27; the human's mix and the announcement's cards: production log 28; gate answered 2026-12-08: human interventions 30, decisions 42) | Cuts on the map, blackouts, push-ins, the surtitles keystoned into the bedsheet, all words in code (easel sign, placards, board, scroll, price tags), the camcorder look, the pre-show announcement, the program insert and errata slip | Approve the cut | No |
 | M5 | Checks (the audit prompt ready 2026-12-07: `docs/audit_prompt.md`, production log 35; three audits in and triaged: `log/audits/2026-12-07_m5_triage.md`, decisions 33; the human's check of the pages Claude couldn't open, 2026-12-08: human interventions 28, decisions 39; the frame check and the findings not taken up, 2026-12-08: human interventions 30; passed, decisions 42) | Copy-check every quote against its primary page (the notes, and the lyric's three quoted lines now on the surtitles: decisions 24); the frame check (no real person, no logo); the audit prompt ready for the human to run in other labs' apps | Resolve every flag; the third-model audit | No |
-| M6 | Release day (news rechecked 2026-12-08: decisions 42, production log 43; the release renders: rc1, production log 41; rc2, production log 43; the upload is the human's: below) | Recheck the news (a disclosure, the contractor rule, Bitcoin Core's proposals); update the last surtitles and the program insert | Release | No |
+| M6 | Release day (news rechecked 2026-12-08: decisions 42, production log 43; the release renders: rc1, production log 41; rc2, production log 43; the main video uploaded by the human 2026-12-08, human interventions 34; the rest is the human's: below) | Recheck the news (a disclosure, the contractor rule, Bitcoin Core's proposals); update the last surtitles and the program insert | Release | No |
 
 ## The take against the brief (M0)
 
@@ -220,7 +220,7 @@ on a larger, flatter, brighter page; the placards' words, the box and the padloc
 final render: 1440p (`--scale`), for sharper type and YouTube's higher bitrate. (Adopted: the release renders are
 1440p, production log 41.)
 
-## Release (M6; the upload is open)
+## Release (M6; the main video uploaded 2026-12-08)
 
 - **The news** was rechecked on 2026-12-08 (decisions 42, production log 43): no disclosure; the contractor rule not
   yet published, nor on that morning's public inspection list; nothing on screen depends on Bitcoin's proposals.
@@ -233,9 +233,11 @@ final render: 1440p (`--scale`), for sharper type and YouTube's higher bitrate. 
 - **The thumbnails:** three options (decisions 43, `review/m6/thumbnails.jpg`).
 - **The human's steps,** from `METADATA.md`'s checklist:
   1. Make the repository public.
-  2. Upload the main video, then the Shorts, with the titles, descriptions and settings there.
+  2. Upload the main video, then the Shorts, with the titles, descriptions and settings there. The main video is up:
+     https://youtu.be/cGos3A8bTH8 (human interventions 34).
   3. Pick a thumbnail.
   4. Put the end screen over the series' card.
-  5. Add the links, in the README and the Shorts' footer.
+  5. Add the links, in the README and the Shorts' footer (done for the main video: production log 44), and set the
+     video as the repository's website.
 
   If the upload is after Dec 8, recheck the contractor rule first.

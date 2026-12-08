@@ -201,7 +201,7 @@ def main():
         ("ST08–ST11, the big padlock", "P-384", "V2c, V2d", "Chrome's other interim option."),
         ("ST09, the messengers' placards", "FT · NYT", "V2e, V2f", "Who reported (plain text, no mastheads)."),
         ("ST13–ST14, the chalkboard", "50 GRAND, struck through, K", "V3a", "The lyric's change after Suno refused \"fifty grand\"."),
-        ("ST14, the placard", "DENIED", "V3d", "Roberts's denial."),
+        ("ST14, the placard", "DENIED, on two lines (DEN / IED)", "V3d", "Roberts's denial."),
         ("ST14, two price tags", f"{words('tag_12m')} · {words('tag_860bn')}", "V3e, V3f", "The two cost estimates for a rumoured attack."),
         ("ST15–ST16, the scroll", words("scroll_lab"), "B6, B7", "The US deadlines (EO 14412, M-26-15)."),
     ]

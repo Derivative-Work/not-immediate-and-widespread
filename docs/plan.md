@@ -191,16 +191,15 @@ cards come in r2 (production log 28–29).
 1. **The cut:** approve it, or name what to change.
 2. **The Telephone's words** (ST05, decisions 26): "might?", "would", "CAN", then the dropped banner "WILL!", as the
    hedge falls off. Keep them, blank the notes, or give other words.
-3. **The credits** (end cards, decisions 27): the name or credit for each [creator]. Keep or cut the added line "The
-   Stage Manager: [creator]".
-4. **The errata's NSA line**, "Reported, to verify: about six Anthropic engineers are embedded at the NSA". It stays
-   as the brief has it until the copy-check (M5). Anthropic is a party, so whether it stays unverified, is
-   reworded or is dropped is your call.
+3. **The credits** (end cards, decisions 27): decided 2026-12-08 (decisions 34): "the creator", and the three
+   audits named.
+4. **The errata's NSA line:** decided 2026-12-08 (decisions 34): kept as unconfirmed reporting, attributed to the FT
+   via Tom's Hardware.
 5. **Smaller deviations, already made** (decisions 25): the board's correction is there from the start (no take has
    the rub), the price tags are lowered rather than held, and the P=BQP scroll is blank. Keep them, or ask for a
    retake.
 6. **Still open from decisions 24:** in the ST04 and ST08 push-ins the programme covers the stage's bottom-left
-   corner.
+   corner. Since decisions 35 the page is larger, so it covers a little more (`review/m4/legibility_phone.jpg`).
 7. **The announcement's cards and the end** (decisions 28): the two cards' look and timing, the transcript card's
    9.8 s, the SRT carrying the announcement, and the new credit lines ("The Stage Manager and the sound mix", the
    Pixabay line).
@@ -208,5 +207,9 @@ cards come in r2 (production log 28–29).
 **From the M5 audits** (`log/audits/2026-12-07_m5_triage.md`, decisions 33): ChatGPT and Copilot flag the Telephone's
 words (2) as reading like an assertion; Claude suggests no change (every page shown with them is tagged RUMOUR). The
 credits (3) now name the three audits. On the NSA line (4) the audits split: Gemini and Copilot say drop it, ChatGPT
-says keep it as attributed, unconfirmed reporting; the triage gives a wording the saved page supports. Also new for
-the human: the surtitle of "Dramatic’lly …" no longer has quotation marks.
+says keep it as attributed, unconfirmed reporting; the triage gives a wording the saved page supports. The human
+kept it (decisions 34), and had the surtitle set Anthropic's word in full: “Dramatically …”.
+
+**Legibility** (human interventions 23, decisions 35): the programme's notes are set as large as each page allows,
+on a larger, flatter, brighter page; the placards' words, the box and the padlock are larger. Proposed for the
+final render: 1440p (`--scale`), for sharper type and YouTube's higher bitrate.

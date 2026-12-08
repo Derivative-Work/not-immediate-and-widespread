@@ -61,37 +61,41 @@ const LyricSlide: React.FC<{text: string}> = ({text}) => {
 
 /** One evidence card, laid out in slide pixels (projection.slide): on the bedsheet, or printed in the programme. A
  * 'gloss' (decisions 29), the production's explanation of a term the lyric sings, sits under a short rule above the credit. */
-export const Slide: React.FC<{card: any}> = ({card}) => {
+export const Slide: React.FC<{card: any; fit?: boolean; auto?: boolean}> = ({card, fit = false, auto = false}) => {
   const quotes: any[] = card.quotes ?? [];
   const chars = quotes.reduce((n, q) => n + q.q.length, 0) + (card.say?.length ?? 0);
   const k = Math.min(1.25, Math.sqrt(210 / Math.max(chars, 1)));  // long cards set smaller, short ones larger
+  // Fitted (the programme, decisions 35): every size follows the CSS variable --m, which the page sets to the largest
+  // that fits; the quotes and the card's own words in proportion, the credit, tier and explanation more gently.
+  const big = (px: number) => (fit ? `calc(${px}px * var(--m))` : px * k);
+  const small = (px: number) => (fit ? `calc(${px}px * (0.5 + 0.5 * var(--m)))` : px);
   const side = card.layout === 'side_by_side' && quotes.length === 2;
-  const say = card.say ? <div style={{fontSize: S.say_px * k}}>{card.say}</div> : null;
+  const say = card.say ? <div style={{fontSize: big(S.say_px)}}>{card.say}</div> : null;
   const qs = side
     ? <div style={{display: 'flex', gap: 60}}>{quotes.map((q, i) => (
-      <div key={i} style={{flex: 1, fontSize: S.quote_px * k * 0.92}}><Quote q={q.q} redact={card.redact} /></div>))}</div>
+      <div key={i} style={{flex: 1, fontSize: big(S.quote_px * 0.92)}}><Quote q={q.q} redact={card.redact} /></div>))}</div>
     : quotes.map((q, i) => (
-      <div key={i} style={{fontSize: S.quote_px * k, marginTop: i ? 14 : 0}}>
-        {card.inline && i === 0 && card.say ? <span style={{fontSize: S.say_px * k}}>{card.say} </span> : null}
+      <div key={i} style={{fontSize: big(S.quote_px), marginTop: i ? 14 : 0}}>
+        {card.inline && i === 0 && card.say ? <span style={{fontSize: big(S.say_px)}}>{card.say} </span> : null}
         <Quote q={q.q} redact={card.redact} />
       </div>));
   return (
-    <div style={{width: SW, height: SH, padding: '34px 56px', boxSizing: 'border-box', display: 'flex',
+    <div style={{width: SW, height: auto ? 'auto' : SH, padding: '34px 56px', boxSizing: 'border-box', display: 'flex',
       flexDirection: 'column', justifyContent: 'space-between', fontFamily: S.font, color: LOOK.projection.ink,
       lineHeight: S.line_height, textAlign: 'center'}}>
       <div style={{display: 'flex', flexDirection: 'column', gap: 16, justifyContent: 'center', flex: 1}}>
         {!card.say_after && !card.inline && say}{qs}{card.say_after && say}
       </div>
       {card.gloss ? (
-        <div style={{fontSize: S.gloss_px, lineHeight: 1.22, marginTop: 20, display: 'flex', flexDirection: 'column',
+        <div style={{fontSize: small(S.gloss_px), lineHeight: 1.22, marginTop: 20, display: 'flex', flexDirection: 'column',
           alignItems: 'center', gap: 4}}>
           <div style={{width: 160, borderTop: `2px solid ${LOOK.projection.ink}`, opacity: 0.6, marginBottom: 8}} />
           {card.gloss.map((g: any) => <div key={g.term}><b>{g.term}:</b> {g.means}</div>)}
         </div>
       ) : null}
-      <div style={{fontSize: S.credit_px, marginTop: 18}}>
+      <div style={{fontSize: small(S.credit_px), marginTop: 18}}>
         {card.credit}
-        <span style={{fontSize: S.tier_px, fontWeight: 700, letterSpacing: 2, border: `3px solid ${LOOK.projection.ink}`,
+        <span style={{fontSize: small(S.tier_px), fontWeight: 700, letterSpacing: 2, border: `3px solid ${LOOK.projection.ink}`,
           padding: '2px 12px', marginLeft: 18, whiteSpace: 'nowrap'}}>{card.tier}</span>
       </div>
     </div>

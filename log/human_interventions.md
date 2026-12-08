@@ -255,3 +255,10 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   - The surtitles set the quoted words as their sources have them.
   - "the creator" in the credits and the errata.
   - Legibility: production log 37 (in progress).
+
+## 24. 2026-12-08 — DENIED on two lines
+
+- **What:** Mid-way through the legibility pass, on seeing the DENIED placard at full size: "Make "DENIED" bigger by
+  splitting it up into two lines "DEN / IED" so that it fills the square".
+- **Effect:** decisions 35; `config/placards.json` gives the placard `lines` DEN / IED, and `scripts/placards.py`
+  sets a word over several lines. The word is 1.86 times the one-line size (production log 38).

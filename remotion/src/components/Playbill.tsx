@@ -5,9 +5,10 @@
 // (Surtitles' windows). A page turns over its left edge as its card comes up; before the first card, the cover.
 // It is in the hall, in front of the camera: it doesn't push in with the stage, it sits under the camcorder's
 // softness and grain, and a blackout darkens it. Ornaments: Noto Sans Symbols 2's hedera.
-import React from 'react';
-import {Easing, interpolate, random, useCurrentFrame} from 'remotion';
+import React, {useLayoutEffect, useRef, useState} from 'react';
+import {continueRender, delayRender, Easing, interpolate, random, useCurrentFrame} from 'remotion';
 import {clamp, EDIT, FPS, LOOK, SEED, songS} from '../config';
+import {fontsReady} from '../Fonts';
 import {CAPTIONS, sectionOf} from '../lyric';
 import {shotAt} from './Stage';
 import {Slide, windows} from './Surtitles';
@@ -56,6 +57,44 @@ const Head: React.FC<{text: string; size: number}> = ({text, size}) => (
   </div>
 );
 
+/** A note set as large as its page allows (decisions 35): the largest --m between 'fit_min' and 'fit_max' at which
+ * the card's natural height and width fit the slide, found by bisection on a hidden copy once the faces have loaded,
+ * once per note (the same in every frame and every render). The frame waits for it. */
+const FITS = new Map<string, number>();
+const FitSlide: React.FC<{card: any}> = ({card}) => {
+  const probe = useRef<HTMLDivElement>(null);
+  const [m, setM] = useState<number | undefined>(() => FITS.get(card.id));
+  const [handle] = useState(() => (FITS.has(card.id) ? null : delayRender(`programme note ${card.id}`)));
+  const released = useRef(handle === null);
+  const release = () => { if (!released.current && handle !== null) { released.current = true; continueRender(handle); } };
+  useLayoutEffect(() => {
+    if (handle === null) return undefined;
+    let live = true;
+    fontsReady().then(() => {
+      const el = probe.current;
+      if (!live || !el) return;
+      const over = (x: number) => {
+        el.style.setProperty('--m', String(x));
+        const c = el.firstElementChild as HTMLElement;
+        return c.offsetHeight > SH || c.scrollWidth > SW;
+      };
+      let lo = P.fit_min as number;
+      let hi = P.fit_max as number;
+      if (!over(hi)) lo = hi;
+      else for (let i = 0; i < 14; i++) { const mid = (lo + hi) / 2; if (over(mid)) hi = mid; else lo = mid; }
+      if (lo === P.fit_min && over(lo)) console.warn(`programme note ${card.id} overflows its page even at fit_min`);
+      FITS.set(card.id, lo);
+      setM(lo);
+    }).catch((e) => { console.error(e); if (live) setM(P.fit_min); });
+    return () => { live = false; release(); };
+  }, [card.id, handle]);
+  // the frame is released once the fitted note is on the page, not before
+  useLayoutEffect(() => { if (m !== undefined) release(); }, [m]);
+  return m === undefined
+    ? <div ref={probe} style={{position: 'absolute', left: 0, top: 0, visibility: 'hidden'}}><Slide card={card} fit auto /></div>
+    : <div style={{['--m' as any]: m}}><Slide card={card} fit /></div>;
+};
+
 const Leaf: React.FC<{page: Page}> = ({page}) => {
   const [w, h] = P.size as [number, number];
   if (!page.card) {
@@ -80,7 +119,7 @@ const Leaf: React.FC<{page: Page}> = ({page}) => {
       <div style={{position: 'absolute', top: pad + 6, left: 0, right: 0}}><Head text={head} size={P.head_px} /></div>
       <div style={{position: 'absolute', left: pad, top: h - pad - SH * s, width: SW, height: SH, transformOrigin: '0 0',
         transform: `scale(${s})`}}>
-        <Slide card={page.card} />
+        <FitSlide key={page.card.id} card={page.card} />
       </div>
     </Paper>
   );

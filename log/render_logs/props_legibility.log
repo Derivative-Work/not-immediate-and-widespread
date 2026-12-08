@@ -1,0 +1,30 @@
+mill_j2_s541 box {"frames": 161, "shown": 98, "hidden_max": 0.0, "hidden_frames_over_10pct": 0, "song_s": [26.3, 31.44]}
+mill_j2_s541: assets/gen/clips/mill_j2/mill_j2_s541_box.webm; review/m4/props_box_mill_j2_s541.jpg
+mill_d2_s541 box {"frames": 241, "shown": 241, "hidden_max": 0.0, "hidden_frames_over_10pct": 0, "song_s": [31.3, 39.01]}
+mill_d2_s541: assets/gen/clips/mill_d2/mill_d2_s541_box.webm; review/m4/props_box_mill_d2_s541.jpg
+mill_e2_s541 box {"frames": 241, "shown": 241, "hidden_max": 0.0, "hidden_frames_over_10pct": 0, "song_s": [39.03, 46.2]}
+mill_e2_s541: assets/gen/clips/mill_e2/mill_e2_s541_box.webm; review/m4/props_box_mill_e2_s541.jpg
+mill_f2_s541 box {"frames": 241, "shown": 241, "hidden_max": 0.0, "hidden_frames_over_10pct": 0, "song_s": [46.03, 53.2]}
+mill_f2_s541: assets/gen/clips/mill_f2/mill_f2_s541_box.webm; review/m4/props_box_mill_f2_s541.jpg
+mill_g2_s541 box {"frames": 241, "shown": 241, "hidden_max": 0.0, "hidden_frames_over_10pct": 0, "song_s": [53.07, 60.23]}
+mill_g2_s541: assets/gen/clips/mill_g2/mill_g2_s541_box.webm; review/m4/props_box_mill_g2_s541.jpg
+mill_h2_s541 box {"frames": 241, "shown": 241, "hidden_max": 0.0, "hidden_frames_over_10pct": 0, "song_s": [60.07, 67.23]}
+mill_h2_s541: assets/gen/clips/mill_h2/mill_h2_s541_box.webm; review/m4/props_box_mill_h2_s541.jpg
+min_swap_s544 rsa3072 {"frames": 241, "shown": 177, "hidden_max": 0.699, "hidden_frames_over_10pct": 83}
+min_swap_s544: assets/gen/clips/min_swap/min_swap_s544_rsa3072.webm; review/m4/props_rsa3072_min_swap_s544.jpg
+min_c4p_s545 rsa3072 {"frames": 97, "shown": 97, "hidden_max": 0.52, "hidden_frames_over_10pct": 10}
+min_c4p_s545: assets/gen/clips/min_c4p/min_c4p_s545_rsa3072.webm; review/m4/props_rsa3072_min_c4p_s545.jpg
+min_c5p_s545 rsa3072 {"frames": 129, "shown": 129, "hidden_max": 0.735, "hidden_frames_over_10pct": 14}
+min_c5p_s545: assets/gen/clips/min_c5p/min_c5p_s545_rsa3072.webm; review/m4/props_rsa3072_min_c5p_s545.jpg
+min_d2p_s542 rsa3072 {"frames": 241, "shown": 241, "hidden_max": 0.708, "hidden_frames_over_10pct": 59}
+min_d2p_s542: assets/gen/clips/min_d2p/min_d2p_s542_rsa3072.webm; review/m4/props_rsa3072_min_d2p_s542.jpg
+min_e2p_s545 rsa3072 {"frames": 241, "shown": 241, "hidden_max": 0.0, "hidden_frames_over_10pct": 0}
+min_e2p_s545: assets/gen/clips/min_e2p/min_e2p_s545_rsa3072.webm; review/m4/props_rsa3072_min_e2p_s545.jpg
+min_f2p_s545 rsa3072 {"frames": 241, "shown": 241, "hidden_max": 0.0, "hidden_frames_over_10pct": 0}
+min_f2p_s545: assets/gen/clips/min_f2p/min_f2p_s545_rsa3072.webm; review/m4/props_rsa3072_min_f2p_s545.jpg
+min_g2p_s543 rsa3072 {"frames": 241, "shown": 241, "hidden_max": 0.0, "hidden_frames_over_10pct": 0}
+min_g2p_s543: assets/gen/clips/min_g2p/min_g2p_s543_rsa3072.webm; review/m4/props_rsa3072_min_g2p_s543.jpg
+
+real	0m18.255s
+user	0m34.633s
+sys	0m5.827s

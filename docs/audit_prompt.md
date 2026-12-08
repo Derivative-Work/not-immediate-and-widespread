@@ -374,7 +374,7 @@ D. WORDS ON PROPS AND PLACARDS
 - Verse 1: the box: NOT INCLUDED.
 - Act 1 chorus, the four notes, each lowered on its sung word: “might?” → “would” → “CAN” → “WILL!” (on “They might be close!”, “It would crack RSA!”, “It can break RSA!”, “The keys will fall!”).
 - Verse 2: the old padlock's tag: RSA-3072; the big padlock: P-384; the placards: FT, NYT.
-- Verse 3: the board: 50 GRAND, GRAND struck through, K; a placard: DENIED; the price tags: $12m+ and $860bn.
+- Verse 3: the board: 50 GRAND, GRAND struck through, K; a placard: DENIED, on two lines (DEN / IED); the price tags: $12m+ and $860bn.
 - Bridge: the scroll: EO 14412 · TLS 1.3 · PQC.
 - The easel sign: The Much Hedging / Amateur Operatic Society / presents / (Not) Immediate / and Widespread / One Night Only.
 

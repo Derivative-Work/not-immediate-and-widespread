@@ -1,0 +1,8 @@
+ex_d2_s541 {"word": "DENIED", "ref": 60, "board_px": 73.4, "edge_sigma_px": 1.32, "visible": 82, "detected": 77, "chained": 2, "snapped": 55, "registered": 80, "clean_detections": 54, "corner_err_px_median": 4.35, "corner_err_px_p95": 8.93, "corner_jerk_px_p95": 1.699}
+ex_d2_s541 {"word": "DENIED", "ref": 118, "board_px": 61.2, "edge_sigma_px": 0.93, "visible": 21, "detected": 3, "chained": 1, "snapped": 1, "registered": 20, "clean_detections": 0, "corner_err_px_median": null, "corner_err_px_p95": null, "corner_jerk_px_p95": 2.156}
+ex_d2_s541 {"word": "DENIED", "ref": 174, "board_px": 66.8, "edge_sigma_px": 0.78, "visible": 40, "detected": 24, "chained": 4, "snapped": 7, "registered": 36, "clean_detections": 12, "corner_err_px_median": 4.01, "corner_err_px_p95": 10.59, "corner_jerk_px_p95": 1.035}
+ex_d2_s541: assets/gen/clips/ex_d2/ex_d2_s541_placards.mp4; review/m4/placards_ex_d2_s541.jpg; renders/m4_tests/placards_ex_d2_s541_zoom.mp4
+
+real	0m23.035s
+user	0m46.302s
+sys	0m1.740s

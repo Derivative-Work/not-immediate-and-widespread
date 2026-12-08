@@ -1,0 +1,29 @@
+-------------
+Version mismatch:
+Extra packages with wrong versions:
+  - zod: installed 3.25.76, required 4.5.4
+    See: https://www.remotion.dev/docs/zod-types/
+
+You may experience breakages such as:
+- React context and hooks not working
+- Type errors and feature incompatibilities
+- Failed renders and unclear errors
+
+To resolve:
+- Make sure your package.json has all Remotion packages pointing to the same version.
+- Remove the `^` character in front of a version to pin a package.
+- For zod, install exact version 4.5.4 (run: npx remotion add zod).
+- Run `npx remotion versions --log=verbose` to see the path of the modules resolved.
+-------------
+
+Warning: The root directory of your project is /home/antiai-aiclub/Projects/sitting-on-it, but you are executing this command from /home/antiai-aiclub/Projects/sitting-on-it/remotion. The recommendation is to execute commands from the root directory.
+Bundling 6%
+Bundling 24%
+Bundling 64%
+Bundling 69%
+Bundling 74%
+Bundling 80%
+Bundling 85%
+Bundling 90%
+Bundling 95%
++ /tmp/claude-1000/s/266530022782/scratchpad/bundle

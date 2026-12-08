@@ -21,12 +21,13 @@ Per placard (config/placards.json: the take, the word, and a seed point on the b
    onto the board's own region (snap). No refinement may move a side onto an edge the composite has too: a pillar
    or the proscenium cutting the board, where its full extent goes on behind and so does the word. Gaps of up to
    8 frames are interpolated; the corners are smoothed (zero-lag Gaussian, sigma 1.5).
-4. Paint. The word (config font, black paint) fills the board inside a margin, area-filtered then warped bicubic onto
-   the quad; blurred to the board's own edge softness, measured on the reference frame, plus motion blur along the
-   board's travel (half the frame time); laid only on pixels of the board's own colour in that frame and closer to
-   it than to the composite (a hand, a sleeve, a curtain or the proscenium stays on top) and multiplied in, so the
-   paint takes the board's light, tint and grain, dim in the wing. It comes and goes over 4 frames where a track
-   starts or ends. Where two boards overlap, the nearer one (detected whole, or larger) covers the other.
+4. Paint. The word (config font, black paint; over several lines if the placard gives 'lines') fills the board inside
+   a margin, area-filtered then warped bicubic onto the quad; blurred to the board's own edge softness, measured on the
+   reference frame, plus motion blur along the board's travel (half the frame time, or the placard's own 'shutter');
+   laid only on pixels of the board's own colour in that frame and closer to it than to the composite (a hand, a sleeve,
+   a curtain or the proscenium stays on top) and multiplied in, so the paint takes the board's light, tint and grain,
+   dim in the wing. It comes and goes over 4 frames where a track starts or ends. Where two boards overlap, the nearer
+   one (detected whole, or larger) covers the other.
 Stats per placard: frames visible, detected, registered to the reference, chained, snapped; the corners' distance
 from the clean detections (rectangular, near the reference's area), median and p95; the corners' jerk, p95.
 Outputs assets/gen/clips/<clip>/<take>_placards.mp4 and .json (corners per frame, stats), review/m4/placards_<take>.jpg
@@ -554,20 +555,25 @@ def fill_smooth(Q, sigma=1.5, max_gap=8):
     return out
 
 
-def word_alpha(word, aspect, font, margin, px=480):
-    """The word in black paint on a board of this aspect (width / height): its alpha, 0-1, at px wide."""
+def word_alpha(word, aspect, font, margin, px=480, lines=None, lead=0.1):
+    """The word in black paint on a board of this aspect (width / height): its alpha, 0-1, at px wide. 'lines' sets it
+    over several centred lines, 'lead' em apart, so a long word fills a square board (DEN / IED; decisions 35)."""
+    assert not lines or "".join(lines) == word, (word, lines)
+    text = "\n".join(lines) if lines else word
     W, H = px, int(round(px / aspect))
     img = Image.new("L", (W, H), 0)
     d = ImageDraw.Draw(img)
+    bbox = lambda size: d.multiline_textbbox((0, 0), text, font=ImageFont.truetype(str(font), size),  # noqa: E731
+                                             spacing=round(lead * size), align="center")
     lo, hi = 8, 2000
     while hi - lo > 1:                                   # the largest size that fits inside the margin
         mid = (lo + hi) // 2
-        b = d.textbbox((0, 0), word, font=ImageFont.truetype(str(font), mid))
+        b = bbox(mid)
         ok = b[2] - b[0] <= W * (1 - 2 * margin) and b[3] - b[1] <= H * (1 - 2 * margin)
         lo, hi = (mid, hi) if ok else (lo, mid)
-    f = ImageFont.truetype(str(font), lo)
-    b = d.textbbox((0, 0), word, font=f)
-    d.text(((W - (b[2] - b[0])) / 2 - b[0], (H - (b[3] - b[1])) / 2 - b[1]), word, font=f, fill=255)
+    b = bbox(lo)
+    d.multiline_text(((W - (b[2] - b[0])) / 2 - b[0], (H - (b[3] - b[1])) / 2 - b[1]), text,
+                     font=ImageFont.truetype(str(font), lo), spacing=round(lead * lo), align="center", fill=255)
     return np.asarray(img, np.float32) / 255
 
 
@@ -736,7 +742,7 @@ def main():
             board = np.median(cv2.cvtColor(frames[r], cv2.COLOR_BGR2LAB).astype(np.float32)[mid > 0], axis=0)
             tracks.append({"p": p, "Q": Qs, "det": flags[:, 0], "sigma": sig, "stats": stats, "fade": fade, "board": board,
                            "base": base, "static": False,
-                           "alpha": word_alpha(p["word"], aspect, font, CFG["margin"])})
+                           "alpha": word_alpha(p["word"], aspect, font, CFG["margin"], lines=p.get("lines"))})
         out = []
         for t, f in enumerate(frames):
             img = f.astype(np.float32)
@@ -751,7 +757,7 @@ def main():
                     a = cv2.GaussianBlur(a, (0, 0), k["sigma"])
                 nb = [k["Q"][u].mean(0) for u in (t - 1, t + 1) if 0 <= u < n and not np.isnan(k["Q"][u, 0, 0])]
                 if len(nb) == 2 and not k["static"]:
-                    a = motion_blur(a, (nb[1] - nb[0]) / 2, CFG["shutter"])
+                    a = motion_blur(a, (nb[1] - nb[0]) / 2, k["p"].get("shutter", CFG["shutter"]))
                 poly = np.zeros(f.shape[:2], np.uint8)
                 cv2.fillConvexPoly(poly, np.round(q * 16).astype(np.int32), 255, cv2.LINE_AA, 4)
                 a = a * paint_mask(f, k["base"], q, k["board"], k["face"][t] if k["static"] else None) * \

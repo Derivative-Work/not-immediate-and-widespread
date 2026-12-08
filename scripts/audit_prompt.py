@@ -226,7 +226,7 @@ def main():
            + " → ".join(f"“{words(p)}”" for p in ("note_might", "note_would", "note_can", "banner_will"))
            + " (on “They might be close!”, “It would crack RSA!”, “It can break RSA!”, “The keys will fall!”).",
            f"- Verse 2: the old padlock's tag: {words('rsa3072')}; the big padlock: P-384; the placards: FT, NYT.",
-           "- Verse 3: the board: 50 GRAND, GRAND struck through, K; a placard: DENIED; the price tags: "
+           "- Verse 3: the board: 50 GRAND, GRAND struck through, K; a placard: DENIED, on two lines (DEN / IED); the price tags: "
            f"{words('tag_12m')} and {words('tag_860bn')}.",
            f"- Bridge: the scroll: {words('scroll_lab')}.",
            f"- The easel sign: {' / '.join(S.LOOK['easel']['lines'])}.", "",

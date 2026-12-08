@@ -606,3 +606,47 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   `config/endcards.json` as a guard, so a new bracket would still print in red.
 - **The audits** are named in the credits, as decisions 33 had them.
 - **Scripts:** `scripts/audit_prompt.py`'s section F describes the current state for any later audit.
+
+## 35. 2026-12-08 — Legibility: the programme's notes fitted to the page; larger prop words (agent)
+
+- **Context:** human interventions 23: "Let's also see about ways to make the text more legible everywhere".
+- **The test:** stills of every kind of on-screen text, judged at full size and at phone size (a third: 640×360).
+  Production log 37 has the "before" stills, production log 38 the "after".
+  - **Read at phone size already, unchanged:** the surtitles, the pre-show's two cards, the easel sign, "WILL!", the
+    chalkboard, "$860bn", the scroll's "EO 14412 · TLS 1.3 · PQC", the credits and the errata slip.
+  - **Didn't read:** the programme's notes (long notes were set at about 13 px), and the small prop words: NOT
+    INCLUDED, RSA-3072, P-384, FT, NYT, DENIED.
+- **The programme** (`config/look.json` `playbill`; `remotion/src/components/Playbill.tsx`, `Surtitles.tsx`,
+  `Fonts.tsx`):
+  - **Each note is set as large as its page allows.** Before, every note was a bedsheet slide shrunk by the same
+    factor, so a long note's type was as small as a short note's layout needed. Now each note gets the largest scale
+    `--m` between `fit_min` 0.5 and `fit_max` 1.5 at which it fits the page. The quote and the production's words
+    scale fully; the credit, the tier and the explanations at half the rate (0.5 + 0.5·m), so they stay smaller.
+  - **How:** by bisection on a hidden copy, once the faces have loaded, once per note. The frame waits for it, so
+    every frame and every render set a note the same way.
+  - **The result** (measured on the stills): the long notes went from about 13 px to about 24 px (V1a, V1c, A1c),
+    and the short ones grew by about 40% (V1a2, V2g, V3b). The credits and tiers grew by 25–45%.
+  - **The page:** 880×405 px (760×350 before), at (-12, 672); tilted less (5°, 4°, 1.5°; was 9°, 7°, 2.5°); in a
+    little more light (0.92, sepia 0.05; was 0.82 and 0.08). The heading is 17 px (15).
+  - **The cost:** it covers a little more of the hall's bottom-left, and of the stage's bottom-left corner in the
+    ST04 and ST08 push-ins (M4 gate 6, still the human's call).
+- **The props:**
+  - **The placards' words** (`config/placards.json` `margin`): 0.06 of each side (0.14), so the word fills more of
+    the board: about 22% larger (0.88/0.72). FT, NYT, DENIED and the padlock's P-384.
+  - **The box** (NOT INCLUDED): 240 px wide in plate pixels (200), its shadow with it (228).
+  - **The padlock** (RSA-3072): 116 px (96), its shadow 85 (70).
+  - **DENIED on two lines** (human interventions 24): DEN / IED, centred, 0.1 em apart, so the long word fills the
+    near-square board. The word was limited by its width; on two lines it is 1.86 times the one-line size, and it
+    reads at 1080p and at phone size. `scripts/placards.py` sets any placard's `lines` this way; the stats, labels
+    and sources still call the word DENIED.
+  - **DENIED's middle track** (clip frames 114–134, added in decisions 33) gets its own `shutter`, 0.15 against
+    the usual 0.5. LTX draws that stretch without motion blur (the board's edges are crisp), but the board moves
+    fast, so the speed-based blur smeared the word 4–6 px sideways on a sharp board.
+  - **Kept small by design:** the "$12m+" tag beside "$860bn" (the brief's tiny-against-enormous joke) and the
+    Telephone's "might?" slip, the hedge's smallest word.
+  - **Checked, not changed:** in ST10 (min_d2p_s542) a stagehand walks downstage of the trunk and his leg crosses
+    the RSA-3072 tag for a few frames. That is correct occlusion: he is in front of it.
+- **Proposed, for the human (M6):** render the final at 1440p (`npx remotion render … --scale=1.3333`). The type set
+  in code (surtitles, programme, easel, cards) and the plate's hall (2560×1440) gain detail; the stage's clips
+  (1280×704) don't. The larger gain is YouTube's: a 1440p upload is served at a much higher bitrate than a 1080p
+  one, at every size, and compression is what blurs small type. It takes about 1.8 times as long to render.

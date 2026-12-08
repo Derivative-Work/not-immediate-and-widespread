@@ -1040,3 +1040,62 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
     quote_valid 3648, denied 4958, tags 5213, scroll 6263, credits 7600, errata 7950.
   - **Sheet:** the two quote lines and both end cards in `review/m4/decisions34_quotes_endcards.jpg`. Both lines fit
     the bedsheet. The errata slip fits, with the NSA line now on two lines.
+
+## 38. 2026-12-08 — Legibility: the programme's notes fitted, larger prop words, DEN / IED (CPU)
+
+- **Context:** human interventions 23 and 24; decisions 35. Production log 37 has the "before" stills. CPU only: at
+  the start, `free -h` showed 33 GiB available and the GPU held 291 MiB (idle).
+- **The programme:**
+  - **Code:** `remotion/src/Fonts.tsx` exports `fontsReady()`. `Surtitles.tsx`'s `Slide` takes `fit` (sizes in
+    `--m`) and `auto` (natural height). `Playbill.tsx` adds `FitSlide`: it bisects 14 times for each note's `--m`
+    on a hidden copy, then releases the frame only once the fitted note is on the page, and warns if a note
+    overflows at `fit_min`. `npx tsc --noEmit -p ..` (from `remotion/`) passes.
+  - **Config:** `config/look.json` `playbill`: size [880, 405], at [-12, 672], tilt [5, 4, 1.5], head_px 17, light
+    0.92, sepia 0.05, fit_min 0.5, fit_max 1.5.
+  - **Stills:**
+    - **Commands:** `cd remotion && npx remotion bundle --out-dir=<scratch>`
+      (`log/render_logs/legibility_bundle_after.out`), then
+      `npx remotion still <bundle> Edit ../renders/m4_tests/legibility/after/<id>.png --frame=<f>`
+      (`log/render_logs/legibility_stills_after.out`).
+    - **The notes, at production log 36's frames:** V1a 1020, V1a2 1131, V1c 1372, V1g 1828, A1c 2124, V2c 3075,
+      V2d 3181, V2g 3510, V3b 4713, V3e 5055, B4 5915.
+    - **Determinism:** V1a and V2d, rendered again after the last code change, match in the programme to 2 levels
+      of 255.
+  - **Sheets:** `review/m4/legibility_programme_1.jpg` and `_2.jpg`, before (production log 36's stills) against
+    after, 100% crops of the corner. Every note fits.
+- **The props:**
+  - **Archived first:** `archive/m4_tests/legibility_r1/` holds the box and padlock videos, the eight placard takes
+    and their sheets as they were.
+  - **Config:** `config/props.json`: box width 240 (200) and shadow 228 (190); rsa3072 width 116 (96) and shadow 85
+    (70).
+  - **Run:** `.venv/bin/python -I scripts/props.py box rsa3072` (18 s; `log/render_logs/props_legibility.log`).
+    The box is never hidden. The padlock is hidden by people passing in front at most 52–74% in four takes
+    (min_swap, min_c4p, min_c5p, min_d2p), which is correct occlusion. Sheets: `review/m4/props_box_*.jpg` and
+    `review/m4/props_rsa3072_*.jpg`.
+- **The placards:**
+  - **Margin:** `config/placards.json` `margin` 0.06 (0.14). Run: `.venv/bin/python -I scripts/placards.py`, all
+    eight takes (5.0 min; `log/render_logs/placards_legibility.log`). The tracks are unchanged; only the paint is
+    larger.
+  - **DENIED's middle track:** given `"shutter": 0.15` (`scripts/placards.py` reads a placard's own `shutter`).
+    The take before is in `archive/m4_tests/legibility_r1/denied_shutter/`. Run:
+    `.venv/bin/python -I scripts/placards.py ex_d2_s541` (23 s; `log/render_logs/placards_ex_d2_s541_r3.log`).
+  - **DEN / IED:** the human's call. `scripts/placards.py`'s `word_alpha` sets a placard's `lines` centred, 0.1 em
+    apart, and checks they spell the word. DENIED gets `"lines": ["DEN", "IED"]` and is painted at 188 px against
+    101 px on one line (on a 480 px board). The take before is in
+    `archive/m4_tests/legibility_r1/denied_one_line/`. Run: the same command
+    (`log/render_logs/placards_ex_d2_s541_r4.log`).
+  - **Sheets:** `review/m4/placards_*.jpg`.
+- **Staged and checked in the edit:**
+  - `.venv/bin/python -I scripts/stage_public.py` (`log/render_logs/stage_public_legibility*.out`), then a new
+    bundle (`legibility_bundle_after2.out` to `_after4.out`).
+  - **Stills:** telephone 2423, padlock 3203, padlock_after 3533, placard_ft 3338, placard_nyt 3480, and DENIED at
+    4958, 5003, 5071 and 5141.
+  - **DEN / IED** reads at 1080p in all three tracks, and at phone size. ST14 plays the take at rate 0.8 from song
+    137.9 s, so clip frame c is composition frame 773 + 30·(137.9 + c/24).
+  - **Sheets:** `review/m4/legibility_props.jpg` (before and after, located by the frames' difference) and
+    `review/m4/legibility_phone.jpg` (whole frames at 640×360).
+- **1440p test:** `npx remotion still <bundle> Edit ../renders/m4_tests/legibility/V1a_1440p.png --frame=1020
+  --scale=1.3333333333` gives 2560×1440. Sheet: `review/m4/legibility_1080_vs_1440.jpg` (the 1080p still upscaled,
+  against the 1440p one). The type is a little crisper; the larger gain would be YouTube's bitrate (decisions 35).
+- **Regenerated:** `scripts/sources.py` and `scripts/audit_prompt.py` (the placard row reads "DENIED, on two lines
+  (DEN / IED)"; 42,445 characters); `scripts/manifest.sh`.

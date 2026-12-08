@@ -1,0 +1,25 @@
+min_swap_s544 {"word": "P-384", "static": "padlock", "board_px": 64.1, "present": 65, "frames": 241, "registered": 54, "drift_px_max": 7.57}
+min_swap_s544: assets/gen/clips/min_swap/min_swap_s544_placards.mp4; review/m4/placards_min_swap_s544.jpg; renders/m4_tests/placards_min_swap_s544_zoom.mp4
+min_c4p_s545 {"word": "FT", "ref": 21, "board_px": 74.4, "edge_sigma_px": 1.17, "visible": 26, "detected": 16, "chained": 8, "snapped": 10, "registered": 18, "clean_detections": 7, "corner_err_px_median": 4.96, "corner_err_px_p95": 7.71, "corner_jerk_px_p95": 2.457}
+min_c4p_s545 {"word": "FT", "ref": 55, "board_px": 77.7, "edge_sigma_px": 0.93, "visible": 38, "detected": 19, "chained": 19, "snapped": 9, "registered": 19, "clean_detections": 6, "corner_err_px_median": 5.44, "corner_err_px_p95": 6.4, "corner_jerk_px_p95": 1.393}
+min_c4p_s545 {"word": "P-384", "static": "padlock", "board_px": 64.1, "present": 97, "frames": 97, "registered": 89, "drift_px_max": 0.57}
+min_c4p_s545: assets/gen/clips/min_c4p/min_c4p_s545_placards.mp4; review/m4/placards_min_c4p_s545.jpg; renders/m4_tests/placards_min_c4p_s545_zoom.mp4
+min_c5p_s545 {"word": "NYT", "ref": 100, "board_px": 101.4, "edge_sigma_px": 0.98, "visible": 94, "detected": 69, "chained": 22, "snapped": 0, "registered": 72, "clean_detections": 4, "corner_err_px_median": 6.66, "corner_err_px_p95": 11.36, "corner_jerk_px_p95": 1.399}
+min_c5p_s545 {"word": "P-384", "static": "padlock", "board_px": 64.1, "present": 129, "frames": 129, "registered": 119, "drift_px_max": 5.98}
+min_c5p_s545: assets/gen/clips/min_c5p/min_c5p_s545_placards.mp4; review/m4/placards_min_c5p_s545.jpg; renders/m4_tests/placards_min_c5p_s545_zoom.mp4
+min_d2p_s542 {"word": "P-384", "static": "padlock", "board_px": 64.1, "present": 211, "frames": 241, "registered": 192, "drift_px_max": 2.54}
+min_d2p_s542: assets/gen/clips/min_d2p/min_d2p_s542_placards.mp4; review/m4/placards_min_d2p_s542.jpg; renders/m4_tests/placards_min_d2p_s542_zoom.mp4
+min_e2p_s545 {"word": "P-384", "static": "padlock", "board_px": 64.1, "present": 241, "frames": 241, "registered": 241, "drift_px_max": 4.18}
+min_e2p_s545: assets/gen/clips/min_e2p/min_e2p_s545_placards.mp4; review/m4/placards_min_e2p_s545.jpg; renders/m4_tests/placards_min_e2p_s545_zoom.mp4
+min_f2p_s545 {"word": "P-384", "static": "padlock", "board_px": 64.1, "present": 241, "frames": 241, "registered": 239, "drift_px_max": 7.96}
+min_f2p_s545: assets/gen/clips/min_f2p/min_f2p_s545_placards.mp4; review/m4/placards_min_f2p_s545.jpg; renders/m4_tests/placards_min_f2p_s545_zoom.mp4
+min_g2p_s543 {"word": "P-384", "static": "padlock", "board_px": 64.1, "present": 241, "frames": 241, "registered": 241, "drift_px_max": 3.19}
+min_g2p_s543: assets/gen/clips/min_g2p/min_g2p_s543_placards.mp4; review/m4/placards_min_g2p_s543.jpg; renders/m4_tests/placards_min_g2p_s543_zoom.mp4
+ex_d2_s541 {"word": "DENIED", "ref": 60, "board_px": 73.4, "edge_sigma_px": 1.32, "visible": 82, "detected": 77, "chained": 2, "snapped": 55, "registered": 80, "clean_detections": 54, "corner_err_px_median": 4.35, "corner_err_px_p95": 8.93, "corner_jerk_px_p95": 1.699}
+ex_d2_s541 {"word": "DENIED", "ref": 118, "board_px": 61.2, "edge_sigma_px": 0.93, "visible": 21, "detected": 3, "chained": 1, "snapped": 1, "registered": 20, "clean_detections": 0, "corner_err_px_median": null, "corner_err_px_p95": null, "corner_jerk_px_p95": 2.156}
+ex_d2_s541 {"word": "DENIED", "ref": 174, "board_px": 66.8, "edge_sigma_px": 0.78, "visible": 40, "detected": 24, "chained": 4, "snapped": 7, "registered": 36, "clean_detections": 12, "corner_err_px_median": 4.01, "corner_err_px_p95": 10.59, "corner_jerk_px_p95": 1.035}
+ex_d2_s541: assets/gen/clips/ex_d2/ex_d2_s541_placards.mp4; review/m4/placards_ex_d2_s541.jpg; renders/m4_tests/placards_ex_d2_s541_zoom.mp4
+
+real	5m1.790s
+user	6m29.323s
+sys	0m26.151s

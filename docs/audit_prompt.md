@@ -258,8 +258,9 @@ The FT named two labs, and spared RSA-2048;
       The production's words: Two people familiar with the disclosures: the findings, from OpenAI and Anthropic, did not compromise RSA-2048.
 The NYT heard NSA said pause the work and sit and wait!
     NOTE V2f (programme page 19, from 1:51) · REPORTED (UNCONFIRMED)
-      Credit printed: Bitcoin Magazine (Dec 3) and Crypto Briefing (Dec 5), citing The New York Times, Dec 3, 2026 · not addressed by the NSA, OpenAI or Anthropic
-      The production's words: Reported, citing the NYT: the NSA asked OpenAI and Anthropic to pause their cryptography research and keep any further work to a small team working closely with the agency. The NYT’s article no longer says so, and records no correction.
+      Credit printed: The New York Times, Dec 3, 2026, via Bitcoin Magazine and Reuters · Reuters, Dec 6, 2026, via CNBC · not addressed by the NSA, OpenAI, Anthropic or Google
+      The production's words: The NYT’s Dec 3 report that the NSA asked OpenAI and Anthropic to pause their cryptography research is no longer in its article, which records no correction. Reuters, Dec 6, citing two people familiar: Google, OpenAI and Anthropic
+      Quote: “have already paused AI-powered cryptography research at the request of the NSA”  [page: https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html]
 Britain’s NCSC weighed in, no math named, plain and solid:
     NOTE V2g (programme page 20, from 1:55) · REPORTED
       Credit printed: Ollie Whitehouse, NCSC CTO, to journalists · Dec 3, 2026, as reported by The Record and the FT
@@ -345,8 +346,8 @@ With EO 14412 still in place, and TLS 1.3,
       The production's words: Executive Order 14412 (June 22, 2026): post-quantum key establishment by Dec 31, 2030 and signatures by Dec 31, 2031, for high-value and high-impact federal systems. OMB M-26-15 (June 24, 2026): TLS 1.3 by Jan 2, 2030 (from EO 14306).
 Proposed new rules this month for federal contractors—PQC!
     NOTE B7 (programme page 35, from 3:27) · PUBLISHED
-      Credit printed: EO 14412 §6(c) · Federal Register search, Dec 7, 2026
-      The production's words: EO 14412 orders a proposed rule requiring federal contractors to comply by Dec 31, 2030, within 180 days: by about Dec 19, 2026. Not yet published (Federal Register, checked Dec 7).
+      Credit printed: EO 14412 §6(c) · Federal Register search, Dec 8, 2026
+      The production's words: EO 14412 orders a proposed rule within 180 days, by about Dec 19, 2026, requiring covered contractors to comply with NIST’s FIPS standards, including those for post-quantum algorithms, by Dec 31, 2030. Not yet published (Federal Register, checked Dec 8).
       Explains: PQC (post-quantum cryptography): encryption designed to resist attacks by quantum computers.
 
 [Final chorus] (headed “Final Chorus” in the programme)
@@ -385,10 +386,10 @@ E. THE END CARDS (words in square brackets are placeholders, printed in red unti
     Music: Suno v6, the song and its instrumental. Pictures: LTX-2.3 (Lightricks) and FLUX.2 [dev] (Black Forest Labs).
     Sound effects from Pixabay: a theatre crowd by TRP (Freesound) and a cheering crowd by Universfield.
     The company is fictional. No company, agency or venue endorses this video.
-    Every claim is sourced in the programme’s notes, with its evidence tier; the full list is in the description.
+    Every claim is sourced in the programme’s notes, with its evidence tier; the full list is linked in the description.
 - Errata slip, Disclosures:
     - Anthropic is a party to this story. Its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers.
-    - Claude, which researched and audited the song, is Anthropic’s model. Its research used only public sources, listed in the description.
+    - Claude, which researched and audited the song, is Anthropic’s model. Its research used only public sources, linked in the description.
     - Anthropic staff and Claude also feature in the backstory: the RSA-896 record, the subexponential factoring proof, and an ETH preprint.
     - Reported by the FT (June 2026, via Tom’s Hardware), unconfirmed: about six Anthropic engineers are embedded at the NSA, helping it use Claude Mythos.
     - Google wrote the lyric through Gemini. Chrome’s P-256 change and Google’s own factoring papers are part of this story, and Gemini reportedly helped guess the lattice paper’s title.
@@ -398,7 +399,7 @@ E. THE END CARDS (words in square brackets are placeholders, printed in red unti
 - Errata slip, Production errata:
     - Claude stepped aside as lyricist, citing a conflict of interest. A later request for a Claude draft was stopped by an automated safety system, and no reason was given.
     - One lyric change: “fifty grand” became “fifty K” after the music generator refused it, saying it matched an artist’s name.
-    - Recorded before the checks, four lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; no report was found that “merged the two”; and the NYT’s article no longer says the NSA asked for a pause. The notes say so.
+    - Recorded before the checks, three lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; and no report was found that “merged the two”. The notes say so.
 
 F. CLAUDE'S OWN CHOICES TO CHECK FIRST (its maker is a party)
 - Lyric changes Claude recommended and the creator adopted: removing the word "ruse"; cutting a line that concluded

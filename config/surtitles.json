@@ -307,9 +307,16 @@
    "shot": "ST09",
    "from": "Verse 2|5",
    "to": "Verse 2|5",
-   "say": "Reported, citing the NYT: the NSA asked OpenAI and Anthropic to pause their cryptography research and keep any further work to a small team working closely with the agency. The NYT’s article no longer says so, and records no correction.",
-   "credit": "Bitcoin Magazine (Dec 3) and Crypto Briefing (Dec 5), citing The New York Times, Dec 3, 2026 · not addressed by the NSA, OpenAI or Anthropic",
-   "tier": "REPORTED (UNCONFIRMED)"
+   "quotes": [
+    {
+     "q": "have already paused AI-powered cryptography research at the request of the NSA",
+     "file": "cnbc_reuters_2026-12-06_nsa_ai_cryptography.txt"
+    }
+   ],
+   "say": "The NYT’s Dec 3 report that the NSA asked OpenAI and Anthropic to pause their cryptography research is no longer in its article, which records no correction. Reuters, Dec 6, citing two people familiar: Google, OpenAI and Anthropic",
+   "credit": "The New York Times, Dec 3, 2026, via Bitcoin Magazine and Reuters · Reuters, Dec 6, 2026, via CNBC · not addressed by the NSA, OpenAI, Anthropic or Google",
+   "tier": "REPORTED (UNCONFIRMED)",
+   "inline": true
   },
   {
    "id": "V2g",
@@ -573,8 +580,8 @@
    "from": "Bridge|7",
    "to": "Bridge|7",
    "release_day": true,
-   "say": "EO 14412 orders a proposed rule requiring federal contractors to comply by Dec 31, 2030, within 180 days: by about Dec 19, 2026. Not yet published (Federal Register, checked Dec 7).",
-   "credit": "EO 14412 §6(c) · Federal Register search, Dec 7, 2026",
+   "say": "EO 14412 orders a proposed rule within 180 days, by about Dec 19, 2026, requiring covered contractors to comply with NIST’s FIPS standards, including those for post-quantum algorithms, by Dec 31, 2030. Not yet published (Federal Register, checked Dec 8).",
+   "credit": "EO 14412 §6(c) · Federal Register search, Dec 8, 2026",
    "tier": "PUBLISHED",
    "gloss": [
     {

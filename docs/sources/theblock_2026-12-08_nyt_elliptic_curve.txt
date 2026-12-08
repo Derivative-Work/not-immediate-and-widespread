@@ -1,0 +1,192 @@
+Skip to content
+BTCUSD
+$47,247.50
+-0.87%
+ETHUSD
+$1,443.85
+-0.59%
+BCHUSD
+$185.20
+-1.29%
+LTCUSD
+$35.97
+3.39%
+XRPUSD
+$0.78964
+0.28%
+SOLUSD
+$59.64
+0.66%
+PYTHUSD
+$0.04110
+0.86%
+LINKUSD
+$7.41
+-0.64%
+BTCUSD
+$47,247.50
+-0.87%
+ETHUSD
+$1,443.85
+-0.59%
+BCHUSD
+$185.20
+-1.29%
+LTCUSD
+$35.97
+3.39%
+XRPUSD
+$0.78964
+0.28%
+SOLUSD
+$59.64
+0.66%
+PYTHUSD
+$0.04110
+0.86%
+LINKUSD
+$7.41
+-0.64%
+HOME/NEWS/WEB3/ANTHROPIC, OPENAI DISCOVER 'SERIOUS' WEAKNESS IN ELLIPTIC-CURVE CRYPTOGRAPHY: NYT
+Anthropic, OpenAI discover 'serious' weakness in elliptic-curve cryptography: NYT
+
+Although the severity of the flaw could not be determined, the NYT reported that some sources said it is a practical threat that does not require quantum computers to launch an attack.
+
+By Danny Park • Edited by Timmy Shen
+WEB3•DECEMBER 8, 2026, 12:13AM EST
+Make us preferred
+Share
+QUICK TAKE
+Anthropic and OpenAI models have recently discovered a weakness in elliptic curve cryptography, the encryption standard used by Bitcoin, Ethereum, and numerous other systems, according to the New York Times.
+The NYT report said the severity of the flaw had not been determined, while some sources said it posed a practical threat.
+
+Anthropic and OpenAI models have uncovered a weakness in elliptic curve cryptography, the encryption standard used by Bitcoin 
+Bitcoin
+BTC-0.82%
+, Ethereum 
+Ethereum
+ETH-3.06%
+, and other internet systems, the New York Times reported Monday.
+
+Anthropic reportedly identified the weakness in October, and OpenAI replicated the issue in November, the NYT report said, citing people familiar with the matter. 
+
+The report said the recent discoveries involve a "serious mathematical attack" on elliptic-curve cryptography, a widely used standard based on the difficulty of certain problems involving curves over finite fields.
+
+Although the severity of the flaw could not be determined, the NYT reported that some sources said it is a practical threat that does not require quantum computers to launch an attack. One of the sources, however, said that the weakness only affects a weaker version of the standard.
+
+Advertisement
+
+The Block has reached out to Anthropic and OpenAI for comment.
+
+Post-quantum urgency
+
+The report came amid a recent series of statements urging an accelerated shift to post-quantum cryptography. 
+
+On Dec. 2, the NSA, CISA and the Office of the National Cyber Director said American AI firms had disclosed discoveries affecting the security of some cryptography currently in use, while assessing that they do not present an immediate threat. The NSA separately advised owners of National Security Systems to "immediately accelerate" the transition to post-quantum algorithms.
+
+The same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement strongly supporting the government's guidance to adopt NIST's post-quantum standards as soon as possible. 
+
+On Dec. 5, Anthropic and OpenAI confirmed in a joint statement that their unreleased models had independently uncovered the weaknesses in the underlying mathematics of some internet cryptography. The two major AI labs said the findings do not affect NIST's post-quantum standards and are not an immediate threat to the public.
+
+These statements undermined confidence in the security of bitcoin and other cryptocurrencies, contributing to a massive selloff that drove bitcoin's price to a low of around $41,000. It is down 21% over the past seven days.
+
+Last Thursday, a group of nine Bitcoin developers committed to developing proposals for quantum-resistant signatures on the network, targeting draft proposals by the end of January. The proposal would allow users to send and receive bitcoin without relying on elliptic-curve cryptography. This effort has won the support of the Bitcoin Security Consortium, whose members include BlackRock, Fidelity, Coinbase, and Strategy.
+
+Meanwhile, researchers of Ethereum, which relies on the same cryptography, showed confidence in the network's readiness against quantum computing and AI threats. Ethlabs researchers Julian Ma and Binji Pande told The Block in an interview last week that much of the research work for post-quantum, post-AI is done, and that the network is in its implementation phase.
+
+Ethereum developers have recently agreed to withdraw FOCIL, an anti-censorship tool scheduled for the upcoming Hegotá upgrade, to free up capacity for post-quantum priorities.
+
+ASSETS MENTIONED IN THIS ARTICLE
+Bitcoin
+BTC
+-0.82%
+Ethereum
+ETH
+-3.06%
+RELATED ARTICLES
+NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters
+DEC 06, 2026, 4:52PM EST
+REGULATION
+Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments
+DEC 07, 2026, 2:32PM EST
+BUSINESS
+BlackRock, Coinbase and Strategy back Bitcoin developers' quantum security push
+DEC 07, 2026, 11:16AM EST
+ECOSYSTEMS
+Michael Saylor's Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears
+DEC 07, 2026, 8:08AM EST
+BUSINESS
+
+EDITORIAL STANDARDS AND AI USE
+
+The Block's news, research and explainers are reported, written and edited by our editorial team. We sometimes use AI tools for data analysis, summaries or AI overviews. An editor checks the facts, figures and quotes they produce against primary sources, and every piece is reviewed by an editor before it is published. Sponsored content and press releases are labeled as such and are not written by our editorial team.
+
+© 2026 The Block. All Rights Reserved. This content is provided for informational purposes only. It is not offered or intended to be used as legal, tax, investment, financial, or other advice. Privacy Policy
+
+FOLLOW US
+NEWS
+Latest News
+Business
+Deals
+DeFi
+Ecosystems
+Markets
+Macro
+Regulation
+Web3
+Elections Hub
+Press Releases
+Election Report Cards
+DATA & TOOLS
+Dashboards
+Prices
+Indices
+Crypto Converter
+ETF Trackers
+Bitcoin ETF Tracker
+Ethereum ETF Tracker
+Bitcoin Halving Tracker
+Stocks
+Treasuries
+Ratings
+RESEARCH & LEARN
+Research
+Reports
+Learn
+Glossary
+Campus
+MULTIMEDIA
+Podcasts
+Videos
+Newsletters
+Events
+People
+Emergence
+COMPANY
+About Us
+Contact Us
+Editorial Team
+Careers
+Advertise
+Team Verification
+Conflicts of Interest
+Disclosures
+Security
+AI Connectors
+Sitemap
+© 2026 THE BLOCK. ALL RIGHTS RESERVED.
+PRIVACY POLICY • TERMS OF SERVICE • COOKIE SETTINGS • SECURITY • DISCLAIMERS
+DO NOT SELL OR SHARE MY PERSONAL INFORMATION
+Home
+News
+Prices
+Data
+Menu
+
+We and our partners store and / or access information on a device, such as unique IDs in cookies to process personal data.
+
+We and our partners process data to provide geolocation data, scan device characteristics for identification, store and / or access information on a device, provide personalized ads and content, measure ad content, provide audience insights, and product development.
+
+You may accept or manage your choices by clicking below, including your right to object where legitimate interest is used, or at any time in the privacy policy. Show Purposes or view our List of Partners (vendors).
+
+Do Not Sell My Personal Information Accept Cookies

@@ -59,13 +59,17 @@ EXTRA = {
     "V2e": (["decrypt_ft_rsa2048", "bitcoinmagazine_nyt_pause"],
             "The FT's page is behind a bot check, so the card has no quotation marks: its words are as Decrypt and "
             "Bitcoin Magazine report them."),
-    "V2f": (["bitcoinmagazine_nyt_pause", "cryptobriefing_cost_estimates"],
+    "V2f": (["bitcoinmagazine_nyt_pause", "cryptobriefing_cost_estimates", "cnbc_reuters_2026-12-06_nsa_ai_cryptography"],
             "Secondary only. The NYT's article (https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html) "
             "loaded blank here; on Dec 8 the human found it no longer reports the pause request or the restricted-team "
             "line, and shows no correction or change log (human interventions 28). Bitcoin Magazine reports both parts; "
             "Crypto Briefing only the small team. Until then the card quoted the line, from Bitcoin Magazine, and said "
-            "the research \"is now\" restricted where the report says the NSA wanted it so (decisions 39). Nothing "
-            "archived here from the NSA, OpenAI or Anthropic addresses it."),
+            "the research \"is now\" restricted where the report says the NSA wanted it so (decisions 39). Reuters (Dec 6, "
+            "on CNBC; found in the release-day news check, human interventions 30) reports the NYT's account (\"The "
+            "New York Times reported on Thursday that the pauses at OpenAI and Anthropic were implemented at the behest "
+            "of the NSA.\") and, from two people familiar, a pause at Google too; the card quotes its line (decisions "
+            "42). The NSA, Anthropic and Google didn't respond to Reuters; OpenAI pointed to the Dec 5 statement, which "
+            "doesn't mention a pause. Nothing archived here from any of them addresses it."),
     "V2g": (["decrypt_ft_rsa2048"], "The Record and the FT (via Decrypt) give different lead-ins; the card quotes only "
             "the words both share. REPORTED: the CTO's words to journalists, known only through the press, not an "
             "NCSC statement (OFFICIAL STATEMENT until the M5 audits, decisions 33)."),
@@ -87,10 +91,14 @@ EXTRA = {
     "B6": (["eo14412_fr_2026-06-25", "omb_m-26-15"],
            "The 2030 and 2031 dates cover high-value assets and high-impact systems, not National Security Systems. "
            "The TLS 1.3 date traces to EO 14306, through M-26-15."),
-    "B7": (["eo14412_fr_2026-06-25", "federalregister_2026-12-07_public_inspection",
-            "federalregister_2026-12-07_search_far_since_nov1", "federalregister_2026-12-07_search_post-quantum"],
-           "180 days from June 22, 2026 is Dec 19. The rule wasn't in the Federal Register or its public inspection "
-           "list on Dec 7. Recheck on release day (M6)."),
+    "B7": (["eo14412_fr_2026-06-25", "federalregister_2026-12-08_public_inspection",
+            "federalregister_2026-12-08_search_far_since_nov1", "federalregister_2026-12-08_search_post-quantum",
+            "federalregister_2026-12-08_search_cryptography_since_dec1"],
+           "180 days from June 22, 2026 is Dec 19. §6(c): \"to require covered contractors to comply by December 31, "
+           "2030, with NIST’s FIPS, including all applicable FIPS incorporating PQC compliant algorithms\"; the card "
+           "says so rather than a migration date (ChatGPT's M5 finding 8). The rule wasn't in the Federal Register or "
+           "its public inspection list on Dec 7 or on Dec 8 (release day, M6; the Dec 7 searches are kept in "
+           "docs/sources/)."),
     "F2": (["eo14412_fr_2026-06-25", "therecord_2026-12-03_uk_ncsc"],
            "The Record: \"The NCSC has not revised its timetable\". No document found that changes EO 14412's dates."),
     "F3": ([], "The statement names no algorithm, key size or protocol."),
@@ -251,10 +259,10 @@ def main():
          "reports said eight, without Meta (V2b)."),
         ([], "The production's record: the planning chat and human interventions 1. No reason was given for the stop."),
         ([], "Human interventions 1; Suno's refusal as the planning chat records it."),
-        (["anthropic_2026-12-02_joint_statement_pqc", "ccadb_chrome_p256_notice", "guardian_2026-11-30_explainer",
-          "bitcoinmagazine_nyt_pause"],
-         "The lyric's four known errors: V2b, V2d and V1g, found by Claude and the M5 audits (decisions 33), and V2f, "
-         "found by the human's fact check (human interventions 28, decisions 39)."),
+        (["anthropic_2026-12-02_joint_statement_pqc", "ccadb_chrome_p256_notice", "guardian_2026-11-30_explainer"],
+         "The lyric's three known errors: V2b, V2d and V1g, found by Claude and the M5 audits (decisions 33). For a "
+         "while there was a fourth, V2f (human interventions 28, decisions 39); Reuters' Dec 6 report bears the line "
+         "out (human interventions 30, decisions 42)."),
     ]
     items = [i for s in E["sections"] for i in s["items"]]
     assert len(items) == len(ERRATA), "the errata slip changed: update ERRATA in scripts/sources.py"

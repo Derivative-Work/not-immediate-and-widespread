@@ -54,6 +54,10 @@
  "cisa_2026-12-02_joint_statement": {
   "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
  },
+ "cnbc_reuters_2026-12-06_nsa_ai_cryptography": {
+  "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+  "note": "Reuters' report as CNBC carries it, saved Dec 8"
+ },
  "cognition_2026-09_rsa260": {
   "url": "https://cognition.com/blog/factoring-rsa-260"
  },
@@ -85,6 +89,22 @@
   "note": "API search: documents matching \"Federal Acquisition Regulation\", published on or after Nov 1, 2026 (3 results)"
  },
  "federalregister_2026-12-07_search_post-quantum": {
+  "url": "https://www.federalregister.gov/",
+  "note": "API search: documents matching \"post-quantum\", published on or after June 22, 2026 (5 results)"
+ },
+ "federalregister_2026-12-08_public_inspection": {
+  "url": "https://www.federalregister.gov/public-inspection/current",
+  "note": "the API's current public inspection list, saved Dec 8 (filings updated Dec 7)"
+ },
+ "federalregister_2026-12-08_search_cryptography_since_dec1": {
+  "url": "https://www.federalregister.gov/",
+  "note": "API search: documents matching cryptography, published on or after Dec 1, 2026 (1 result)"
+ },
+ "federalregister_2026-12-08_search_far_since_nov1": {
+  "url": "https://www.federalregister.gov/",
+  "note": "API search: documents matching \"Federal Acquisition Regulation\", published on or after Nov 1, 2026 (5 results)"
+ },
+ "federalregister_2026-12-08_search_post-quantum": {
   "url": "https://www.federalregister.gov/",
   "note": "API search: documents matching \"post-quantum\", published on or after June 22, 2026 (5 results)"
  },
@@ -163,6 +183,10 @@
  },
  "symbolic_2026-12-02_interim": {
   "url": "https://symbolic.software/blog/2026-12-02-post-quantum-transition/"
+ },
+ "theblock_2026-12-08_nyt_elliptic_curve": {
+  "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+  "note": "saved Dec 8, citing The New York Times, Dec 7 (https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html); not on screen"
  },
  "therecord_2026-12-03_uk_ncsc": {
   "url": "https://therecord.media/uk-cryptography-cyber-encryption"

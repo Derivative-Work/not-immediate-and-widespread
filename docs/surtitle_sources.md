@@ -148,7 +148,11 @@ Compiled 2026-12-07 by Claude (Anthropic). **Anthropic is a party to this story*
   interventions 28): the FT is blocked for the human too; its two reports (Dec 3, and June via Tom's Hardware) are
   carried by several secondary sources. The NYT's Dec 3 article no longer reports the pause request or the
   restricted-team line, and shows no correction or change log, though several secondary sources quote it
-  (decisions 39).
+  (decisions 39). Dec 8, the release-day news check (decisions 42): Reuters, Dec 6, as CNBC carries it
+  (`cnbc_reuters_2026-12-06_nsa_ai_cryptography.txt`), reports the NYT's account (`The New York Times reported on
+  Thursday that the pauses at OpenAI and Anthropic were implemented at the behest of the NSA.`) and, from two people
+  familiar, that `Google, ​OpenAI and Anthropic` (a zero-width space after the first comma, as saved) `have already
+  paused AI-powered cryptography research at the request of the NSA`. V2f quotes the latter.
 - **The NSA advisory PDF text** (403), including the RSA-3072/P-384 interim wording (secondary via Valsorda and Symbolic).
 - **The Guardian's pre-release Nov 30 version** (rewritten; Wayback 403).
 - **"The press merged the two"** (no example found).

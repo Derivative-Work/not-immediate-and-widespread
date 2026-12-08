@@ -302,3 +302,39 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   errata slip's list.
 - **Effect:** decisions 39. V2e and the slip's FT line are unchanged. V2f is rewritten, and the slip names a fourth
   line that outruns the sources.
+
+## 29. 2026-12-08 — The fact check finished; patch the final, don't re-render it; the three metadata choices
+
+- **What:** "The other sources check out as listed." Then: "Is there a reason that it seems the *entire* video has to
+  be re-rendered, and not just portions of it at a time? I'd like to upload this sooner rather than later..."
+- **Asked** the three choices `METADATA.md` had left open. The human chose:
+  - **End cards:** "Say "linked in the description"" (both cards).
+  - **The Shorts' header:** "Keep "Satire"".
+  - **The music credit:** "music-deslop (M6f 10k)".
+- **Effect:** decisions 40 (the choices) and 41 (rc2 by patching).
+
+## 30. 2026-12-08 — The release gates answered; the news rechecked; Reuters on the pause; the NYT's Dec 7 report
+
+- **What:** the human answered the agent's ten-item list of what still gated the release (M4 gate, M5, M6):
+  1. **The cut** (M4): "Cut is otherwise good".
+  2. **The Telephone's words** (might? → would → CAN → WILL!; an audit finding Claude rejected): "Telephone words
+     are fine as-is".
+  3. **The three smaller deviations** (the board's correction from the start, the lowered price tags, the blank P=BQP
+     scroll): "These are fine".
+  4. **The announcement's cards and the end:** "Highlight the actual refusal on the opening cards".
+  5. **The frame check** (no real person's face, no logos): "These are fine".
+  6. **The audit findings Claude didn't act on** (`log/audits/2026-12-07_m5_triage.md`, "Not taken up"), with
+     ChatGPT's point on note B7: "Check for an updated contractor rule as of today". The agent reads this as the
+     rest of the list standing, and B7 rewritten on release day.
+  7. **The release-day news check:** "Yes, do the checks".
+  8. **Making the repository public:** "Will do immediately before upload".
+  9. **The thumbnail options:** "Yes, render them".
+  10. **The links after upload:** "Will do at upload".
+- **Asked** (the news check found Reuters' Dec 6 report, which the notes had missed: Google, OpenAI and Anthropic
+  "have already paused AI-powered cryptography research at the request of the NSA", and "The New York Times reported
+  on Thursday that the pauses at OpenAI and Anthropic were implemented at the behest of the NSA."): how should V2f
+  and the errata slip change? The human chose "Add Reuters; drop the 4th erratum (Recommended)".
+- **Asked** (the news check found The Block's Dec 8 report that the NYT reported on Dec 7, citing people familiar, a
+  weakness in elliptic-curve cryptography; the brief's rule is that nothing on stage says an algorithm or curve is
+  broken): where should it go? The human chose "Description only (Recommended)".
+- **Effect:** decisions 42.

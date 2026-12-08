@@ -25,7 +25,7 @@
   ],
   "foot": [
    "The company is fictional. No company, agency or venue endorses this video.",
-   "Every claim is sourced in the programme’s notes, with its evidence tier; the full list is in the description."
+   "Every claim is sourced in the programme’s notes, with its evidence tier; the full list is linked in the description."
   ]
  },
  "errata": {
@@ -35,7 +35,7 @@
     "head": "Disclosures",
     "items": [
      "Anthropic is a party to this story. Its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers.",
-     "Claude, which researched and audited the song, is Anthropic’s model. Its research used only public sources, listed in the description.",
+     "Claude, which researched and audited the song, is Anthropic’s model. Its research used only public sources, linked in the description.",
      "Anthropic staff and Claude also feature in the backstory: the RSA-896 record, the subexponential factoring proof, and an ETH preprint.",
      "Reported by the FT (June 2026, via Tom’s Hardware), unconfirmed: about six Anthropic engineers are embedded at the NSA, helping it use Claude Mythos.",
      "Google wrote the lyric through Gemini. Chrome’s P-256 change and Google’s own factoring papers are part of this story, and Gemini reportedly helped guess the lattice paper’s title.",
@@ -49,7 +49,7 @@
     "items": [
      "Claude stepped aside as lyricist, citing a conflict of interest. A later request for a Claude draft was stopped by an automated safety system, and no reason was given.",
      "One lyric change: “fifty grand” became “fifty K” after the music generator refused it, saying it matched an artist’s name.",
-     "Recorded before the checks, four lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; no report was found that “merged the two”; and the NYT’s article no longer says the NSA asked for a pause. The notes say so."
+     "Recorded before the checks, three lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; and no report was found that “merged the two”. The notes say so."
     ]
    }
   ]

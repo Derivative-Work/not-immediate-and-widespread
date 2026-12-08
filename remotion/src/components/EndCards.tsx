@@ -112,10 +112,10 @@ const Errata: React.FC = () => {
     <>
       <Sheet w={740} h={1000} x={1480} y={620} rot={8} paper={P.paper} />
       <Sheet w={1000} h={1040} x={900} y={540} rot={-0.8} paper={SLIP.errata}>
-        <div style={{position: 'absolute', inset: '44px 70px', display: 'flex', flexDirection: 'column', gap: 12}}>
+        <div style={{position: 'absolute', inset: '48px 70px', display: 'flex', flexDirection: 'column', gap: 16}}>
           <div style={{fontSize: 38, fontWeight: 700, letterSpacing: 8, textTransform: 'uppercase', textAlign: 'center'}}>{C.head}</div>
           {C.sections.map((s: any) => (
-            <div key={s.head} style={{display: 'flex', flexDirection: 'column', gap: 7}}>
+            <div key={s.head} style={{display: 'flex', flexDirection: 'column', gap: 9}}>
               <div style={{marginTop: 6}}><Head text={s.head} size={21} /></div>
               {s.items.map((it: string) => (
                 <div key={it} style={{display: 'flex', gap: 12, fontSize: 23, lineHeight: 1.3}}>

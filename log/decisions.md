@@ -761,3 +761,122 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   - Regenerated: `docs/sources.md` and `docs/audit_prompt.md`.
   - `docs/surtitle_sources.md`, `docs/plan.md`, and `METADATA.md` (WHAT HAPPENED; the main description is now 4,839
     characters).
+
+## 40. 2026-12-08 — "Linked in the description"; the Shorts keep "Satire"; the music credit (the human's calls)
+
+- **Context:** human interventions 29.
+- **End cards** (`config/endcards.json`):
+  - **The credits page's foot** now ends "the full list is linked in the description" (was "is in the
+    description").
+  - **The errata slip's second disclosure** now ends "Its research used only public sources, linked in the
+    description" (was "listed in").
+  - **Why:** the description links all 53 pages (`docs/sources.md`) but can't list them within YouTube's 5,000
+    characters.
+- **The Shorts' header** stays "Satire · its sources are in the programme below" (decisions 36). The series'
+  other Shorts print "AI-generated satire". YouTube's altered-content label and each description's first line say it
+  instead.
+- **`METADATA.md`:** the credits name the post-filter, "Suno v6, post-filtered with music-deslop (M6f 10k)", as
+  Effective Immediately's and Distillation (Allegedly)'s do. The checklist records the three choices. The main
+  description is 4,856 characters.
+- **Regenerated:** `docs/sources.md` and `docs/audit_prompt.md`, from the cards.
+
+## 41. 2026-12-08 — rc2 by patching rc1, not a full render (the human's request)
+
+- **Context:** human interventions 29. Decisions 39 and 40 changed only two stretches of the main video:
+  - **Note V2f's page:** song 85.80–90.04 s, with its page turns.
+  - **The end cards' text:** the credits page and the errata slip.
+  A full render takes 4 h 36 min (production log 41).
+- **The method** (`scripts/render_patch.py`):
+  - **Ranges:** each changed range is widened to rc1's keyframes. rc1 has 38, one every 250 frames at most, and one
+    at every cut.
+  - **Rendering:** only those ranges are rendered, with rc1's settings (`--scale=1.3333333333333333 --crf=16`),
+    picture only.
+  - **Splicing:** rc1 is split at the same keyframes and the new pieces replace the old ones, both by stream
+    copy, so the rest of rc1 is not re-encoded. rc1's sound is copied unchanged.
+  - **Refused** if the new pieces' H.264 parameter sets differ from rc1's, since then the splice wouldn't decode
+    cleanly.
+- **Checks:**
+  - every frame of the output against its source by MD5 (rc1's frames outside the ranges, the new pieces' inside
+    them);
+  - the frame count;
+  - the timestamps against rc1's (the same list, so the picture stays where it was against the sound);
+  - a full decode with no errors;
+  - then `scripts/av_check.py`.
+- **The ranges for rc2:**
+  - **Frames 3265–3514** (rc1's keyframes 3265 and 3515), around V2f.
+  - **Frames 7310 to the end** (8377), from the hall's fade, before the credits page at 7415, through the errata
+    slip.
+  1,318 frames of 8,378, about a sixth of the full render's time.
+- **The Shorts stay rc1:** none of them shows V2f or the end cards (decisions 39).
+- **Determinism:** frames rendered again outside the changed areas should match rc1, up to the encoding (the
+  render is frame-seeded: production log 38). Production log 43 compares the new pieces with rc1 where nothing
+  changed.
+- **Superseded in part by decisions 42:** the gate answers changed two more stretches (the planning-chat card and
+  note B7) and the "migrate" Short, and V2f and the errata slip changed again. So rc2 patches four stretches of the
+  main video and the Short's first 250 frames. The run with the two ranges above was stopped before it finished
+  (production log 43).
+
+## 42. 2026-12-08 — The release gates: the refusal highlighted, B7 rewritten, Reuters in V2f, three errata again
+
+- **Context:** human interventions 30.
+- **Closed:** the M4 gate (the cut, the Telephone's words, the three deviations, the announcement's cards and the
+  end, with the change below) and M5 (the frame check; the "Not taken up" findings stand, except B7's, acted on
+  below).
+- **The planning-chat card** (`config/announcement.json` `transcript.highlight`, `Announcement.tsx`): the refusal
+  itself, "I can't do this one. My draft got stopped partway, so I won't take another run at the lyrics.", is marked
+  as with a yellow highlighter pen on the printed card. It's Claude's first paragraph: the refusal and the reason it
+  gave. The rest of the reply, the offer of a writing brief, stays plain. The words are unchanged, and the card
+  refuses to render if the highlight isn't found in the transcript.
+- **Note B7** (the contractor rule; ChatGPT's M5 finding 8): §6(c) orders a rule requiring covered contractors to
+  comply with NIST's FIPS standards, "including all applicable FIPS incorporating PQC compliant algorithms", by Dec
+  31, 2030. It isn't a blanket migration date. The card now says so, in the production's words: "EO 14412 orders a
+  proposed rule within 180 days, by about Dec 19, 2026, requiring covered contractors to comply with NIST’s FIPS
+  standards, including those for post-quantum algorithms, by Dec 31, 2030. Not yet published (Federal Register,
+  checked Dec 8)." The Federal Register searches were rerun on Dec 8: four searches, saved in `docs/sources/`. No
+  such rule was among the Dec 8 documents or on the public inspection list (filings updated Dec 7).
+- **Note V2f:** Reuters (Dec 6, as CNBC carries it, saved) reports the NYT's account and, from two people familiar,
+  a pause at Google too. The card now quotes Reuters' line: "The NYT’s Dec 3 report that the NSA asked OpenAI and
+  Anthropic to pause their cryptography research is no longer in its article, which records no correction. Reuters,
+  Dec 6, citing two people familiar: Google, OpenAI and Anthropic “have already paused AI-powered cryptography
+  research at the request of the NSA”". Credit: "The New York Times, Dec 3, 2026, via Bitcoin Magazine and Reuters ·
+  Reuters, Dec 6, 2026, via CNBC · not addressed by the NSA, OpenAI, Anthropic or Google". Tier unchanged:
+  REPORTED (UNCONFIRMED). The NSA, Anthropic and Google didn't respond to Reuters. OpenAI pointed to the Dec 5
+  statement, which doesn't mention a pause.
+- **The errata slip:** back to three lines that outrun the sources, rc1's wording. "The N-Y-T heard N-S-A said
+  pause the work" no longer outruns them: the NYT did report it (Reuters says so), and Reuters reports the pause.
+  The slip's spacing goes back to rc1's (inset 48 px, gaps 16 and 9). Decisions 39 had tightened it only to fit
+  the fourth line.
+- **The news check** (M6, the brief's three items, Dec 8):
+  - **A disclosure:** no lab or agency has named the findings. The NYT reported on Dec 7, citing people familiar, a
+    "serious mathematical attack" on elliptic-curve cryptography (via The Block, Dec 8, saved). Its severity isn't
+    determined, and one source says it affects only a weaker version of the standard. On stage, the brief's rule
+    holds: no note says any algorithm or curve is broken, and none is contradicted, since every note says the
+    statements name no algorithm. The human's call: one dated line in the description, tagged REPORTED
+    (UNCONFIRMED).
+  - **The contractor rule:** not published (above).
+  - **Bitcoin's proposals:** nine Bitcoin developers' Dec 3 statement targets draft post-quantum signature
+    proposals by the end of January 2027. No proposal has been posted. Nothing on screen depends on it.
+- **The patch** (decisions 41): the main video's frames 250–980 (the planning-chat card), 3265–3514 (V2f), 6060–6809
+  (B7) and 7310–8377 (the end cards), and the "migrate" Short's raw render, frames 0–249 (B7), then its sound fades
+  as before. The widespread Short opens on V2g, with V2f's page turned past edge-on (hidden). The telephone Short
+  shows none of these. Both stay rc1.
+- **`METADATA.md`:** the WHAT HAPPENED list is as of Dec 8, with a Dec 6 Reuters line and the Dec 7 NYT line. The
+  checklist, file names and intervention count are updated.
+
+## 43. 2026-12-08 — The thumbnails (the human's request)
+
+- **Context:** human interventions 30 ("Yes, render them"), after `METADATA.md`'s three options.
+- **How:** `remotion/src/thumbs/`, its own entry point, so the release renders' bundle (`remotion/src/index.ts`) never
+  includes it; the patch run (production log 43) was rendering while they were made. Each thumbnail is a frame of the
+  edit, frozen (`<Freeze>`), framed with the Stage's base view as the Shorts' are (decisions 36) or cropped, with one
+  printed card over it (the end cards' `Sheet`, the programme's paper and type). Settings in `config/thumbnails.json`.
+  The compositions are the edit's length, since Remotion clamps a frame to its composition's duration, `Freeze`'s too;
+  the first pass, a frame long, rendered frame 0 three times (`log/render_logs/thumbnails.out`).
+- **A:** the Act II chorus, frame 3880, the Shorts' framing; "(NOT) IMMEDIATE / AND WIDESPREAD".
+- **B:** the Act I chorus, frame 2368, framed closer and below the bedsheet's words, which then read "It would crack
+  RSA! It can break RSA! The keys will fall!" (no thumbnail word may say anything is broken); the "might?" slip, the
+  "WILL!" banner; "HOW A RUMOUR / LOSES ITS HEDGES".
+- **C:** the final chorus, frame 6960, cropped to the programme's F3 page (OFFICIAL STATEMENT) and the company; "NO
+  NAME.".
+- **Checked:** no logo; the faces are the generated cast, which the human's frame check covered (human interventions
+  30); no word says anything is broken. A is suggested; the human picks at upload.

@@ -167,11 +167,13 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
    - Note: The FT's page is behind a bot check, so the card has no quotation marks: its words are as Decrypt and Bitcoin Magazine report them.
 19. **V2f** · ST09 · 1:51 · **REPORTED (UNCONFIRMED)**
    - Sung: “The N-Y-T heard N-S-A said pause the work and sit and wait!”
-   - Credit printed: Bitcoin Magazine (Dec 3) and Crypto Briefing (Dec 5), citing The New York Times, Dec 3, 2026 · not addressed by the NSA, OpenAI or Anthropic
-   - The production's words, not a quote: Reported, citing the NYT: the NSA asked OpenAI and Anthropic to pause their cryptography research and keep any further work to a small team working closely with the agency. The NYT’s article no longer says so, and records no correction.
+   - Credit printed: The New York Times, Dec 3, 2026, via Bitcoin Magazine and Reuters · Reuters, Dec 6, 2026, via CNBC · not addressed by the NSA, OpenAI, Anthropic or Google
+   - “have already paused AI-powered cryptography research at the request of the NSA”  
+     <https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html> (cnbc.com; saved: `docs/sources/cnbc_reuters_2026-12-06_nsa_ai_cryptography.txt`; Reuters' report as CNBC carries it, saved Dec 8)
+   - The production's words, not a quote: The NYT’s Dec 3 report that the NSA asked OpenAI and Anthropic to pause their cryptography research is no longer in its article, which records no correction. Reuters, Dec 6, citing two people familiar: Google, OpenAI and Anthropic
    - Also: <https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research> (bitcoinmagazine.com; saved: `docs/sources/bitcoinmagazine_nyt_pause.txt`)
    - Also: <https://cryptobriefing.com/nsa-encryption-warning-bitcoin/> (cryptobriefing.com; saved: `docs/sources/cryptobriefing_cost_estimates.txt`)
-   - Note: Secondary only. The NYT's article (https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html) loaded blank here; on Dec 8 the human found it no longer reports the pause request or the restricted-team line, and shows no correction or change log (human interventions 28). Bitcoin Magazine reports both parts; Crypto Briefing only the small team. Until then the card quoted the line, from Bitcoin Magazine, and said the research "is now" restricted where the report says the NSA wanted it so (decisions 39). Nothing archived here from the NSA, OpenAI or Anthropic addresses it.
+   - Note: Secondary only. The NYT's article (https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html) loaded blank here; on Dec 8 the human found it no longer reports the pause request or the restricted-team line, and shows no correction or change log (human interventions 28). Bitcoin Magazine reports both parts; Crypto Briefing only the small team. Until then the card quoted the line, from Bitcoin Magazine, and said the research "is now" restricted where the report says the NSA wanted it so (decisions 39). Reuters (Dec 6, on CNBC; found in the release-day news check, human interventions 30) reports the NYT's account ("The New York Times reported on Thursday that the pauses at OpenAI and Anthropic were implemented at the behest of the NSA.") and, from two people familiar, a pause at Google too; the card quotes its line (decisions 42). The NSA, Anthropic and Google didn't respond to Reuters; OpenAI pointed to the Dec 5 statement, which doesn't mention a pause. Nothing archived here from any of them addresses it.
 20. **V2g** · ST10 · 1:55 · **REPORTED**
    - Sung: “Britain's N-C-S-C weighed in, no math named, plain and solid: / "That discovery is new, and that discovery is valid!"”
    - Credit printed: Ollie Whitehouse, NCSC CTO, to journalists · Dec 3, 2026, as reported by The Record and the FT
@@ -294,14 +296,15 @@ The surtitles on the bedsheet are the lyric, as sung. The notes are printed in t
    - Note: The 2030 and 2031 dates cover high-value assets and high-impact systems, not National Security Systems. The TLS 1.3 date traces to EO 14306, through M-26-15.
 35. **B7** · ST16 · 3:27 · **PUBLISHED**
    - Sung: “Proposed new rules this month for federal contractors—P-Q-C!”
-   - Credit printed: EO 14412 §6(c) · Federal Register search, Dec 7, 2026
-   - The production's words, not a quote: EO 14412 orders a proposed rule requiring federal contractors to comply by Dec 31, 2030, within 180 days: by about Dec 19, 2026. Not yet published (Federal Register, checked Dec 7).
+   - Credit printed: EO 14412 §6(c) · Federal Register search, Dec 8, 2026
+   - The production's words, not a quote: EO 14412 orders a proposed rule within 180 days, by about Dec 19, 2026, requiring covered contractors to comply with NIST’s FIPS standards, including those for post-quantum algorithms, by Dec 31, 2030. Not yet published (Federal Register, checked Dec 8).
    - Also: <https://www.govinfo.gov/content/pkg/FR-2026-06-25/pdf/2026-12909.pdf> (govinfo.gov; saved: `docs/sources/eo14412_fr_2026-06-25.txt`; the PDF and its pdftotext)
-   - Also: <https://www.federalregister.gov/public-inspection/current> (federalregister.gov; saved: not saved; the API's current public inspection list, saved Dec 7 (filings updated Dec 4))
-   - Also: <https://www.federalregister.gov/> (federalregister.gov; saved: not saved; API search: documents matching "Federal Acquisition Regulation", published on or after Nov 1, 2026 (3 results))
+   - Also: <https://www.federalregister.gov/public-inspection/current> (federalregister.gov; saved: not saved; the API's current public inspection list, saved Dec 8 (filings updated Dec 7))
+   - Also: <https://www.federalregister.gov/> (federalregister.gov; saved: not saved; API search: documents matching "Federal Acquisition Regulation", published on or after Nov 1, 2026 (5 results))
    - Also: <https://www.federalregister.gov/> (federalregister.gov; saved: not saved; API search: documents matching "post-quantum", published on or after June 22, 2026 (5 results))
+   - Also: <https://www.federalregister.gov/> (federalregister.gov; saved: not saved; API search: documents matching cryptography, published on or after Dec 1, 2026 (1 result))
    - Explained (the production's words): **PQC (post-quantum cryptography):** encryption designed to resist attacks by quantum computers.
-   - Note: 180 days from June 22, 2026 is Dec 19. The rule wasn't in the Federal Register or its public inspection list on Dec 7. Recheck on release day (M6).
+   - Note: 180 days from June 22, 2026 is Dec 19. §6(c): "to require covered contractors to comply by December 31, 2030, with NIST’s FIPS, including all applicable FIPS incorporating PQC compliant algorithms"; the card says so rather than a migration date (ChatGPT's M5 finding 8). The rule wasn't in the Federal Register or its public inspection list on Dec 7 or on Dec 8 (release day, M6; the Dec 7 searches are kept in docs/sources/).
 
 ### Final chorus
 
@@ -353,14 +356,14 @@ Every word on stage is set in code (the generated boards are blank). Each sits u
 
 ## The end cards
 
-**The credits page** (statements about the video, not claims): Words: Gemini (Google), revised by the creator. The Stage Manager and the sound mix: the creator. Research and audits: Claude (Anthropic). Further audits: ChatGPT (OpenAI), Copilot (Microsoft) and Gemini (Google). Music: Suno v6, the song and its instrumental. Pictures: LTX-2.3 (Lightricks) and FLUX.2 [dev] (Black Forest Labs). Sound effects from Pixabay: a theatre crowd by TRP (Freesound) and a cheering crowd by Universfield. The company is fictional. No company, agency or venue endorses this video. Every claim is sourced in the programme’s notes, with its evidence tier; the full list is in the description.
+**The credits page** (statements about the video, not claims): Words: Gemini (Google), revised by the creator. The Stage Manager and the sound mix: the creator. Research and audits: Claude (Anthropic). Further audits: ChatGPT (OpenAI), Copilot (Microsoft) and Gemini (Google). Music: Suno v6, the song and its instrumental. Pictures: LTX-2.3 (Lightricks) and FLUX.2 [dev] (Black Forest Labs). Sound effects from Pixabay: a theatre crowd by TRP (Freesound) and a cheering crowd by Universfield. The company is fictional. No company, agency or venue endorses this video. Every claim is sourced in the programme’s notes, with its evidence tier; the full list is linked in the description.
 
 **The errata slip**, line by line:
 
 1. Anthropic is a party to this story. Its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers.
    - <https://www.anthropic.com/news/joint-statement-cryptography> (anthropic.com; saved: `docs/sources/joint_statement_anthropic_2026-12-05.txt`)
    - <https://github.com/anthropics/formal-math/tree/main/lattices> (github.com; saved: `docs/sources/anthropic_formal_math_lattices.txt`)
-2. Claude, which researched and audited the song, is Anthropic’s model. Its research used only public sources, listed in the description.
+2. Claude, which researched and audited the song, is Anthropic’s model. Its research used only public sources, linked in the description.
    - The production's statement about Claude: every page it used is in this list. (Until the M5 audits it read "It knows nothing about the undisclosed findings beyond public reporting", which nothing can check; decisions 33.)
 3. Anthropic staff and Claude also feature in the backstory: the RSA-896 record, the subexponential factoring proof, and an ETH preprint.
    - <https://saweis.net/posts/rsa-896.html> (saweis.net; saved: `docs/sources/saweis_2026-09-19_rsa896.txt`)
@@ -391,12 +394,11 @@ Every word on stage is set in code (the generated boards are blank). Each sits u
    - The production's record: the planning chat and human interventions 1. No reason was given for the stop.
 10. One lyric change: “fifty grand” became “fifty K” after the music generator refused it, saying it matched an artist’s name.
    - Human interventions 1; Suno's refusal as the planning chat records it.
-11. Recorded before the checks, four lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; no report was found that “merged the two”; and the NYT’s article no longer says the NSA asked for a pause. The notes say so.
+11. Recorded before the checks, three lines outrun the sources: the Dec 2 statement is from nine firms, not eight; Chrome did give a reason; and no report was found that “merged the two”. The notes say so.
    - <https://www.anthropic.com/news/joint-statement-post-quantum-cryptography> (anthropic.com; saved: `docs/sources/anthropic_2026-12-02_joint_statement_pqc.txt`)
    - <https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o> (groups.google.com; saved: `docs/sources/ccadb_chrome_p256_notice.txt`)
    - <https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer> (theguardian.com; saved: `docs/sources/guardian_2026-11-30_explainer.txt`)
-   - <https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research> (bitcoinmagazine.com; saved: `docs/sources/bitcoinmagazine_nyt_pause.txt`)
-   - The lyric's four known errors: V2b, V2d and V1g, found by Claude and the M5 audits (decisions 33), and V2f, found by the human's fact check (human interventions 28, decisions 39).
+   - The lyric's three known errors: V2b, V2d and V1g, found by Claude and the M5 audits (decisions 33). For a while there was a fourth, V2f (human interventions 28, decisions 39); Reuters' Dec 6 report bears the line out (human interventions 30, decisions 42).
 
 ## Not claims
 

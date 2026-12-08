@@ -1,0 +1,81 @@
+{
+ "_doc": "The upload thumbnails (human interventions 30: 'Yes, render them'; decisions 43; METADATA.md, Thumbnail options): frames of the edit, frozen, framed and cropped, with one printed card over them in the company's type, set in code like every other word on screen. No logo, no real person, and no word that says anything is broken. remotion/src/thumbs/ is a separate entry point, so the release renders' bundle (remotion/src/index.ts) never includes it. Each: 'frame', the edit's frame (the picture as in rc2 there); 'programme', whether the front row's programme shows; 'view', the stage's base framing in plate pixels [x, y, zoom], as the Shorts' (decisions 36); 'crop', a further crop of the 1920x1080 frame [x, y, zoom] about its centre; 'card', the printed card in thumbnail pixels: its lines, centre, size, rotation and type size. Render: npx remotion still remotion/src/thumbs/index.ts Thumb-<id> renders/thumbnails/thumb_<id>.png, then a JPEG under YouTube's 2 MB.",
+ "size": [
+  1280,
+  720
+ ],
+ "thumbs": {
+  "A": {
+   "frame": 3880,
+   "programme": false,
+   "view": [
+    1288,
+    585,
+    1.32
+   ],
+   "crop": [
+    960,
+    540,
+    1
+   ],
+   "card": {
+    "lines": [
+     "(Not) Immediate",
+     "and Widespread"
+    ],
+    "x": 290,
+    "y": 625,
+    "w": 560,
+    "h": 165,
+    "rot": -2.5,
+    "size": 41
+   }
+  },
+  "B": {
+   "frame": 2368,
+   "programme": false,
+   "view": [
+    1380,
+    713,
+    1.7
+   ],
+   "crop": [
+    960,
+    540,
+    1
+   ],
+   "card": {
+    "lines": [
+     "How a rumour",
+     "loses its hedges"
+    ],
+    "x": 315,
+    "y": 625,
+    "w": 600,
+    "h": 160,
+    "rot": -2,
+    "size": 42
+   }
+  },
+  "C": {
+   "frame": 6960,
+   "programme": true,
+   "crop": [
+    640,
+    700,
+    1.5
+   ],
+   "card": {
+    "lines": [
+     "No name."
+    ],
+    "x": 1010,
+    "y": 80,
+    "w": 470,
+    "h": 130,
+    "rot": 2.5,
+    "size": 58
+   }
+  }
+ }
+}

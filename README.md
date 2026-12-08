@@ -90,6 +90,8 @@ the pages, are in [`docs/surtitle_sources.md`](docs/surtitle_sources.md).
 - [`docs/brief.md`](docs/brief.md): a plain-text mirror of the brief (concept, lyrics, sets, cast, shot list ST01–ST18,
   cautions, programme insert, audit prompt). The video deviates from it where `log/decisions.md` says so.
 - [`docs/plan.md`](docs/plan.md): the milestones and the open gate's questions.
+- [`docs/audit_prompt.md`](docs/audit_prompt.md): the prompt for the other labs' audits, built from the configs by
+  [`scripts/audit_prompt.py`](scripts/audit_prompt.py).
 - [`docs/planning_chat/`](docs/planning_chat/): the planning chat. [`docs/suno/`](docs/suno/) and
   [`docs/suno_instrumental/`](docs/suno_instrumental/): the Suno takes' page records.
 - [`lyrics/`](lyrics/): the lyrics as pasted and as sung. [`subtitles/`](subtitles/): the SRT.

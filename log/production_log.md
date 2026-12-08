@@ -954,3 +954,20 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   now. README: the open items no longer list sources to find.
 - **Stills:** `npx remotion still Edit ../renders/m4_tests/endcards_credits_r3.png --frame=7600` and `…errata_r3.png
   --frame=7950`, side by side in `review/m4/endcards_r3.jpg`. Both cards fit, with room to spare.
+
+## 35. 2026-12-07 — The audit prompt (CPU)
+
+- **Why:** human interventions 21; M5 asks for the audit prompt ready for the human to run in other labs' apps.
+- **`scripts/audit_prompt.py`** (new) → **`docs/audit_prompt.md`**: `.venv/bin/python -I scripts/audit_prompt.py`
+  printed "47 lines, 38 notes, 40449 characters". It is the whole paste:
+  - the brief's audit prompt brought up to date: the stakes (nine signatories, Google's Nov 25 factoring paper,
+    Cognition, Suno and the picture models added); the project as built (surtitles carry the lyric, the programme the
+    notes); the story corrected after the research (the rumour's start, the Guardian's timing, the NCSC line's
+    sources and unrevised timetable, nine companies, the 2^85 attack's two cost models); what to check, now with the
+    tiers, the four explanations and the two refusals; the song can't change, so fixes go to notes, cards, props or
+    the errata; the brief's meter check dropped for the same reason;
+  - the material, from the configs: what the video shows (A), the pre-show as spoken and its two cards (B), every
+    surtitled line with its notes under it, each quote with its page (C), the props' words (D), the end cards (E);
+  - Claude's own choices to check first (F), among them the lyric changes Claude recommended, the notes on
+    Anthropic's papers and statements, the errata's Anthropic lines with their pages, and six known open points.
+- **Docs:** `docs/plan.md` (M5 row) and `README.md` point to it.

@@ -226,3 +226,8 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** decisions 32, production log 34. The errata slip's three backstory items are sourced; the slip says
   "nine companies", sourced to both labs' pages of the Dec 2 statement (the same text, checked); the credits page's
   last line is the agent's suggested wording.
+
+## 21. 2026-12-07 — The audit prompt
+
+- **What:** The human asked: "make me the audit prompt".
+- **Effect:** `docs/audit_prompt.md` (production log 35), for the human to run in other labs' apps (M5).

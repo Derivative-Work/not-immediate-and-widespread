@@ -187,3 +187,9 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
     none of them.
   The agent offered to add explanations for the top four. The human answered: "Yes add the explanations".
 - **Effect:** decisions 29, production log 29.
+
+## 16. 2026-12-07 — No black bars on the officials' quotes
+
+- **What:** The human asked: "hm also remove the added censorship from the NSA, etc. quotes".
+- **Effect:** the Act 2 chorus's two programme pages print their quotes in full. That reverses the brief's "the
+  officials' sentences with everything blacked out except the hedges". Decisions 30, production log 30.

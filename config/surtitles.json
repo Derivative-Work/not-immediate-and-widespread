@@ -1,5 +1,5 @@
 {
- "_doc": "M4 surtitles, drafted 2026-12-07 from docs/surtitle_sources.md (production log 13). Each card: the lyric lines it spans (timing/map.json keys), 'quotes' shown inside quotation marks (verbatim, each checked against its saved page in docs/sources/ by scripts/surtitles_check.py), 'say' (the production's own words, never in quotation marks), 'credit' (who, where, when) and 'tier' (RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · VERIFIED; never rounded up). The cards' former 'gate' questions (docs/plan.md, M1 and M2 gate, 4.1–4.8) were answered at the gate (decisions 16); 'redact' keeps only the listed words of a quote visible (Act 2 chorus). 'release_day' marks cards to recheck at M6. 'say_after' puts the card's own words after its quotes; 'inline' runs them into the first quote. 'gloss' (decisions 29): the production's explanation of a term the lyric sings that viewers are least likely to know, where the card is up as it is sung: the term, then what it means, set under the card's text and never in quotation marks.",
+ "_doc": "M4 surtitles, drafted 2026-12-07 from docs/surtitle_sources.md (production log 13). Each card: the lyric lines it spans (timing/map.json keys), 'quotes' shown inside quotation marks (verbatim, each checked against its saved page in docs/sources/ by scripts/surtitles_check.py), 'say' (the production's own words, never in quotation marks), 'credit' (who, where, when) and 'tier' (RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · VERIFIED; never rounded up). The cards' former 'gate' questions (docs/plan.md, M1 and M2 gate, 4.1–4.8) were answered at the gate (decisions 16); 'redact' keeps only the listed words of a quote visible (the brief's Act 2 chorus had it; no card uses it since decisions 30). 'release_day' marks cards to recheck at M6. 'say_after' puts the card's own words after its quotes; 'inline' runs them into the first quote. 'gloss' (decisions 29): the production's explanation of a term the lyric sings that viewers are least likely to know, where the card is up as it is sung: the term, then what it means, set under the card's text and never in quotation marks.",
  "cards": [
   {
    "id": "V1a",
@@ -333,11 +333,6 @@
      "file": "nsa_2026-12-02_release.txt"
     }
    ],
-   "redact": [
-    "recent",
-    "some",
-    "currently"
-   ],
    "credit": "NSA press release · Dec 2, 2026",
    "tier": "OFFICIAL STATEMENT"
   },
@@ -351,19 +346,6 @@
      "q": "Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.",
      "file": "cisa_2026-12-02_joint_statement.txt"
     }
-   ],
-   "redact": [
-    "current",
-    "assessment,",
-    "recent",
-    "do",
-    "not",
-    "present",
-    "an",
-    "immediate",
-    "and",
-    "widespread",
-    "threat"
    ],
    "credit": "ONCD, NSA and CISA joint statement · Dec 2, 2026",
    "tier": "OFFICIAL STATEMENT"

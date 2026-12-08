@@ -472,3 +472,14 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   - NCSC, TLS 1.3, RSA-2048, FT and NYT. The programme names the FT and NYT in full; the other three are open to
     the human.
 - **Open to the human:** the wording, and whether to explain more terms.
+
+## 30. 2026-12-07 — The officials' quotes in full (the human's call; a deviation from the brief)
+
+- **What:** cards A2a (the NSA's Dec 2 press release) and A2b (the ONCD, NSA and CISA joint statement), the Act 2
+  chorus's programme pages, lose their `redact` lists, so they print in full, with no black bars.
+  - A2a had kept only "recent", "some" and "currently".
+  - A2b had kept only "current assessment, … recent … do not present an immediate and widespread threat".
+- **The brief** (Sets and props, ST11) asked for the officials' sentences "with everything blacked out except the
+  hedges". This decision reverses that, on the human's request (human interventions 16).
+- **The words themselves are unchanged,** checked against their pages by `scripts/surtitles_check.py`. The redaction
+  code stays in `Surtitles.tsx`, unused.

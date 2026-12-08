@@ -852,3 +852,12 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
     192 kbit/s.
 - **The r2 draft:** started once, then stopped before it had rendered anything, so that it would include the
   explanations. It was restarted after them (production log 30).
+
+## 30. 2026-12-07 — The Act 2 chorus's quotes in full (CPU)
+
+- **Config:** `config/surtitles.json` cards A2a and A2b lose `redact` (decisions 30). `scripts/surtitles_check.py`:
+  39 cards, 45 quotes, 0 problems.
+- **Stills:** frames 3750 and 4186 (Act 2 chorus lines 0 and 3). The crops are in `review/m4/unredacted.jpg`; both
+  quotes fit the page in full.
+- **The r2 draft:** stopped a second time at frame 690 of 8378, so that it would include this change. It was
+  restarted after it (production log 31).

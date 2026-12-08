@@ -973,3 +973,19 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   - 12 lab and company pages;
   - 15 government pages and Federal Register searches;
   - 11 others (Aaronson's blog, a forum, a paper, Wikipedia).
+
+## 47. 2026-12-08 — The saved copies stay; publishers can ask for a takedown
+
+- **Context:** human interventions 33.
+- **Kept:** the saved copies of the cited pages in `docs/sources/` stay in the repository and its history, so the fact
+  check can be done against each page as it stood. The NYT's Dec 3 report of the NSA's request is no longer in its
+  article, which records no correction (decisions 39).
+- **The note,** in the human's address, in four places:
+  - `LICENSE-media.md` (the cited pages are their publishers' and aren't under its licence);
+  - the README's Licences;
+  - `docs/sources.md`'s header (`scripts/sources.py`), the list the description links;
+  - a new `docs/sources/README.md`, which GitHub shows under the folder's listing.
+
+  Each gives the reason for keeping the copies, and says a publisher who wants a copy taken down can email
+  derivative-work@albertarmea.com or open an issue on GitHub. The human handles the requests.
+- **Unchanged:** the copies themselves, and `scripts/surtitles_check.py`'s result (39 cards, 46 quotes, 0 problems).

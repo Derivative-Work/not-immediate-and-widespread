@@ -365,3 +365,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 
 - **What:** "make sure the repo is self-consistent documentation-wise to prepare it for publishing".
 - **Effect:** decisions 45.
+
+## 33. 2026-12-08 — The cited pages' saved copies stay public, with a takedown address
+
+- **Asked** (decisions 45–46): whether the 74 saved copies of the cited pages in `docs/sources/`, news reports
+  included, should go public with the repository, or be removed from its history first.
+- **What:** "Keep the articles to make it possible to properly perform a fact check. As observed, they have a history
+  of changing without notice or correction history. I will handle takedown requests if and when they arrive -- put a
+  note that publishers may email derivative-work@albertarmea.com or open an issue on GitHub."
+- **Effect:** decisions 47.

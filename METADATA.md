@@ -29,7 +29,7 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
 - **Make the repository public.** Every description links to
   https://github.com/Derivative-Work/not-immediate-and-widespread, which is private until then.
 - **Intervention count.** Update the number in the main description (`grep -c '^## ' log/human_interventions.md`;
-  32 on 2026-12-08).
+  33 on 2026-12-08).
 - **Settled on 2026-12-08** (human interventions 29, decisions 40):
   - **End cards:** both now say the sources are "linked in the description" (the credits page and the errata
     slip). The description links the full list, [`docs/sources.md`](docs/sources.md); all 54 pages are too many
@@ -81,7 +81,7 @@ So the Much Hedging Amateur Operatic Society, a village company that doesn't exi
 WHO HAS A STAKE
 Anthropic is a party to this story: its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers. Its staff and Claude also feature in the backstory, and the FT reported, unconfirmed, that about six Anthropic engineers are embedded at the NSA. Claude, Anthropic's model, researched the story, wrote the programme's notes and audited the song; Claude Code made the video. Claude stepped aside as lyricist, citing a conflict of interest. A later request for a Claude draft was stopped by an automated safety system, and no reason was given. So the words are Gemini's (Google), revised by the creator. Google is in the story too: Chrome's P-256 change, its own factoring papers, and Gemini reportedly helped guess the lattice paper's title. OpenAI is the other discovering lab. ChatGPT, Copilot and Gemini also audited the song; Microsoft and Google are among the nine companies in the Dec 2 call for faster migration. The creator worked at Microsoft from 2014 to 2017.
 
-The creator voiced the Stage Manager, mixed the sound, picked the takes and ran the outside audits. All 32 interventions are logged, with every prompt:
+The creator voiced the Stage Manager, mixed the sound, picked the takes and ran the outside audits. All 33 interventions are logged, with every prompt:
 https://github.com/Derivative-Work/not-immediate-and-widespread
 
 CHAPTERS

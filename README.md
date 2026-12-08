@@ -19,7 +19,7 @@ other labs audited it, and every audit finding Claude didn't take up goes to the
 This repository is the production record. Claude Code produces the video. A human approves each milestone, made the
 Suno generations, voiced the Stage Manager, made the sound mix, picks the takes and will run the audits in the other
 labs' apps. Every human action is logged in the human's words in
-[`log/human_interventions.md`](log/human_interventions.md) (32 so far).
+[`log/human_interventions.md`](log/human_interventions.md) (33 so far).
 
 **The production log and decisions are written by the agent and are a record of the work, not a statement of fact
 about any company or person:** where they discuss a fact, the programme's notes and their sources are the reference.
@@ -125,6 +125,10 @@ them with checksums. The steps, in order, with their exact commands, are in the 
 
 - **Video and assets:** [CC BY-NC-SA 4.0](LICENSE-media.md). That file lists exactly what it covers and what it
   doesn't (the models, the Suno page records, the two Pixabay sound effects, the statements and reports cited).
+- **The saved copies of the cited pages** ([`docs/sources/`](docs/sources/)) are their publishers', under neither
+  licence. They are kept so the fact check can be done against each page as it stood, since published pages have
+  changed without notice or a correction (decisions 39). A publisher who wants a copy taken down can email
+  derivative-work@albertarmea.com or [open an issue](https://github.com/Derivative-Work/not-immediate-and-widespread/issues).
 - **Code:** [MIT](LICENSE). Rendering it needs [Remotion](https://www.remotion.dev), which has its own licence: free
   for individuals, small companies and non-profits.
 

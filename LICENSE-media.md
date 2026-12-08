@@ -40,9 +40,12 @@ ownership reason as "subscribed" (a paid plan), so the free tier's terms, under 
   and "Cheering Crowd" by Universfield. They are part of the mix, and not offered on their own. Their pages are
   in `docs/sfx/`.
 - **The cited pages:** the statements, reports, papers and posts cited in the programme's notes and the description
-  belong to their authors and publishers. The copies saved in `docs/sources/` are kept so every quote can be
-  checked against the page as it stood. They aren't offered under this licence. `docs/sources/index.json` gives
-  each one's address.
+  belong to their authors and publishers. The copies saved in `docs/sources/` are kept so the fact check can be
+  done properly, against each page as it stood. Published pages have changed without notice or a correction: the
+  NYT's Dec 3 report of the NSA's request is no longer in its article, which records no correction (note V2f,
+  decisions 39). The copies aren't offered under this licence, and `docs/sources/index.json` gives each one's
+  address. A publisher who wants a copy taken down can email derivative-work@albertarmea.com or
+  [open an issue](https://github.com/Derivative-Work/not-immediate-and-widespread/issues).
 
 ## Attribution
 

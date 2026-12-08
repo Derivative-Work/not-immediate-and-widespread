@@ -169,6 +169,9 @@ def main():
           "- **Quotes** (inside quotation marks) are verbatim from the linked page. Each was copied from the page's "
           "saved copy in `docs/sources/` (saved Dec 7, 2026, production log 11; the release-day check's on Dec 8, decisions 42), and `scripts/surtitles_check.py` "
           "finds every one there.",
+          "- **The saved copies** are their publishers', kept so the fact check can be done against each page as it "
+          "stood: published pages have changed without notice or a correction (note V2f). A publisher who wants one "
+          "taken down can email derivative-work@albertarmea.com or open an issue: https://github.com/Derivative-Work/not-immediate-and-widespread/issues",
           "- **Tiers**, never rounded up: RUMOUR · REPORTED (UNCONFIRMED) · REPORTED · OFFICIAL STATEMENT · PUBLISHED · "
           "VERIFIED. VERIFIED means the production checked it itself (the factors, the hash).",
           f"- **Times** are the video's (m:ss), when the programme in the front row turns to the note; the song starts "

@@ -262,3 +262,13 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   splitting it up into two lines "DEN / IED" so that it fills the square".
 - **Effect:** decisions 35; `config/placards.json` gives the placard `lines` DEN / IED, and `scripts/placards.py`
   sets a word over several lines. The word is 1.86 times the one-line size (production log 38).
+
+## 25. 2026-12-08 — 1440p, the programme's corner, three Shorts; the renders
+
+- **What:** On the legibility pass and the suggested Shorts: "Yes, render the final at 1440p. The program occlusion is
+  fine. Shorts 1, 2, and 3 work for me. Go ahead and do the renders and I'll pick up my part of the fact check and
+  remaining gates in the morning (I'm expecting the remaining changes to be small, if any.)"
+- **Effect:** decisions 36. M4 gate 6 (the programme covering the stage's corner) is closed. The final render is at
+  1440p. The Shorts are "Immediate and widespread" (ST10–ST11), the Telephone (ST05) and "…so kindly migrate"
+  (ST17–ST18), with the programme as a panel under the picture. The renders are release candidates until the human's
+  fact check and the remaining gates.

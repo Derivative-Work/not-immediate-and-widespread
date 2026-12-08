@@ -57,22 +57,36 @@ def windows(items, lead, hold, shift):
     return out
 
 
-def main():
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "subtitles/sitting-on-it.en.srt"
+PRE_S = math.floor(LOOK["audio"]["song_at_s"] * FPS + 0.5) / FPS       # config.ts PRE_F / FPS
+
+
+def cues():
+    """[(start, end, [line, line?])] on the video's clock: the spoken cues, then the sung ones (also
+    scripts/shorts_srt.py's source)."""
     S = LOOK["surtitle"]
-    pre_s = math.floor(LOOK["audio"]["song_at_s"] * FPS + 0.5) / FPS     # config.ts PRE_F / FPS
-    pad_s = pre_s - LOOK["audio"]["song_at_s"]                          # the staged mix's delay
+    pad_s = PRE_S - LOOK["audio"]["song_at_s"]                          # the staged mix's delay
     spoken = [(c["from"], c["to"], c["text"]) for c in ANNOUNCEMENT["spoken"]]
     sung = [(*span(k), CAPTIONS["lines"][k]) for k in CAPTIONS["lines"]]
-    cues = windows(spoken, S["lyric_lead_s"], S["lyric_hold_s"], pad_s) + windows(sung, S["lyric_lead_s"], S["lyric_hold_s"], pre_s)
-    for (a0, b0, _), (a1, _, _) in zip(cues, cues[1:]):
+    out = windows(spoken, S["lyric_lead_s"], S["lyric_hold_s"], pad_s) + windows(sung, S["lyric_lead_s"], S["lyric_hold_s"], PRE_S)
+    for (a0, b0, _), (a1, _, _) in zip(out, out[1:]):
         assert b0 <= a1 + 1e-9 and a0 < b0, (a0, b0, a1)
-    out.parent.mkdir(parents=True, exist_ok=True)
-    with open(out, "w", encoding="utf-8") as f:
-        for n, (a, b, text) in enumerate(cues, 1):
+    return out
+
+
+def write(path, items):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        for n, (a, b, text) in enumerate(items, 1):
             f.write(f"{n}\n{stamp(a)} --> {stamp(b)}\n" + "\n".join(text) + "\n\n")
-    print(f"{out.relative_to(ROOT)}: {len(spoken)} spoken and {len(sung)} sung cues, {stamp(cues[0][0])} to "
-          f"{stamp(cues[-1][1])} (song time 0 at {pre_s:.4f} s)")
+
+
+def main():
+    out = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "subtitles/sitting-on-it.en.srt"
+    c = cues()
+    write(out, c)
+    n_spoken = len(ANNOUNCEMENT["spoken"])
+    print(f"{out.relative_to(ROOT)}: {n_spoken} spoken and {len(c) - n_spoken} sung cues, {stamp(c[0][0])} to "
+          f"{stamp(c[-1][1])} (song time 0 at {PRE_S:.4f} s)")
 
 
 if __name__ == "__main__":

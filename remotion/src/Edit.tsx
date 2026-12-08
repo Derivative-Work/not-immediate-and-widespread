@@ -15,7 +15,8 @@ import {EndCards} from './components/EndCards';
 import {Announcement} from './components/Announcement';
 import {Camcorder} from './look/Camcorder';
 
-export const Edit: React.FC = () => {
+/** 'programme': the programme in the hall's corner; the Shorts leave it out and show it under the picture. */
+export const Edit: React.FC<{programme?: boolean}> = ({programme = true}) => {
   const frame = useCurrentFrame();
   const F = LOOK.scene_fade;
   const fade = interpolate(songS(frame), [F.from_s, F.to_s], [1, 0], clamp);
@@ -24,7 +25,7 @@ export const Edit: React.FC = () => {
     <AbsoluteFill style={{background: '#000'}}>
       <Fonts />
       <AbsoluteFill style={{opacity: fade}}>
-        <Camcorder><Stage><Surtitles /></Stage><Playbill /><Announcement /></Camcorder>
+        <Camcorder><Stage><Surtitles /></Stage>{programme ? <Playbill /> : null}<Announcement /></Camcorder>
       </AbsoluteFill>
       <Sequence from={ENDCARDS_FROM_F} layout="none">
         <Camcorder><EndCards /></Camcorder>

@@ -650,3 +650,31 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   in code (surtitles, programme, easel, cards) and the plate's hall (2560×1440) gain detail; the stage's clips
   (1280×704) don't. The larger gain is YouTube's: a 1440p upload is served at a much higher bitrate than a 1080p
   one, at every size, and compression is what blurs small type. It takes about 1.8 times as long to render.
+
+## 36. 2026-12-08 — The final at 1440p; three vertical Shorts (the human's calls)
+
+- **Context:** human interventions 25.
+- **The final render is 1440p:** `--scale=1.3333333333` on the 1920×1080 composition gives 2560×1440, at
+  `--crf=16 --audio-bitrate=320k` as Effective Immediately's final. Decisions 35 gives the reasons.
+- **M4 gate 6 is closed:** the programme covering the stage's bottom-left corner in the ST04 and ST08 push-ins
+  stays.
+- **The Shorts** (`config/shorts.json`, `remotion/src/Shorts.tsx`, compositions `Short-<id>`, 1080×1920; captions
+  `scripts/shorts_srt.py`), each a stretch of the edit cut on shot boundaries:
+  - **widespread:** ST10–ST11 and 0.4 s of the ST12 blackout, 34.2 s. The NCSC line delivered flat after the
+    orchestra stops, then the officials' non-answers.
+  - **telephone:** ST05 and 0.4 s of the ST06 blackout, 28.6 s. The rumour ladder; every programme page in it is
+    tagged RUMOUR.
+  - **migrate:** ST17–ST18, to the end of the hall's fade, 32.5 s.
+  - **None of them carries a line the errata slip corrects.**
+- **The Shorts' layout:** as in Effective Immediately's (after Distillation (Allegedly)'s), with one change for this
+  video's evidence.
+  - **Header:** the programme cover's lines as the title, the stretch's section, and "Satire · its sources are in
+    the programme below".
+  - **Picture:** the edit's whole picture, uncropped, 950 px wide.
+  - **The change:** the programme is not in the picture's corner, where it would be too small at this size. It is
+    a panel under the picture, as wide as the picture, with the same pages turned on the same cues. It fades with
+    the hall and dims in blackouts, but sits outside the camcorder's softness and grain.
+  - **Safe zone:** everything is in y 140–1400, clear of the right-hand buttons.
+  - **Sound:** the music starts on the first frame, with 0.15 s and 0.6 s fades added when encoding.
+- **Release candidates:** the renders are rc1 until the human's fact check (M5) and the remaining gates. Changes
+  there would be re-rendered.

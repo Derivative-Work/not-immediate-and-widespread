@@ -1099,3 +1099,33 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   against the 1440p one). The type is a little crisper; the larger gain would be YouTube's bitrate (decisions 35).
 - **Regenerated:** `scripts/sources.py` and `scripts/audit_prompt.py` (the placard row reads "DENIED, on two lines
   (DEN / IED)"; 42,445 characters); `scripts/manifest.sh`.
+
+## 39. 2026-12-08 — The Shorts built; test stills (CPU)
+
+- **Context:** human interventions 25; decisions 36.
+- **Code:**
+  - `remotion/src/Shorts.tsx`: `Short`, `SHORT_IDS` and `shortSpec`.
+  - `remotion/src/Root.tsx`: registers `Short-<id>` at 1080×1920, 30 fps.
+  - `remotion/src/Edit.tsx`: `programme` prop (default true; the Shorts pass false).
+  - `scripts/srt.py`: `cues()` and `write()` pulled out of `main()`. `subtitles/sitting-on-it.en.srt` is byte for
+    byte unchanged (`cmp`).
+  - `scripts/shorts_srt.py`: new.
+  - `npx tsc --noEmit -p ..` passes.
+- **Config:** `config/shorts.json`.
+- **Captions:** `.venv/bin/python -I scripts/shorts_srt.py` writes `subtitles/sitting-on-it_short_<id>.en.srt`:
+  - widespread: 8 cues, edit frames 3474–4500, 34.20 s;
+  - telephone: 6 cues, edit frames 1944–2803, 28.63 s;
+  - migrate: 5 cues, edit frames 6394–7370, 32.53 s.
+- **Stills:**
+  - **Commands:** `cd remotion && npx remotion bundle --out-dir=<scratch>` (`log/render_logs/shorts_bundle.out`),
+    then `npx remotion still <bundle> Short-<id> ../renders/m4_tests/shorts/<id>_<f>.png --frame=<f>`
+    (`log/render_logs/shorts_stills.out`).
+  - **Frames:** widespread 90 and 420, telephone 120 and 600, migrate 300, 830 and 960.
+  - **Checks:**
+    - The header, picture and programme panel sit in the safe zone, and the panel's notes are larger than in the
+      edit.
+    - The hall's corner is empty where the programme was.
+    - At migrate 960 (song 219.37 s, mid-fade) the picture's mean brightness is 52 against 78 at 830, and the
+      panel's 127 against 185, so both fade.
+    - The edit's own frame 7354 has the same picture (`edit_7354.png`).
+  - **Sheet:** `review/m4/shorts_stills.jpg`.

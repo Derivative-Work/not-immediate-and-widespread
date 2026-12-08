@@ -1145,3 +1145,60 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
     `renders/m4_tests/shorts/view/`, first at 1.38 (the push's framing, which cut the feet), then at 1.32.
   - **Regression:** the edit's frame 3181 matches its last render to 2 levels of 255.
   - **Sheet:** `review/m4/shorts_stills_view.jpg`.
+
+## 41. 2026-12-08 — The release renders, rc1: the 1440p final and the three Shorts, checked (CPU)
+
+- **Command:** `scripts/render_final.sh rc1`, in the background, restarted 00:43:43 after the first attempt's
+  failure (production log 40; the log's 00:39:43 start is that attempt). Log: `log/render_logs/final_rc1.out`.
+  Memory, every 2 s: `log/render_logs/final_rc1_mem.csv`.
+- **Machine:**
+  - **Before:** 4.6 GiB of RAM used, 33 GiB available, 6.3 GiB of swap already in use, the GPU idle (291 MiB),
+    105 GB free on disk.
+  - **Peak:** 27,031 MiB used (04:28:36); swap 9,022 MiB.
+  - **After:** 3.9 GiB used, swap 7.3 GiB, no render processes left. 103 GB free.
+- **Times:** the main video took 16,584 s (4 h 36 min; Remotion's first estimate was 3 h 31 min). The Shorts took
+  834 s (widespread), 746 s (telephone) and 672 s (migrate). The job finished at 05:57:40.
+- **Warning in the log, harmless:** Remotion reports a version mismatch (zod 3.25.76 installed, 4.5.4 expected). The
+  checks below pass.
+- **Outputs** (`renders/final/`, out of git; the Shorts' unfaded renders in `renders/final/raw/`):
+
+  | File | Picture | Frames | Length | Size |
+  | --- | --- | --- | --- | --- |
+  | `not-immediate-and-widespread_1440p_rc1.mp4` | 2560×1440, 30 fps, H.264 CRF 16, 45.4 Mbit/s | 8378 | 279.27 s | 1,597.7 MB |
+  | `…_short_widespread_rc1.mp4` | 1080×1920, 30 fps, 9.2 Mbit/s | 1026 | 34.20 s | 40.7 MB |
+  | `…_short_telephone_rc1.mp4` | 1080×1920, 30 fps, 9.1 Mbit/s | 859 | 28.63 s | 33.6 MB |
+  | `…_short_migrate_rc1.mp4` | 1080×1920, 30 fps, 8.9 Mbit/s | 976 | 32.53 s | 37.5 MB |
+
+  All with AAC 48 kHz at about 320 kbit/s. Every frame count is as expected.
+- **Sound against the mix:** `scripts/av_check.py` (new). It counts the frames with ffprobe, then cross-correlates
+  1 s windows of the render's sound with the staged mix (`remotion/public/gen/mix.wav`, the composition's audio from
+  frame 0), within ±40 ms.
+  - **Validated first** on the r2 draft (`renders/m4_draft/not-immediate_m4_draft_r2_540p.mp4 0 8378`, nine
+    points): 0.000 ms lag throughout.
+  - **The final:** `… not-immediate-and-widespread_1440p_rc1.mp4 0 8378 5 30 60 100 150 200 240 260 275`. Lag
+    0.000 ms at all nine points; level −0.01 to −0.04 dB; correlation 0.9997 or better.
+  - **The Shorts** (first frame and frame count: widespread 3474 1026, telephone 1944 859, migrate 6394 976; times
+    from 0.5 s to the start of the fade-out): lag 0.000 ms at every point; level −0.02 to −0.07 dB.
+- **The Shorts' fades,** measured with ffmpeg `volumedetect` on 0.15 s windows, the faded file against the raw one:
+  - **First 0.15 s:** widespread, within its first second, −0.71 dB against −0.02 (av_check at 0.05 s); telephone
+    −20.5 dB against −16.1; migrate −17.8 against −12.8.
+  - **Last 0.6 s:** widespread −30.3 dB against −22.2 near the end; telephone −25.9 against −18.9; migrate −22.5
+    against −11.9 (the instrumental is already in under the hall's fade, so the fade matters most here).
+- **Sheets:** `.venv/bin/python -I scripts/render_sheet.py <render> <first frame> <out> <cols> <song s…>`:
+  - **`review/m6/final_rc1.jpg`,** first frame 0, 5 columns, the r2 sheet's times (−24 … 240). All the shots, the
+    pre-show cards, both end cards and the legibility changes (production log 38) are there. At 90.0 s the
+    programme is mid-turn, as in r2.
+  - **`review/m6/short_widespread_rc1.jpg`,** first frame 3474, 8 columns, 90.5 … 123.8. Frames 1010–1025 (tiled in
+    scratch) show the cut to black on the music, the panel dimming with it.
+  - **`review/m6/short_telephone_rc1.jpg`,** first frame 1944, 8 columns, 39.5 … 67.4. Every page is RUMOUR; it
+    ends in the ST06 blackout.
+  - **`review/m6/short_migrate_rc1.jpg`,** first frame 6394, 8 columns, 187.5 … 219.3. It opens on note B7 (the
+    contractor rule, "Not yet published"; about 8 s), so the release-day news check (M6) touches this Short too
+    (`METADATA.md`).
+- **Copies for sending** (`renders/final/preview/`, out of git):
+  - **Encoding:** two-pass x264 at 5 Mbit/s, AAC 192 kbit/s, faststart.
+  - **Sizes:** widespread 22.2 MB, telephone 18.7 MB, migrate 21.1 MB.
+  - **Sent to the human** with each Short's sheet.
+- **`METADATA.md`:**
+  - **Intervention count:** 27 (human interventions 27 was logged after decisions 38's commit).
+  - **New checklist line:** the migrate Short opens on B7.

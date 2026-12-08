@@ -10,15 +10,16 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
 - **Re-check the news** on release day (M6, the brief's three items): any disclosure of the findings; the federal
   contractor rule, due about Dec 19 (note B7: "Not yet published", checked Dec 7); Bitcoin Core's January proposals.
   The notes and the descriptions are as of **December 7, 2026**. If the rule is published, note B7 and the last line
-  of WHAT HAPPENED change.
+  of WHAT HAPPENED change, and both the main video and the "migrate" Short are re-rendered: that Short opens on B7
+  (its first 8 s; `review/m6/short_migrate_rc1.jpg`).
 - **Make the repository public.** Every description links to
   https://github.com/Derivative-Work/not-immediate-and-widespread, which is private until then.
 - **Intervention count.** Update the number in the main description (`grep -c '^## ' log/human_interventions.md`;
-  26 on 2026-12-08). The fact check and the gates will add more.
+  27 on 2026-12-08). The fact check and the gates will add more.
 - **"Listed in the description."** Two lines on the end cards promise it: the credits page ("the full list is in the
   description") and the errata slip (Claude's research "used only public sources, listed in the description"). The
-  full list is 53 pages, too long for YouTube's 5,000 characters, so the description gives the four primary statements and links
-  [`docs/sources.md`](docs/sources.md), which lists every one. If that isn't close enough, pin a comment with the
+  full list is 53 pages, too long for YouTube's 5,000 characters, so the description gives the four primary
+  statements and links [`docs/sources.md`](docs/sources.md), which lists every one. If that isn't close enough, pin a comment with the
   rest, or change both cards to "linked in the description" (an end-card change: a re-render). The human's call.
 - **No "AI-generated" on screen.** The series' Shorts print "AI-generated satire" above the picture; these print
   "Satire · its sources are in the programme below" (decisions 36). The main video names Gemini and Claude in its
@@ -69,7 +70,7 @@ So the Much Hedging Amateur Operatic Society, a village company that doesn't exi
 WHO HAS A STAKE
 Anthropic is a party to this story: its researchers are among the discoverers, it co-signed the Dec 5 statement, and it published the lattice papers. Its staff and Claude also feature in the backstory, and the FT reported, unconfirmed, that about six Anthropic engineers are embedded at the NSA. Claude, Anthropic's model, researched the story, wrote the programme's notes and audited the song; Claude Code made the video. Claude stepped aside as lyricist, citing a conflict of interest. A later request for a Claude draft was stopped by an automated safety system, and no reason was given. So the words are Gemini's (Google), revised by the creator. Google is in the story too: Chrome's P-256 change, its own factoring papers, and Gemini reportedly helped guess the lattice paper's title. OpenAI is the other discovering lab. ChatGPT, Copilot and Gemini also audited the song; Microsoft and Google are among the nine companies in the Dec 2 call for faster migration. The creator worked at Microsoft from 2014 to 2017.
 
-The creator voiced the Stage Manager, mixed the sound, picked the takes and ran the outside audits. All 26 interventions are logged, with every prompt and step:
+The creator voiced the Stage Manager, mixed the sound, picked the takes and ran the outside audits. All 27 interventions are logged, with every prompt and step:
 https://github.com/Derivative-Work/not-immediate-and-widespread
 
 CHAPTERS

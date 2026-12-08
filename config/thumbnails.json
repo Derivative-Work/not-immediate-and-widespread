@@ -1,5 +1,5 @@
 {
- "_doc": "The upload thumbnails (A–C: human interventions 30, 'Yes, render them', decisions 43; D–H, the clickbait-adjacent five, each paired with a title: human interventions 35, decisions 48; METADATA.md, Title and Thumbnail options): frames of the edit, frozen, framed and cropped, with one printed card over them in the company's type, set in code like every other word on screen. No logo, no real person, and no word that says anything is broken. remotion/src/thumbs/ is a separate entry point, so the release renders' bundle (remotion/src/index.ts) never includes it. Each: 'frame', the edit's frame (the picture as in rc2 there); 'programme', whether the front row's programme shows; 'view', the stage's base framing in plate pixels [x, y, zoom], as the Shorts' (decisions 36); 'crop', a further crop of the 1920x1080 frame [x, y, zoom] about its centre; 'card', the printed card in thumbnail pixels: its lines, centre, size, rotation and type size. Render: npx remotion still remotion/src/thumbs/index.ts Thumb-<id> renders/thumbnails/thumb_<id>.png, then a JPEG under YouTube's 2 MB.",
+ "_doc": "The upload thumbnails (A–C: human interventions 30, 'Yes, render them', decisions 43; D–H, the clickbait-adjacent five, each paired with a title: human interventions 35, decisions 48; METADATA.md, Title and Thumbnail options): frames of the edit, frozen, framed and cropped, with one printed card over them in the company's type, set in code like every other word on screen. No logo, no real person, and no word that says anything is broken. remotion/src/thumbs/ is a separate entry point, so the release renders' bundle (remotion/src/index.ts) never includes it. Each: 'frame', the edit's frame (the picture as in rc2 there); 'programme', whether the front row's programme shows; 'view', the stage's base framing in plate pixels [x, y, zoom], as the Shorts' (decisions 36); 'crop', a further crop of the 1920x1080 frame [x, y, zoom] about its centre; 'card', the printed card in thumbnail pixels: its lines, centre, size, rotation and type size. Optional: 'cards', more printed cards, each optionally in 'ink' (ruled in it); 'grade', CSS brightness, contrast and saturate on the frame. E2, E remade for phones, uses both (human interventions 36, decisions 49). Render: npx remotion still remotion/src/thumbs/index.ts Thumb-<id> renders/thumbnails/thumb_<id>.png, then a JPEG under YouTube's 2 MB.",
  "size": [
   1280,
   720
@@ -196,6 +196,51 @@
     "rot": 2,
     "size": 40
    }
+  },
+  "E2": {
+   "frame": 2220,
+   "programme": false,
+   "view": [
+    1460,
+    860,
+    2.4
+   ],
+   "crop": [
+    960,
+    540,
+    1
+   ],
+   "grade": {
+    "brightness": 1.08,
+    "contrast": 1.08,
+    "saturate": 1.2
+   },
+   "card": {
+    "lines": [
+     "The methods:"
+    ],
+    "x": 400,
+    "y": 98,
+    "w": 760,
+    "h": 160,
+    "rot": -2,
+    "size": 84
+   },
+   "cards": [
+    {
+     "lines": [
+      "Not",
+      "included"
+     ],
+     "x": 893,
+     "y": 574,
+     "w": 352,
+     "h": 172,
+     "rot": -3,
+     "size": 52,
+     "ink": "#b3261e"
+    }
+   ]
   }
  }
 }

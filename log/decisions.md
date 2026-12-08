@@ -1026,3 +1026,28 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   in it can age, and the words are the statement's.
 - **Reframed once:** D's first crop cut the chat card at both sides; it now shows the whole card. The first render is
   in `archive/thumbnails/`.
+
+## 49. 2026-12-08 — E2: thumbnail E remade for phones
+
+- **Context:** human interventions 36. On a phone, the home feed shows a thumbnail about 360 px wide, and search and
+  suggestions about 168. At those sizes E's card ("METHODS / NOT INCLUDED.", 42 px type) and the box's own label
+  can't be read.
+- **What changed from E:**
+  - **The moment:** the same chorus at frame 2220, a beat with more in it: the soloist arms out, mid-note, the company's
+    arms up. It comes before the WILL! banner. The "might?" and "would" slips hang there, under the top card.
+  - **Closer:** view [1460, 860, 2.4], so the soloist and the box fill the frame.
+  - **Three words, twice as large:** THE METHODS: across the top (84 px), and NOT / INCLUDED (52 px) on the box's
+    face, the box's own words, larger. They're printed in the production's red, the end cards' placeholder red, on
+    the company's paper.
+  - **The open flaps stay in view,** so the box still reads as an empty box. The first try covered it whole
+    (`archive/thumbnails/`).
+  - **The bottom-right corner** is left clear, since YouTube shows the video's length there.
+  - **A slight grade** (brightness and contrast 1.08, saturation 1.2). The hall's light is dim at thumbnail size; the
+    grade changes no content.
+- **Checked:** at 360 and 168 px wide (`review/m6/thumbnail_E2.jpg`), THE METHODS: reads at both, NOT INCLUDED at
+  360. The rules are as in decisions 48: the words are the statement's ("not publishing our methods") and the
+  prop's, no person is named, and no word says anything is broken.
+- **The component:** `remotion/src/thumbs/ThumbRoot.tsx` now takes more cards ('cards', with an optional 'ink') and a
+  'grade'. A–H render as before, since none sets either.
+- **Suggested now:** E2, with title 5, or with title 2, so the title doesn't repeat the cards. This supersedes the
+  suggestion in decisions 48.

@@ -384,3 +384,8 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 
 - **What:** "Find me some more clickbait-adjacent title and thumbnail combinations".
 - **Effect:** decisions 48, production log 45.
+
+## 36. 2026-12-08 — Thumbnail E, more clickable on phones
+
+- **What:** "Make me a version of E that's more clickable, especially on mobile".
+- **Effect:** decisions 49, production log 46.

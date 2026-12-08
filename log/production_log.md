@@ -1350,3 +1350,23 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   OpenCV script, as the first sheet).
 - **Machine:** another project's CPU jobs were running (load 15–20). 30 GB of RAM was free and the GPU idle; a still is
   one page render, so it was run alongside.
+
+## 46. 2026-12-08 — Thumbnail E2 (CPU)
+
+- **Why:** human interventions 36, decisions 49.
+- **Choosing the frame:** frames from rc2 (1440p) with ffmpeg's `select`, `crop` and `tile`:
+  - every 30th from 1650 to 2580;
+  - then every 10th from 2130 to 2360, cropped to the soloist and the box.
+  - Picked frame 2220. A grid over its framing (frame 2220, crop 1067×600 at 927,560) gave the box's place:
+    thumbnail x 775–1060, y 435–660.
+- **Code:** `remotion/src/thumbs/ThumbRoot.tsx`: a `Printed` card (optional `ink`), `cards` and `grade`. The default
+  card is unchanged.
+- **Config:** `config/thumbnails.json`, E2: frame 2220, view [1460, 860, 2.4], grade 1.08 / 1.08 / 1.2, two cards.
+- **Renders:** each was `npx remotion bundle …`, then `npx remotion still <bundle> Thumb-E2 … --frame=0`; log in
+  `log/render_logs/thumbnails_2.out`.
+  - **v1:** the red label hid the box. `archive/thumbnails/thumb_E2_v1_label-hides-box.png`.
+  - **v2:** the label on the box's face, 44 px. `archive/thumbnails/thumb_E2_v2_smaller-cards.png`.
+  - **v3:** both cards larger, 84 and 52 px. This is `renders/thumbnails/thumb_E2.png`, 1280×720, 1.50 MB.
+- **Phone check:** v2 and v3, and E against v3, scaled to 360 and 168 px wide (`scale=…:flags=area`).
+  - **Sheet:** `review/m6/thumbnail_E2.jpg` (OpenCV, inline): E and E2 at 640, 360 and 168 px.
+- **Machine:** as in production log 45. Each still is one page render.

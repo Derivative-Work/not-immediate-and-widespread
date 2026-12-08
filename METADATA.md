@@ -49,7 +49,7 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
 ## Main video (16:9, 2560×1440, 30 fps)
 
 **File:** `renders/final/not-immediate-and-widespread_1440p_rc2.mp4` (4:44.3, 1.6 GB; production log 43).
-Captions: `subtitles/sitting-on-it.en.srt`. Thumbnail: one of eight, `renders/thumbnails/thumb_{A..H}.png` (options below).
+Captions: `subtitles/sitting-on-it.en.srt`. Thumbnail: one of nine, `renders/thumbnails/thumb_{A..H}.png` or `thumb_E2.png` (options below).
 
 ### Title
 
@@ -73,7 +73,7 @@ record. Titles and thumbnails can be changed after upload, so these can follow t
 
 | # | Title | Characters | Pairs with | Why it's true |
 | --- | --- | --- | --- | --- |
-| 5 (suggested of these) | `AI Labs Found Weaknesses in Some Internet Cryptography. Methods Not Included.` | 77 | E | Joint statement, Dec 5: researchers at Anthropic and OpenAI "separately found weaknesses in some of the cryptography that protects the internet"; they "are not publishing our methods or exact discovery timelines". "Some" is the statement's. |
+| 5 (suggested of these) | `AI Labs Found Weaknesses in Some Internet Cryptography. Methods Not Included.` | 77 | E2 or E | Joint statement, Dec 5: researchers at Anthropic and OpenAI "separately found weaknesses in some of the cryptography that protects the internet"; they "are not publishing our methods or exact discovery timelines". "Some" is the statement's. |
 | 6 | `Claude Said "I Can't Do This One." So Gemini Wrote the Words.` | 61 | D | The planning chat, verbatim (the pre-show's card): Claude's reply after its draft was stopped. Gemini's v2 was written from the brief Claude offered there instead. |
 | 7 | `Tonight's Librettist: Gemini. Claude Sat This One Out.` | 54 | H | The understudy slip: Claude stepped aside, citing a conflict of interest. Echoes the working name, Sitting On It. |
 | 8 | `No "Immediate and Widespread Threat." But "Immediately Accelerate."` | 66 | F | Both Dec 2: the ONCD, NSA and CISA joint statement ("do not present an immediate and widespread threat") and the NSA's advice to national security system owners ("to immediately accelerate the transition to post-quantum cryptography (PQC)"). |
@@ -162,7 +162,7 @@ Not Immediate and Widespread, Factoring in P, post-quantum cryptography, PQC, RS
 | Language / caption language | English / English |
 | Captions | Upload `subtitles/sitting-on-it.en.srt` as English subtitles (55 cues: the announcement and the lyric as sung). The surtitles burned in on the bedsheet carry the same lyric. |
 | License | Standard YouTube License. YouTube's only Creative Commons option is CC BY, which would drop the NC-SA terms; the description states the licence instead. |
-| Thumbnail | Pick one of the eight below (PNG, 1280×720, each under YouTube's 2 MB). |
+| Thumbnail | Pick one of the nine below (PNG, 1280×720, each under YouTube's 2 MB). |
 | Chapters | From the description (first at 0:00, each 10 s or longer; the shortest is Verse the Third, 26 s). |
 | End screen | Over the series card, the last 5 s (from 4:39.3), YouTube's shortest. The card sits above the middle of the frame; put Subscribe and one video on the table below it, and check in Studio's preview that neither covers the card's links. The errata slip before it stays clear. The last 2 s fade to black. |
 | Comments | Open. |
@@ -176,7 +176,9 @@ printed card in the company's type, all made in code (`config/thumbnails.json`, 
 logo, a real person, or a word saying anything is broken. Re-render one with
 `npx remotion still remotion/src/thumbs/index.ts Thumb-<id> renders/thumbnails/thumb_<id>.png --frame=0`.
 D–H, the clickbait-adjacent five, were added the same day (human interventions 35, decisions 48), side by side in
-`review/m6/thumbnails_2.jpg`; each pairs with a title above (5–9).
+`review/m6/thumbnails_2.jpg`; each pairs with a title above (5–9). E2 is E remade for phones (human interventions
+36, decisions 49), with two cards and a slight grade; `review/m6/thumbnail_E2.jpg` compares the two at full size and
+at 360 and 168 px wide.
 
 | Option | Picture | Text | Notes |
 | --- | --- | --- | --- |
@@ -184,7 +186,8 @@ D–H, the clickbait-adjacent five, were added the same day (human interventions
 | B | The Act I chorus (frame 2368), closer, below the bedsheet's words (which say "It can break RSA!"): the slip reading "might?" small, the banner reading "WILL!" | HOW A RUMOUR / LOSES ITS HEDGES | The Telephone joke; every page under it is tagged RUMOUR. |
 | C | The final chorus (frame 6960): the programme in the front row, close, its note "do not present an immediate and widespread threat" / No finding named. / OFFICIAL STATEMENT, and the company, arms up | NO NAME. | The final chorus's last words; pairs with title 2. |
 | D | The planning chat (frame 593, −6 s), the whole card: USER's request, then CLAUDE's reply, highlighted: "I can't do this one. My draft got stopped partway, so I won't take another run at the lyrics." | NO REASON / GIVEN. | Title 6. The pre-show's own words ("No reason was given."). The card sits over the end of Claude's offer, not the highlight. |
-| **E (suggested of these)** | The Act I chorus (frame 2003), closer: the soloist, the "might?" slip and the empty box labelled NOT INCLUDED, the bedsheet's words out of frame | METHODS / NOT INCLUDED. | Title 5. The box is the brief's quantum computer; the card is the joint statement's "not publishing our methods". |
+| E | The Act I chorus (frame 2003), closer: the soloist, the "might?" slip and the empty box labelled NOT INCLUDED, the bedsheet's words out of frame | METHODS / NOT INCLUDED. | Title 5. The box is the brief's quantum computer; the card is the joint statement's "not publishing our methods". |
+| **E2 (suggested of these, for phones)** | The same chorus a moment later (frame 2220), closer: the soloist, arms out, mid-note; the company's arms up; the empty box, its flaps open. The hanging slips are under the top card. Brightened a little (brightness and contrast 1.08, saturation 1.2). | THE METHODS: (across the top, the largest type), and on the box's face NOT / INCLUDED in the production's red | Title 5, or title 2, which doesn't repeat the cards. Three words, readable at 168 px wide; nothing in the bottom-right corner, where YouTube shows the video's length. The red label covers the box's own, which says the same. |
 | F | The final chorus (frame 6623), the Shorts' framing: the company, arms out, under the bedsheet reading "The NSA says act right now, on some math that we still must use!" | NOT IMMEDIATE. / BUT HURRY. | Title 8. The two Dec 2 statements in four words. "Not immediate" shortens the joint statement's "not … immediate and widespread", as the video's title does; the card has no quotation marks. |
 | G | Verse the Second (frame 3398), the Shorts' framing: the bedsheet reading "The NYT heard NSA said pause the work and sit and wait!", the NYT placard, the officials | REPORTED, / THEN GONE. | Title 9, and only while note V2f holds. |
 | H | The understudy slip (frame 233, −18 s): AT THIS PERFORMANCE, whole and legible | CLAUDE SAT / THIS ONE OUT. | Title 7. |

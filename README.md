@@ -18,7 +18,7 @@ other labs audited it, and every audit finding Claude didn't take up goes to the
 This repository is the production record. Claude Code produces the video. A human approves each milestone, made the
 Suno generations, voiced the Stage Manager, made the sound mix, picks the takes and will run the audits in the other
 labs' apps. Every human action is logged in the human's words in
-[`log/human_interventions.md`](log/human_interventions.md) (26 so far).
+[`log/human_interventions.md`](log/human_interventions.md) (27 so far).
 
 **The production log and decisions are written by the agent and are a record of the work, not a statement of fact
 about any company or person:** where they discuss a fact, the programme's notes and their sources are the reference.
@@ -92,6 +92,8 @@ the pages, are in [`docs/surtitle_sources.md`](docs/surtitle_sources.md).
 - [`docs/brief.md`](docs/brief.md): a plain-text mirror of the brief (concept, lyrics, sets, cast, shot list ST01–ST18,
   cautions, programme insert, audit prompt). The video deviates from it where `log/decisions.md` says so.
 - [`docs/plan.md`](docs/plan.md): the milestones and the open gate's questions.
+- [`METADATA.md`](METADATA.md): the upload's titles, descriptions, tags and settings, for the main video and the
+  Shorts.
 - [`docs/audit_prompt.md`](docs/audit_prompt.md): the prompt for the other labs' audits, built from the configs by
   [`scripts/audit_prompt.py`](scripts/audit_prompt.py).
 - [`docs/planning_chat/`](docs/planning_chat/): the planning chat. [`docs/suno/`](docs/suno/) and

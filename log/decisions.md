@@ -693,3 +693,31 @@ The human's mix and request: human interventions 14. Measurements and commands: 
 - **The 1440p scale, to full precision:** `--scale=1.3333333333` gave a height of 1439.999999964, which the encoder
   refuses (production log 40). `--scale=1.3333333333333333` (4/3 to double precision) gives exactly 2560×1440.
   `scripts/render_final.sh` has it.
+
+## 38. 2026-12-08 — The upload metadata (the human's request; three choices open)
+
+- **Context:** human interventions 27.
+- **`METADATA.md`**, laid out as the siblings' are (Effective Immediately, Distillation (Allegedly), Ration Your RAM):
+  - **Before uploading:** a checklist.
+  - **The main video:** titles, the description, tags, settings and thumbnail options.
+  - **The Shorts:** what they share, then each one's title and description.
+- **The main description** is 4,787 characters, under YouTube's 5,000:
+  - **What it carries:** the story in three sentences and the staging.
+  - **WHO HAS A STAKE:** every disclosure on the errata slip, with the refusals stated as the slip states them.
+  - **The rest:** who did what, the chapters, a tiered WHAT HAPPENED, the four primary statements and the link to
+    `docs/sources.md`, then the credits.
+  - **Quotations:** every one inside quotation marks, in all four descriptions and the titles, was checked by script
+    against `docs/sources.md`, the lyric and the configs. All are found.
+  - **Titles:** none says or asks whether any algorithm is broken (the brief's "no guessing").
+- **Chapters** are the programme's section names, at the video's times: song seconds plus 25.767 s. The end cards
+  start at frame 7415 (4:07).
+- **Left to the human** (in `METADATA.md`'s checklist):
+  - **"Listed in the description":** the credits page and the errata slip say so, but the 53 pages don't fit in
+    5,000 characters. The description links the full list. The alternatives are a pinned comment, or "linked in" on
+    the cards (a re-render).
+  - **"AI-generated" on screen:** the series' Shorts print it; these say "Satire" (decisions 36), and the main video
+    doesn't print it. For an rc2, the agent suggests "AI-generated satire · its sources are in the programme below" as
+    the Shorts' header.
+  - **The music credit:** the siblings named the post-filter and its setting. Here it says "processed by the
+    creator" until the human names them.
+- **No thumbnail yet:** three options are described, to be made in code on request.

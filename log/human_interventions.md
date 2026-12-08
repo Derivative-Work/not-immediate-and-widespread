@@ -279,3 +279,10 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   zoomed in view so that the surtitles are more legible -- there's a bunch of dead space on the sides anyway".
 - **Effect:** decisions 37: the Shorts' picture is framed as the edit's push-ins are, at 1.32 (the push's 1.38 cuts
   the performers' feet).
+
+## 27. 2026-12-08 — The upload metadata
+
+- **What:** While the release renders were finishing: "write the METADATA, referring to how it has been done for the
+  other songs".
+- **Effect:** decisions 38: `METADATA.md`, after Effective Immediately's, Distillation (Allegedly)'s and Ration Your
+  RAM's, with three choices left to the human.

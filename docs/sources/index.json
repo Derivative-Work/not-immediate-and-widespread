@@ -1,5 +1,5 @@
 {
- "_doc": "The archive's index: each saved page's stem (docs/sources/<stem>.txt, .html, .pdf or .json) and the address it was saved from, read from the page's own canonical link where it has one and otherwise from docs/surtitle_sources.md. Saved 2026-12-07 with scripts/fetch_page.mjs (production log 11); 'note' says when the saved copy is not the page. scripts/sources.py reads it to link every programme note to its page.",
+ "_doc": "The archive's index: each saved page's stem (docs/sources/<stem>.txt, .html, .pdf or .json) and the address it was saved from, read from the page's own canonical link where it has one and otherwise from docs/surtitle_sources.md. Saved 2026-12-07 with scripts/fetch_page.mjs (production log 11; four more on Dec 8 UTC, production log 34); 'note' says when the saved copy is not the page. scripts/sources.py reads it to link every programme note to its page.",
  "aaronson_2026-11-23_p10359": {
   "url": "https://scottaaronson.blog/?p=10359"
  },
@@ -23,6 +23,10 @@
  },
  "anthropic_formal_math": {
   "url": "https://github.com/anthropics/formal-math"
+ },
+ "anthropic_formal_math_eth": {
+  "url": "https://github.com/anthropics/formal-math/tree/main/eth",
+  "note": "saved Dec 8 UTC (production log 34)"
  },
  "anthropic_formal_math_lattices": {
   "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
@@ -94,6 +98,14 @@
  "google_blog_chrome_p256": {
   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
  },
+ "google_research_2026-11-25_cogentic_papers": {
+  "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+  "note": "saved Dec 8 UTC (production log 34)"
+ },
+ "google_research_2026-11-25_integer_factorization": {
+  "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization",
+  "note": "saved Dec 8 UTC (production log 34)"
+ },
  "guardian_2026-11-28_could_ai_break_encryption": {
   "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity"
  },
@@ -141,6 +153,10 @@
  },
  "openai_2026-12-02_joint_statement_pqc": {
   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+ },
+ "rudich_rousseau_subexp_factoring": {
+  "url": "https://github.com/IsaacRudich/SubexponentialDeterministicFactoring",
+  "note": "saved Dec 8 UTC (production log 34)"
  },
  "saweis_2026-09-19_rsa896": {
   "url": "https://saweis.net/posts/rsa-896.html"

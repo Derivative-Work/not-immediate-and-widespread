@@ -928,3 +928,29 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
   0.5 1.2 2 3 4 5 6 6.6 7.2`); the Herald's face from the render, `review/m4/st02_overture_s544_faces.jpg`. His mouth
   is behind the closed curtain while it is open (to 0.67 s), then closed through 6 s, opening with his arms from 6.4 s,
   the breath before the first line.
+
+## 34. 2026-12-07 — Three sources found; the slip's count and the credits' foot (web; CPU)
+
+- **Search** (human interventions 20): the planning chat's saved research named the leads (Google's "Cogentic"
+  papers, the ETH refutations, a Claude-generated Lean factoring proof), and web searches found the pages. The
+  saved formal-math page (production log 11) already listed `eth/`. Google's folder was found through the GitHub API
+  (`gh api repos/google-research/google-research/contents/` and its commits of Nov 24–26), after a first guess at the
+  path returned "File not found" (that capture was discarded, not kept).
+- **Saved** with `node scripts/fetch_page.mjs <url> docs/sources/<stem>`, Dec 8 04:24–04:25 UTC, and added to
+  `docs/sources/index.json`:
+  - `anthropic_formal_math_eth` (https://github.com/anthropics/formal-math/tree/main/eth);
+  - `rudich_rousseau_subexp_factoring` (https://github.com/IsaacRudich/SubexponentialDeterministicFactoring);
+  - `google_research_2026-11-25_cogentic_papers` and `google_research_2026-11-25_integer_factorization`
+    (https://github.com/google-research/google-research/tree/master/cogentic_research_papers and its
+    `integer_factorization/`).
+  Dates from the GitHub API: the eth commit 16a5ce41 (2026-10-27T03:07Z), the factoring repository's creation
+  (2026-10-28T02:29Z), Google's commit 4a7bc8ab (2026-11-25T10:11Z).
+- **The two Dec 2 statement pages compared** (`difflib` on the saved text): the same statement and the same nine
+  signatories.
+- **Config:** `config/endcards.json`, the errata slip's Microsoft line ("nine companies") and the credits page's last
+  line (decisions 32).
+- **Sources list:** `scripts/sources.py` cites the new pages and both statement pages; `.venv/bin/python -I
+  scripts/sources.py` printed "38 notes shown, 1 not shown, 45 quotes, 10 errata lines". No item is marked "To source"
+  now. README: the open items no longer list sources to find.
+- **Stills:** `npx remotion still Edit ../renders/m4_tests/endcards_credits_r3.png --frame=7600` and `…errata_r3.png
+  --frame=7950`, side by side in `review/m4/endcards_r3.jpg`. Both cards fit, with room to spare.

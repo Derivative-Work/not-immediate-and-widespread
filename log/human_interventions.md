@@ -217,3 +217,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   track. It's particularly noticeable in the beginning. See about methods to make it so it isn't. I don't mind if you
   have to regenerate if necessary. (I'm still not concerned about exact mouth matching while there's sung audio.)"
 - **Effect:** decisions 31, production log 33: ST02 retaken by prompt; A2V tried and not used.
+
+## 20. 2026-12-07 — The three source questions answered
+
+- **What:** Asked about the three open items in `docs/sources.md`, the human answered: "1. do the search 2. make it
+  nine, and use the primary sources for it (yours and OpenAI's joint call, which IIRC carry the same text)
+  3. recommendation works".
+- **Effect:** decisions 32, production log 34. The errata slip's three backstory items are sourced; the slip says
+  "nine companies", sourced to both labs' pages of the Dec 2 statement (the same text, checked); the credits page's
+  last line is the agent's suggested wording.

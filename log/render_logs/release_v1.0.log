@@ -1,0 +1,44 @@
+total 3464680
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub       2143 Dec  8 22:07 SHA256SUMS
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub  294205440 Dec  8 22:06 inputs-mix.tar
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub  660961280 Dec  8 22:06 inputs-suno.tar
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub       5087 Dec  8 22:06 not-immediate-and-widespread.en.srt
+-rw-rw-r-- 2 antiai-aiclub antiai-aiclub 1615244171 Dec  8 10:10 not-immediate-and-widespread_1440p.mp4
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub        443 Dec  8 22:06 not-immediate-and-widespread_short_migrate.en.srt
+-rw-rw-r-- 2 antiai-aiclub antiai-aiclub   37600172 Dec  8 10:15 not-immediate-and-widespread_short_migrate.mp4
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub        566 Dec  8 22:06 not-immediate-and-widespread_short_telephone.en.srt
+-rw-rw-r-- 2 antiai-aiclub antiai-aiclub   33600909 Dec  8 05:46 not-immediate-and-widespread_short_telephone.mp4
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub        737 Dec  8 22:06 not-immediate-and-widespread_short_widespread.en.srt
+-rw-rw-r-- 2 antiai-aiclub antiai-aiclub   40663077 Dec  8 05:34 not-immediate-and-widespread_short_widespread.mp4
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub    1611500 Dec  8 22:06 not-immediate-and-widespread_thumbnail_A.png
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub    1568989 Dec  8 22:06 not-immediate-and-widespread_thumbnail_B.png
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub    1552766 Dec  8 22:06 not-immediate-and-widespread_thumbnail_C.png
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub    1457482 Dec  8 22:06 not-immediate-and-widespread_thumbnail_D.png
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub    1444164 Dec  8 22:06 not-immediate-and-widespread_thumbnail_E.png
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub    1495704 Dec  8 22:06 not-immediate-and-widespread_thumbnail_E2.png
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub    1634289 Dec  8 22:06 not-immediate-and-widespread_thumbnail_F.png
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub    1604870 Dec  8 22:06 not-immediate-and-widespread_thumbnail_G.png
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub    1631879 Dec  8 22:06 not-immediate-and-widespread_thumbnail_H.png
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub  851486720 Dec  8 22:06 takes.tar
+4ba58254d172b9b7f669c9259c919866928f0a0af70566441eda2b11015072e3  not-immediate-and-widespread_1440p.mp4
+ca2bca155104ab1e8bf076e10a8f61b3460833f1ecbd687d034fe4dbd171ce98  not-immediate-and-widespread_short_widespread.mp4
+3638799f9a5d251728444270b2705be5047ac8e4d7dd44f2b80349227974cb0b  not-immediate-and-widespread_short_telephone.mp4
+23b43f635f8f5912f772a46eb1ea6aa2882e9b95efd7c73ae419038fe6d1c8a8  not-immediate-and-widespread_short_migrate.mp4
+d19e81e2a55138a9cd343d27696a8f7b67df78b35255daa1b10c668021f88464  not-immediate-and-widespread.en.srt
+c252b2293ffe5292c9970f740087fc5a1787da6ebcf2373e062133d344322971  not-immediate-and-widespread_short_widespread.en.srt
+489782dbf4bbf55771dfc1c0bcfd79138594e75caf1886d7cafdf493ca4f0a74  not-immediate-and-widespread_short_telephone.en.srt
+08d53973a991b89b85309f89d5a44651e956a947acbed5105bfa9970c609d9f3  not-immediate-and-widespread_short_migrate.en.srt
+f95b3f7f58a4a6f3cc2bd833b9e2a68d39ead7dcccd5ff73f0e9d7c39ade8868  not-immediate-and-widespread_thumbnail_A.png
+33299d7e0ceacb380f87b34f20668f8aac0e82fa375e357955e594cad4eca63a  not-immediate-and-widespread_thumbnail_B.png
+028d69ec4ebf59a08ac885d61cf5de3c0f8e867e15168fd9f1b862b1279d635a  not-immediate-and-widespread_thumbnail_C.png
+a81d54fba979d03b0207c63c5bd04e89dd4fa3b2d4e9d5f04325c81530f7480e  not-immediate-and-widespread_thumbnail_D.png
+9557f3d303655688fd0e40e434c070b55bea3a5ddcfc653bcd6cff441c9c18f4  not-immediate-and-widespread_thumbnail_E.png
+22b250928809f4f74b0e544f9063d640bbb1744952f75daab27fcd878017341d  not-immediate-and-widespread_thumbnail_E2.png
+2724975ff2ed78ed47854cbc116ddc13e4ddc9b97da32a216096fbf474c4d7f3  not-immediate-and-widespread_thumbnail_F.png
+df5504bcab5dee6b576c00580c2cf5c452f0c545c1621981ee03835de14fd5ee  not-immediate-and-widespread_thumbnail_G.png
+4918629b79da01af75e886eb356d4b405e3b0c399e6126829b7488d713538e4c  not-immediate-and-widespread_thumbnail_H.png
+59836d27b3af779b0f57c25772aac511f22b3ccb73773404d5782d448ff0058a  inputs-suno.tar
+84e2a9d911b997f51b0968aa2fcb16b84f6ad6fcbf445a12ca4858f1a6046c7b  inputs-mix.tar
+5a88537653d226660976c777b02545fd25c8e0ed727afafb93848875293d51f0  takes.tar
+https://github.com/Derivative-Work/not-immediate-and-widespread/releases/tag/untagged-d1f565d208f621c14563
+exit 0

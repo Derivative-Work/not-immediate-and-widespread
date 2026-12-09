@@ -1388,3 +1388,15 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - **Checks:** all passed. The manifest needed no update (921 files; its 676 lines for these files match).
 - **Notes:** `docs/release_notes.md`, in the siblings' form. README, `LICENSE-media.md`, `METADATA.md` and the plan
   point to the release.
+
+## 48. 2026-12-08 — Release v1.0 created as a draft (web)
+
+- **Why:** human interventions 37, decisions 50.
+- **Command:** `scripts/release.sh --create`, which re-stages `release/` and runs `gh release create v1.0 --draft
+  --target main --title "(Not) Immediate and Widespread v1.0" --notes-file docs/release_notes.md` with every file.
+  Log: `log/render_logs/release_v1.0.log`.
+- **Result:** a draft release, "(Not) Immediate and Widespread v1.0", tag v1.0 on main (created when it's published),
+  with all 21 files uploaded at their staged sizes. The re-staged tars came out byte for byte the same: `SHA256SUMS`
+  is again `ae6384f5…`, and the copy downloaded from the draft matches it.
+- **The human's:** publishing it, once the repository is public. Until then its address is a draft's
+  (`…/releases/tag/untagged-…`); the README's link to `releases/tag/v1.0` works once it's published.

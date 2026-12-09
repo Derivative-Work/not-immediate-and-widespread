@@ -389,3 +389,8 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 
 - **What:** "Make me a version of E that's more clickable, especially on mobile".
 - **Effect:** decisions 49, production log 46.
+
+## 37. 2026-12-08 — The release
+
+- **What:** "prepare the release in the same vein as the other songs".
+- **Effect:** decisions 50, production log 47–48.

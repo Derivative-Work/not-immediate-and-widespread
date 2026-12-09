@@ -1370,3 +1370,21 @@ RAM in use system-wide (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
 - **Phone check:** v2 and v3, and E against v3, scaled to 360 and 168 px wide (`scale=…:flags=area`).
   - **Sheet:** `review/m6/thumbnail_E2.jpg` (OpenCV, inline): E and E2 at 640, 360 and 168 px.
 - **Machine:** as in production log 45. Each still is one page render.
+
+## 47. 2026-12-08 — Release v1.0 staged (CPU)
+
+- **Why:** human interventions 37, decisions 50.
+- **Script:** `scripts/release.sh`, after Effective Immediately's and Ration Your RAM's. It hard-links the videos into
+  `release/` (git-ignored), copies the captions and thumbnails, and writes three tars, sorted and without the local
+  user. It fails if any file is 2 GiB or more, if the mix's tar holds the SFX stem, if a file in a tar isn't in the
+  manifest, or if the manifest's lines for the audio, the generated takes, the final renders and the thumbnails no
+  longer match.
+- **Command:** `scripts/release.sh` (5.5 s; load 0.2, 34 GB of RAM available, 81 GB free on disk).
+- **Staged** (3.4 GB in all):
+  - `not-immediate-and-widespread_1440p.mp4` (1.62 GB) and the three Shorts (33.6–40.7 MB), with their four SRTs;
+  - the nine thumbnails, `not-immediate-and-widespread_thumbnail_{A,B,C,D,E,E2,F,G,H}.png` (1.44–1.63 MB);
+  - `inputs-suno.tar` (661 MB, 15 files), `inputs-mix.tar` (294 MB, 3 files), `takes.tar` (851 MB, 642 files);
+  - `SHA256SUMS` (sha256 `ae6384f5…`).
+- **Checks:** all passed. The manifest needed no update (921 files; its 676 lines for these files match).
+- **Notes:** `docs/release_notes.md`, in the siblings' form. README, `LICENSE-media.md`, `METADATA.md` and the plan
+  point to the release.

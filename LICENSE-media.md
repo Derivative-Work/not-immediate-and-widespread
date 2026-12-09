@@ -37,8 +37,8 @@ ownership reason as "subscribed" (a paid plan), so the free tier's terms, under 
   a record.
 - **The two sound effects** in the mix are from Pixabay, under the [Pixabay Content License](https://pixabay.com/service/license-summary/),
   not CC BY-NC-SA: "Audience crowd party voices theatre CAA 190209" by TRP (Freesound, via freesound_community)
-  and "Cheering Crowd" by Universfield. They are part of the mix, and not offered on their own. Their pages are
-  in `docs/sfx/`.
+  and "Cheering Crowd" by Universfield. They are part of the mix, and not offered on their own: the release leaves
+  out the mix's sound-effects stem (`SFX.aif`) for that reason. Their pages are in `docs/sfx/`.
 - **The cited pages:** the statements, reports, papers and posts cited in the programme's notes and the description
   belong to their authors and publishers. The copies saved in `docs/sources/` are kept so the fact check can be
   done properly, against each page as it stood. Published pages have changed without notice or a correction: the

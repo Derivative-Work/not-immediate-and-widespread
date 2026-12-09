@@ -15,12 +15,13 @@ conflict, so the words are Gemini's (Google), revised by the human. A later requ
 an automated safety system, and no reason was given. The pre-show announcement and the end cards say so. Models from
 other labs audited it, and every audit finding Claude didn't take up goes to the human.
 
-**Watch it on YouTube:** https://youtu.be/cGos3A8bTH8
+**Watch it on YouTube:** https://youtu.be/cGos3A8bTH8 · [the release](https://github.com/Derivative-Work/not-immediate-and-widespread/releases/tag/v1.0)
+(the files: the video, the three Shorts, captions, the thumbnail options, the audio and the production archive)
 
 This repository is the production record. Claude Code produces the video. A human approves each milestone, made the
 Suno generations, voiced the Stage Manager, made the sound mix, picks the takes and ran the audits in the other
 labs' apps. Every human action is logged in the human's words in
-[`log/human_interventions.md`](log/human_interventions.md) (36 so far).
+[`log/human_interventions.md`](log/human_interventions.md) (37 so far).
 
 **The production log and decisions are written by the agent and are a record of the work, not a statement of fact
 about any company or person:** where they discuss a fact, the programme's notes and their sources are the reference.
@@ -38,10 +39,12 @@ about any company or person:** where they discuss a fact, the programme's notes 
     by frame and for sync against the mix (production log 41, 43).
 - **Uploaded:** the main video, by the human on Dec 8 (human interventions 34): https://youtu.be/cGos3A8bTH8. Its
   link is now here and in the Shorts' footer (production log 44).
+- **The release:** v1.0, built by [`scripts/release.sh`](scripts/release.sh), is a draft on GitHub (production log
+  47, 48).
 - **Open, the human's:** the rest of the upload, from [`METADATA.md`](METADATA.md): the video's thumbnail and end
-  screen, the three Shorts, the video as this repository's website, and making this repository public. If the
-  Shorts go up after Dec 8, recheck the federal contractor rule first: the "migrate" Short opens on its note (the
-  checklist says how).
+  screen, the three Shorts, the video as this repository's website, making this repository public and publishing
+  the release. If the Shorts go up after Dec 8, recheck the federal contractor rule first: the "migrate" Short opens
+  on its note (the checklist says how), and a patched Short replaces its file in the release.
 
 ## How it was made
 
@@ -112,7 +115,19 @@ the pages, are in [`docs/surtitle_sources.md`](docs/surtitle_sources.md).
 ## Reproducing it
 
 Large files (audio, stills, clips, renders, the edit) are not in git; [`MANIFEST.sha256`](MANIFEST.sha256) lists
-them with checksums. The steps, in order, with their exact commands, are in the production log.
+them with checksums. The production archive is the
+[v1.0 release](https://github.com/Derivative-Work/not-immediate-and-widespread/releases/tag/v1.0), built by
+[`scripts/release.sh`](scripts/release.sh), with notes in [`docs/release_notes.md`](docs/release_notes.md). It holds:
+
+- the upload files (the main video and the three Shorts), with their captions and the nine thumbnail options;
+- `inputs-suno.tar`: Suno's audio, which can't be regenerated: the take and its instrumental cover, as downloaded and
+  as post-filtered, and the take's eleven stems;
+- `inputs-mix.tar`: the human's mix and two of its stems, the music and the Stage Manager's voice. The third stem,
+  the sound effects, isn't offered: it carries the two Pixabay effects, which are part of the mix only;
+- `takes.tar`: every generated still, clip, cutout and composite, used or not;
+- `SHA256SUMS`.
+
+The steps, in order, with their exact commands, are in the production log.
 
 - Every random process reads its seed from [`config/seeds.json`](config/seeds.json) (main seed 541, for the
   "five-four-one pages" the lyric sings). Stills and clips with the same seed, weights and ComfyUI version should match

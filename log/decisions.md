@@ -1051,3 +1051,31 @@ The human's mix and request: human interventions 14. Measurements and commands: 
   'grade'. A–H render as before, since none sets either.
 - **Suggested now:** E2, with title 5, or with title 2, so the title doesn't repeat the cards. This supersedes the
   suggestion in decisions 48.
+
+## 50. 2026-12-08 — The v1.0 release: what it holds, what it leaves out, and a draft
+
+- **Context:** human interventions 37. The series' other songs each have a v1.0 GitHub release of their repository,
+  built by `scripts/release.sh` with `docs/release_notes.md` (Effective Immediately's and Ration Your RAM's are the
+  latest; All Systems Operational's and Share the Shares' before them): the upload files, their captions and
+  thumbnails, and the audio and generated takes that git doesn't hold, in tars under GitHub's 2 GiB limit per file,
+  with SHA256SUMS.
+- **The same here:**
+  - **The upload files:** the main video (rc2, the file uploaded) and the three Shorts ("migrate" rc2, the others
+    rc1), renamed without their rc tags, with their SRTs, named after the video rather than the working name.
+  - **All nine thumbnails,** as Ration Your RAM's release carries its four options: none is set on YouTube yet.
+  - **`inputs-suno.tar`:** the take and its instrumental cover, as downloaded and as post-filtered, and the take's
+    eleven stems. The post-filtered audio stays, as in Effective Immediately's release: it is the human's processing.
+  - **`inputs-mix.tar`:** the human's mix and two of its three stems.
+  - **`takes.tar`:** all of `assets/gen/`.
+- **Left out:**
+  - **The sound-effects stem** (`audio/stems/human/SFX.aif`). It carries the two Pixabay effects, and
+    `LICENSE-media.md` says they're part of the mix and not offered on their own; a stem of them would offer them
+    nearly so. The licence now says the release leaves it out. The mix itself, with the effects in it, is in.
+  - **The cited pages' raw dumps and the four lattice papers.** They are the publishers' and Anthropic's, and git
+    already holds each page's visible text, which is what the fact check uses (decisions 47); `.gitignore` keeps them
+    out of git too.
+  - **The listening clips** (`audio/check/`, cut from the song by logged ffmpeg commands), the replaced release
+    candidates, the drafts and tests, and the rejected renders. Siblings leave these out as well.
+- **A draft, not published:** the repository is still private, the Shorts aren't up, and the B7 recheck could still
+  patch the "migrate" Short. The draft holds every file; the human publishes it once the repository is public.
+  `METADATA.md`'s checklist and the plan say so, and how to swap a patched Short in.

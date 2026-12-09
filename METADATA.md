@@ -28,6 +28,10 @@ after Effective Immediately's, Distillation (Allegedly)'s and Ration Your RAM's;
     "migrate" Short too: it opens on B7 for its first 8 s (`review/m6/short_migrate_rc2.jpg`).
 - **Make the repository public.** Every description links to
   https://github.com/Derivative-Work/not-immediate-and-widespread, which is private until then.
+- **Publish the release.** v1.0 is a draft on GitHub (`scripts/release.sh --create`, `docs/release_notes.md`;
+  production log 47–48): the upload files, captions, the nine thumbnails, the audio and the generated takes. If a
+  Short is patched (the B7 recheck), re-run `scripts/release.sh` and replace that Short and `SHA256SUMS` in the
+  draft (`gh release upload v1.0 <file> --clobber`).
 - **Intervention count.** Update the number in the main description (`grep -c '^## ' log/human_interventions.md`;
   33 when the video went up on 2026-12-08; the upload itself is 34).
 - **Settled on 2026-12-08** (human interventions 29, decisions 40):

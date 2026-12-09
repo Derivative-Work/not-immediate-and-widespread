@@ -240,5 +240,7 @@ final render: 1440p (`--scale`), for sharper type and YouTube's higher bitrate. 
   4. Put the end screen over the series' card.
   5. Add the links, in the README and the Shorts' footer (done for the main video: production log 44), and set the
      video as the repository's website.
+  6. Publish the v1.0 release, a draft on GitHub (human interventions 37, decisions 50, production log 47–48;
+     `scripts/release.sh`, `docs/release_notes.md`), once the repository is public.
 
   If the upload is after Dec 8, recheck the contractor rule first.
